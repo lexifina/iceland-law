@@ -4,4 +4,5 @@
 
 1997 nr. 27 5. maí
 
+Tóku gildi 16. maí 1997.
 Almennt.
