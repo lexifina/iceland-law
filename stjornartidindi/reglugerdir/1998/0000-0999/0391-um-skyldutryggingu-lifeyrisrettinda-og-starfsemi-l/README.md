@@ -1,6 +1,6 @@
-# Reglugerð um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða.
+# Reglugerð um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða, nr. 391/1998
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0391-1998/original>
-- Date: 1998-07-10 (effectiveDate 1998-07-10 in the official Reglugerðasafn record (published in Stjórnartíðindi B 1998-07-10))
+- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0391-1998/d/1998-12-21>
+- Date: 1998-12-21 (date of the change in the Reglugerðasafn timeline for nr. 391/1998 (amend by reglugerð nr. 742/1998: Reglugerð um breytingu á reglugerð nr. 391/1998, um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða.))
 - Text layer: html
 - Units: 30

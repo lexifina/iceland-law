@@ -1,7 +1,7 @@
 # Inngangur
 
-# Reglugerð um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða.
+# Reglugerð um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða
 
-Stjórnartíðindi B, nr. 391/1998, útgefið 1998-07-10.
+Stjórnartíðindi B, nr. 391/1998. Texti í gildi frá 1998-12-21 (breytt með reglugerð nr. 742/1998).
 
 I. KAFLI Gildissvið og skilgreiningar.
