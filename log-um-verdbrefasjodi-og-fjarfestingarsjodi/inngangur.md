@@ -4,6 +4,6 @@
 
 2003 nr. 30 20. mars
 
-Tóku gildi 1. júlí 2003.
+Tóku gildi 1. júlí 2003. EES-samningurinn: IX. viðauki tilskipun 85/611/EBE.
 
 ## I. kafli. Almenn ákvæði.
