@@ -1,7 +1,7 @@
 # Inngangur
 
-# Reglugerð um skotvopn, skotfæri o.fl.
+# Reglugerð um skotvopn, skotfæri o.fl
 
-Stjórnartíðindi B, nr. 787/1998, útgefið 1998-12-30.
+Stjórnartíðindi B, nr. 787/1998. Texti í gildi frá 2003-09-19 (breytt með reglugerð nr. 688/2003).
 
 I. KAFLI Almenn ákvæði.
