@@ -4,6 +4,4 @@
 
 1998 nr. 139 22. desember
 
-## I. kafli.
-
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
