@@ -3,3 +3,5 @@
 # Lög um heimild til samninga um álbræðslu á Grundartanga, nr. 62/1997
 
 1997 nr. 62 27. maí
+
+Tóku gildi 30. maí 1997. Breytt með l. 12/2000 (tóku gildi 28. apríl 2000), l. 75/2002 (tóku gildi 17. maí 2002) og l. 85/2003 (tóku gildi 10. apríl 2003; koma til framkvæmda skv. fyrirmælum í 4. gr.).
