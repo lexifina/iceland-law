@@ -4,6 +4,4 @@
 
 1985 nr. 34 19. júní
 
-## I. kafli.
-
-Gildissvið laganna o.fl.
+## I. kafli. Gildissvið laganna o.fl.
