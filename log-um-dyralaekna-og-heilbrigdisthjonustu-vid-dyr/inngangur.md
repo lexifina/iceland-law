@@ -4,6 +4,6 @@
 
 1998 nr. 66 15. júní
 
-## I. kafli.
+Tóku gildi 1. janúar 1999. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003).
 
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
