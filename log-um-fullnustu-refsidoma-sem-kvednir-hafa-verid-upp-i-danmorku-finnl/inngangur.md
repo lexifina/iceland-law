@@ -4,6 +4,4 @@
 
 1963 nr. 69 12. desember
 
-## I. kafli.
-
-Fullnusta sektarrefsinga o.fl.
+## I. kafli. Fullnusta sektarrefsinga o.fl.
