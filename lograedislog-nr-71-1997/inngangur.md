@@ -4,8 +4,8 @@
 
 1997 nr. 71 28. maí
 
-## I. kafli.
+Tóku gildi 1. janúar 1998.
 
-Lögræði.
+## I. kafli. Lögræði.
 
 Lögræði.
