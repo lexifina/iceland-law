@@ -4,6 +4,4 @@
 
 1991 nr. 46 25. mars
 
-## I. kafli.
-
-Markmið og yfirstjórn.
+## I. kafli. Markmið og yfirstjórn.
