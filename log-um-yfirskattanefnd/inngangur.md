@@ -4,6 +4,6 @@
 
 1992 nr. 30 27. maí
 
-Tóku gildi 1. október 1992. Breytt með l. 111/1992 (tóku gildi 1. jan. 1993), l. 37/1993 (tóku gildi 1. jan. 1994), l. 31/1995 (tóku gildi 1. jan. 1996), l. 37/1995 (tóku gildi 9. mars 1995) og l. 96/1998 (tóku gildi 24. júní 1998).
+Tóku gildi 1. október 1992. Breytt með l. 111/1992 (tóku gildi 1. jan. 1993), l. 37/1993 (tóku gildi 1. jan. 1994), l. 31/1995 (tóku gildi 1. jan. 1996), l. 37/1995 (tóku gildi 9. mars 1995), l. 96/1998 (tóku gildi 24. júní 1998) og l. 129/2004 (taka gildi 31. des. 2005).
 
 Upphafsákvæði.
