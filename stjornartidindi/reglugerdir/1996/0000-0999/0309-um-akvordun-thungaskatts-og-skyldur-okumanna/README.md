@@ -1,6 +1,6 @@
-# Reglugerð um ákvörðun þungaskatts og skyldur ökumanna.
+# Reglugerð um ákvörðun þungaskatts og skyldur ökumanna, nr. 309/1996
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0309-1996/original>
-- Date: 1996-06-06 (effectiveDate 1996-06-06 in the official Reglugerðasafn record (published in Stjórnartíðindi B 1996-06-06))
+- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0309-1996/d/1998-10-11>
+- Date: 1998-10-11 (date of the change in the Reglugerðasafn timeline for nr. 309/1996 (amend by reglugerð nr. 588/1998: Reglugerð um breytingu á reglugerð nr. 309/1996, um ákvörðun þungaskatts og skyldur ökumanna.))
 - Text layer: html
 - Units: 28
