@@ -4,6 +4,6 @@
 
 2003 nr. 43 24. mars
 
-Tóku gildi 1. júlí 2003.
+Tóku gildi 1. júlí 2003. Breytt með l. 23/2004 (tóku gildi 11. maí 2004).
 
 ## I. kafli. Gildissvið og skilgreiningar.
