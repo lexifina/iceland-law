@@ -4,6 +4,6 @@
 
 2003 nr. 55 20. mars
 
-Tóku gildi 7. apríl 2003.
+Tóku gildi 7. apríl 2003. EES-samningurinn: XX. viðauki tilskipun 75/442/EBE, 1999/31/EB, 2000/53/EB og 2000/76/EB.
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
