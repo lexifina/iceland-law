@@ -4,6 +4,4 @@
 
 1998 nr. 58 10. júní
 
-## I. kafli.
-
-Skilgreiningar.
+## I. kafli. Skilgreiningar.
