@@ -3,3 +3,5 @@
 # Lög um félagsheimili, nr. 107/1970
 
 1970 nr. 107 28. október
+
+Upphaflega l. 77/1947. Tóku gildi 1. janúar 1948. Endurútgefin, sbr. 3. gr. l. 57/1970, sem l. 107/1970. Breytt með l. 54/1979 (tóku gildi 14. júní 1979) og l. 87/1989 (tóku gildi 1. jan. 1990).
