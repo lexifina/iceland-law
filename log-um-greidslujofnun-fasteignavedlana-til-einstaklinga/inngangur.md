@@ -3,3 +3,5 @@
 # Lög um greiðslujöfnun fasteignaveðlána til einstaklinga, nr. 63/1985
 
 1985 nr. 63 26. júní
+
+Tóku gildi 11. júlí 1985. Breytt með l. 108/1989 (tóku gildi 21. des. 1989) og l. 41/1991 (tóku gildi 17. apríl 1991).
