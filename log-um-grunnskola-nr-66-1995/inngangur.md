@@ -4,6 +4,4 @@
 
 1995 nr. 66 8. mars
 
-## I. kafli.
-
-Markmið og skólaskylda.
+## I. kafli. Markmið og skólaskylda.
