@@ -4,6 +4,6 @@
 
 1994 nr. 68 11. maí
 
-## I. kafli.
+Tóku gildi 30. maí 1994.
 
-Heiti. Tilgangur.
+## I. kafli. Heiti. Tilgangur.
