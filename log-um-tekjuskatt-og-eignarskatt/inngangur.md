@@ -4,8 +4,6 @@
 
 1981 nr. 75 14. september
 
-## I. kafli.
-
-Skattskyldir aðilar.
+## I. kafli. Skattskyldir aðilar.
 
 Skattskylda manna.
