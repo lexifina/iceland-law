@@ -4,6 +4,6 @@
 
 1997 nr. 23 29. apríl
 
-## I. kafli.
+Tóku gildi 29. apríl 1997. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998).
 
-Gildissvið og skilgreiningar.
+## I. kafli. Gildissvið og skilgreiningar.
