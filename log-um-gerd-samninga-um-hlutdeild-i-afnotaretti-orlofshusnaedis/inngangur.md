@@ -4,6 +4,6 @@
 
 1997 nr. 23 29. apríl
 
-Tóku gildi 29. apríl 1997. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998).
+Tóku gildi 29. apríl 1997. EES-samningurinn: XIX. viðauki tilskipun 94/47/EB. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998).
 
 ## I. kafli. Gildissvið og skilgreiningar.
