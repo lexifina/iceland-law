@@ -1,0 +1,6 @@
+# Lög um veitingu ríkisborgararéttar, nr. 46/1999
+
+- Source: Alþingi, copy (copy: Internet Archive capture 20040105000006 of http://www.althingi.is:80/altext/stjt/1999.046.html; althingi.is serves a bot challenge), <https://www.althingi.is/altext/stjt/1999.046.html>
+- Date: 1999-03-22 (the date the act was confirmed (staðfest), in its heading '1999, nr. 46, 22. mars'; the act as enacted, published in Stjórnartíðindi A)
+- Text layer: html
+- Units: 2
