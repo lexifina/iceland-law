@@ -1,6 +1,6 @@
-# Reglugerð um ýmis aðskotaefni í matvælum, nr. 411/2004
+# Reglugerð um ýmis aðskotaefni í matvælum.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0411-2004/d/1908-05-27>
-- Date: 1908-05-27 (date of the change in the Reglugerðasafn timeline for nr. 411/2004 (amend by reglugerð nr. 56/2005: Reglugerð um breytingu á reglugerð nr. 411/2004 um ýmis aðskotaefni í matvælum.))
+- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0411-2004/original>
+- Date: 2004-05-19 (effectiveDate 2004-05-19 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2004-05-19))
 - Text layer: html
 - Units: 9
