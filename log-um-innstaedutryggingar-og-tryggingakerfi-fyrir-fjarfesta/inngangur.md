@@ -4,6 +4,6 @@
 
 1999 nr. 98 27. desember
 
-Tóku gildi 1. janúar 2000. Breytt með l. 76/2002 (tóku gildi 17. maí 2002) og l. 139/2002 (tóku gildi 30. des. 2002).
+Tóku gildi 1. janúar 2000. EES-samningurinn: IX. viðauki tilskipun 94/19/EB og 97/9/EB. Breytt með l. 76/2002 (tóku gildi 17. maí 2002) og l. 139/2002 (tóku gildi 30. des. 2002).
 
 ## I. kafli. Markmið og skipulag.
