@@ -3,3 +3,5 @@
 # Lög um laun forseta Íslands, nr. 10/1990
 
 1990 nr. 10 26. febrúar
+
+Tóku gildi 28. febrúar 1990. Breytt með l. 84/2000 (tóku gildi 1. ágúst 2000).
