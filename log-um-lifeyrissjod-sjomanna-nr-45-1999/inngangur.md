@@ -4,6 +4,6 @@
 
 1999 nr. 45 22. mars
 
-## I. kafli.
+Tóku gildi 30. mars 1999. Breytt með l. 151/2002 (tóku gildi 1. jan. 2003).
 
-Heiti sjóðsins, hlutverk, aðild og iðgjald.
+## I. kafli. Heiti sjóðsins, hlutverk, aðild og iðgjald.
