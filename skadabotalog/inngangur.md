@@ -2,9 +2,9 @@
 
 # Skaðabótalög, nr. 50/1993
 
-1993 nr. 50 , nr. 50, 19. maí
+1993 nr. 50 19. maí
 
-I. kafli.
+## I. kafli.
 
 Bætur fyrir líkamstjón.
 
