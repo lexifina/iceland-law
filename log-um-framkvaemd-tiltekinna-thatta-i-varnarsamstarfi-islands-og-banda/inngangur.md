@@ -4,6 +4,6 @@
 
 2000 nr. 82 23. maí
 
-Tóku gildi 2. júní 2000.
+Tóku gildi 2. júní 2000. Breytt með l. 129/2004 (taka gildi 31. des. 2005).
 
 ## I. kafli. Orðskýringar og almenn ákvæði.
