@@ -3,3 +3,5 @@
 # Lög um Félagsstofnun stúdenta við Háskóla Íslands, nr. 33/1968
 
 1968 nr. 33 20. apríl
+
+Tóku gildi 18. maí 1968.
