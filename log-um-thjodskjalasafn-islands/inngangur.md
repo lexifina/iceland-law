@@ -3,3 +3,5 @@
 # Lög um Þjóðskjalasafn Íslands, nr. 66/1985
 
 1985 nr. 66 27. júní
+
+Tóku gildi 11. júlí 1985. Breytt með l. 108/1988 (tóku gildi 1. jan. 1989), l. 71/1994 (tóku gildi 30. maí 1994), l. 50/1996 (tóku gildi 1. jan. 1997) og l. 83/1997 (tóku gildi 6. júní 1997).
