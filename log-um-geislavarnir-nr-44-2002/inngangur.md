@@ -4,6 +4,6 @@
 
 2002 nr. 44 18. apríl
 
-Tóku gildi 7. maí 2002, sjá þó 23. gr.
+Tóku gildi 7. maí 2002, sjá þó 23. gr. EES-samningurinn: tilskipun 96/29 og 97/43.
 
 ## I. kafli. Markmið og gildissvið.
