@@ -4,6 +4,4 @@
 
 1986 nr. 24 7. maí
 
-## I. kafli.
-
-Um skiptaverðmæti sjávarafla.
+## I. kafli. Um skiptaverðmæti sjávarafla.
