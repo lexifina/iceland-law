@@ -4,6 +4,4 @@
 
 1998 nr. 13 27. mars
 
-## I. kafli.
-
-Verðlagsstofa skiptaverðs.
+## I. kafli. Verðlagsstofa skiptaverðs.
