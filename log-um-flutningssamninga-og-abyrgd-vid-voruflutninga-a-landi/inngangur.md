@@ -4,6 +4,6 @@
 
 1982 nr. 24 31. mars
 
-## I. kafli.
+Tóku gildi 1. júní 1982.
 
-Gildissvið.
+## I. kafli. Gildissvið.
