@@ -3,3 +3,5 @@
 # Lög um bókasöfn prestakalla, nr. 17/1931
 
 1931 nr. 17 6. júlí
+
+Tóku gildi 12. október 1931.
