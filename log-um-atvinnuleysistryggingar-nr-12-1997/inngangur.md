@@ -4,6 +4,6 @@
 
 1997 nr. 12 13. mars
 
-## I. kafli.
+Tóku gildi 1. júlí 1997. Breytt með l. 130/1997 (tóku gildi 1. jan. 1998 nema 12. gr. sem tók gildi 30. des. 1997), l. 47/1998 (tóku gildi 1. júlí 1998), l. 182/2000 (tóku gildi 11. jan. 2001) og l. 72/2003 (tóku gildi 10. apríl 2003).
 
-Skilyrði bótaréttar.
+## I. kafli. Skilyrði bótaréttar.
