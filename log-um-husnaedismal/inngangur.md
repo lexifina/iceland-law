@@ -4,10 +4,6 @@
 
 1998 nr. 44 3. júní
 
-1. þáttur.
+1. þáttur. Almenn ákvæði.
 
-Almenn ákvæði.
-
-## I. kafli.
-
-Tilgangur og orðskýringar.
+## I. kafli. Tilgangur og orðskýringar.
