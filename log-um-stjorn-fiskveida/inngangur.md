@@ -4,6 +4,4 @@
 
 1990 nr. 38 15. maí
 
-## I. kafli.
-
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
