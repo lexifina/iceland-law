@@ -4,6 +4,4 @@
 
 1991 nr. 19 26. mars
 
-## I. kafli.
-
-Gildissvið laganna.
+## I. kafli. Gildissvið laganna.
