@@ -4,6 +4,4 @@
 
 1993 nr. 123 27. desember
 
-## I. kafli.
-
-Gildissvið.
+## I. kafli. Gildissvið.
