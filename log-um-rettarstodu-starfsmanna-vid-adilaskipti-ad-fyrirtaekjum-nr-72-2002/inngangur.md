@@ -4,6 +4,6 @@
 
 2002 nr. 72 8. maí
 
-Tóku gildi 17. maí 2002. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003; EES-samningurinn: XVIII. viðauki tilskipun 2001/23/EB.).
+Tóku gildi 17. maí 2002. EES-samningurinn: XVIII. viðauki tilskipun 2001/23/EB. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003; EES-samningurinn: XVIII. viðauki tilskipun 2001/23/EB.).
 
 ## I. kafli. Gildissvið.
