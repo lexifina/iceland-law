@@ -1,6 +1,6 @@
 # Lög um bann við losun hættulegra efna í sjó, nr. 20/1972
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000318 of http://althingi.is/lagasafn/zip/119/allt.zip (the Lagasafn edition 119 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/119/1972020.html>
-- Date: 1995-10-01 (Lagasafn útgáfa 119, 'Uppfært til 1. október 1995' (1 October 1995): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316231944 of http://althingi.is/lagasafn/zip/128b/allt.zip (the Lagasafn edition 128b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/128b/1972020.html>
+- Date: 2003-07-01 (Lagasafn útgáfa 128b, 'Uppfært til 1. júlí 2003' (1 July 2003): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 6
