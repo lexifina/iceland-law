@@ -4,4 +4,4 @@
 
 2004 nr. 98 9. júní
 
-Tóku gildi 2. júlí 2004; koma til framkvæmda 1. janúar 2005.
+Tóku gildi 2. júlí 2004; komu til framkvæmda 1. janúar 2005.
