@@ -4,4 +4,4 @@
 
 1989 nr. 14 7. mars
 
-Tóku gildi 30. janúar 1989.
+Tóku gildi 30. janúar 1989. Breytt með l. 129/2004 (taka gildi 31. des. 2005).
