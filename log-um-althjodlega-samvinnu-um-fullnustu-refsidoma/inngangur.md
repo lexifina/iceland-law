@@ -4,6 +4,4 @@
 
 1993 nr. 56 19. maí
 
-1. hluti.
-
-Gildissvið laganna.
+1. hluti. Gildissvið laganna.
