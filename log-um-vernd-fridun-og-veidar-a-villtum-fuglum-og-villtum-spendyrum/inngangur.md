@@ -4,6 +4,4 @@
 
 1994 nr. 64 19. maí
 
-## I. kafli.
-
-Orðskýringar.
+## I. kafli. Orðskýringar.
