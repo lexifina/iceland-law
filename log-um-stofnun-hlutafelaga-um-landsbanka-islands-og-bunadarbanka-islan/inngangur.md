@@ -4,6 +4,4 @@
 
 1997 nr. 50 22. maí
 
-## I. kafli.
-
-Stofnun hlutafélaga um ríkisviðskiptabankana.
+## I. kafli. Stofnun hlutafélaga um ríkisviðskiptabankana.
