@@ -4,6 +4,4 @@
 
 1993 nr. 10 5. mars
 
-## I. kafli.
-
-Gildissvið.
+## I. kafli. Gildissvið.
