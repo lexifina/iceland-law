@@ -3,3 +3,5 @@
 # Lög um aðild Íslands að samningi um framtíðarsamvinnu ríkja varðandi fiskveiðar á Norðaustur-Atlantshafi, nr. 68/1981
 
 1981 nr. 68 29. maí
+
+Tóku gildi 18. júní 1981. Breytt með l. 19/1991 (tóku gildi 1. júlí 1992 nema 1. og 3. mgr. 29. gr. sem tóku gildi 17. apríl 1991).
