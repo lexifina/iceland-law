@@ -2,20 +2,17 @@
 
 1989 nr. 87 31. maí
 
-1.–74. gr.
-…
+Tóku gildi 1. janúar 1990.
 
-## XIV. kafli.
+1.–74. gr. …
 
-Um kostnaðaruppgjör milli ríkissjóðs og sveitarfélaga.
+## XIV. kafli. Um kostnaðaruppgjör milli ríkissjóðs og sveitarfélaga.
 
 # 75. gr.
 
 …
 
-## XV. kafli.
-
-Gildistaka.
+## XV. kafli. Gildistaka.
 
 # 76. gr.
 
