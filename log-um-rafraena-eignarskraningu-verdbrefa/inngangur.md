@@ -4,6 +4,4 @@
 
 1997 nr. 131 23. desember
 
-## I. kafli.
-
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
