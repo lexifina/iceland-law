@@ -4,6 +4,6 @@
 
 1995 nr. 88 28. júní
 
-## I. kafli.
+Tóku gildi 1. júlí 1995. Breytt með l. 119/1995 (tóku gildi 22. nóv. 1995) og l. 104/1996 (tóku gildi 27. júní 1996).
 
-Þingfararkaup.
+## I. kafli. Þingfararkaup.
