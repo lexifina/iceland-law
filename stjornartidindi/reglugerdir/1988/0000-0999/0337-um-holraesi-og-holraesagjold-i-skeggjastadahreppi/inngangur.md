@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um holræsi og holræsagjöld í Skeggjastaðahreppi.
+# Reglugerð um holræsi og holræsagjöld í Skeggjastaðahreppi
 
-Stjórnartíðindi B, nr. 337/1988, útgefið 1988-06-27.
+Stjórnartíðindi B, nr. 337/1988. Texti í gildi frá 2000-06-09 (breytt með reglugerð nr. 378/2000).
