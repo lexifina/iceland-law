@@ -4,6 +4,6 @@
 
 1993 nr. 25 7. apríl
 
-Tóku gildi 7. apríl 1993. Breytt með l. 87/1995 (tóku gildi 1. júlí 1995), l. 73/1996 (tóku gildi 19. júní 1996), l. 82/1998 (tóku gildi 1. okt. 1998), l. 31/2001 (tóku gildi 16. maí 2001) og l. 63/2003 (tóku gildi 7. apríl 2003).
+Tóku gildi 7. apríl 1993. Breytt með l. 87/1995 (tóku gildi 1. júlí 1995), l. 73/1996 (tóku gildi 19. júní 1996), l. 82/1998 (tóku gildi 1. okt. 1998), l. 31/2001 (tóku gildi 16. maí 2001), l. 63/2003 (tóku gildi 7. apríl 2003) og l. 103/2003 (tóku gildi 1. júlí 2003).
 
 ## I. kafli. Tilgangur, gildissvið og yfirstjórn.
