@@ -4,6 +4,4 @@
 
 1996 nr. 90 13. júní
 
-## I. kafli.
-
-Hlutverk lögreglu o.fl.
+## I. kafli. Hlutverk lögreglu o.fl.
