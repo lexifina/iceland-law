@@ -4,6 +4,4 @@
 
 1997 nr. 61 26. maí
 
-## I. kafli.
-
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
