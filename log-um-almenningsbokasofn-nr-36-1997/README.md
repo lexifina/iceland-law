@@ -1,6 +1,6 @@
 # Lög um almenningsbókasöfn, nr. 36/1997
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000711 of http://althingi.is/lagasafn/zip/122a/allt.zip (the Lagasafn edition 122a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/122a/1997036.html>
-- Date: 1998-02-01 (Lagasafn útgáfa 122a, 'Uppfært til 1. febrúar 1998' (1 February 1998): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316231944 of http://althingi.is/lagasafn/zip/128b/allt.zip (the Lagasafn edition 128b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/128b/1997036.html>
+- Date: 2003-07-01 (Lagasafn útgáfa 128b, 'Uppfært til 1. júlí 2003' (1 July 2003): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 16
