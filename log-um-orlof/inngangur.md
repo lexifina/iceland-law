@@ -3,3 +3,5 @@
 # Lög um orlof, nr. 30/1987
 
 1987 nr. 30 27. mars
+
+Tóku gildi 1. maí 1988. Breytt með l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 127/1993 (tóku gildi 1. jan. 1994) og l. 88/2003 (tóku gildi 10. apríl 2003).
