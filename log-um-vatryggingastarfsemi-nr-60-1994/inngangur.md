@@ -4,8 +4,6 @@
 
 1994 nr. 60 11. maí
 
-## I. kafli.
-
-Gildissvið. Skilgreining hugtaka. Mörk við aðra starfsemi.
+## I. kafli. Gildissvið. Skilgreining hugtaka. Mörk við aðra starfsemi.
 
 Gildissvið.
