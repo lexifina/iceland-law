@@ -4,4 +4,6 @@
 
 1997 nr. 45 22. maí
 
+Tóku gildi 1. júní 1997. Breytt með l. 67/1998 (tóku gildi 24. júní 1998), l. 82/1998 (tóku gildi 1. okt. 1998) og l. 13/2000 (tóku gildi 28. apríl 2000).
+
 ## I. kafli. Almenn ákvæði.
