@@ -4,6 +4,6 @@
 
 2004 nr. 26 27. apríl
 
-Taka gildi 8. október 2004.
+Tóku gildi 8. október 2004.
 
 ## I. kafli. Almenn ákvæði.
