@@ -1,6 +1,6 @@
 # Barnalög, nr. 20/1992
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316231944 of http://althingi.is/lagasafn/zip/128b/allt.zip (the Lagasafn edition 128b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/128b/1992020.html>
-- Date: 2003-07-01 (Lagasafn útgáfa 128b, 'Uppfært til 1. júlí 2003' (1 July 2003): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316223727 of http://althingi.is/lagasafn/zip/130a/allt.zip (the Lagasafn edition 130a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/130a/1992020.html>
+- Date: 2004-03-01 (Lagasafn útgáfa 130a, 'Íslensk lög 1. mars 2004' (1 March 2004): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
-- Units: 77
+- Units: full text (no article headings found)
