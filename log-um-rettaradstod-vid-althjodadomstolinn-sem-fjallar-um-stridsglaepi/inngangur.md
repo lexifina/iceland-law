@@ -4,6 +4,6 @@
 
 1994 nr. 49 9. maí
 
-## I. kafli.
+Tóku gildi 20. maí 1994.
 
-Gildissvið o.fl.
+## I. kafli. Gildissvið o.fl.
