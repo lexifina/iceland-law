@@ -4,6 +4,4 @@
 
 1996 nr. 151 27. desember
 
-## I. kafli.
-
-Fiskveiðar íslenskra skipa.
+## I. kafli. Fiskveiðar íslenskra skipa.
