@@ -4,6 +4,6 @@
 
 1997 nr. 95 26. maí
 
-## I. kafli.
+Tóku gildi 1. júlí 1997. Breytt með l. 132/1998 (tóku gildi 23. des. 1998) og l. 171/2000 (tóku gildi 29. des. 2000).
 
-Tilgangur og skipulag.
+## I. kafli. Tilgangur og skipulag.
