@@ -3,3 +3,5 @@
 # Lög um útgáfu og notkun nafnskírteina, nr. 25/1965
 
 1965 nr. 25 21. apríl
+
+Tóku gildi 12. júní 1965. Breytt með l. 60/1974 (tóku gildi 11. júní 1974) og l. 10/1983 (tóku gildi 25. mars 1983).
