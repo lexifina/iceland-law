@@ -4,10 +4,6 @@
 
 1991 nr. 21 26. mars
 
-1. þáttur.
+1. þáttur. Almenn ákvæði.
 
-Almenn ákvæði.
-
-## I. kafli.
-
-Orðskýringar.
+## I. kafli. Orðskýringar.
