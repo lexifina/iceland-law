@@ -4,4 +4,6 @@
 
 1997 nr. 73 28. maí
 
+Tóku gildi 1. janúar 1998. Breytt með l. 135/1997 (tóku gildi 1. jan. 1998), l. 82/1998 (tóku gildi 1. okt. 1998), l. 58/1999 (tóku gildi 30. mars 1999), l. 117/1999 (tóku gildi 1. jan. 2000), l. 4/2000 (tóku gildi 7. apríl 2000), l. 170/2000 (tóku gildi 1. jan. 2001) og l. 74/2001 (tóku gildi 13. júní 2001).
+
 ## I. kafli. Almenn ákvæði.
