@@ -3,3 +3,5 @@
 # Lög um löggildingu nokkurra starfsheita sérfræðinga í tækni- og hönnunargreinum, nr. 8/1996
 
 1996 nr. 8 11. mars
+
+Tóku gildi 29. mars 1996. Breytt með l. 4/2000 (tóku gildi 7. apríl 2000), l. 69/2002 (tóku gildi 17. maí 2002), l. 147/2002 (tóku gildi 30. des. 2002) og l. 72/2003 (tóku gildi 10. apríl 2003).
