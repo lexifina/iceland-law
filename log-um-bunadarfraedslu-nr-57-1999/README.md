@@ -1,6 +1,6 @@
 # Lög um búnaðarfræðslu, nr. 57/1999
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000355 of http://althingi.is/lagasafn/zip/123b/allt.zip (the Lagasafn edition 123b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/123b/1999057.html>
-- Date: 1999-05-01 (Lagasafn útgáfa 123b, 'Uppfært til 1. maí 1999' (1 May 1999): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316231944 of http://althingi.is/lagasafn/zip/128b/allt.zip (the Lagasafn edition 128b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/128b/1999057.html>
+- Date: 2003-07-01 (Lagasafn útgáfa 128b, 'Uppfært til 1. júlí 2003' (1 July 2003): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
-- Units: 39
+- Units: 40
