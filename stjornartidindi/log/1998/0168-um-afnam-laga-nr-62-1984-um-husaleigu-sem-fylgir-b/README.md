@@ -1,0 +1,6 @@
+# Lög um afnám laga nr. 62/1984, um húsaleigu sem fylgir breytingum vísitölu húsnæðiskostnaðar, nr. 168/1998
+
+- Source: Alþingi, copy (copy: Internet Archive capture 19990830111413 of http://www.althingi.is:80/altext/stjt/1998.168.html; althingi.is serves a bot challenge), <https://www.althingi.is/altext/stjt/1998.168.html>
+- Date: 1998-12-31 (the date the act was confirmed (staðfest), in its heading '1998, nr. 168, 31. desember'; the act as enacted, published in Stjórnartíðindi A)
+- Text layer: html
+- Units: 2
