@@ -1,3 +1,11 @@
+# Lög um fjarskipti, nr. 107/1999
+
+1999 nr. 107 28. desember
+
+Tóku gildi 1. janúar 2000. Breytt með l. 29/2001 (tóku gildi 16. maí 2001), l. 72/2001 (tóku gildi 13. júní 2001), l. 145/2001 (tóku gildi 31. des. 2001) og l. 44/2003 (tóku gildi 3. apríl 2003).
+
+…
+
 # 15. gr.
 
 Jöfnunargjald.
@@ -13,3 +21,5 @@ Jöfnunargjald má draga frá tekjum greiðanda á því rekstrarári þegar sto
 Um álagningu og innheimtu, [þ.m.t. fyrirframgreiðslu], jöfnunargjalds fer samkvæmt ákvæðum VIII.–XIV. kafla laga nr. 75/1981, um tekjuskatt og eignarskatt, með síðari breytingum, eftir því sem við á og skulu innheimtuaðilar standa Póst- og fjarskiptastofnun skil á innheimtum gjöldum mánaðarlega.
 
 Samgönguráðherra setur með reglugerð nánari fyrirmæli um fjárframlög og jöfnunargjöld í fjarskiptaþjónustu, þar á meðal um útreikning á kostnaði við að veita fjarskiptaþjónustu, og um útreikning rekstrartaps.
+
+…
