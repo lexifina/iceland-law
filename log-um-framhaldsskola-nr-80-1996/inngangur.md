@@ -4,6 +4,4 @@
 
 1996 nr. 80 11. júní
 
-## I. kafli.
-
-Gildissvið.
+## I. kafli. Gildissvið.
