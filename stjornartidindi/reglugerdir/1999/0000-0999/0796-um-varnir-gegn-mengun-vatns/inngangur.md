@@ -1,7 +1,7 @@
 # Inngangur
 
-# Reglugerð um varnir gegn mengun vatns.
+# Reglugerð um varnir gegn mengun vatns
 
-Stjórnartíðindi B, nr. 796/1999, útgefið 1999-12-02.
+Stjórnartíðindi B, nr. 796/1999. Texti í gildi frá 2001-07-10 (breytt með reglugerð nr. 533/2001).
 
 I. KAFLI Markmið, gildissvið o.fl.
