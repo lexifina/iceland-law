@@ -4,6 +4,6 @@
 
 1999 nr. 12 11. mars
 
-## I. kafli.
+Tóku gildi 1. júlí 1999. Breytt með l. 66/2001 (tóku gildi 13. júní 2001; komu til framkvæmda skv. fyrirmælum í 2. gr.) og l. 140/2002 (tóku gildi 30. des. 2002).
 
-Heiti, hlutverk, aðild, iðgjöld og stjórn.
+## I. kafli. Heiti, hlutverk, aðild, iðgjöld og stjórn.
