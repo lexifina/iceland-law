@@ -4,6 +4,6 @@
 
 2000 nr. 95 22. maí
 
-Tóku gildi 6. júní 2000. EES-samningurinn: XVIII. viðauki tilskipun 92/85/EBE og 96/36/EB. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003) og l. 90/2004 (taka gildi 1. jan. 2005, sjá enn fremur 14. gr. laganna). Þau ákvæði l. 90/2004 sem fela í sér breytingar á lögum þessum eru birt aftan við þau.
+Tóku gildi 6. júní 2000. EES-samningurinn: XVIII. viðauki tilskipun 92/85/EBE og 96/36/EB. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003), l. 90/2004 (tóku gildi 1. jan. 2005, sjá enn fremur 14. gr. laganna) og l. 129/2004 (taka gildi 31. des. 2005).
 
 ## I. kafli. Markmið og gildissvið.
