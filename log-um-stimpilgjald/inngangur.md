@@ -4,6 +4,6 @@
 
 1978 nr. 36 10. maí
 
-I.
+Tóku gildi 1. júlí 1978. Breytt með l. 82/1980 (tóku gildi 1. jan. 1981), l. 5/1982 (tóku gildi 1. mars 1982), l. 61/1982 (tóku gildi 24. maí 1982), l. 131/1989 (tóku gildi 1. jan. 1990), l. 20/1991 (tóku gildi 1. júlí 1992), l. 90/1991 (tóku gildi 1. júlí 1992), l. 157/1998 (tóku gildi 1. jan. 1999) og l. 29/1999 (tóku gildi 1. jan. 1999).
 
-Almenn ákvæði.
+I. Almenn ákvæði.
