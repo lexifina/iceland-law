@@ -4,6 +4,6 @@
 
 1999 nr. 40 22. mars
 
-Tóku gildi 1. janúar 1999. Breytt með l. 148/2001 (tóku gildi 1. jan. 2002) og l. 43/2004 (tóku gildi 26. maí 2004).
+Tóku gildi 1. janúar 1999. Breytt með l. 148/2001 (tóku gildi 1. jan. 2002), l. 43/2004 (tóku gildi 26. maí 2004) og l. 135/2004 (tóku gildi 1. jan. 2005).
 
 ## I. kafli. Hlutverk.
