@@ -4,6 +4,6 @@
 
 1998 nr. 66 15. júní
 
-Tóku gildi 1. janúar 1999. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003).
+Tóku gildi 1. janúar 1999. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003) og l. 49/2004 (tóku gildi 14. júní 2004).
 
 ## I. kafli. Almenn ákvæði.
