@@ -4,6 +4,6 @@
 
 1979 nr. 41 1. júní
 
-I.
+Tóku gildi 1. júní 1979.
 
-Landhelgi.
+I. Landhelgi.
