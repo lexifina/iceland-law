@@ -4,6 +4,4 @@
 
 1986 nr. 36 5. maí
 
-## I. kafli.
-
-Skipulag bankans og hlutverk.
+## I. kafli. Skipulag bankans og hlutverk.
