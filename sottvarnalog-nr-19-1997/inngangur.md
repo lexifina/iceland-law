@@ -4,6 +4,4 @@
 
 1997 nr. 19 17. apríl
 
-## I. kafli.
-
-Skilgreiningar.
+## I. kafli. Skilgreiningar.
