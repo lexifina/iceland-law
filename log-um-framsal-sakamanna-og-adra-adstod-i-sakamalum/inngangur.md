@@ -4,6 +4,4 @@
 
 1984 nr. 13 17. apríl
 
-## I. kafli.
-
-Skilyrði fyrir framsali.
+## I. kafli. Skilyrði fyrir framsali.
