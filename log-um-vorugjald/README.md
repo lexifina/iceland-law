@@ -1,6 +1,6 @@
 # Lög um vörugjald, nr. 97/1987
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316230602 of http://althingi.is/lagasafn/zip/124/allt.zip (the Lagasafn edition 124 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/124/1987097.html>
-- Date: 1999-10-01 (Lagasafn útgáfa 124, 'Uppfært til 1. október 1999' (1 October 1999): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151023120342 of http://www.althingi.is/lagasafn/zip/125b/allt.zip (the Lagasafn edition 125b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/125b/1987097.html>
+- Date: 2000-10-01 (Lagasafn útgáfa 125b, 'Uppfært til 1. október 2000' (1 October 2000): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 4
