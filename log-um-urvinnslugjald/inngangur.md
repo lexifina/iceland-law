@@ -4,6 +4,6 @@
 
 2002 nr. 162 20. desember
 
-Tóku gildi 1. janúar 2003. Breytt með l. 8/2003 (tóku gildi 12. mars 2003).
+Tóku gildi 1. janúar 2003. EES-samningurinn: II. viðauki tilskipun 94/62/EB, XX. viðauki tilskipun 1999/31/EBE og 2000/53/EB. Breytt með l. 8/2003 (tóku gildi 12. mars 2003) og l. 144/2003 (tóku gildi 1. jan. 2004).
 
 ## I. kafli. Markmið og skilgreiningar.
