@@ -4,6 +4,6 @@
 
 2004 nr. 72 7. júní
 
-Taka gildi 1. janúar 2005.
+Tóku gildi 1. janúar 2005.
 
 ## I. kafli. Almenn ákvæði.
