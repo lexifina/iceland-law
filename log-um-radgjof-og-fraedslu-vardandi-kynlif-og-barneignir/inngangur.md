@@ -4,6 +4,6 @@
 
 1975 nr. 25 22. maí
 
-## I. kafli.
+Tóku gildi 11. júní 1975. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998).
 
-Ráðgjöf og fræðsla.
+## I. kafli. Ráðgjöf og fræðsla.
