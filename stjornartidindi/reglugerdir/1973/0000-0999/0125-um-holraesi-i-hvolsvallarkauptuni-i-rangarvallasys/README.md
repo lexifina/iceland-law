@@ -1,6 +1,6 @@
-# Reglugerð um holræsi í Hvolsvallarkauptúni í Rangárvallasýslu.
+# Reglugerð um holræsi í Hvolsvallarkauptúni í Rangárvallasýslu, nr. 125/1973
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0125-1973/original>
-- Date: 1973-04-17 (effectiveDate 1973-04-17 in the official Reglugerðasafn record (published in Stjórnartíðindi B 1973-04-17))
+- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0125-1973/d/2000-04-10>
+- Date: 2000-04-10 (date of the change in the Reglugerðasafn timeline for nr. 125/1973 (amend by reglugerð nr. 212/2000: Reglugerð um breytingu á reglugerð um holræsi í Hvolsvallarkauptúni í Rangárvallasýslu nr. 125/1973.))
 - Text layer: html
-- Units: 8
+- Units: 7
