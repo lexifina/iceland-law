@@ -4,6 +4,4 @@
 
 1987 nr. 25 27. mars
 
-## I. kafli.
-
-Gildissvið.
+## I. kafli. Gildissvið.
