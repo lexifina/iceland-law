@@ -4,6 +4,6 @@
 
 1998 nr. 155 28. desember
 
-## I. kafli.
+Tóku gildi 1. janúar 1999.
 
-Heiti, hlutverk, aðild, stjórn og iðgjald.
+## I. kafli. Heiti, hlutverk, aðild, stjórn og iðgjald.
