@@ -4,6 +4,6 @@
 
 1998 nr. 77 15. júní
 
-## I. kafli.
+Tóku gildi 1. janúar 1999. Breytt með l. 36/1999 (tóku gildi 1. maí 1999).
 
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
