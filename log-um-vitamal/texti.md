@@ -1,5 +1,7 @@
 # Lög um vitamál, nr. 56/1981
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 125a, Uppfært til 1. febrúar 2000)
+
 1981 nr. 56 29. maí
 
 ## I. kafli.
