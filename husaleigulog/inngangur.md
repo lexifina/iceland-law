@@ -4,6 +4,6 @@
 
 1994 nr. 36 22. apríl
 
-## I. kafli.
+Tóku gildi 1. janúar 1995.
 
-Gildissvið laganna o.fl.
+## I. kafli. Gildissvið laganna o.fl.
