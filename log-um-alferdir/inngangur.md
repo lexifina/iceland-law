@@ -4,6 +4,6 @@
 
 1994 nr. 80 19. maí
 
-## I. kafli.
+Tóku gildi 30. maí 1994.
 
-Gildissvið og orðskýringar.
+## I. kafli. Gildissvið og orðskýringar.
