@@ -6,9 +6,7 @@
 
 ## I. kafli.
 
-Um Kennaraskóla Íslands.
-
-...
+Um Kennaraskóla Íslands. …
 
 ## II. kafli.
 
