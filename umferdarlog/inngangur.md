@@ -4,8 +4,5 @@
 
 1987 nr. 50 30. mars
 
-I.
-
-Gildissvið o.fl.
-
+I. Gildissvið o.fl.
 Gildissvið.
