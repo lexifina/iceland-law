@@ -4,4 +4,4 @@
 
 2004 nr. 14 26. mars
 
-Tóku gildi 1. apríl 2004. Breytt með l. 15/2004 (tóku gildi 20. apríl 2004).
+Tóku gildi 1. apríl 2004. Breytt með l. 15/2004 (tóku gildi 20. apríl 2004) og l. 129/2004 (taka gildi 31. des. 2005).
