@@ -3,3 +3,5 @@
 # Lög um öflun álits EFTA-dómstólsins um skýringu samnings um Evrópska efnahagssvæðið, nr. 21/1994
 
 1994 nr. 21 21. febrúar
+
+Tóku gildi 11. apríl 1994.
