@@ -2,6 +2,8 @@
 
 # Búfjárræktarlög, nr. 31/1973
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 122b, Uppfært til 1. október 1998)
+
 1973 nr. 31 24. apríl
 
 ## I. kafli.
