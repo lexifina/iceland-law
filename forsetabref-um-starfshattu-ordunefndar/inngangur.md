@@ -4,6 +4,6 @@
 
 1945 nr. 114 31. desember
 
-## I. kafli.
+Tók gildi 1. apríl 1946.
 
-Veiting orðunnar.
+## I. kafli. Veiting orðunnar.
