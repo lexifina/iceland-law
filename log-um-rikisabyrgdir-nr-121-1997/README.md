@@ -1,6 +1,6 @@
 # Lög um ríkisábyrgðir, nr. 121/1997
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000711 of http://althingi.is/lagasafn/zip/122a/allt.zip (the Lagasafn edition 122a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/122a/1997121.html>
-- Date: 1998-02-01 (Lagasafn útgáfa 122a, 'Uppfært til 1. febrúar 1998' (1 February 1998): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151023120342 of http://www.althingi.is/lagasafn/zip/125b/allt.zip (the Lagasafn edition 125b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/125b/1997121.html>
+- Date: 2000-10-01 (Lagasafn útgáfa 125b, 'Uppfært til 1. október 2000' (1 October 2000): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 10
