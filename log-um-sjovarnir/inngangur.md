@@ -3,3 +3,5 @@
 # Lög um sjóvarnir, nr. 28/1997
 
 1997 nr. 28 5. maí
+
+Tóku gildi 1. janúar 1998. Breytt með l. 73/2002 (tóku gildi 4. nóv. 2002, sbr. l. 111/2002).
