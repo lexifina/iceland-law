@@ -4,6 +4,6 @@
 
 2003 nr. 47 20. mars
 
-Taka gildi 1. janúar 2004. EES-samningurinn: VIII. viðauki tilskipun 97/70/EB, 98/18/EB og 1999/35/EB.
+Tóku gildi 1. janúar 2004. EES-samningurinn: VIII. viðauki tilskipun 97/70/EB, 98/18/EB og 1999/35/EB.
 
 ## I. kafli. Gildissvið og orðskýringar.
