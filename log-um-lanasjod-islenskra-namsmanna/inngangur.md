@@ -4,6 +4,6 @@
 
 1992 nr. 21 25. maí
 
-Tóku gildi 29. maí 1992. Breytt með l. 67/1997 (tóku gildi 1. ágúst 1997), l. 157/1998 (tóku gildi 1. jan. 1999) og l. 95/2002 (tóku gildi 31. maí 2002).
+Tóku gildi 29. maí 1992. Breytt með l. 67/1997 (tóku gildi 1. ágúst 1997), l. 157/1998 (tóku gildi 1. jan. 1999), l. 95/2002 (tóku gildi 31. maí 2002) og l. 12/2004 (tóku gildi 31. mars 2004; EES-samningurinn: V. viðauki reglugerð 1612/68/EBE).
 
 ## I. kafli. Hlutverk og stjórn.
