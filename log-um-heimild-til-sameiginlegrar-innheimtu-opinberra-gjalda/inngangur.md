@@ -1,0 +1,5 @@
+# Inngangur
+
+# Lög um heimild til sameiginlegrar innheimtu opinberra gjalda, nr. 68/1962
+
+1962 nr. 68 27. apríl
