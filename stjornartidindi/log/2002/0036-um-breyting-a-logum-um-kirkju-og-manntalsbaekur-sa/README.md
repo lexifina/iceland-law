@@ -1,0 +1,6 @@
+# Lög um breyting á lögum um kirkju- og manntalsbækur (sálnaregistur), nr. 3 12. janúar 1945, nr. 36/2002
+
+- Source: Alþingi, copy (copy: Internet Archive capture 20040104234056 of http://www.althingi.is:80/altext/stjt/2002.036.html; althingi.is serves a bot challenge), <https://www.althingi.is/altext/stjt/2002.036.html>
+- Date: 2002-04-16 (the date the act was confirmed (staðfest), in its heading '2002, nr. 36, 16. apríl'; the act as enacted, published in Stjórnartíðindi A)
+- Text layer: html
+- Units: 2
