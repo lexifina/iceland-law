@@ -3,3 +3,5 @@
 # Lög um búnaðargjald, nr. 84/1997
 
 1997 nr. 84 26. maí
+
+Tóku gildi 1. janúar 1998, komu til framkvæmda skv. fyrirmælum í 7. gr. Breytt með l. 139/1997 (tóku gildi 1. jan. 1998), l. 112/1999 (tóku gildi 1. jan. 2000), l. 59/2002 (tóku gildi 17. maí 2002; komu til framkvæmda skv. fyrirmælum í 5. gr.) og l. 166/2002 (tóku gildi 30. des. 2002).
