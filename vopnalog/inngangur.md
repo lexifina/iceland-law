@@ -4,6 +4,6 @@
 
 1998 nr. 16 25. mars
 
-## I. kafli.
+Tóku gildi 1. september 1998. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998) og l. 19/1999 (tóku gildi 24. mars 1999).
 
-Gildissvið laganna.
+## I. kafli. Gildissvið laganna.
