@@ -4,6 +4,6 @@
 
 1994 nr. 71 11. maí
 
-## I. kafli.
+Tóku gildi 30. maí 1994. Breytt með l. 83/1997 (tóku gildi 6. júní 1997) og l. 3/2003 (tóku gildi 7. feb. 2003).
 
-Stjórnsýsla.
+## I. kafli. Stjórnsýsla.
