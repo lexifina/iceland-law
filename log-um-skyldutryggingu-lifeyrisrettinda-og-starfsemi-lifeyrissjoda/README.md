@@ -1,6 +1,6 @@
 # Lög um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða, nr. 129/1997
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316224447 of http://althingi.is/lagasafn/zip/123a/allt.zip (the Lagasafn edition 123a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/123a/1997129.html>
-- Date: 1999-01-01 (Lagasafn útgáfa 123a, 'Uppfært til 1. janúar 1999' (1 January 1999): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151023120342 of http://www.althingi.is/lagasafn/zip/125b/allt.zip (the Lagasafn edition 125b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/125b/1997129.html>
+- Date: 2000-10-01 (Lagasafn útgáfa 125b, 'Uppfært til 1. október 2000' (1 October 2000): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 58
