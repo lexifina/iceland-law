@@ -1,0 +1,6 @@
+# Raforkulög, nr. 65/2003
+
+- Source: Alþingi, copy (copy: Internet Archive capture 20031104045629 of http://www.althingi.is:80/altext/stjt/2003.065.html; althingi.is serves a bot challenge), <https://www.althingi.is/altext/stjt/2003.065.html>
+- Date: 2003-03-27 (the date the act was confirmed (staðfest), in its heading '2003, nr. 65, 27. mars'; the act as enacted, published in Stjórnartíðindi A)
+- Text layer: html
+- Units: 45
