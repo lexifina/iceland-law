@@ -58,4 +58,4 @@ I.
 …
 
 II.
-Landsvirkjun er heimilt að fengnu samþykki ríkisstjórnarinnar að verja allt að 300 milljónum króna á árinu 1990 til undirbúnings Fljótsdalsvirkjunar, stækkunar Búrfellsvirkjunar, 5. áfanga Kvíslaveitu og stofnlína eins og nauðsynlegt er til þess að unnt verði að sjá nýju álveri fyrir nægri raforku árið 1994 og taka að láni þá fjárhæð eða jafnvirði hennar í erlendri mynt.]
+…]
