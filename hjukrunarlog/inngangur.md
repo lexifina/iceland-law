@@ -3,3 +3,5 @@
 # Hjúkrunarlög, nr. 8/1974
 
 1974 nr. 8 13. mars
+
+Tóku gildi 19. mars 1974. Breytt með l. 32/1975 (tóku gildi 11. júní 1975), l. 73/1989 (tóku gildi 14. júní 1989), l. 116/1993 (tóku gildi 1. jan. 1994), l. 76/2002 (tóku gildi 17. maí 2002) og l. 72/2003 (tóku gildi 10. apríl 2003).
