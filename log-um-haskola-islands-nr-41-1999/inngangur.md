@@ -4,6 +4,6 @@
 
 1999 nr. 41 22. mars
 
-## I. kafli.
+Tóku gildi 30. mars 1999, sjá þó 21. gr. Breytt með l. 148/2001 (tóku gildi 1. jan. 2002).
 
-Hlutverk Háskóla Íslands.
+## I. kafli. Hlutverk Háskóla Íslands.
