@@ -4,6 +4,6 @@
 
 1994 nr. 78 19. maí
 
-## I. kafli.
+Tóku gildi 30. maí 1994. Breytt með l. 47/2001 (tóku gildi 13. júní 2001).
 
-Gildissvið.
+## I. kafli. Gildissvið.
