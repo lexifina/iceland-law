@@ -4,6 +4,6 @@
 
 1998 nr. 138 23. desember
 
-## I. kafli.
+Tóku gildi 30. desember 1998.
 
-Markmið og yfirstjórn.
+## I. kafli. Markmið og yfirstjórn.
