@@ -2,8 +2,8 @@
 
 # Lög um háskóla, nr. 136/1997
 
-1997 nr. 136 , nr. 136, 23. desember
+1997 nr. 136 23. desember
 
-I. kafli.
+Tóku gildi 1. janúar 1998.
 
-Gildissvið og hlutverk háskóla.
+## I. kafli. Gildissvið og hlutverk háskóla.
