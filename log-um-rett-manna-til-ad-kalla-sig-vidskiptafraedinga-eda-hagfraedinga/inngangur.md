@@ -1,0 +1,5 @@
+# Inngangur
+
+# Lög um rétt manna til að kalla sig viðskiptafræðinga eða hagfræðinga, nr. 27/1981
+
+1981 nr. 27 25. maí
