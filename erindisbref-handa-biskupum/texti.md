@@ -2,7 +2,7 @@
 
 1746 nr. 17 1. júlí
 
-Breytt með l. 46/1905 (tóku gildi 23. feb. 1905), l. 47/1907 (tóku gildi 25. mars 1908) og l. 116/1990 (tóku gildi 31. des. 1990).
+Breytt með l. 46/1905 (tóku gildi 23. febr. 1905), l. 47/1907 (tóku gildi 25. mars 1908) og l. 116/1990 (tóku gildi 31. des. 1990).
 
 …
 
