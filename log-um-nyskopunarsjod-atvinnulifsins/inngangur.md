@@ -4,4 +4,6 @@
 
 1997 nr. 61 26. maí
 
+Tóku gildi 30. maí 1997. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998), l. 84/1998 (tóku gildi 1. jan. 1999), l. 32/1999 (tóku gildi 30. mars 1999), l. 35/2000 (tóku gildi 26. maí 2000) og l. 143/2002 (tóku gildi 30. des. 2002).
+
 ## I. kafli. Almenn ákvæði.
