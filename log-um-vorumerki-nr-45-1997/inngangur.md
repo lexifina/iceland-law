@@ -4,6 +4,4 @@
 
 1997 nr. 45 22. maí
 
-## I. kafli.
-
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
