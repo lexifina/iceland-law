@@ -2,6 +2,8 @@
 
 1989 nr. 92 1. júní
 
+Tóku gildi 1. júlí 1992. Breytt með l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 133/1993 (tóku gildi 1. jan. 1994), l. 80/1995 (tóku gildi 1. júní 1995), l. 83/1997 (tóku gildi 6. júní 1997), l. 15/1998 (tóku gildi 1. júlí 1998 nema 38. gr. sem tók gildi 3. apríl 1998) og l. 95/1999 (tóku gildi 1. jan. 2000).
+
 [1. gr.] Sýslumenn fara, hver í sínu umdæmi, með stjórnsýslu ríkisins eftir því sem lög og reglugerðir mæla fyrir um. Þar á meðal fara þeir með lögreglustjórn, tollstjórn og innheimtu opinberra gjalda, að því leyti sem hún er ekki falin öðrum, sbr. þó [3. gr.]
 
 [2. gr.] Landið skiptist í [25] stjórnsýsluumdæmi auk Reykjavíkurumdæmis, sem nær yfir Reykjavíkurborg, Seltjarnarneskaupstað, Mosfellsbæ … og Kjósarhrepp. Aðsetur sýslumanna eru sem hér segir: 1. Reykjavík, 2. Akranes, 3. Borgarnes, 4. Stykkishólmur, 5. Búðardalur, 6. Patreksfjörður, 7. Bolungarvík, 8. Ísafjörður, 9. Hólmavík, 10. Blönduós, 11. Sauðárkrókur, 12. Siglufjörður, 13. Ólafsfjörður, 14. Akureyri, 15. Húsavík, 16. Seyðisfjörður, 17. … 18. Eskifjörður, 19. Höfn í Hornafirði, 20. Vík í Mýrdal, 21. Hvolsvöllur, 22. Vestmannaeyjar, 23. Selfoss, 24. Keflavík, 25. Keflavíkurflugvöllur, 26. Hafnarfjörður, 27. Kópavogur. Umdæmi sýslumanna skv. 2.–27. tölul. skulu ákveðin með reglugerð að fenginni umsögn viðkomandi sýslumanna og sveitarstjórna.
