@@ -4,6 +4,8 @@
 
 1998 nr. 44 3. júní
 
+Tóku gildi 1. janúar 1999, sjá þó 52. gr. Breytt með l. 84/1998 (tóku gildi 1. jan. 1999), l. 157/1998 (tóku gildi 1. jan. 1999), l. 121/1999 (tóku gildi 30. des. 1999), 32/2000 (tóku gildi 26. maí 2000), l. 77/2001 (tóku gildi 15. júní 2001), l. 155/2001 (tóku gildi 31. des. 2001), l. 86/2002 (tóku gildi 23. maí 2002) og l. 163/2002 (tóku gildi 30. des. 2002).
+
 1. þáttur. Almenn ákvæði.
 
 ## I. kafli. Tilgangur og orðskýringar.
