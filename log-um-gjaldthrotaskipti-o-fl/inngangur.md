@@ -4,6 +4,8 @@
 
 1991 nr. 21 26. mars
 
+Tóku gildi 1. júlí 1992. Breytt með l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 26/1998 (tóku gildi 29. apríl 1998) og l. 32/2000 (tóku gildi 26. maí 2000).
+
 1. þáttur. Almenn ákvæði.
 
 ## I. kafli. Orðskýringar.
