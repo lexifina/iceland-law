@@ -4,6 +4,6 @@
 
 2000 nr. 50 16. maí
 
-Tóku gildi 1. júní 2001. Breytt með l. 48/2003 (tóku gildi 1. júní 2003).
+Tóku gildi 1. júní 2001. EES-samningurinn: XIX. viðauki tilskipun 99/44/EB. Breytt með l. 48/2003 (tóku gildi 1. júní 2003).
 
 ## I. kafli. Gildissvið.
