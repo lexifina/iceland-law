@@ -4,10 +4,6 @@
 
 1965 nr. 64 21. maí
 
-## I. kafli.
+## I. kafli. …
 
-...
-
-## II. kafli.
-
-Rannsóknastofnanir.
+## II. kafli. Rannsóknastofnanir.
