@@ -4,6 +4,4 @@
 
 1994 nr. 117 16. september
 
-## I. kafli.
-
-Tilgangur og yfirstjórn.
+## I. kafli. Tilgangur og yfirstjórn.
