@@ -4,6 +4,6 @@
 
 1965 nr. 38 11. maí
 
-## I. kafli.
+Tóku gildi 12. júní 1965. Breytt með l. 51/1978 (tóku gildi 6. júní 1978) og l. 83/1997 (tóku gildi 6. júní 1997).
 
-Tilgangur og skipan deilda.
+## I. kafli. Tilgangur og skipan deilda.
