@@ -1,5 +1,7 @@
 # Tilskipun um skyldu manna að bjarga mönnum, sem sýnast dauðir, nr. 48/1819
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 123a, Uppfært til 1. janúar 1999)
+
 1819 nr. 48 4. ágúst
 
 1)
