@@ -4,6 +4,4 @@
 
 1991 nr. 88 31. desember
 
-## I. kafli.
-
-Dómsmálagjöld.
+## I. kafli. Dómsmálagjöld.
