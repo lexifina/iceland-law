@@ -1,0 +1,5 @@
+# Inngangur
+
+# Lög um heimild fyrir ríkisstjórnina til þess að fullgilda fyrir Íslands hönd samning um gagnkvæma stjórnsýsluaðstoð í skattamálum, nr. 74/1996
+
+1996 nr. 74 5. júní
