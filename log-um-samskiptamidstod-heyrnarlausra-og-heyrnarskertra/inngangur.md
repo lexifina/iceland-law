@@ -4,6 +4,6 @@
 
 1990 nr. 129 31. desember
 
-## I. kafli.
+Tóku gildi 14. janúar 1991. Breytt með l. 83/1997 (tóku gildi 6. júní 1997).
 
-Markmið og gildissvið.
+## I. kafli. Markmið og gildissvið.
