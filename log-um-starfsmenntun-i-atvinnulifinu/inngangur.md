@@ -4,6 +4,6 @@
 
 1992 nr. 19 15. maí
 
-I.
+Tóku gildi 29. maí 1992. Breytt með l. 140/1996 (tóku gildi 1. jan. 1997 nema 1. gr. sem tók gildi 30. des. 1996).
 
-Markmið og gildissvið.
+I. Markmið og gildissvið.
