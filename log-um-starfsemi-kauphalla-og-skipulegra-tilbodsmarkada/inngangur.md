@@ -4,6 +4,4 @@
 
 1998 nr. 34 21. apríl
 
-## I. kafli.
-
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
