@@ -4,6 +4,6 @@
 
 1995 nr. 134 22. desember
 
-## I. kafli.
+Tóku gildi 29. desember 1995. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998) og l. 76/2002 (tóku gildi 17. maí 2002).
 
-Gildissvið.
+## I. kafli. Gildissvið.
