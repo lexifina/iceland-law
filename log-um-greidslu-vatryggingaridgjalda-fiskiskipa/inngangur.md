@@ -3,3 +3,5 @@
 # Lög um greiðslu vátryggingariðgjalda fiskiskipa, nr. 17/1976
 
 1976 nr. 17 19. mars
+
+Tóku gildi 10. maí 1976. Breytt með l. 24/1986 (tóku gildi 12. maí 1986, sjá þó 17. gr.).
