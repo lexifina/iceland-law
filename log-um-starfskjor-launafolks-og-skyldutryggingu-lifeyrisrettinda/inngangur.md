@@ -2,4 +2,6 @@
 
 # Lög um starfskjör launafólks og skyldutryggingu lífeyrisréttinda, nr. 55/1980
 
-1980 nr. 55 , nr. 55, 9. júní
+1980 nr. 55 9. júní
+
+Tóku gildi 16. júní 1980. Breytt með l. 58/1985 (tóku gildi 11. júlí 1985), l. 33/1987 (tóku gildi 14. apríl 1987), l. 21/1991 (tóku gildi 1. júlí 1992), l. 69/1993 (tóku gildi 1. jan. 1994) og l. 129/1997 (tóku gildi 1. júlí 1998 nema 3. mgr. 14. gr. sem tók gildi 1. maí 1999).
