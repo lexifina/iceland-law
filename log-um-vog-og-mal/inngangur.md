@@ -4,6 +4,6 @@
 
 1992 nr. 100 16. desember
 
-## I. kafli.
+Tóku gildi 1. janúar 1993, að undanskilinni 2. mgr. 11. gr. sem tók gildi 1. janúar 1996. Breytt með l. 102/1994 (tóku gildi 3. júní 1994), l. 52/1995 (tóku gildi 9. mars 1995), l. 147/1995 (tóku gildi 1. jan. 1996), l. 155/1996 (tóku gildi 30. des. 1996), l. 82/1998 (tóku gildi 1. okt. 1998) og l. 76/2002 (tóku gildi 17. maí 2002).
 
-Gildissvið og skilgreiningar.
+## I. kafli. Gildissvið og skilgreiningar.
