@@ -4,6 +4,8 @@
 
 1999 nr. 43 22. mars
 
+Tóku gildi 30. mars 1999. Breytt með l. 177/2000 (tóku gildi 29. des. 2000).
+
 ## I. kafli.
 
-Gildissvið.
+[Markmið. Gildissvið.]
