@@ -4,6 +4,6 @@
 
 1998 nr. 75 15. júní
 
-## I. kafli.
+Tóku gildi 1. júlí 1998, sjá þó 32. gr. Breytt með l. 8/1999 (tóku gildi 17. mars 1999) og l. 17/2003 (tóku gildi 1. júlí 2003).
 
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
