@@ -1,8 +1,8 @@
 # Inngangur
 
-# Reglugerð um gjöld fyrir skoðun, skráningu, mælingu skipa o.fl.
+# Reglugerð um gjöld fyrir skoðun, skráningu, mælingu skipa o.fl
 
-Stjórnartíðindi B, nr. 587/2002, útgefið 2002-08-09.
+Stjórnartíðindi B, nr. 587/2002. Texti í gildi frá 2002-09-10 (breytt með reglugerð nr. 641/2002).
 
 I. KAFLI
 
