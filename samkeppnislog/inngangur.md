@@ -4,6 +4,4 @@
 
 1993 nr. 8 25. febrúar
 
-## I. kafli.
-
-Markmið og gildissvið laganna.
+## I. kafli. Markmið og gildissvið laganna.
