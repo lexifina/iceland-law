@@ -1,6 +1,6 @@
 # Lög um skipti á dánarbúum o.fl, nr. 20/1991
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000318 of http://althingi.is/lagasafn/zip/119/allt.zip (the Lagasafn edition 119 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/119/1991020.html>
-- Date: 1995-10-01 (Lagasafn útgáfa 119, 'Uppfært til 1. október 1995' (1 October 1995): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316230602 of http://althingi.is/lagasafn/zip/124/allt.zip (the Lagasafn edition 124 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/124/1991020.html>
+- Date: 1999-10-01 (Lagasafn útgáfa 124, 'Uppfært til 1. október 1999' (1 October 1999): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 157
