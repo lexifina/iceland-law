@@ -4,8 +4,8 @@
 
 1988 nr. 52 18. maí
 
-## I. kafli.
+Tóku gildi 1. júlí 1988. Breytt með l. 103/1988 (tóku gildi 30. des. 1988), l. 1/1992 (tóku gildi 27. jan. 1992 nema 13.–17. og 24. gr. sem tóku gildi 1. feb. 1992), l. 51/1993 (tóku gildi 27. maí 1993), l. 93/1995 (tóku gildi 30. júní 1995) , l. 82/1998 (tóku gildi 1. okt. 1998), l. 44/1999 (tóku gildi 1. júlí 1999), l. 42/2001 (tóku gildi 13. júní 2001), l. 68/2002 (tóku gildi 17. maí 2002) og l. 164/2002 (tóku gildi 1. jan. 2003).
 
-Upphafsákvæði.
+## I. kafli. Upphafsákvæði.
 
 Eiturefni og hættuleg efni.
