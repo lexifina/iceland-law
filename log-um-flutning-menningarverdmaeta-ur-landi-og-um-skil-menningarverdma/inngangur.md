@@ -1,0 +1,7 @@
+# Inngangur
+
+# Lög um flutning menningarverðmæta úr landi og um skil menningarverðmæta til annarra landa, nr. 105/2001
+
+2001 nr. 105 31. maí
+
+Tóku gildi 17. júlí 2001.
