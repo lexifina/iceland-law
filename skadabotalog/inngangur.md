@@ -4,8 +4,6 @@
 
 1993 nr. 50 19. maí
 
-## I. kafli.
-
-Bætur fyrir líkamstjón.
+## I. kafli. Bætur fyrir líkamstjón.
 
 Líkamstjón sem veldur ekki dauða.
