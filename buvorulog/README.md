@@ -1,6 +1,6 @@
 # Lög um framleiðslu, verðlagningu og sölu á búvörum, nr. 99/1993
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316220650 of http://althingi.is/lagasafn/zip/122b/allt.zip (the Lagasafn edition 122b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/122b/1993099.html>
-- Date: 1998-10-01 (Lagasafn útgáfa 122b, 'Uppfært til 1. október 1998' (1 October 1998): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316224447 of http://althingi.is/lagasafn/zip/123a/allt.zip (the Lagasafn edition 123a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/123a/1993099.html>
+- Date: 1999-01-01 (Lagasafn útgáfa 123a, 'Uppfært til 1. janúar 1999' (1 January 1999): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 63
