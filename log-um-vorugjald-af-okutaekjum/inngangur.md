@@ -4,6 +4,4 @@
 
 1993 nr. 29 13. apríl
 
-## I. kafli.
-
-Almenn ákvæði og gjaldskylda.
+## I. kafli. Almenn ákvæði og gjaldskylda.
