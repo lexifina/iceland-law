@@ -1,6 +1,6 @@
-# Reglugerð um virðisaukaskatt af skattskyldri starfsemi opinberra aðila.
+# Reglugerð um virðisaukaskatt af skattskyldri starfsemi opinberra aðila, nr. 248/1990
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0248-1990/original>
-- Date: 1990-06-07 (effectiveDate 1990-06-07 in the official Reglugerðasafn record (published in Stjórnartíðindi B 1990-06-07))
+- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0248-1990/d/1994-01-01>
+- Date: 1994-01-01 (date of the change in the Reglugerðasafn timeline for nr. 248/1990 (amend by reglugerð nr. 548/1993: Reglugerð um breyting á reglugerð nr. 248 7. júní 1990, um virðisaukaskatt af skattskyldri starfsemi opinberra aðila.) (1 January))
 - Text layer: html
 - Units: 18

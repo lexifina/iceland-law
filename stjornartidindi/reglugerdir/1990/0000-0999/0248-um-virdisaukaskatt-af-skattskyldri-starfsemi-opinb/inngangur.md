@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um virðisaukaskatt af skattskyldri starfsemi opinberra aðila.
+# Reglugerð um virðisaukaskatt af skattskyldri starfsemi opinberra aðila
 
-Stjórnartíðindi B, nr. 248/1990, útgefið 1990-06-07.
+Stjórnartíðindi B, nr. 248/1990. Texti í gildi frá 1994-01-01 (breytt með reglugerð nr. 548/1993).
