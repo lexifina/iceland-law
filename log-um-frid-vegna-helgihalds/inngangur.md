@@ -4,6 +4,6 @@
 
 1997 nr. 32 14. maí
 
-## I. kafli.
+Tóku gildi 16. maí 1997.
 
-Tilgangur laganna.
+## I. kafli. Tilgangur laganna.
