@@ -4,6 +4,4 @@
 
 1986 nr. 94 31. desember
 
-## I. kafli.
-
-Gildissvið og samningsaðild.
+## I. kafli. Gildissvið og samningsaðild.
