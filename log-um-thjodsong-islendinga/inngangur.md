@@ -3,3 +3,5 @@
 # Lög um þjóðsöng Íslendinga, nr. 7/1983
 
 1983 nr. 7 8. mars
+
+Tóku gildi 25. mars 1983. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998).
