@@ -2,8 +2,8 @@
 
 # Lög um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða, nr. 129/1997
 
-1997 nr. 129 , nr. 129, 23. desember
+1997 nr. 129 23. desember
 
-I. kafli.
+## I. kafli.
 
 Skyldutrygging, iðgjald og tryggingavernd.
