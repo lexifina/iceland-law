@@ -3,3 +3,5 @@
 # Lög um Slysavarnaskóla sjómanna, nr. 33/1991
 
 1991 nr. 33 19. mars
+
+Tóku gildi 17. apríl 1990 (á að vera 17. apríl 1991).
