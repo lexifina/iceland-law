@@ -1,5 +1,7 @@
 # Lög um skattfrelsi bókmennta- og tónlistarverðlauna Norðurlandaráðs, nr. 13/1976
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 125a, Uppfært til 1. febrúar 2000)
+
 1976 nr. 13 20. apríl
 
 # 1. gr.
