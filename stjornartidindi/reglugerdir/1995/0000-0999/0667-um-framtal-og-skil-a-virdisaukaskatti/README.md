@@ -1,6 +1,6 @@
-# Reglugerð um framtal og skil á virðisaukaskatti.
+# Reglugerð um framtal og skil á virðisaukaskatti, nr. 667/1995
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0667-1995/original>
-- Date: 1996-01-01 (effectiveDate 1996-01-01 in the official Reglugerðasafn record (published in Stjórnartíðindi B 1995-12-29) (1 January))
+- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0667-1995/d/1997-01-01>
+- Date: 1997-01-01 (date of the change in the Reglugerðasafn timeline for nr. 667/1995 (amend by reglugerð nr. 588/1996: Reglugerð um breytingu á reglugerð nr. 667/1995, um framtal og skil á virðisaukaskatti.) (1 January))
 - Text layer: html
 - Units: 17
