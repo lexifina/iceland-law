@@ -4,6 +4,4 @@
 
 1993 nr. 117 20. desember
 
-## I. kafli.
-
-Skipulag og stjórn.
+## I. kafli. Skipulag og stjórn.
