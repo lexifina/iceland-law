@@ -3,3 +3,5 @@
 # Ljósmæðralög, nr. 67/1984
 
 1984 nr. 67 28. maí
+
+Tóku gildi 13. júní 1984. Breytt með l. 15/1992 (tóku gildi 1. júlí 1992), l. 116/1993 (tóku gildi 1. jan. 1994), l. 76/2002 (tóku gildi 17. maí 2002), l. 93/2002 (tóku gildi 31. maí 2002) og l. 72/2003 (tóku gildi 10. apríl 2003).
