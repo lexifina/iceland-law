@@ -1,0 +1,7 @@
+# Inngangur
+
+# Lög um erfðafjárskatt, nr. 14/2004
+
+2004 nr. 14 26. mars
+
+Tóku gildi 1. apríl 2004. Breytt með l. 15/2004 (tóku gildi 20. apríl 2004).
