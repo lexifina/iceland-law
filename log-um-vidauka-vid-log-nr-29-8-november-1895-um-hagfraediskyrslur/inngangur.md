@@ -4,4 +4,4 @@
 
 1934 nr. 64 10. desember
 
-Tóku gildi 1. janúar 1935. Breytt með l. 7/2002 (tóku gildi 20. feb. 2002).
+Tóku gildi 1. janúar 1935. Breytt með l. 7/2002 (tóku gildi 20. febr. 2002).
