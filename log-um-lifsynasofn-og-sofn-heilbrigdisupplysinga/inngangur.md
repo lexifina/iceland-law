@@ -4,4 +4,6 @@
 
 2000 nr. 110 25. maí
 
+Tóku gildi 1. janúar 2001.
+
 ## I. kafli. Almenn ákvæði.
