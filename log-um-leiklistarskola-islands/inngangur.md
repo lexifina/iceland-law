@@ -3,3 +3,5 @@
 # Lög um Leiklistarskóla Íslands, nr. 37/1975
 
 1975 nr. 37 26. maí
+
+Tóku gildi 11. júní 1975. Breytt með l. 83/1997 (tóku gildi 6. júní 1997).
