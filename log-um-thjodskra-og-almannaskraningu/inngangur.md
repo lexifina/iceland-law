@@ -3,3 +3,5 @@
 # Lög um þjóðskrá og almannaskráningu, nr. 54/1962
 
 1962 nr. 54 27. apríl
+
+Tóku gildi 16. maí 1962. Breytt með l. 10/1983 (tóku gildi 25. mars 1983), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 61/1998 (tóku gildi 1. jan. 1999) og l. 96/2002 (tóku gildi 1. jan. 2003).
