@@ -4,6 +4,4 @@
 
 1978 nr. 39 10. maí
 
-## I. kafli.
-
-[Þinglýsingarstjórar.]
+## I. kafli. [Þinglýsingarstjórar.]
