@@ -4,6 +4,4 @@
 
 1994 nr. 133 21. desember
 
-## I. kafli.
-
-Gildissvið og orðskýringar.
+## I. kafli. Gildissvið og orðskýringar.
