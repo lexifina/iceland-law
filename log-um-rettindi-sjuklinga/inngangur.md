@@ -4,8 +4,6 @@
 
 1997 nr. 74 28. maí
 
-## I. kafli.
-
-Inngangur.
+## I. kafli. Inngangur.
 
 Markmið.
