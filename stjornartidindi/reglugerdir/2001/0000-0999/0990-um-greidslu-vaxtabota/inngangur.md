@@ -1,7 +1,7 @@
 # Inngangur
 
-# Reglugerð um greiðslu vaxtabóta.
+# Reglugerð um greiðslu vaxtabóta
 
-Stjórnartíðindi B, nr. 990/2001, útgefið 2002-01-10.
+Stjórnartíðindi B, nr. 990/2001. Texti í gildi frá 2003-04-30 (breytt með reglugerð nr. 300/2003).
 
 I. KAFLI Vaxtabætur.
