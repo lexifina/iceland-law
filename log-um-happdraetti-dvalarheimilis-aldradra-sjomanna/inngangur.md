@@ -3,3 +3,5 @@
 # Lög um happdrætti Dvalarheimilis aldraðra sjómanna, nr. 16/1973
 
 1973 nr. 16 13. apríl
+
+Tóku gildi 14. maí 1973. Breytt með l. 53/1976 (tóku gildi 11. júní 1976), l. 24/1987 (tóku gildi 30. apríl 1987) og l. 21/1997 (tóku gildi 30. apríl 1997).
