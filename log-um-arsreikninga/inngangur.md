@@ -4,8 +4,8 @@
 
 1994 nr. 144 29. desember
 
-## I. kafli.
+Tóku gildi 1. janúar 1995. Breytt með l. 37/1995 (tóku gildi 9. mars 1995), l. 82/1998 (tóku gildi 1. okt. 1998), l. 58/2001 (tóku gildi 13. júní 2001), l. 133/2001 (tóku gildi 1. jan. 2002 nema 1. gr., a-, b- og c-liður 3. gr., b- og c-liður 17. gr., c-liður 19. gr., 34. gr., a-liður 35. gr., b-liður 36. gr., 37. gr., 38. gr., 39. gr., 40. gr., a-liður 41. gr., 42. gr. og 52. gr. sem tók gildi 31. des. 2001 og 44. gr. sem tók gildi 1. jan. 2003; komu til framkvæmda skv. fyrirmælum í 56. gr.), l. 25/2002 (tóku gildi 8. apríl 2002; komu til framkvæmda skv. fyrirmælum í 10. gr.) og l. 56/2003 (tóku gildi 7. apríl 2003, sjá þó 45. gr.).
 
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
 
 Gildissvið og skilgreiningar.
