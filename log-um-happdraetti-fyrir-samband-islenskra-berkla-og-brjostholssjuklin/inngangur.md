@@ -3,3 +3,5 @@
 # [Lög um happdrætti fyrir Samband íslenskra berkla- og brjóstholssjúklinga], nr. 18/1959
 
 1959 nr. 18 22. apríl
+
+Tóku gildi 31. júlí 1959. Breytt með l. 32/1969 (tóku gildi 10. júní 1969), l. 52/1976 (tóku gildi 11. júní 1976), l. 78/1978 (tóku gildi 1. júní 1978), l. 115/1984 (tóku gildi 31. des. 1984), l. 24/1989 (tóku gildi 23. maí 1989) og l. 94/1999 (tóku gildi 27. des. 1999).
