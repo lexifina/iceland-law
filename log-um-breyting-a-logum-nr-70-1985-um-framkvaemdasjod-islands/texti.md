@@ -1,5 +1,7 @@
 # Lög um breyting á lögum nr. 70/1985, um Framkvæmdasjóð Íslands, nr. 3/1992
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 123a, Uppfært til 1. janúar 1999)
+
 1992 nr. 3 24. janúar
 
 ...
