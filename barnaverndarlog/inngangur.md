@@ -4,6 +4,4 @@
 
 1992 nr. 58 2. júní
 
-## I. kafli.
-
-Markmið og stjórn barnaverndarmála.
+## I. kafli. Markmið og stjórn barnaverndarmála.
