@@ -1,0 +1,6 @@
+# Lög um breyting á tollalögum, nr. 55/1987, með síðari breytingum, nr. 87/2000
+
+- Source: Alþingi, copy (copy: Internet Archive capture 20031101171420 of http://www.althingi.is:80/altext/stjt/2000.087.html; althingi.is serves a bot challenge), <https://www.althingi.is/altext/stjt/2000.087.html>
+- Date: 2000-05-22 (the date the act was confirmed (staðfest), in its heading '2000, nr. 87, 22. maí'; the act as enacted, published in Stjórnartíðindi A)
+- Text layer: html
+- Units: 2
