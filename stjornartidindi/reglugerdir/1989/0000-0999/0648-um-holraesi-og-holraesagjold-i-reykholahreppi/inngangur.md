@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um holræsi og holræsagjöld í Reykhólahreppi.
+# Reglugerð um holræsi og holræsagjöld í Reykhólahreppi
 
-Stjórnartíðindi B, nr. 648/1989, útgefið 1989-12-27.
+Stjórnartíðindi B, nr. 648/1989. Texti í gildi frá 2000-05-31 (breytt með reglugerð nr. 354/2000).
