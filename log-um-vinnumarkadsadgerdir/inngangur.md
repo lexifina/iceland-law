@@ -2,8 +2,8 @@
 
 # Lög um vinnumarkaðsaðgerðir, nr. 13/1997
 
-1997 nr. 13 , nr. 13, 13. mars
+1997 nr. 13 13. mars
 
-I. kafli.
+Tóku gildi 1. júlí 1997. Breytt með l. 130/1997 (tóku gildi 1. jan. 1998 nema 12. gr. sem tók gildi 30. des. 1997).
 
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
