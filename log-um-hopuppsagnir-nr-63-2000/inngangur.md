@@ -4,4 +4,6 @@
 
 2000 nr. 63 19. maí
 
+Tóku gildi 26. maí 2000.
+
 ## I. kafli. Gildissvið.
