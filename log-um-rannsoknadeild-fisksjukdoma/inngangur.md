@@ -4,6 +4,6 @@
 
 1986 nr. 50 6. maí
 
-## I. kafli.
+Tóku gildi 21. maí 1986. Breytt með l. 61/1985 (tóku gildi 11. júlí 1985), l. 83/1997 (tóku gildi 6. júní 1997) og l. 82/1998 (tóku gildi 1. okt. 1998).
 
-Tilgangur.
+## I. kafli. Tilgangur.
