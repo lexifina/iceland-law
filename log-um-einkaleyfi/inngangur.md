@@ -2,8 +2,8 @@
 
 # Lög um einkaleyfi, nr. 17/1991
 
-1991 nr. 17 20. mars
+1991 nr. 17 , nr. 17, 20. mars
 
-## I. kafli.
+I. kafli.
 
 Almenn ákvæði.
