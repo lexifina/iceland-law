@@ -1,6 +1,6 @@
-# Reglugerð um frágang á hraðatakmarkara í bifreið.
+# Reglugerð um frágang á hraðatakmarkara í bifreið, nr. 71/1998
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0071-1998/original>
-- Date: 1998-02-10 (effectiveDate 1998-02-10 in the official Reglugerðasafn record (published in Stjórnartíðindi B 1998-02-10))
+- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0071-1998/d/2000-02-29>
+- Date: 2000-02-29 (date of the change in the Reglugerðasafn timeline for nr. 71/1998 (amend by reglugerð nr. 113/2000: Reglugerð um breytingu á reglugerð um frágang á hraðatakmarkara í bifreið, nr. 71 28. janúar 1998.))
 - Text layer: html
 - Units: 9
