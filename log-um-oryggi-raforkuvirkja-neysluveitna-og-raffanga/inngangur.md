@@ -4,6 +4,6 @@
 
 1996 nr. 146 27. desember
 
-## I. kafli.
+Tóku gildi 30. desember 1996.
 
-Gildissvið og skilgreiningar.
+## I. kafli. Gildissvið og skilgreiningar.
