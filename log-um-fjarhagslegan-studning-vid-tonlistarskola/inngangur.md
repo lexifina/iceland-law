@@ -4,6 +4,6 @@
 
 1985 nr. 75 14. júlí
 
-## I. kafli.
+Tóku gildi 11. júlí 1985. Breytt með l. 87/1989 (tóku gildi 1. jan. 1990) og l. 83/1997 (tóku gildi 6. júní 1997).
 
-Stofnun tónlistarskóla.
+## I. kafli. Stofnun tónlistarskóla.
