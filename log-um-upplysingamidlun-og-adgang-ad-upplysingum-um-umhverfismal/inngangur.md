@@ -3,3 +3,5 @@
 # Lög um upplýsingamiðlun og aðgang að upplýsingum um umhverfismál, nr. 21/1993
 
 1993 nr. 21 30. mars
+
+Tóku gildi 7. apríl 1993. Breytt með l. 50/1996 (tóku gildi 1. jan. 1997).
