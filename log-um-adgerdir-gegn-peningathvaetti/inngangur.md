@@ -4,6 +4,6 @@
 
 1993 nr. 80 18. maí
 
-## I. kafli.
+Tóku gildi 1. júlí 1993, að undanskilinni 9. gr. sem tók gildi 1. janúar 1994. Breytt með l. 84/1998 (tóku gildi 1. jan. 1999), l. 38/1999 (tóku gildi 30. mars 1999), l. 17/2003 (tóku gildi 1. júlí 2003) og l. 42/2003 (tóku gildi 3. apríl 2003).
 
-Gildissvið o.fl.
+## I. kafli. Gildissvið o.fl.
