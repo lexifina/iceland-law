@@ -1,0 +1,9 @@
+# Inngangur
+
+# Lög um búfjárhald, nr. 46/1991
+
+1991 nr. 46 25. mars
+
+## I. kafli.
+
+Markmið og yfirstjórn.
