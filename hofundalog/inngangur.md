@@ -4,4 +4,6 @@
 
 1972 nr. 73 29. maí
 
+Tóku gildi 29. nóvember 1972. Breytt með l. 78/1984 (tóku gildi 13. júní 1984), l. 11/1986 (tóku gildi 1. maí 1986), l. 20/1991 (tóku gildi 1. júlí 1992), l. 57/1992 (tóku gildi 1. okt. 1992), l. 50/1996 (tóku gildi 1. jan. 1997), l. 145/1996 (tóku gildi 30. des. 1996), l. 82/1998 (tóku gildi 1. okt. 1998) og l. 60/2000 (tóku gildi 26. maí 2000).
+
 ## I. kafli. Réttindi höfunda o.fl.
