@@ -4,6 +4,6 @@
 
 1992 nr. 103 28. desember
 
-## I. kafli.
+Tóku gildi 1. janúar 1993. Breytt með l. 76/2002 (tóku gildi 17. maí 2002).
 
-Gildissvið og skilgreiningar.
+## I. kafli. Gildissvið og skilgreiningar.
