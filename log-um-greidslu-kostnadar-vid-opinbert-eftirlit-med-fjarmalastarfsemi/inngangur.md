@@ -3,3 +3,5 @@
 # Lög um greiðslu kostnaðar við opinbert eftirlit með fjármálastarfsemi, nr. 99/1999
 
 1999 nr. 99 27. desember
+
+Tóku gildi 30. desember 1999. Breytt með l. 158/2000 (tóku gildi 1. jan. 2001), l. 34/2001 (tóku gildi 16. maí 2001), l. 144/2001 (tóku gildi 1. jan. 2002), l. 37/2002 (tóku gildi 7. maí 2002) og l. 157/2002 (tóku gildi 1. jan. 2003).
