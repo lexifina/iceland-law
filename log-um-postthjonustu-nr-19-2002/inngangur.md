@@ -4,6 +4,6 @@
 
 2002 nr. 19 18. mars
 
-Tóku gildi 3. apríl 2002. Breytt með l. 136/2002 (tóku gildi 1. jan. 2003).
+Tóku gildi 3. apríl 2002. Breytt með l. 136/2002 (tóku gildi 1. jan. 2003; EES-samningurinn: XI. viðauki tilskipun 97/39/EB).
 
 ## I. kafli. Gildissvið laganna og markmið.
