@@ -4,8 +4,6 @@
 
 1990 nr. 113 28. desember
 
-## I. kafli.
-
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
 
 Upphafsákvæði.
