@@ -4,6 +4,6 @@
 
 1991 nr. 22 27. mars
 
-Tóku gildi 1. janúar 1992. Breytt með l. 84/1993 (tóku gildi 27. maí 1993), l. 144/1994 (tóku gildi 1. jan. 1995), l. 44/1997 (tóku gildi 1. sept. 1997), l. 82/1998 (tóku gildi 1. okt. 1998), l. 22/2001 (tóku gildi 16. maí 2001), l. 23/2001 (tóku gildi 16. maí 2001), l. 35/2003 (tóku gildi 1. júlí 2003) og l. 45/2003 (tóku gildi 3. apríl 2003).
+Tóku gildi 1. janúar 1992. Breytt með l. 84/1993 (tóku gildi 27. maí 1993), l. 144/1994 (tóku gildi 1. jan. 1995), l. 44/1997 (tóku gildi 1. sept. 1997), l. 82/1998 (tóku gildi 1. okt. 1998), l. 22/2001 (tóku gildi 16. maí 2001), l. 23/2001 (tóku gildi 16. maí 2001), l. 35/2003 (tóku gildi 1. júlí 2003), l. 45/2003 (tóku gildi 3. apríl 2003) og l. 129/2004 (taka gildi 31. des. 2005).
 
 ## I. kafli. Starfssvið samvinnufélaga.
