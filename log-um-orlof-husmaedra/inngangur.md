@@ -3,3 +3,5 @@
 # Lög um orlof húsmæðra, nr. 53/1972
 
 1972 nr. 53 29. maí
+
+Tóku gildi 9. júní 1972. Breytt með l. 94/1975 (tóku gildi 1. jan. 1976) og l. 61/1978 (tóku gildi 1. jan. 1979).
