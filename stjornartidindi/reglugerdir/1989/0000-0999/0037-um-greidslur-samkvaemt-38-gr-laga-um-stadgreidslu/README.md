@@ -1,6 +1,6 @@
-# Reglugerð um greiðslur samkvæmt 38. gr. laga um staðgreiðslu opinberra gjalda
+# Reglugerð um greiðslur samkvæmt 38. gr. laga um staðgreiðslu opinberra gjalda, nr. 37/1989
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0037-1989/original>
-- Date: 1989-01-27 (effectiveDate 1989-01-27 in the official Reglugerðasafn record (published in Stjórnartíðindi B 1989-01-27))
+- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0037-1989/d/1993-01-22>
+- Date: 1993-01-22 (date of the change in the Reglugerðasafn timeline for nr. 37/1989 (amend by reglugerð nr. 37/1993: Reglugerð um breyting á reglugerð nr. 37/1989, um greiðslu skv. 38. gr. laga um staðgreiðslu opinberra gjalda.))
 - Text layer: html
 - Units: 6
