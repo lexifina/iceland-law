@@ -4,6 +4,4 @@
 
 1995 nr. 59 8. mars
 
-## I. kafli.
-
-Inngangur og orðskýringar.
+## I. kafli. Inngangur og orðskýringar.
