@@ -4,6 +4,4 @@
 
 1992 nr. 41 27. maí
 
-## I. kafli.
-
-Stjórn brunamála.
+## I. kafli. Stjórn brunamála.
