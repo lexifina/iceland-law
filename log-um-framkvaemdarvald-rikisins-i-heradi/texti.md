@@ -2,33 +2,27 @@
 
 1989 nr. 92 1. júní
 
-[1. gr.]
-Sýslumenn fara, hver í sínu umdæmi, með stjórnsýslu ríkisins eftir því sem lög og reglugerðir mæla fyrir um. Þar á meðal fara þeir með lögreglustjórn, tollstjórn og innheimtu opinberra gjalda, að því leyti sem hún er ekki falin öðrum, sbr. þó [3. gr.]
+[1. gr.] Sýslumenn fara, hver í sínu umdæmi, með stjórnsýslu ríkisins eftir því sem lög og reglugerðir mæla fyrir um. Þar á meðal fara þeir með lögreglustjórn, tollstjórn og innheimtu opinberra gjalda, að því leyti sem hún er ekki falin öðrum, sbr. þó [3. gr.]
 
-[2. gr.]
-Landið skiptist í 26 stjórnsýsluumdæmi auk Reykjavíkurumdæmis, sem nær yfir Reykjavíkurborg, Seltjarnarneskaupstað, Mosfellsbæ, Kjalarneshrepp og Kjósarhrepp. Aðsetur sýslumanna eru sem hér segir: 1. Reykjavík, 2. Akranes, 3. Borgarnes, 4. Stykkishólmur, 5. Búðardalur, 6. Patreksfjörður, 7. Bolungarvík, 8. Ísafjörður, 9. Hólmavík, 10. Blönduós, 11. Sauðárkrókur, 12. Siglufjörður, 13. Ólafsfjörður, 14. Akureyri, 15. Húsavík, 16. Seyðisfjörður, 17. Neskaupstaður, 18. Eskifjörður, 19. Höfn í Hornafirði, 20. Vík í Mýrdal, 21. Hvolsvöllur, 22. Vestmannaeyjar, 23. Selfoss, 24. Keflavík, 25. Keflavíkurflugvöllur, 26. Hafnarfjörður, 27. Kópavogur. Umdæmi sýslumanna skv. 2.–27. tölul. skulu ákveðin með reglugerð að fenginni umsögn viðkomandi sýslumanna og sveitarstjórna.
+[2. gr.] Landið skiptist í [25] stjórnsýsluumdæmi auk Reykjavíkurumdæmis, sem nær yfir Reykjavíkurborg, Seltjarnarneskaupstað, Mosfellsbæ … og Kjósarhrepp. Aðsetur sýslumanna eru sem hér segir: 1. Reykjavík, 2. Akranes, 3. Borgarnes, 4. Stykkishólmur, 5. Búðardalur, 6. Patreksfjörður, 7. Bolungarvík, 8. Ísafjörður, 9. Hólmavík, 10. Blönduós, 11. Sauðárkrókur, 12. Siglufjörður, 13. Ólafsfjörður, 14. Akureyri, 15. Húsavík, 16. Seyðisfjörður, 17. … 18. Eskifjörður, 19. Höfn í Hornafirði, 20. Vík í Mýrdal, 21. Hvolsvöllur, 22. Vestmannaeyjar, 23. Selfoss, 24. Keflavík, 25. Keflavíkurflugvöllur, 26. Hafnarfjörður, 27. Kópavogur. Umdæmi sýslumanna skv. 2.–27. tölul. skulu ákveðin með reglugerð að fenginni umsögn viðkomandi sýslumanna og sveitarstjórna.
 
 Eigi má fækka stjórnsýsluumdæmum eða taka upp ný nema með lögum.
 
-[3. gr.]
-Með þau verkefni, sem sýslumönnum eru falin í öðrum umdæmum, fara lögreglustjórinn í Reykjavík, tollstjórinn í Reykjavík og sýslumaðurinn í Reykjavík sem hér segir:
+[3. gr.] Með þau verkefni, sem sýslumönnum eru falin í öðrum umdæmum, fara lögreglustjórinn í Reykjavík, tollstjórinn í Reykjavík og sýslumaðurinn í Reykjavík sem hér segir:
 
-1.Lögreglustjórinn í Reykjavík fer með lögreglustjórn, þar á meðal útlendingaeftirlit, ásamt þeim störfum sem honum eða lögreglustjórum eru almennt falin með fyrirmælum einstakra laga.
-2.Tollstjórinn í Reykjavík fer með tollstjórn, innheimtu tekna ríkissjóðs, að því leyti sem hún er ekki sérstaklega falin öðrum, og lögskráningu skipshafna, auk starfa samkvæmt fyrirmælum einstakra laga.
-3.Með önnur störf en þau, sem falla innan marka 1. og 2. tölul., fer sýslumaðurinn í Reykjavík.
+1. Lögreglustjórinn í Reykjavík fer með lögreglustjórn, þar á meðal útlendingaeftirlit, ásamt þeim störfum sem honum eða lögreglustjórum eru almennt falin með fyrirmælum einstakra laga.
+2. Tollstjórinn í Reykjavík fer með tollstjórn, innheimtu tekna ríkissjóðs, að því leyti sem hún er ekki sérstaklega falin öðrum, og lögskráningu skipshafna, auk starfa samkvæmt fyrirmælum einstakra laga.
+3. Með önnur störf en þau, sem falla innan marka 1. og 2. tölul., fer sýslumaðurinn í Reykjavík.
 
 Dómsmálaráðherra sker að öðru leyti úr um hvaða verkefni heyri undir einstök embætti skv. 1. mgr.
 
-[4. gr.]
-Sýslumaður skal hafa skrifstofur í umdæmi sínu eftir því sem dómsmálaráðherra kveður á um hverju sinni og fé er veitt til á fjárlögum.
+[4. gr.] Sýslumaður skal hafa skrifstofur í umdæmi sínu eftir því sem dómsmálaráðherra kveður á um hverju sinni og fé er veitt til á fjárlögum.
 
-[5. gr.]
-[Ráðherra skipar sýslumenn til fimm ára í senn.] Málefni sýslumanna eiga undir dómsmálaráðherra.
+[5. gr.] [Ráðherra skipar sýslumenn til fimm ára í senn.] Málefni sýslumanna eiga undir dómsmálaráðherra.
 
 Engan má skipa sýslumann, nema hann fullnægi [almennum skilyrðum til að hljóta skipun í embætti héraðsdómara, öðrum en um lágmarksaldur].
 
-[6. gr.]
-Sýslumenn hafa yfirumsjón og ábyrgð á rekstri embætta sinna.
+[6. gr.] Sýslumenn hafa yfirumsjón og ábyrgð á rekstri embætta sinna.
 
 Dómsmálaráðherra getur að tillögu sýslumanns kveðið á um skiptingu sýslumannsembættis í starfsdeildir eftir verkefnum. Heimilt er að [ráða] sérstaka deildarstjóra sem veita viðkomandi starfsdeildum forstöðu á ábyrgð sýslumanns. Ef starfsdeildir við sýslumannsembætti eru fleiri en ein skal einn deildarstjóra teljast staðgengill sýslumanns, enda fullnægi hann hæfisskilyrðum til skipunar í sýslumannsembætti.
 
@@ -36,8 +30,7 @@ Við sýslumannsembætti skal auk sýslumanns vera það starfslið sem [sýslum
 
 …
 
-[7. gr.]
-Lög þessi öðlast gildi 1. júlí 1992.
+[7. gr.] Lög þessi öðlast gildi 1. júlí 1992.
 
 …
 
