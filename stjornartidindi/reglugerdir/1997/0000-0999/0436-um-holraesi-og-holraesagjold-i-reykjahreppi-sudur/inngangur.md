@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um holræsi og holræsagjöld í Reykjahreppi, Suður-Þingeyjarsýslu.
+# Reglugerð um holræsi og holræsagjöld í Reykjahreppi, Suður-Þingeyjarsýslu
 
-Stjórnartíðindi B, nr. 436/1997, útgefið 1997-07-10.
+Stjórnartíðindi B, nr. 436/1997. Texti í gildi frá 2000-04-28 (breytt með reglugerð nr. 272/2000).
