@@ -4,4 +4,6 @@
 
 1997 nr. 50 22. maí
 
+Tóku gildi 29. maí 1997. Breytt með l. 93/1999 (tóku gildi 13. des. 1999) og l. 70/2001 (tóku gildi 13. júní 2001).
+
 ## I. kafli. Stofnun hlutafélaga um ríkisviðskiptabankana.
