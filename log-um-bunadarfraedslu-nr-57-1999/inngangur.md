@@ -4,6 +4,6 @@
 
 1999 nr. 57 19. mars
 
-## I. kafli.
+Tóku gildi 1. júlí 1999.
 
-Gildissvið, hlutverk og yfirstjórn.
+## I. kafli. Gildissvið, hlutverk og yfirstjórn.
