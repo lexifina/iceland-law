@@ -4,6 +4,4 @@
 
 1995 nr. 69 10. mars
 
-## I. kafli.
-
-Gildissvið.
+## I. kafli. Gildissvið.
