@@ -4,6 +4,6 @@
 
 1939 nr. 44 24. júlí
 
-## I. kafli.
+Tók gildi 27. nóvember 1939.
 
-Erlend herskip.
+## I. kafli. Erlend herskip.
