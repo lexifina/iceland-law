@@ -4,4 +4,6 @@
 
 1999 nr. 108 28. desember
 
+Tóku gildi 1. janúar 2000.
+
 ## I. kafli. Almenn ákvæði um trúfélög.
