@@ -4,6 +4,4 @@
 
 1996 nr. 113 12. júlí
 
-## I. kafli.
-
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
