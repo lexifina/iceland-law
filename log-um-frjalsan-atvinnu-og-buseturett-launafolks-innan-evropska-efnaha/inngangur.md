@@ -4,4 +4,4 @@
 
 1993 nr. 47 18. maí
 
-Tóku gildi 1. janúar 1994. Breytt með l. 90/1995 (tóku gildi 30. júní 1995) og l. 76/2002 (tóku gildi 17. maí 2002).
+Tóku gildi 1. janúar 1994. EES-samningurinn: V og VIII. viðauki tilskipun 64/221/EBE, V. viðauki tilskipun 68/360/EBE, V. viðauki reglugerð 1612/68/EBE og 1251/70/EBE, VIII. viðauki tilskipun 73/148/EBE og 75/34/EBE, V. viðauki tilskipun 77/486/EBE, VIII. viðauki tilskipun 90/364/EBE, 90/365/EBE og 90/366/EBE. Breytt með l. 90/1995 (tóku gildi 30. júní 1995; EES-samningurinn: V. viðauki reglugerð 1612/68/EBE) og l. 76/2002 (tóku gildi 17. maí 2002).
