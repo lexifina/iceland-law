@@ -4,6 +4,6 @@
 
 1996 nr. 45 17. maí
 
-## I. kafli.
+Tóku gildi 1. janúar 1997. Breytt með l. 150/1998 (tóku gildi 30. des. 1998).
 
-Fullt nafn og nafngjöf.
+## I. kafli. Fullt nafn og nafngjöf.
