@@ -4,6 +4,4 @@
 
 1993 nr. 37 30. apríl
 
-## I. kafli.
-
-Gildissvið laganna.
+## I. kafli. Gildissvið laganna.
