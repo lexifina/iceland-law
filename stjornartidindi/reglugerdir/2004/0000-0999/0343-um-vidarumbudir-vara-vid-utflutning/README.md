@@ -1,6 +1,6 @@
-# Reglugerð um viðarumbúðir vara við útflutning.
+# Reglugerð um viðarumbúðir vara við útflutning, nr. 343/2004
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0343-2004/original>
-- Date: 2004-04-20 (effectiveDate 2004-04-20 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2004-04-20))
+- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0343-2004/d/2005-03-10>
+- Date: 2005-03-10 (date of the change in the Reglugerðasafn timeline for nr. 343/2004 (amend by reglugerð nr. 264/2005: Reglugerð um breytingu á reglugerð um viðarumbúðir vara við útflutning, nr. 343/2004.))
 - Text layer: html
-- Units: 8
+- Units: 9
