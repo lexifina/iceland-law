@@ -4,6 +4,6 @@
 
 1994 nr. 22 29. mars
 
-Tóku gildi 11. apríl 1994. Breytt með l. 73/1996 (tóku gildi 19. júní 1996) og l. 83/1997 (tóku gildi 6. júní 1997).
+Tóku gildi 11. apríl 1994. EES-samningurinn: I. viðauki tilskipun 70/524/EBE og 73/103/EBE, II. viðauki tilskipun 76/116/EBE og 77/535/EBE og I. viðauki tilskipun 87/153/EBE. Breytt með l. 73/1996 (tóku gildi 19. júní 1996) og l. 83/1997 (tóku gildi 6. júní 1997).
 
 ## I. kafli. Tilgangur, gildissvið og yfirstjórn.
