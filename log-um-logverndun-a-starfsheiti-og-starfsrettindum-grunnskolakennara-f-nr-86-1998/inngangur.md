@@ -4,8 +4,8 @@
 
 1998 nr. 86 16. júní
 
+Tóku gildi 24. júní 1998. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003).
+
 A. Grunnskólakennarar og stjórnendur grunnskóla.
 
-## I. kafli.
-
-Starfsheiti.
+## I. kafli. Starfsheiti.
