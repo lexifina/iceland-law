@@ -4,4 +4,6 @@
 
 1999 nr. 132 31. desember
 
+Tóku gildi 11. janúar 2000. Breytt með l. 142/2002 (tóku gildi 30. des. 2002).
+
 ## I. kafli. Yfirstjórn og verkefni Siglingastofnunar Íslands.
