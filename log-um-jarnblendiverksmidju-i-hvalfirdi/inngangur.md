@@ -3,3 +3,5 @@
 # Lög um járnblendiverksmiðju í Hvalfirði, nr. 18/1977
 
 1977 nr. 18 11. maí
+
+Tóku gildi 27. maí 1977. Breytt með l. 45/1982 (tóku gildi 24. maí 1982), l. 95/1984 (tóku gildi 13. júní 1984), l. 28/1989 (tóku gildi 23. maí 1989) og l. 64/1997 (tóku gildi 30. maí 1997).
