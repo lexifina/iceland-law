@@ -1,6 +1,6 @@
 # Reglugerð um innskatt, nr. 192/1993
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0192-1993/d/1994-01-01>
-- Date: 1994-01-01 (date of the change in the Reglugerðasafn timeline for nr. 192/1993 (amend by reglugerð nr. 532/1993: Reglugerð um breyting á reglugerð nr. 192/1993, um innskatt.) (1 January))
+- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0192-1993/d/1994-06-10>
+- Date: 1994-06-10 (date of the change in the Reglugerðasafn timeline for nr. 192/1993 (amend by reglugerð nr. 306/1994: Reglugerð um breyting á reglugerð um innskatt, nr. 192/1993, með síðari breytingum.))
 - Text layer: html
-- Units: 18
+- Units: 19
