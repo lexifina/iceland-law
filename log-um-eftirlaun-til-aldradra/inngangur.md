@@ -4,6 +4,6 @@
 
 1994 nr. 113 28. júní
 
-## I. kafli.
+Tóku gildi 1. október 1994. Breytt með l. 144/1995 (tóku gildi 1. jan. 1996; komu til framkvæmda skv. fyrirmælum í 59. gr.) og l. 140/1996 (tóku gildi 1. jan. 1997 nema 1. gr. sem tók gildi 30. des. 1996).
 
-Eftirlaun til aldraðra félaga í stéttarfélögum.
+## I. kafli. Eftirlaun til aldraðra félaga í stéttarfélögum.
