@@ -4,6 +4,6 @@
 
 1995 nr. 160 27. desember
 
-Tóku gildi 11. janúar 1996. Breytt með l. 76/2003 (taka gildi 1. nóv. 2003).
+Tóku gildi 11. janúar 1996. Breytt með l. 76/2003 (tóku gildi 1. nóv. 2003).
 
 ## I. kafli. Gildissvið.
