@@ -4,6 +4,6 @@
 
 1994 nr. 15 16. mars
 
-## I. kafli.
+Tóku gildi 1. júlí 1994. Breytt með l. 73/1996 (tóku gildi 19. júní 1996), l. 82/1998 (tóku gildi 1. okt. 1998), l. 90/2002 (tóku gildi 1. jan. 2003) og l. 164/2002 (tóku gildi 1. jan. 2003).
 
-Gildissvið laganna.
+## I. kafli. Gildissvið laganna.
