@@ -3,3 +3,5 @@
 # Lög um ákvörðun dauða, nr. 15/1991
 
 1991 nr. 15 6. mars
+
+Tóku gildi 17. apríl 1990 (á að vera 17. apríl 1991).
