@@ -3,3 +3,5 @@
 # Lög um merkingar og upplýsingaskyldu varðandi orkunotkun heimilistækja o.fl, nr. 72/1994
 
 1994 nr. 72 11. maí
+
+Tóku gildi 30. maí 1994. Breytt með l. 61/2002 (tóku gildi 17. maí 2002).
