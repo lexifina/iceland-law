@@ -4,6 +4,6 @@
 
 1996 nr. 72 11. júní
 
-## I. kafli.
+Tóku gildi 1. ágúst 1996. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003).
 
-Til hverra lög þessi taka.
+## I. kafli. Til hverra lög þessi taka.
