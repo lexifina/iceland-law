@@ -4,4 +4,4 @@
 
 1994 nr. 73 19. maí
 
-Tóku gildi 30. maí 1994.
+Tóku gildi 30. maí 1994. Breytt með l. 129/2004 (taka gildi 31. des. 2005).
