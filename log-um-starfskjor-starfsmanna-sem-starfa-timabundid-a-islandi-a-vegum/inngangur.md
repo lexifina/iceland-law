@@ -4,4 +4,4 @@
 
 2001 nr. 54 26. maí
 
-Tóku gildi 13. júní 2001. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003).
+Tóku gildi 13. júní 2001. EES-samningurinn: XVIII. viðauki tilskipun 96/71/EB. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003).
