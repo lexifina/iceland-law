@@ -4,10 +4,8 @@
 
 1991 nr. 20 23. mars
 
-1. þáttur.
+Tóku gildi 1. júlí 1992.
 
-Almenn ákvæði um skipti dánarbúa.
+1. þáttur. Almenn ákvæði um skipti dánarbúa.
 
-## I. kafli.
-
-Lögsaga við skipti dánarbúa o.fl.
+## I. kafli. Lögsaga við skipti dánarbúa o.fl.
