@@ -4,6 +4,6 @@
 
 1989 nr. 63 29. maí
 
-## I. kafli.
+Tóku gildi 14. júní 1989. Breytt með l. 73/1996 (tóku gildi 19. júní 1996), l. 83/1997 (tóku gildi 6. júní 1997) og l. 51/2002 (tóku gildi 1. júlí 2002).
 
-Um aðsetur og hlutverk.
+## I. kafli. Um aðsetur og hlutverk.
