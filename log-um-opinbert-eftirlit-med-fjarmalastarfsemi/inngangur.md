@@ -4,6 +4,4 @@
 
 1998 nr. 87 16. júní
 
-## I. kafli.
-
-Markmið og gildissvið.
+## I. kafli. Markmið og gildissvið.
