@@ -2,6 +2,8 @@
 
 1982 nr. 53 11. maí
 
+Tóku gildi 24. maí 1982.
+
 # 1. gr.
 
 Ríkisstjórninni er heimilt að yfirtaka kröfur að jafnvirði allt að 1,3 milljóna Bandaríkjadollara í íslenskum krónum á hendur Kísiliðjunni hf. og leggja þá fjárhæð fram til aukningar hlutafjár ríkissjóðs í Kísiliðjunni hf.
