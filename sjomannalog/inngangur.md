@@ -4,6 +4,6 @@
 
 1985 nr. 35 19. júní
 
-## I. kafli.
+Tóku gildi 1. júlí 1985. Breytt með l. 53/1990 (tóku gildi 31. maí 1990), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 50/1993 (tóku gildi 1. júlí 1993), l. 7/1996 (tóku gildi 1. okt. 1996), l. 82/1998 (tóku gildi 1. okt. 1998), 31/2003 (tóku gildi skv. fyrirmælum í 4. gr.) og l. 59/2003 (tóku gildi 7. apríl 2003).
 
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
