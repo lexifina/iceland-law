@@ -4,6 +4,6 @@
 
 1997 nr. 75 28. maí
 
-## I. kafli.
+Tóku gildi 1. janúar 1998.
 
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
