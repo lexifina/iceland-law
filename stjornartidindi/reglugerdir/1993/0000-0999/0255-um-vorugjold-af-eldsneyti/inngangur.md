@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um vörugjöld af eldsneyti.
+# Reglugerð um vörugjöld af eldsneyti
 
-Stjórnartíðindi B, nr. 255/1993, útgefið 1993-06-29.
+Stjórnartíðindi B, nr. 255/1993. Texti í gildi frá 1993-09-08 (breytt með reglugerð nr. 375/1993).
