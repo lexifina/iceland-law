@@ -4,6 +4,6 @@
 
 1998 nr. 57 10. júní
 
-## I. kafli.
+Tóku gildi 18. júní 1998.
 
-Gildissvið og skilgreiningar.
+## I. kafli. Gildissvið og skilgreiningar.
