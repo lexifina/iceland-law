@@ -3,3 +3,5 @@
 # Lög um brunatryggingar, nr. 48/1994
 
 1994 nr. 48 6. maí
+
+Tóku gildi 20. maí 1994. Breytt með l. 150/1994 (tóku gildi 31. des. 1994), l. 10/1995 (tóku gildi 1. mars 1995), l. 131/1996 (tóku gildi 19. des. 1996), l. 34/1999 (tóku gildi 30. mars 1999) og l. 40/2000 (tóku gildi 26. maí 2000).
