@@ -4,6 +4,4 @@
 
 1993 nr. 99 8. september
 
-## I. kafli.
-
-Tilgangur laganna og orðaskýringar.
+## I. kafli. Tilgangur laganna og orðaskýringar.
