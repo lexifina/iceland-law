@@ -3,3 +3,5 @@
 # Lög um framkvæmd samnings um bann við þróun, framleiðslu, söfnun og notkun efnavopna og um eyðingu þeirra, nr. 17/2000
 
 2000 nr. 17 14. apríl
+
+Tóku gildi 28. apríl 2000. Breytt með l.164/2002 (tóku gildi 1. jan. 2003).
