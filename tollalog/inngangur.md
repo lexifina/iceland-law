@@ -4,6 +4,4 @@
 
 1987 nr. 55 30. mars
 
-## I. kafli.
-
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
