@@ -3,3 +3,5 @@
 # Lög um Blindrabókasafn Íslands, nr. 35/1982
 
 1982 nr. 35 7. maí
+
+Tóku gildi 24. maí 1982. Breytt með l. 83/1997 (tóku gildi 6. júní 1997), l. 121/1999 (tóku gildi 30. des. 1999) og l. 154/2000 (tóku gildi 29. des. 2000).
