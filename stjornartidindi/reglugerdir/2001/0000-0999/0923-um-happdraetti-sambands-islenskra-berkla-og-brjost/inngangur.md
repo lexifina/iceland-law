@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um happdrætti Sambands íslenskra berkla- og brjóstholssjúklinga.
+# Reglugerð um happdrætti Sambands íslenskra berkla- og brjóstholssjúklinga
 
-Stjórnartíðindi B, nr. 923/2001, útgefið 2001-12-20.
+Stjórnartíðindi B, nr. 923/2001. Texti í gildi frá 2004-01-01 (breytt með reglugerð nr. 915/2003).
