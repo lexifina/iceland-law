@@ -4,6 +4,4 @@
 
 1976 nr. 64 31. maí
 
-## I. kafli.
-
-Um byggingu jarða.
+## I. kafli. Um byggingu jarða.
