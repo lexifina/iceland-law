@@ -4,6 +4,6 @@
 
 1980 nr. 53 28. maí
 
-## I. kafli.
+Tóku gildi 16. júní 1980. Breytt með l. 57/1985 (tóku gildi 11. júlí 1985).
 
-Markmið.
+## I. kafli. Markmið.
