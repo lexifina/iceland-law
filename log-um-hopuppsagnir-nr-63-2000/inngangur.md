@@ -4,6 +4,6 @@
 
 2000 nr. 63 19. maí
 
-Tóku gildi 26. maí 2000.
+Tóku gildi 26. maí 2000. EES-samningurinn: XVIII. viðauki tilskipun 98/59/EB.
 
 ## I. kafli. Gildissvið.
