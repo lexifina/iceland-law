@@ -3,3 +3,5 @@
 # Lög um gjaldeyrismál, nr. 87/1992
 
 1992 nr. 87 17. nóvember
+
+Tóku gildi 23. nóvember 1992. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998) og l. 128/1999 (tóku gildi 1. feb. 2000).
