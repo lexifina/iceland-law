@@ -4,6 +4,6 @@
 
 1998 nr. 15 25. mars
 
-## I. kafli.
+Tóku gildi 1. júlí 1998, sjá þó 34. gr.
 
-Dómstólaskipanin.
+## I. kafli. Dómstólaskipanin.
