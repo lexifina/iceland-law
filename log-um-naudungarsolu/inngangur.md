@@ -4,10 +4,8 @@
 
 1991 nr. 90 23. desember
 
-1. þáttur.
+Tóku gildi 1. júlí 1992. Breytt með l. 90/1996 (tóku gildi 1. júlí 1997).
 
-Almennar reglur um nauðungarsölu.
+1. þáttur. Almennar reglur um nauðungarsölu.
 
-## I. kafli.
-
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
