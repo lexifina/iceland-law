@@ -4,4 +4,4 @@
 
 2002 nr. 155 18. desember
 
-Tóku gildi 30. desember 2002.
+Tóku gildi 30. desember 2002. EES-samningurinn: XVII. viðauki tilskipun 89/104/EBE.
