@@ -3,3 +3,5 @@
 # [Lög um skattskyldu lánastofnana], nr. 65/1982
 
 1982 nr. 65 19. maí
+
+Tóku gildi 19. maí 1982, komu til framkvæmda skv. fyrirmælum í 7. gr. Breytt með l. 51/1984 (tóku gildi 13. júní 1984; komu til framkvæmda skv. fyrirmælum í 4. gr.), l. 99/1988 (tóku gildi 30. des. 1988; komu til framkvæmda skv. fyrirmælum í 3. gr.), l. 48/1992 (tóku gildi 10. júní 1992; komu til framkvæmda skv. fyrirmælum í 5. gr.), l. 56/1994 (tóku gildi 1. jan. 1995; komu til framkvæmda skv. fyrirmælum í 5. gr.) og l. 153/1994 (tóku gildi 1. jan. 1995; komu til framkvæmda skv. fyrirmælum í 2. gr.).
