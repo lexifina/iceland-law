@@ -4,6 +4,6 @@
 
 1990 nr. 31 23. apríl
 
-## I. kafli.
+Tóku gildi 1. júlí 1992. Breytt með l. 90/1996 (tóku gildi 1. júlí 1997) og l. 82/1998 (tóku gildi 1. okt. 1998).
 
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
