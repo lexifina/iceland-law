@@ -4,6 +4,4 @@
 
 1996 nr. 13 28. mars
 
-## I. kafli.
-
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
