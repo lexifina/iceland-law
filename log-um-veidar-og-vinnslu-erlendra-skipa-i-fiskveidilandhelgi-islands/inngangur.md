@@ -1,0 +1,5 @@
+# Inngangur
+
+# Lög um veiðar og vinnslu erlendra skipa í fiskveiðilandhelgi Íslands, nr. 22/1998
+
+1998 nr. 22 8. apríl
