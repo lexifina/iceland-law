@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um holræsi í Raufarhafnarhreppi.
+# Reglugerð um holræsi í Raufarhafnarhreppi
 
-Stjórnartíðindi B, nr. 80/1973, útgefið 1973-03-08.
+Stjórnartíðindi B, nr. 80/1973. Texti í gildi frá 2000-05-19 (breytt með reglugerð nr. 332/2000).

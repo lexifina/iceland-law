@@ -1,6 +1,6 @@
-# Reglugerð um holræsi í Raufarhafnarhreppi.
+# Reglugerð um holræsi í Raufarhafnarhreppi, nr. 80/1973
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0080-1973/original>
-- Date: 1973-03-08 (effectiveDate 1973-03-08 in the official Reglugerðasafn record (published in Stjórnartíðindi B 1973-03-08))
+- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0080-1973/d/2000-05-19>
+- Date: 2000-05-19 (date of the change in the Reglugerðasafn timeline for nr. 80/1973 (amend by reglugerð nr. 332/2000: Reglugerð um breytingu á reglugerð um holræsi í Raufarhafnarhreppi nr. 80/1973.))
 - Text layer: html
 - Units: 8
