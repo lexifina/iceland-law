@@ -4,6 +4,6 @@
 
 1997 nr. 78 26. maí
 
-## I. kafli.
+Tóku gildi 1. janúar 1998. Breytt með l. 55/1999 (tóku gildi 30. mars 1999) og l. 19/2001 (tóku gildi 1. júní 2001).
 
-Heiti og undirstaða.
+## I. kafli. Heiti og undirstaða.
