@@ -4,4 +4,6 @@
 
 1993 nr. 56 19. maí
 
+Tóku gildi 27. maí 1993. Breytt með l. 10/1997 (tóku gildi 26. mars 1997) og l. 15/2000 (tóku gildi 28. apríl 2000).
+
 1. hluti. Gildissvið laganna.
