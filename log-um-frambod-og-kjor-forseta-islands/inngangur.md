@@ -3,3 +3,5 @@
 # Lög um framboð og kjör forseta Íslands, nr. 36/1945
 
 1945 nr. 36 12. febrúar
+
+Tóku gildi 12. febrúar 1945. Breytt með l. 39/1963 (tóku gildi 15. maí 1963), l. 6/1984 (tóku gildi 28. mars 1984), l. 43/1996 (tóku gildi 17. maí 1996) og l. 24/2000 (tóku gildi 19. maí 2000).
