@@ -1,6 +1,6 @@
-# Reglugerð um virðisaukaskatt af eigin þjónustu og úttekt til eigin nota innan óskattskyldra fyrirtækja og stofnana
+# Reglugerð um virðisaukaskatt af eigin þjónustu og úttekt til eigin nota innan óskattskyldra fyrirtækja og stofnana, nr. 562/1989
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0562-1989/original>
-- Date: 1990-01-01 (effectiveDate 1990-01-01 in the official Reglugerðasafn record (published in Stjórnartíðindi B 1989-12-04) (1 January))
+- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0562-1989/d/1993-05-01>
+- Date: 1993-05-01 (date of the change in the Reglugerðasafn timeline for nr. 562/1989 (amend by reglugerð nr. 143/1991: Reglugerð um breyting á reglugerð nr. 562/1989, um virðisaukaskatt af eigin þjónustu og úttekt til eigin nota innan óskattskyldra fyrirtækja og stofnana.))
 - Text layer: html
 - Units: 12
