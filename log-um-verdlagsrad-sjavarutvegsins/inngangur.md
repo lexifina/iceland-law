@@ -4,6 +4,6 @@
 
 1985 nr. 43 4. júní
 
-## I. kafli.
+Tóku gildi 1. júlí 1985. Breytt með l. 84/1991 (tóku gildi 1. jan. 1993, sjá þó ákvæði til bráðabirgða).
 
-Skipan Verðlagsráðs og verkefni.
+## I. kafli. Skipan Verðlagsráðs og verkefni.
