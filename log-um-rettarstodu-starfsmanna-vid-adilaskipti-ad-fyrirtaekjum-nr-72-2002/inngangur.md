@@ -1,0 +1,9 @@
+# Inngangur
+
+# Lög um réttarstöðu starfsmanna við aðilaskipti að fyrirtækjum, nr. 72/2002
+
+2002 nr. 72 8. maí
+
+Tóku gildi 17. maí 2002. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003).
+
+## I. kafli. Gildissvið.
