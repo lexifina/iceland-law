@@ -1,6 +1,6 @@
-# Reglugerð um frjálsa og sérstaka skráningu vegna leigu eða sölu á fasteign.
+# Reglugerð um frjálsa og sérstaka skráningu vegna leigu eða sölu á fasteign, nr. 577/1989
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0577-1989/original>
-- Date: 1990-01-01 (effectiveDate 1990-01-01 in the official Reglugerðasafn record (published in Stjórnartíðindi B 1989-12-10) (1 January))
+- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0577-1989/d/1993-05-04>
+- Date: 1993-05-04 (date of the change in the Reglugerðasafn timeline for nr. 577/1989 (amend by reglugerð nr. 180/1993: Reglugerð um breyting á reglugerð nr. 577/1989 um frjálsa og sérstaka skráningu vegna leigu eða sölu á fasteign.))
 - Text layer: html
 - Units: 11
