@@ -4,4 +4,4 @@
 
 2002 nr. 33 16. apríl
 
-Tóku gildi 7. maí 2002. EES-samningurinn: IX. viðauki tilskipun 89/298/EBE, 89/592/EBE, 93/22/EBE og 2001/34/EB. Breytt með l. 73/2003 (tóku gildi 10. apríl 2003; EES-samningurinn: I. viðauki tilskipun 91/67/EBE).
+Tóku gildi 7. maí 2002. EES-samningurinn: IX. viðauki tilskipun 89/298/EBE, 89/592/EBE, 93/22/EBE og 2001/34/EB. Breytt með l. 73/2003 (tóku gildi 10. apríl 2003; EES-samningurinn: I. viðauki tilskipun 91/67/EBE) og l. 13/2004 (tóku gildi 31. mars 2004).
