@@ -3,3 +3,5 @@
 # Lög um þýðingarsjóð, nr. 35/1981
 
 1981 nr. 35 26. maí
+
+Tóku gildi 9. júní 1981.
