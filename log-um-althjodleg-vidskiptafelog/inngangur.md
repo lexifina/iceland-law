@@ -4,6 +4,6 @@
 
 1999 nr. 31 19. mars
 
-## I. kafli.
+Tóku gildi 30. mars 1999. Breytt með l. 79/2002 (tóku gildi 17. maí 2002).
 
-Almenn ákvæði. Skilgreiningar.
+## I. kafli. Almenn ákvæði. Skilgreiningar.
