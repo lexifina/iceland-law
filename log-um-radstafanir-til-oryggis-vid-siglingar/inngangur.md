@@ -3,3 +3,5 @@
 # Lög um ráðstafanir til öryggis við siglingar, nr. 56/1932
 
 1932 nr. 56 23. júní
+
+Tóku gildi 6. júlí 1932. Breytt með l. 75/1982 (tóku gildi 10. júní 1982) og l. 82/1998 (tóku gildi 1. okt. 1998).
