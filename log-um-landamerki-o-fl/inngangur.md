@@ -4,6 +4,6 @@
 
 1919 nr. 41 28. nóvember
 
-## I. kafli.
+Tóku gildi 1. janúar 1920. Breytt með l. 69/1954 (tóku gildi 7. maí 1954), l. 29/1965 (tóku gildi 12. júní 1965), l. 77/1978 (tóku gildi 1. jan. 1979), l. 28/1981 (tóku gildi 1. jan. 1982), l. 116/1990 (tóku gildi 31. des. 1990) og l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992).
 
-Um gerð landamerkja, merkjalýsing og viðhald.
+## I. kafli. Um gerð landamerkja, merkjalýsing og viðhald.
