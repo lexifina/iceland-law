@@ -4,6 +4,4 @@
 
 1998 nr. 60 10. júní
 
-## I. kafli.
-
-Almenn ákvæði.
+## I. kafli. Almenn ákvæði.
