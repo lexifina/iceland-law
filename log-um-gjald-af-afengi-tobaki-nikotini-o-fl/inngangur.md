@@ -1,5 +1,9 @@
 # Inngangur
 
-# Lög um gjald af áfengi, nr. 96/1995
+# [Lög um gjald af áfengi og tóbaki], nr. 96/1995
 
 1995 nr. 96 28. júní
+
+Tóku gildi 1. september 1995. Breytt með l. 85/1996 (tóku gildi 19. júní 1996), l. 93/1998 (tóku gildi 1. júlí 1998), l. 104/2000 (tóku gildi 1. júlí 2000), l. 155/2000 (tóku gildi 1. jan. 2001), l. 149/2001 (tóku gildi 1. jan. 2002) og l. 122/2002 (tóku gildi 29. nóv. 2002).
+
+[I. kafli. Áfengisgjald.]
