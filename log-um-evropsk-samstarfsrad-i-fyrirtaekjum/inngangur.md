@@ -4,6 +4,6 @@
 
 1999 nr. 61 22. mars
 
-## I. kafli.
+Tóku gildi 30. mars 1999.
 
-Markmið og gildissvið.
+## I. kafli. Markmið og gildissvið.
