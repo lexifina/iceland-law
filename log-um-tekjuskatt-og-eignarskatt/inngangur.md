@@ -2,9 +2,9 @@
 
 # Lög um tekjuskatt og eignarskatt, nr. 75/1981
 
-1981 nr. 75 , nr. 75, 14. september
+1981 nr. 75 14. september
 
-I. kafli.
+## I. kafli.
 
 Skattskyldir aðilar.
 
