@@ -4,4 +4,6 @@
 
 1992 nr. 37 27. maí
 
+Tóku gildi 1. september 1992. Breytt með l. 26/1993 (tóku gildi 7. apríl 1993).
+
 Um gjaldtöku.
