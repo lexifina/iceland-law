@@ -4,6 +4,6 @@
 
 2001 nr. 38 26. maí
 
-Tóku gildi 1. júlí 2001.
+Tóku gildi 1. júlí 2001. EES-samningurinn: tilskipun 2000/35/EB.
 
 ## I. kafli. Gildissvið.
