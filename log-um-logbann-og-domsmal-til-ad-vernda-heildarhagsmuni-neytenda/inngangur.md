@@ -4,4 +4,4 @@
 
 2001 nr. 141 21. desember
 
-Tóku gildi 31. desember 2001.
+Tóku gildi 31. desember 2001. EES-samningurinn: XIX. viðauki tilskipun 98/27/EB.
