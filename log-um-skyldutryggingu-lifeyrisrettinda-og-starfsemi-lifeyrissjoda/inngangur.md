@@ -4,6 +4,4 @@
 
 1997 nr. 129 23. desember
 
-## I. kafli.
-
-Skyldutrygging, iðgjald og tryggingavernd.
+## I. kafli. Skyldutrygging, iðgjald og tryggingavernd.
