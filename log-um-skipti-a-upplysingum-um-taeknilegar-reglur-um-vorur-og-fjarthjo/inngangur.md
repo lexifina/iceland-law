@@ -4,4 +4,4 @@
 
 2000 nr. 57 19. maí
 
-Tóku gildi 26. maí 2000. Breytt með l. 76/2002 (tóku gildi 17. maí 2002).
+Tóku gildi 26. maí 2000. EES-samningurinn: II eða XI. viðauki tilskipun 98/34/EB. Breytt með l. 76/2002 (tóku gildi 17. maí 2002).
