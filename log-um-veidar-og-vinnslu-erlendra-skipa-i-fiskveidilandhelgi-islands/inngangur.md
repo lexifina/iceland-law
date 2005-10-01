@@ -4,4 +4,6 @@
 
 1998 nr. 22 8. apríl
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 8. apríl 1998.
