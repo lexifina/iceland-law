@@ -4,4 +4,6 @@
 
 1990 nr. 54 16. maí
 
-Tóku gildi 31. maí 1990. Breytt með l. 40/1996 (tóku gildi 21. maí 1996), l. 82/1998 (tóku gildi 1. okt. 1998), l. 44/1999 (tóku gildi l. júlí 1999), l. 175/2000 (tóku gildi 29. des. 2000), 1. 142/2001 (tóku gildi 31. des. 2001), l. 153/2002 (tóku gildi 30. des. 2002), l. 164/2002 (tóku gildi 1. jan. 2003), bbl. 103/2003 (tóku gildi 1. júlí 2003) og l. 116/2003 (tóku gildi 12. nóv. 2003).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 31. maí 1990. Breytt með l. 40/1996 (tóku gildi 21. maí 1996), l. 82/1998 (tóku gildi 1. okt. 1998), l. 44/1999 (tóku gildi l. júlí 1999), l. 175/2000 (tóku gildi 29. des. 2000), 1. 142/2001 (tóku gildi 31. des. 2001), l. 153/2002 (tóku gildi 30. des. 2002), l. 164/2002 (tóku gildi 1. jan. 2003), bbl. 103/2003 (tóku gildi 1. júlí 2003), l. 116/2003 (tóku gildi 12. nóv. 2003) og l. 76/2005 (taka gildi 1. jan. 2006).
