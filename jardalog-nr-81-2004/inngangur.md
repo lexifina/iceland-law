@@ -4,6 +4,8 @@
 
 2004 nr. 81 9. júní
 
-Tóku gildi 1. júlí 2004.
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. júlí 2004. Breytt með l. 68/2005 (tóku gildi 9. júní 2005).
 
 ## I. kafli. Markmið, skilgreiningar, gildissvið og yfirstjórn.
