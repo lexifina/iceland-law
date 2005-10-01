@@ -4,4 +4,6 @@
 
 1997 nr. 86 27. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. janúar 1997.
