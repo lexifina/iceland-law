@@ -4,6 +4,6 @@
 
 1986 nr. 6 21. mars
 
-Upphaflega l. 42/1969. Tóku gildi 1. júlí 1969. Endurútgefin, sbr. 2. gr. l. 33/1985, sem l. 6/1986. Breytt með l. 108/1988 (tóku gildi 1. jan. 1989), l. 90/1991 (tóku gildi 1. júlí 1992), l. 25/1994 (tóku gildi 11. apríl 1994), l. 9/1996 (tóku gildi 29. mars 1996) og l. 87/1997 (tóku gildi 6. júní 1997).
+Upphaflega l. 42/1969. Tóku gildi 1. júlí 1969. Endurútgefin, sbr. 2. gr. l. 33/1985, sem l. 6/1986. Breytt með l. 108/1988 (tóku gildi 1. jan. 1989), l. 90/1991 (tóku gildi 1. júlí 1992), l. 25/1994 (tóku gildi 11. apríl 1994), l. 9/1996 (tóku gildi 29. mars 1996), l. 87/1997 (tóku gildi 6. júní 1997) og l. 76/2005 (taka gildi 1. jan. 2006).
 
 ## I. kafli. Um stjórn fjallskilamála.
