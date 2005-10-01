@@ -4,4 +4,6 @@
 
 1978 nr. 44 10. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 6. júní 1978.
