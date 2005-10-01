@@ -4,4 +4,6 @@
 
 1992 nr. 29 27. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 29. maí 1992.
