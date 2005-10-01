@@ -4,6 +4,8 @@
 
 2001 nr. 28 7. maí
 
-Tóku gildi 16. maí 2001. EES-samningurinn: XI. viðauki tilskipun 99/93/EB. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 16. maí 2001. EES-samningurinn: XI. viðauki tilskipun 99/93/EB. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003) og l. 62/2005 (tóku gildi 1. júlí 2005).
 
 ## I. kafli. Markmið og gildissvið.
