@@ -4,4 +4,6 @@
 
 1979 nr. 19 1. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 2. maí 1979.
