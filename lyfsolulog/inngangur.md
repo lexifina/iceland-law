@@ -4,6 +4,8 @@
 
 1963 nr. 30 29. apríl
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 1. júlí 1963. Breytt með l. 35/1978 (tóku gildi 1. júlí 1978), l. 49/1978 (tóku gildi 1. jan. 1979), l. 76/1982 (tóku gildi 1. jan. 1983), l. 116/1990 (tóku gildi 31. des. 1990) og l. 82/1998 (tóku gildi 1. okt. 1998).
 
 ## I. kafli. …
