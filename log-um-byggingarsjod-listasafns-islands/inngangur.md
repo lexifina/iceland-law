@@ -4,4 +4,6 @@
 
 1959 nr. 41 23. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 31. júlí 1959.
