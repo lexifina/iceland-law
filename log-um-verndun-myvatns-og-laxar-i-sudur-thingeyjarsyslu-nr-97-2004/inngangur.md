@@ -4,6 +4,8 @@
 
 2004 nr. 97 9. júní
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. október 2004.
 
 ## I. kafli. Almenn ákvæði.
