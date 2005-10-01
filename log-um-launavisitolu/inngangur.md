@@ -4,4 +4,6 @@
 
 1989 nr. 89 31. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 26. júní 1989.
