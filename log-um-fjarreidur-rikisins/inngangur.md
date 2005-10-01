@@ -4,7 +4,9 @@
 
 1997 nr. 88 27. maí
 
-Tóku gildi 6. júní 1997, komu til framkvæmda skv. fyrirmælum í 52. gr. Breytt með l. 51/2002 (tóku gildi 1. júlí 2002) og l. 95/2002 (tóku gildi 31. maí 2002).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 6. júní 1997; komu til framkvæmda skv. fyrirmælum í 52. gr. Breytt með l. 51/2002 (tóku gildi 1. júlí 2002) og l. 95/2002 (tóku gildi 31. maí 2002).
 
 ## I. kafli. Ríkisreikningur.
 
