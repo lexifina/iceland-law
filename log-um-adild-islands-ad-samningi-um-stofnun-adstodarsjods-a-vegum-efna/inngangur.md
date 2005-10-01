@@ -4,4 +4,6 @@
 
 1976 nr. 25 6. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 28. maí 1976.
