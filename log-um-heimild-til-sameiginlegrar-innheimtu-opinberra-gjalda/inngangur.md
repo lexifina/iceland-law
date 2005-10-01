@@ -4,4 +4,6 @@
 
 1962 nr. 68 27. apríl
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 16. maí 1962.
