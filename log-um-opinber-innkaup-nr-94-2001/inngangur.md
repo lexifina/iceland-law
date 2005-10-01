@@ -4,6 +4,8 @@
 
 2001 nr. 94 31. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 15. júní 2001. EES-samningurinn: XVI. viðauki tilskipun 89/665/EBE, 92/13/EBE, 92/50/EBE, 93/36/EBE, 93/37/EBE og 93/38/EBE. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003).
 
 1. þáttur. Almenn ákvæði.
