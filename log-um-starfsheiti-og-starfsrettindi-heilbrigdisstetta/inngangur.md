@@ -4,4 +4,6 @@
 
 1985 nr. 24 28. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 14. júní 1985.
