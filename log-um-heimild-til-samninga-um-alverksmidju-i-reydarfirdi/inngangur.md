@@ -4,4 +4,6 @@
 
 2003 nr. 12 11. mars
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 12. mars 2003. Breytt með l. 129/2004 (taka gildi 31. des. 2005).
