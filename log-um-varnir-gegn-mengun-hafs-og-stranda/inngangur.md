@@ -4,6 +4,8 @@
 
 2004 nr. 33 7. maí
 
-Tóku gildi 1. október 2004, sjá þó 29. gr. laganna. Breytt með l. 114/2004 (tóku gildi 13. nóv. 2004).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. október 2004, sjá þó 29. gr. Breytt með l. 114/2004 (tóku gildi 13. nóv. 2004).
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
