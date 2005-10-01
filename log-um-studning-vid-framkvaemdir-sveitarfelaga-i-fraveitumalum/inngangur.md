@@ -4,4 +4,6 @@
 
 1995 nr. 53 8. mars
 
-Tóku gildi 9. mars 1995.
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 9. mars 1995. Breytt með l. 84/2005 (tóku gildi 9. júní 2005).
