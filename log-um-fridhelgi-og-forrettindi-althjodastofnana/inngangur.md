@@ -4,4 +4,6 @@
 
 1992 nr. 98 9. desember
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 11. desember 1992.
