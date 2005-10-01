@@ -4,6 +4,8 @@
 
 1996 nr. 151 27. desember
 
-Tóku gildi 30. desember 1996. Breytt með l. 22/1998 (tóku gildi 29. apríl 1998), l. 82/1998 (tóku gildi 1. okt. 1998), l. 34/2000 (tóku gildi 26. maí 2000) og l. 50/2002 (tóku gildi 6. maí 2002).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 30. desember 1996. Breytt með l. 22/1998 (tóku gildi 29. apríl 1998), l. 82/1998 (tóku gildi 1. okt. 1998), l. 34/2000 (tóku gildi 26. maí 2000), l. 50/2002 (tóku gildi 6. maí 2002) og l. 22/2005 (tóku gildi 25. maí 2005).
 
 ## I. kafli. Fiskveiðar íslenskra skipa.
