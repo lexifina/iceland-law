@@ -4,6 +4,8 @@
 
 1981 nr. 44 26. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 9. júní 1981. Breytt með l. 20/1991 (tóku gildi 1. júlí 1992), l. 91/1991 (tóku gildi 1. júlí 1992) og l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992).
 
 ## I. kafli. Um heimild [héraðsdómara] til að úrskurða, að um bú horfins manns skuli fara sem um dánarbú.
