@@ -4,4 +4,6 @@
 
 1980 nr. 55 9. júní
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 16. júní 1980. Breytt með l. 58/1985 (tóku gildi 11. júlí 1985), l. 33/1987 (tóku gildi 14. apríl 1987), l. 21/1991 (tóku gildi 1. júlí 1992), l. 69/1993 (tóku gildi 1. jan. 1994; EES-samningurinn: XVIII. viðauki tilskipun 75/117/EBE og 76/207/EBE), l. 129/1997 (tóku gildi 1. júlí 1998 nema 3. mgr. 14. gr. sem tók gildi 1. maí 1999) og l. 145/2004 (tóku gildi 30. des. 2004).
