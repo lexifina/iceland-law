@@ -4,4 +4,6 @@
 
 1979 nr. 48 30. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 1. janúar 1980. Breytt með l. 19/1991 (tóku gildi 1. júlí 1992 nema 1. og 3. mgr. 29. gr. sem tóku gildi 17. apríl 1991).
