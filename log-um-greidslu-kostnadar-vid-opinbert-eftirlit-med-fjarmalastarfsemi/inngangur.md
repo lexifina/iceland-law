@@ -4,4 +4,6 @@
 
 1999 nr. 99 27. desember
 
-Tóku gildi 30. desember 1999. Breytt með l. 158/2000 (tóku gildi 1. jan. 2001), l. 34/2001 (tóku gildi 16. maí 2001), l. 144/2001 (tóku gildi 1. jan. 2002), l. 37/2002 (tóku gildi 7. maí 2002), l. 157/2002 (tóku gildi 1. jan. 2003), l. 137/2003 (tóku gildi 1. jan. 2004) og l. 134/2004 (tóku gildi 1. jan. 2005).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 30. desember 1999. Breytt með l. 158/2000 (tóku gildi 1. jan. 2001), l. 34/2001 (tóku gildi 16. maí 2001), l. 144/2001 (tóku gildi 1. jan. 2002), l. 37/2002 (tóku gildi 7. maí 2002), l. 157/2002 (tóku gildi 1. jan. 2003), l. 137/2003 (tóku gildi 1. jan. 2004), l. 134/2004 (tóku gildi 1. jan. 2005) og l. 32/2005 (tóku gildi 25. maí 2005; EES-samningurinn: IX. viðauki tilskipun 2002/92/EB).
