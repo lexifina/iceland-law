@@ -4,4 +4,6 @@
 
 1981 nr. 51 29. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 9. júní 1981. Breytt með l. 59/1990 (tóku gildi 1. jan. 1991) og l. 87/1995 (tóku gildi 1. júlí 1995).
