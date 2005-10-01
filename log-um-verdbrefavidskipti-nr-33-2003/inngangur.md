@@ -4,6 +4,8 @@
 
 2003 nr. 33 20. mars
 
-Tóku gildi 1. júlí 2003. EES-samningurinn: IX. viðauki tilskipun 89/298/EBE, 89/592/EBE, 93/22/EBE og 2001/34/EB.
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. júlí 2003. EES-samningurinn: IX. viðauki tilskipun 89/298/EBE, 89/592/EBE, 93/22/EBE og 2001/34/EB. Breytt með l. 31/2005 (tóku gildi 1. júlí 2005, nema 5. gr. og c-liður 23. gr. sem taka gildi 1. jan. 2006) og l. 82/2005 (tóku gildi 1. júlí 2005).
 
 ## I. kafli. Gildissvið og orðskýringar.
