@@ -4,4 +4,6 @@
 
 1974 nr. 58 21. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 5. júní 1974.
