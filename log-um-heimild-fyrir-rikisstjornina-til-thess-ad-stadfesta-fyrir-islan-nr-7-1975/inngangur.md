@@ -4,4 +4,6 @@
 
 1975 nr. 7 26. febrúar
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 17. mars 1975. Breytt með l. 56/1986 (tóku gildi 21. maí 1986), l. 25/1990 (tóku gildi 18. maí 1990), l. 19/1993 (tóku gildi 7. apríl 1993) og l. 123/2001 (tóku gildi 30. nóv. 2001).
