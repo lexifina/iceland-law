@@ -4,4 +4,6 @@
 
 1985 nr. 63 26. júní
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 11. júlí 1985. Breytt með l. 108/1989 (tóku gildi 21. des. 1989), l. 41/1991 (tóku gildi 17. apríl 1991) og l. 59/2004 (tóku gildi 14. júní 2004).
