@@ -4,4 +4,6 @@
 
 1981 nr. 43 26. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 1. júlí 1981.
