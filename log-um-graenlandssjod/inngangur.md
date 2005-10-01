@@ -4,4 +4,6 @@
 
 1980 nr. 102 31. desember
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 2. janúar 1981.
