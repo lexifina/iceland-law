@@ -4,4 +4,6 @@
 
 1995 nr. 12 2. mars
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. mars 1995.
