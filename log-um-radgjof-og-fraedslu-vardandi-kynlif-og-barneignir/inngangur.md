@@ -4,6 +4,8 @@
 
 1975 nr. 25 22. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 11. júní 1975. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998).
 
 ## I. kafli. Ráðgjöf og fræðsla.
