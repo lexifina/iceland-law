@@ -4,4 +4,6 @@
 
 1981 nr. 61 4. júní
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 18. júní 1981. Breytt með l. 57/2002 (tóku gildi 14. maí 2002).
