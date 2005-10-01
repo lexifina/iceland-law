@@ -4,6 +4,8 @@
 
 2000 nr. 111 25. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. janúar 2001. Breytt með l. 176/2000 (tóku gildi 1. jan. 2001).
 
 Sjúklingar sem lögin taka til.
