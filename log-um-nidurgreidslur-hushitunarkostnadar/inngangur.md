@@ -4,6 +4,8 @@
 
 2002 nr. 78 8. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 17. maí 2002. Breytt með l. 58/2004 (tóku gildi 15. júní 2004).
 
 ## I. kafli. Almenn ákvæði.
