@@ -4,4 +4,6 @@
 
 1960 nr. 52 11. júní
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 28. september 1960.
