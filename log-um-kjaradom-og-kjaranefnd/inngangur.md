@@ -4,6 +4,8 @@
 
 1992 nr. 120 31. desember
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 11. janúar 1993. Breytt með l. 88/1995 (tóku gildi 1. júlí 1995), l. 7/1996 (tóku gildi 1. okt. 1996), l. 70/1996 (tóku gildi 1. júlí 1996), l. 90/1996 (tóku gildi 1. júlí 1997), l. 150/1996 (tóku gildi 30. des. 1996), l. 85/1997 (tóku gildi 6. júní 1997) og l. 71/2003 (tóku gildi 10. apríl 2003).
 
 ## I. kafli. Um Kjaradóm.
