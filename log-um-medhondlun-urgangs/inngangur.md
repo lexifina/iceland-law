@@ -4,6 +4,8 @@
 
 2003 nr. 55 20. mars
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 7. apríl 2003. EES-samningurinn: XX. viðauki tilskipun 75/442/EBE, 1999/31/EB, 2000/53/EB og 2000/76/EB. Breytt með l. 150/2004 (tóku gildi 30. des. 2004).
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
