@@ -4,4 +4,6 @@
 
 1963 nr. 32 26. apríl
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 15. maí 1963.
