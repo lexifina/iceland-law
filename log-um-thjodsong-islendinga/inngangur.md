@@ -4,4 +4,6 @@
 
 1983 nr. 7 8. mars
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 25. mars 1983. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998).
