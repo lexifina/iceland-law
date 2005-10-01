@@ -2,6 +2,8 @@
 
 1968 nr. 10 1. apríl
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 24. apríl 1968.
 
 # 1. gr.
