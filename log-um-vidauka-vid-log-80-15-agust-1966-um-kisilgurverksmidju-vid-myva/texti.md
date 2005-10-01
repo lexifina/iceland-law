@@ -2,6 +2,8 @@
 
 1969 nr. 48 17. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 10. júní 1969.
 
 # 1. gr.
