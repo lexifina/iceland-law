@@ -4,4 +4,6 @@
 
 1976 nr. 82 31. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 1. júlí 1998, sbr. augl. 266/1998. Breytt með l. 19/1991 (tóku gildi 1. júlí 1992 nema 1. og 3. mgr. 29. gr. sem tóku gildi 17. apríl 1991) og l. 91/1991 (tóku gildi 1. júlí 1992).
