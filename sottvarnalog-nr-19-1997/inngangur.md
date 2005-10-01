@@ -4,6 +4,8 @@
 
 1997 nr. 19 17. apríl
 
-Tóku gildi 1. janúar 1998. Breytt með l. 90/2000 (tóku gildi 1. sept. 2000), l. 74/2002 (tóku gildi 17. maí 2002; komu til framkvæmda skv. fyrirmælum í 36. gr.), l. 93/2002 (tóku gildi 31. maí 2002), l. 164/2002 (tóku gildi 1. jan. 2003) og l. 55/2004 (tóku gildi 14. júní 2004).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. janúar 1998. Breytt með l. 90/2000 (tóku gildi 1. sept. 2000), l. 74/2002 (tóku gildi 17. maí 2002; komu til framkvæmda skv. fyrirmælum í 36. gr.), l. 93/2002 (tóku gildi 31. maí 2002), l. 164/2002 (tóku gildi 1. jan. 2003), l. 55/2004 (tóku gildi 14. júní 2004) og l. 76/2005 (taka gildi 1. jan. 2006).
 
 ## I. kafli. Skilgreiningar.
