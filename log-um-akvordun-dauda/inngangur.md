@@ -4,4 +4,6 @@
 
 1991 nr. 15 6. mars
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 17. apríl 1990 (á að vera 17. apríl 1991).
