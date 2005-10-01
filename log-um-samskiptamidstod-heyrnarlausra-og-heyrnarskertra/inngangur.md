@@ -4,6 +4,8 @@
 
 1990 nr. 129 31. desember
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 14. janúar 1991. Breytt með l. 83/1997 (tóku gildi 6. júní 1997).
 
 ## I. kafli. Markmið og gildissvið.
