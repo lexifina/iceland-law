@@ -4,4 +4,6 @@
 
 1997 nr. 58 22. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. júlí 1997. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998).
