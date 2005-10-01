@@ -4,4 +4,6 @@
 
 1995 nr. 47 7. mars
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 9. mars 1995. EES-samningurinn: X. viðauki tilskipun 89/552/EBE. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998).
