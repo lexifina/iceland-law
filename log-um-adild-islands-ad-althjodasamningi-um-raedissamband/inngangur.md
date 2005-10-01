@@ -4,4 +4,6 @@
 
 1978 nr. 4 24. febrúar
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 6. apríl 1978.
