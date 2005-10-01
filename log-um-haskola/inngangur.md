@@ -4,6 +4,8 @@
 
 1997 nr. 136 23. desember
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. janúar 1998.
 
 ## I. kafli. Gildissvið og hlutverk háskóla.
