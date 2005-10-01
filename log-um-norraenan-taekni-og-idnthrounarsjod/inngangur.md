@@ -4,4 +4,6 @@
 
 1973 nr. 54 25. apríl
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 24. maí 1973.
