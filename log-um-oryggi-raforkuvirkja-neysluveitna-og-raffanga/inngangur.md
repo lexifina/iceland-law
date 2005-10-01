@@ -4,6 +4,8 @@
 
 1996 nr. 146 27. desember
 
-Tóku gildi 30. desember 1996.
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 30. desember 1996. Breytt með l. 62/2005 (tóku gildi 1. júlí 2005).
 
 ## I. kafli. Gildissvið og skilgreiningar.
