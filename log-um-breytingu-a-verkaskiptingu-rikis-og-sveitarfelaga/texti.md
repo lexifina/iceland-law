@@ -2,6 +2,8 @@
 
 1989 nr. 87 31. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. janúar 1990.
 
 1.–74. gr. …
