@@ -4,4 +4,6 @@
 
 2000 nr. 85 23. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 2. júní 2000.
