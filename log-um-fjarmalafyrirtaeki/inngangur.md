@@ -4,6 +4,8 @@
 
 2002 nr. 161 20. desember
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. janúar 2003. EES-samningurinn: IX. viðauki tilskipun 85/611/EBE, 86/635/EBE, 93/22/EBE, 95/26/EB, 2000/12/EB og 2000/43/EB. Breytt með l. 4/2004 (tóku gildi 6. febr. 2004), l. 129/2004 (taka gildi 31. des. 2005) og l. 130/2004 (tóku gildi 1. jan. 2005, sjá nánar um lagaskil í 21. gr.; EES-samningurinn: IX. viðauki tilskipun 2002/87/EB og 2001/24/EB).
 
 ## I. kafli. Gildissvið.
