@@ -4,4 +4,6 @@
 
 1980 nr. 79 23. desember
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 1. janúar 1981.
