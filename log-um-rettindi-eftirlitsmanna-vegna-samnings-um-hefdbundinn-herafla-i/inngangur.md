@@ -4,4 +4,6 @@
 
 1994 nr. 90 9. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 3. júní 1994.
