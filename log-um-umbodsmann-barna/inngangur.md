@@ -4,4 +4,6 @@
 
 1994 nr. 83 19. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. janúar 1995. Breytt með l. 83/1997 (tóku gildi 6. júní 1997).
