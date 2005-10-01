@@ -4,4 +4,6 @@
 
 2004 nr. 98 9. júní
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 2. júlí 2004; komu til framkvæmda 1. janúar 2005.
