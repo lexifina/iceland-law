@@ -4,6 +4,8 @@
 
 2001 nr. 84 31. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 15. júní 2001.
 
 ## I. kafli. Almenn ákvæði.
