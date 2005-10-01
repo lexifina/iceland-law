@@ -4,6 +4,8 @@
 
 2000 nr. 75 23. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. janúar 2001. Breytt með l. 164/2002 (tóku gildi 1. jan. 2003).
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
