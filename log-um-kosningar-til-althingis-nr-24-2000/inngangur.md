@@ -4,6 +4,8 @@
 
 2000 nr. 24 16. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 19. maí 2000. Breytt með l. 15/2003 (tóku gildi 26. mars 2003).
 
 ## I. kafli. Kosningarréttur og kjörgengi.
