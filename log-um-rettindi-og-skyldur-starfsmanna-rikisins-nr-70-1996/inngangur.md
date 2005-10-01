@@ -4,7 +4,9 @@
 
 1996 nr. 70 11. júní
 
-Tóku gildi 1. júlí 1996. Breytt með l. 150/1996 (tóku gildi 30. des. 1996), l. 15/1998 (tóku gildi 1. júlí 1998 nema 38. gr. sem tók gildi 3. apríl 1998), l. 23/1999 (tóku gildi 1. okt. 1999), l. 155/2000 (tóku gildi 1. jan. 2001), l. 93/2002 (tóku gildi 31. maí 2002), l. 96/2002 (tóku gildi 1. jan. 2003) og l. 72/2003 (tóku gildi 10. apríl 2003).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. júlí 1996. Breytt með l. 150/1996 (tóku gildi 30. des. 1996), l. 15/1998 (tóku gildi 1. júlí 1998 nema 38. gr. sem tók gildi 3. apríl 1998), l. 23/1999 (tóku gildi 1. okt. 1999), l. 155/2000 (tóku gildi 1. jan. 2001), l. 93/2002 (tóku gildi 31. maí 2002), l. 96/2002 (tóku gildi 1. jan. 2003), l. 72/2003 (tóku gildi 10. apríl 2003) og l. 76/2005 (taka gildi 1. jan. 2006).
 
 I. hluti. Almenn ákvæði.
 
