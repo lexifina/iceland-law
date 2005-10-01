@@ -4,5 +4,7 @@
 
 1997 nr. 27 5. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 16. maí 1997.
 Almennt.
