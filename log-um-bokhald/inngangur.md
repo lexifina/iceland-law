@@ -4,6 +4,8 @@
 
 1994 nr. 145 29. desember
 
-Tóku gildi 1. janúar 1995, komu til framkvæmda skv. fyrirmælum í 38. gr. varðandi þá sem hafa annað reikningsár en almanaksárið. Breytt með l. 37/1995 (tóku gildi 9. mars 1995), l. 29/1997 (tóku gildi 16. maí 1997), l. 82/1998 (tóku gildi 1. okt. 1998), l. 133/2001 (tóku gildi 1. jan. 2002 nema 1. gr., a-, b- og c-liður 3. gr., b- og c-liður 17. gr., c-liður 19. gr., 34. gr., a-liður 35. gr., b-liður 36. gr., 37. gr., 38. gr., 39. gr., 40. gr., a-liður 41. gr., 42. gr. og 52. gr. sem tóku gildi 31. des. 2001 og 44. gr. sem tók gildi 1. jan. 2003; komu til framkvæmda skv. fyrirmælum í 56. gr.) og l. 25/2002 (tóku gildi 8. apríl 2002; komu til framkvæmda skv. fyrirmælum í 10. gr.).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. janúar 1995; komu til framkvæmda skv. fyrirmælum í 38. gr. varðandi þá sem hafa annað reikningsár en almanaksárið. Breytt með l. 37/1995 (tóku gildi 9. mars 1995), l. 29/1997 (tóku gildi 16. maí 1997), l. 82/1998 (tóku gildi 1. okt. 1998), l. 133/2001 (tóku gildi 1. jan. 2002 nema 1. gr., a-, b- og c-liður 3. gr., b- og c-liður 17. gr., c-liður 19. gr., 34. gr., a-liður 35. gr., b-liður 36. gr., 37. gr., 38. gr., 39. gr., 40. gr., a-liður 41. gr., 42. gr. og 52. gr. sem tóku gildi 31. des. 2001 og 44. gr. sem tók gildi 1. jan. 2003; komu til framkvæmda skv. fyrirmælum í 56. gr.), l. 25/2002 (tóku gildi 8. apríl 2002; komu til framkvæmda skv. fyrirmælum í 10. gr.) og l. 48/2005 (tóku gildi 30. maí 2005; komu til framkvæmda skv. fyrirmælum í 20. gr.).
 
 ## I. kafli. Bókhaldsskylda.
