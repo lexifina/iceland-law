@@ -4,6 +4,8 @@
 
 1963 nr. 69 12. desember
 
+Ferill málsins á Alþingi.
+
 Samkvæmt fyrirmælum í augl. B 224/1963 skyldu lögin öðlast gildi gagnvart þeim ríkjum sem talin eru upp í 1. mgr. 1. gr. hinn 1. janúar 1964. Lögin voru hins vegar ekki birt fyrr en 15. janúar 1964. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998) og l. 15/2000 (tóku gildi 28. apríl 2000).
 
 ## I. kafli. Fullnusta sektarrefsinga o.fl.
