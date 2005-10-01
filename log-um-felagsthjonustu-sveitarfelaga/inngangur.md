@@ -4,6 +4,8 @@
 
 1991 nr. 40 27. mars
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 17. apríl 1990 (á að vera 17. apríl 1991). Breytt með l. 31/1994 (tóku gildi 2. maí 1994), l. 130/1995 (tóku gildi 19. des. 1995) og l. 34/1997 (tóku gildi 29. maí 1997).
 
 ## I. kafli. Markmið laganna.
