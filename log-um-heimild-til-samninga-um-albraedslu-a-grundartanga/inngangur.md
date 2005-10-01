@@ -4,4 +4,6 @@
 
 1997 nr. 62 27. maí
 
-Tóku gildi 30. maí 1997. Breytt með l. 12/2000 (tóku gildi 28. apríl 2000), l. 75/2002 (tóku gildi 17. maí 2002), l. 85/2003 (tóku gildi 10. apríl 2003; koma til framkvæmda skv. fyrirmælum í 4. gr.) og l. 129/2004 (taka gildi 31. des. 2005).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 30. maí 1997. Breytt með l. 12/2000 (tóku gildi 28. apríl 2000), l. 75/2002 (tóku gildi 17. maí 2002), l. 85/2003 (tóku gildi 10. apríl 2003; koma til framkvæmda skv. fyrirmælum í 4. gr.), l. 129/2004 (taka gildi 31. des. 2005) og l. 69/2005 (tóku gildi 9. júní 2005).
