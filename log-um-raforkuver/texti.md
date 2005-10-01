@@ -2,7 +2,9 @@
 
 1981 nr. 60 4. júní
 
-Tóku gildi 18. júní 1981. Breytt með l. 108/1988 (tóku gildi 1. jan. 1989), l. 74/1990 (tóku gildi 31. maí 1990), l. 48/1999 (tóku gildi 30. mars 1999), l. 80/2001 (tóku gildi 15. júní 2001), l. 64/2003 (tóku gildi 7. apríl 2003 en komu til framkvæmda 1. júlí sama ár) og l. 67/2003 (tóku gildi 7. apríl 2003).
+Ferill málsins á Alþingi.
+
+Tóku gildi 18. júní 1981. Breytt með l. 108/1988 (tóku gildi 1. jan. 1989), l. 74/1990 (tóku gildi 31. maí 1990), l. 48/1999 (tóku gildi 30. mars 1999), l. 80/2001 (tóku gildi 15. júní 2001), l. 64/2003 (tóku gildi 7. apríl 2003 en komu til framkvæmda 1. júlí sama ár), l. 67/2003 (tóku gildi 7. apríl 2003) og l. 65/2005 (taka gildi 31. des. 2005).
 
 [1. gr. Iðnaðarráðherra er heimilt að veita Landsvirkjun leyfi til að reisa og reka eftirtaldar virkjanir:
 
