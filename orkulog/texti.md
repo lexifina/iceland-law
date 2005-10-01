@@ -2,7 +2,9 @@
 
 1967 nr. 58 29. apríl
 
-Tóku gildi 1. júlí 1967. Breytt með l. 84/1972 (tóku gildi 26. júní 1972), l. 51/1973 (tóku gildi 24. maí 1973), l. 60/1979 (tóku gildi 14. júní 1979), l. 32/1983 (tóku gildi 14. apríl 1983), l. 53/1985 (tóku gildi 1. júlí 1985), l. 107/1985 (tóku gildi 31. des. 1985), l. 48/1992 (tóku gildi 10. júní 1992; komu til framkvæmda skv. fyrirmælum í 5. gr.), l. 140/1996 (tóku gildi 1. jan. 1997 nema 1. gr. sem tók gildi 30. des. 1996), l. 83/1997 (tóku gildi 6. júní 1997), l. 57/1998 (tóku gildi 18. júní 1998), l. 35/1999 (tóku gildi 30. mars 1999), l. 49/1999 (tóku gildi 30. mars 1999), l. 78/2001 (tóku gildi 15. júní 2001), l. 64/2003 (tóku gildi 7. apríl 2003 en komu til framkvæmda 1. júlí sama ár), l. 87/2003 (breyting skv. lögunum tók gildi 1. júlí 2003) og l. 135/2003 (tóku gildi 30. des. 2003).
+Ferill málsins á Alþingi.
+
+Tóku gildi 1. júlí 1967. Breytt með l. 84/1972 (tóku gildi 26. júní 1972), l. 51/1973 (tóku gildi 24. maí 1973), l. 60/1979 (tóku gildi 14. júní 1979), l. 32/1983 (tóku gildi 14. apríl 1983), l. 53/1985 (tóku gildi 1. júlí 1985), l. 107/1985 (tóku gildi 31. des. 1985), l. 48/1992 (tóku gildi 10. júní 1992; komu til framkvæmda skv. fyrirmælum í 5. gr.), l. 140/1996 (tóku gildi 1. jan. 1997 nema 1. gr. sem tók gildi 30. des. 1996), l. 83/1997 (tóku gildi 6. júní 1997), l. 57/1998 (tóku gildi 18. júní 1998), l. 35/1999 (tóku gildi 30. mars 1999), l. 49/1999 (tóku gildi 30. mars 1999), l. 78/2001 (tóku gildi 15. júní 2001), l. 64/2003 (tóku gildi 7. apríl 2003 en komu til framkvæmda 1. júlí sama ár), l. 87/2003 (breyting skv. lögunum tók gildi 1. júlí 2003), l. 135/2003 (tóku gildi 30. des. 2003) og l. 65/2005 (taka gildi 31. des. 2005).
 
 ## I. kafli. …
 
