@@ -4,6 +4,8 @@
 
 1997 nr. 45 22. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. júní 1997. Breytt með l. 67/1998 (tóku gildi 24. júní 1998), l. 82/1998 (tóku gildi 1. okt. 1998), l. 13/2000 (tóku gildi 28. apríl 2000) og l. 54/2004 (tóku gildi 14. júní 2004).
 
 ## I. kafli. Almenn ákvæði.
