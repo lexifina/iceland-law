@@ -4,6 +4,8 @@
 
 1980 nr. 53 28. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 16. júní 1980. Breytt með l. 57/1985 (tóku gildi 11. júlí 1985).
 
 ## I. kafli. Markmið.
