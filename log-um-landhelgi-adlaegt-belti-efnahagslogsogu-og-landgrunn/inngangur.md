@@ -4,6 +4,8 @@
 
 1979 nr. 41 1. júní
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 1. júní 1979.
 
 I. Landhelgi.
