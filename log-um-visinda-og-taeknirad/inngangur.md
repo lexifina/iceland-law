@@ -4,4 +4,6 @@
 
 2003 nr. 2 3. febrúar
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 7. febrúar 2003.
