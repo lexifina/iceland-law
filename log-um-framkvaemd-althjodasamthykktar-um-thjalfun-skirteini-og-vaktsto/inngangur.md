@@ -4,4 +4,6 @@
 
 1987 nr. 47 30. mars
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 14. apríl 1987.
