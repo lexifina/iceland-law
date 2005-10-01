@@ -4,4 +4,6 @@
 
 2001 nr. 43 19. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. júlí 2002.
