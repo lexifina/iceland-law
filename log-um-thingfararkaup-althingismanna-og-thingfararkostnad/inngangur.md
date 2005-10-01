@@ -4,6 +4,8 @@
 
 1995 nr. 88 28. júní
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. júlí 1995. Breytt með l. 119/1995 (tóku gildi 22. nóv. 1995), l. 104/1996 (tóku gildi 27. júní 1996), l. 138/2003 (tóku gildi 30. des. 2003), l. 141/2003 (tóku gildi 30. des. 2003) og l. 129/2004 (taka gildi 31. des. 2005).
 
 ## I. kafli. Þingfararkaup.
