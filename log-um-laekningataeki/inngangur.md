@@ -4,6 +4,8 @@
 
 2001 nr. 16 30. apríl
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 16. maí 2001. EES-samningurinn: II. viðauki tilskipun 93/42/EBE og 98/79/EB. Breytt með l. 76/2002 (tóku gildi 17. maí 2002).
 
 ## I. kafli. Almenn ákvæði.
