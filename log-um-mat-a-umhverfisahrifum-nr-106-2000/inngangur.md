@@ -4,6 +4,8 @@
 
 2000 nr. 106 25. maí
 
-Tóku gildi 6. júní 2000. EES-samningurinn: XX. viðauki tilskipun 85/337/EBE og 97/11/EB.
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 6. júní 2000. EES-samningurinn: XX. viðauki tilskipun 85/337/EBE og 97/11/EB. Breytt með l. 74/2005 (tóku gildi 1. okt. 2005).
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
