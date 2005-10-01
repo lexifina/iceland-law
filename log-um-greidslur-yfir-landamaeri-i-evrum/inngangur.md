@@ -4,4 +4,6 @@
 
 2004 nr. 146 22. desember
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. janúar 2005.
