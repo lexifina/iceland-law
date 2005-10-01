@@ -4,4 +4,6 @@
 
 1977 nr. 18 11. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 27. maí 1977. Breytt með l. 45/1982 (tóku gildi 24. maí 1982), l. 95/1984 (tóku gildi 13. júní 1984), l. 28/1989 (tóku gildi 23. maí 1989), l. 64/1997 (tóku gildi 30. maí 1997) og l. 129/2004 (taka gildi 31. des. 2005).
