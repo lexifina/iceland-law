@@ -4,4 +4,6 @@
 
 1985 nr. 38 12. júní
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. júlí 1985. Breytt með l. 116/1993 (tóku gildi 1. jan. 1994; EES-samningurinn: VII. viðauki tilskipun 78/686/EBE og 78/687/EBE), l. 82/1998 (tóku gildi 1. okt. 1998), l. 30/2002 (tóku gildi 16. apríl 2002), l. 76/2002 (tóku gildi 17. maí 2002) og l. 72/2003 (tóku gildi 10. apríl 2003).
