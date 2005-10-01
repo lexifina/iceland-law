@@ -4,6 +4,8 @@
 
 2003 nr. 141 20. desember
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 30. desember 2003.
 
 ## I. kafli. Eftirlaunaréttur, lífeyrisiðgjald og greiðsla eftirlauna.
