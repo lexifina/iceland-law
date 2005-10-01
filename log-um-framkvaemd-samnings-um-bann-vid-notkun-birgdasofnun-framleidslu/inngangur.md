@@ -4,4 +4,6 @@
 
 2001 nr. 26 7. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 16. maí 2001.
