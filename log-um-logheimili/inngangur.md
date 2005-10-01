@@ -4,4 +4,6 @@
 
 1990 nr. 21 5. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. janúar 1991. Breytt með l. 19/1991 (tóku gildi 1. júlí 1992 nema 1. og 3. mgr. 29. gr. sem tóku gildi 17. apríl 1991), l. 35/1994 (tóku gildi 2. maí 1994) og l. 145/1998 (tóku gildi 1. jan. 1999).
