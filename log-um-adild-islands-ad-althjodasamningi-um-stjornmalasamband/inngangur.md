@@ -4,4 +4,6 @@
 
 1971 nr. 16 31. mars
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 29. apríl 1971.
