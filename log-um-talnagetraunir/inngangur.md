@@ -4,4 +4,6 @@
 
 1986 nr. 26 2. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 12. maí 1986. Breytt með l. 126/2003 (tóku gildi 30. des. 2003) og l. 129/2004 (taka gildi 31. des. 2005).
