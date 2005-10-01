@@ -2,6 +2,8 @@
 
 1989 nr. 92 1. júní
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. júlí 1992. Breytt með l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 133/1993 (tóku gildi 1. jan. 1994; EES-samningurinn: V. viðauki tilskipun 64/221/EBE, VII. viðauki tilskipun 67/43/EBE, V. viðauki tilskipun 68/360/EBE og 72/194/EBE, VIII. viðauki tilskipun 73/148/EBE, 75/34/EBE og 75/35/EBE, VII. viðauki tilskipun 77/249/EBE og 89/48/EBE, VIII. viðauki tilskipun 90/364/EBE, 90/365/EBE og 90/366/EBE), l. 80/1995 (tóku gildi 1. júní 1995), l. 83/1997 (tóku gildi 6. júní 1997), l. 15/1998 (tóku gildi 1. júlí 1998 nema 38. gr. sem tók gildi 3. apríl 1998) og l. 95/1999 (tóku gildi 1. jan. 2000).
 
 [1. gr.] Sýslumenn fara, hver í sínu umdæmi, með stjórnsýslu ríkisins eftir því sem lög og reglugerðir mæla fyrir um. Þar á meðal fara þeir með lögreglustjórn, tollstjórn og innheimtu opinberra gjalda, að því leyti sem hún er ekki falin öðrum, sbr. þó [3. gr.]
