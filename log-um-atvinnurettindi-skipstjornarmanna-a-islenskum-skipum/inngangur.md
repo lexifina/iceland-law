@@ -4,6 +4,8 @@
 
 1984 nr. 112 31. desember
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 31. desember 1984. Breytt með l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 62/1995 (tóku gildi 13. mars 1995), l. 7/1996 (tóku gildi 1. okt. 1996), l. 30/1997 (tóku gildi 16. maí 1997), l. 76/2001 (tóku gildi 1. júlí 2001) og l. 72/2003 (tóku gildi 10. apríl 2003).
 
 ## I. kafli. Inngangur og orðaskýringar.
