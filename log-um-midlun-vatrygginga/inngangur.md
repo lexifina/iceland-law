@@ -1,0 +1,11 @@
+# Inngangur
+
+# Lög um miðlun vátrygginga, nr. 32/2005
+
+2005 nr. 32 11. maí
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 25. maí 2005. EES-samningurinn: IX. viðauki tilskipun 2002/92/EB.
+
+## I. kafli. Gildissvið og orðskýringar.
