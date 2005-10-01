@@ -2,6 +2,8 @@
 
 1982 nr. 53 11. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 24. maí 1982.
 
 # 1. gr.
