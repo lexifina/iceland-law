@@ -4,4 +4,6 @@
 
 2000 nr. 17 14. apríl
 
-Tóku gildi 28. apríl 2000. Breytt með l.164/2002 (tóku gildi 1. jan. 2003).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 28. apríl 2000. Breytt með l. 164/2002 (tóku gildi 1. jan. 2003).
