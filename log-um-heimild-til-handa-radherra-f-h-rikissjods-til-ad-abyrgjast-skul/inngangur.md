@@ -4,4 +4,6 @@
 
 2002 nr. 87 15. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 23. maí 2002.
