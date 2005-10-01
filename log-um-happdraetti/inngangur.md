@@ -1,0 +1,9 @@
+# Inngangur
+
+# Lög um happdrætti, nr. 38/2005
+
+2005 nr. 38 13. maí
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. júlí 2005.
