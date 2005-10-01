@@ -4,6 +4,8 @@
 
 1998 nr. 139 22. desember
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 30. desember 1998. Breytt með l. 77/2000 (tóku gildi 1. jan. 2001).
 
 ## I. kafli. Almenn ákvæði.
