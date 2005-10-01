@@ -4,6 +4,8 @@
 
 2001 nr. 106 31. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 17. júlí 2001. Breytt með l. 144/2002 (tóku gildi 30. des. 2002) og l. 129/2004 (taka gildi 31. des. 2005).
 
 ## I. kafli. Yfirstjórn og skipulag.
