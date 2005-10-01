@@ -4,6 +4,8 @@
 
 1994 nr. 64 19. maí
 
-Tóku gildi 1. júlí 1994. Breytt með l. 144/1995 (tóku gildi 1. jan. 1996; komu til framkvæmda skv. fyrirmælum í 59. gr.), l. 73/1996 (tóku gildi 19. júní 1996), l. 93/1996 (tóku gildi 1. jan. 1997), l. 140/1996 (tóku gildi 1. jan. 1997 nema 1. gr. sem tók gildi 30. des. 1996), l. 83/1997 (tóku gildi 6. júní 1997), l. 82/1998 (tóku gildi 1. okt. 1998), l. 121/1999 (tóku gildi 30. des. 1999), l. 131/1999 (tóku gildi 11. jan. 2000), l. 100/2000 (tóku gildi 6. júní 2000), l. 90/2002 (tóku gildi 1. jan. 2003), l. 164/2002 (tóku gildi 1. jan. 2003), l. 60/2003 (tóku gildi 15. okt. 2003) og l. 94/2004 (tóku gildi 2. júlí 2004).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. júlí 1994. Breytt með l. 144/1995 (tóku gildi 1. jan. 1996; komu til framkvæmda skv. fyrirmælum í 59. gr.), l. 73/1996 (tóku gildi 19. júní 1996), l. 93/1996 (tóku gildi 1. jan. 1997), l. 140/1996 (tóku gildi 1. jan. 1997 nema 1. gr. sem tók gildi 30. des. 1996), l. 83/1997 (tóku gildi 6. júní 1997), l. 82/1998 (tóku gildi 1. okt. 1998), l. 121/1999 (tóku gildi 30. des. 1999), l. 131/1999 (tóku gildi 11. jan. 2000), l. 100/2000 (tóku gildi 6. júní 2000), l. 90/2002 (tóku gildi 1. jan. 2003), l. 164/2002 (tóku gildi 1. jan. 2003), l. 60/2003 (tóku gildi 15. okt. 2003), l. 94/2004 (tóku gildi 2. júlí 2004) og l. 36/2005 (tóku gildi 25. maí 2005).
 
 ## I. kafli. Orðskýringar.
