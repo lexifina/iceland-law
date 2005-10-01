@@ -4,4 +4,6 @@
 
 1988 nr. 19 5. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. janúar 1989. Breytt með l. 33/1999 (tóku gildi 1. nóv. 1999).
