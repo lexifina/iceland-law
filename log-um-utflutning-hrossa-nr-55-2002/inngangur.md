@@ -4,4 +4,6 @@
 
 2002 nr. 55 2. maí
 
-Tóku gildi 10. maí 2002, sjá þó 9. gr.
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 10. maí 2002, sjá þó 9. gr. Breytt með l. 55/2005 (tóku gildi 30. maí 2005) og l. 76/2005 (taka gildi 1. jan. 2006).
