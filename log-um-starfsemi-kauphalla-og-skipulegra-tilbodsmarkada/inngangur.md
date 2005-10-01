@@ -4,6 +4,8 @@
 
 1998 nr. 34 21. apríl
 
-Tóku gildi 29. apríl 1998. Breytt með l. 84/1998 (tóku gildi 1. jan. 1999), l. 16/1999 (tóku gildi 24. mars 1999), l. 11/2000 (tóku gildi 28. apríl 2000), l. 76/2002 (tóku gildi 17. maí 2002) og l. 33/2003 (tóku gildi 1. júlí 2003).
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 29. apríl 1998. Breytt með l. 84/1998 (tóku gildi 1. jan. 1999), l. 16/1999 (tóku gildi 24. mars 1999), l. 11/2000 (tóku gildi 28. apríl 2000), l. 76/2002 (tóku gildi 17. maí 2002), l. 33/2003 (tóku gildi 1. júlí 2003), l. 31/2005 (tóku gildi 1. júlí 2005) og l. 66/2005 (tóku gildi 1. júlí 2005).
 
 ## I. kafli. Almenn ákvæði.
