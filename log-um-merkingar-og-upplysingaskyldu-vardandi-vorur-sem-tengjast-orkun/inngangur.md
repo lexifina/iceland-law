@@ -4,4 +4,6 @@
 
 1994 nr. 72 11. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 30. maí 1994. EES-samningurinn: II. viðauki tilskipun 92/75/EBE. Breytt með l. 61/2002 (tóku gildi 17. maí 2002; EES-samningurinn: II. viðauki tilskipun 92/75/EBE).
