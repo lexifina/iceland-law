@@ -4,6 +4,8 @@
 
 2000 nr. 58 19. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 26. maí 2000. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003) og l. 37/2004 (tóku gildi 26. maí 2004; EES-samningurinn: XVII. viðauki tilskipun 98/44/EB).
 
 ## I. kafli. Almenn ákvæði.
