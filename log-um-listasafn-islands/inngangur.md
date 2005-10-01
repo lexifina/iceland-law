@@ -4,4 +4,6 @@
 
 1988 nr. 58 19. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 8. júní 1988. Breytt með l. 83/1997 (tóku gildi 6. júní 1997) og l. 129/2004 (taka gildi 31. des. 2005).
