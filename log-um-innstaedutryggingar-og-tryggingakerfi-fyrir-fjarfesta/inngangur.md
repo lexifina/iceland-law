@@ -4,6 +4,8 @@
 
 1999 nr. 98 27. desember
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 1. janúar 2000. EES-samningurinn: IX. viðauki tilskipun 94/19/EB og 97/9/EB. Breytt með l. 76/2002 (tóku gildi 17. maí 2002), l. 139/2002 (tóku gildi 30. des. 2002; EES-samningurinn: IX. viðauki tilskipun 97/9/EB) og l. 129/2004 (taka gildi 31. des. 2005).
 
 ## I. kafli. Markmið og skipulag.
