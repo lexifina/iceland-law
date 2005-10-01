@@ -4,4 +4,6 @@
 
 1983 nr. 81 28. desember
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 30. desember 1983.
