@@ -4,4 +4,6 @@
 
 1993 nr. 78 18. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 27. maí 1993. Breytt með l. 19/1995 (tóku gildi 9. mars 1995).
