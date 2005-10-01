@@ -2,6 +2,8 @@
 
 1998 nr. 144 22. desember
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 30. desember 1998. Breytt með l. 99/2002 (tóku gildi 31. maí 2002) og l. 125/2003 (tóku gildi 30. des. 2003).
 
 # 1. gr.
