@@ -4,6 +4,8 @@
 
 1980 nr. 46 28. maí
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 1. janúar 1981. Breytt með l. 15/1986 (tóku gildi 12. maí 1986), l. 61/1990 (tóku gildi 31. maí 1990), l. 7/1996 (tóku gildi 1. okt. 1996), l. 52/1997 (tóku gildi 1. okt. 1997; EES-samningurinn: XVIII. viðauki tilskipun 89/391/EBE og 94/33/EB), l. 83/1997 (tóku gildi 6. júní 1997), l. 17/2003 (tóku gildi 1. júlí 2003), l. 68/2003 (tóku gildi 7. apríl 2003; EES-samningurinn: XVIII. viðauki tilskipun 89/391/EBE, 93/104/EB og 94/33/EB) og l. 90/2004 (tóku gildi 1. jan. 2005).
 
 ## I. kafli. Tilgangur og gildissvið.
