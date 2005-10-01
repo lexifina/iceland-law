@@ -2,6 +2,8 @@
 
 1966 nr. 80 15. ágúst
 
+Ferill málsins á Alþingi.
+
 Tóku gildi 19. ágúst 1966. Breytt með l. 134/1989 (tóku gildi 30. des. 1989), l. 17/1995 (tóku gildi 9. mars 1995; 1. gr. kom til framkvæmda skv. fyrirmælum í 3. gr.) og l. 15/2001 (tóku gildi 16. maí 2001).
 
 [1. gr. Iðnaðarráðherra er heimilt að selja 51% eignarhlut íslenska ríkisins í Kísiliðjunni hf. við Mývatn. Söluandvirðið skal renna til atvinnuuppbyggingar í þeim sveitarfélögum sem eiga verulegra hagsmuna að gæta vegna starfsemi kísilgúrverksmiðjunnar, samkvæmt nánari ákvörðun ríkisstjórnar.]
