@@ -4,4 +4,6 @@
 
 2001 nr. 105 31. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 17. júlí 2001. EES-samningurinn: II. viðauki tilskipun 93/7/EBE.
