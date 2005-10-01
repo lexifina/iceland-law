@@ -4,4 +4,6 @@
 
 1990 nr. 46 8. maí
 
+Ferill málsins á Alþingi. Frumvarp til laga.
+
 Tóku gildi 31. maí 1990.
