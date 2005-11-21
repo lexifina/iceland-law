@@ -1,6 +1,6 @@
-# Reglugerð um kortlagningu hávaða og aðgerðaáætlanir, nr. 1000/2005
+# REGLUGERÐ um kortlagningu hávaða og aðgerðaáætlanir.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/1000-2005/d/2022-11-30>
-- Date: 2022-11-30 (date of the change in the Reglugerðasafn timeline for nr. 1000/2005 (amend by reglugerð nr. 1289/2022: Reglugerð um (3.) breytingu á reglugerð nr. 1000/2005 um kortlagningu hávaða og aðgerðaáætlanir.))
-- Text layer: html
-- Units: 12
+Stjórnartíðindi, B deild, nr. 1000/2005, útgefið 2005-11-21. Í gildi frá 2005-11-21.
+
+Heimild: https://island.is/stjornartidindi/nr/38502b2c-826e-4878-b745-9b2f11a3558a
+PDF: https://adverts.stjornartidindi.is/B_nr_1000_2005.pdf
