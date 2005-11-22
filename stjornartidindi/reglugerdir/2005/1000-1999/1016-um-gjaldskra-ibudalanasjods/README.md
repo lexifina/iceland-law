@@ -1,6 +1,6 @@
-# Reglugerð um gjaldskrá Íbúðalánasjóðs, nr. 1016/2005
+# REGLUGERÐ um gjaldskrá Íbúðalánasjóðs.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1016-2005/d/2017-03-09>
-- Date: 2017-03-09 (date of the change in the Reglugerðasafn timeline for nr. 1016/2005 (amend by reglugerð nr. 191/2017: Reglugerð um breytingu á reglugerð um gjaldskrá Íbúðalánasjóðs, nr. 1016/2005, með síðari breytingum.))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 1016/2005, útgefið 2005-11-22. Í gildi frá 2005-11-22.
+
+Heimild: https://island.is/stjornartidindi/nr/ebc5bc8c-177e-4759-95c3-fbe7d01a0f34
+PDF: https://adverts.stjornartidindi.is/B_nr_1016_2005.pdf
