@@ -2,4 +2,4 @@
 
 # Reglugerð um Jöfnunarsjóð sókna
 
-Stjórnartíðindi B, nr. 206/1991. Texti í gildi frá 1999-02-10 (breytt með reglugerð nr. 81/1999).
+Stjórnartíðindi B, nr. 206/1991. Texti í gildi frá 2005-12-24 (breytt með reglugerð nr. 1130/2005).
