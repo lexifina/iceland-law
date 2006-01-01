@@ -1,6 +1,6 @@
-# Reglugerð um úrvinnslugjald, nr. 1124/2005
+# REGLUGERÐ um úrvinnslugjald.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/1124-2005/d/2007-05-01>
-- Date: 2007-05-01 (date of the change in the Reglugerðasafn timeline for nr. 1124/2005 (amend by reglugerð nr. 316/2007: Reglugerð um breytingu á reglugerð um úrvinnslugjald, nr. 1124/2005 með síðari breytingum.))
-- Text layer: html
-- Units: 27
+Stjórnartíðindi, B deild, nr. 1124/2005, útgefið 2005-12-23. Í gildi frá 2006-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/eadb62e5-f27a-4105-b635-b4c460526b39
+PDF: https://adverts.stjornartidindi.is/B_nr_1124_2005.pdf
