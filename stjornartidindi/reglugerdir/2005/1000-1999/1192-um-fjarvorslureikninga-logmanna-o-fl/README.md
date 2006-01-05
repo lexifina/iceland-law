@@ -1,6 +1,6 @@
-# Reglugerð um fjárvörslureikninga lögmanna o.fl, nr. 1192/2005
+# REGLUGERÐ um fjárvörslureikninga lögmanna o.fl.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/1192-2005/d/2021-01-01>
-- Date: 2021-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1192/2005 (amend by reglugerð nr. 1421/2020: Reglugerð um breytingu á reglugerð um fjárvörslureikninga lögmanna o.fl., nr. 1192/2005.) (1 January))
-- Text layer: html
-- Units: 20
+Stjórnartíðindi, B deild, nr. 1192/2005, útgefið 2006-01-05. Í gildi frá 2006-01-05.
+
+Heimild: https://island.is/stjornartidindi/nr/cc54fb24-2fa4-4924-be6c-3db44ca38e67
+PDF: https://adverts.stjornartidindi.is/B_nr_1192_2005.pdf
