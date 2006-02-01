@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 24. mars 1998. Breytt með l. 59/1999 (tóku gildi 30. mars 1999), l. 87/2001 (tóku gildi 15. júní 2001), l. 90/2002 (tóku gildi 1. jan. 2003), l. 98/2002 (tóku gildi 31. maí 2002), l.164/2002 (tóku gildi 1. jan. 2003) og l. 150/2004 (tóku gildi 30. des. 2004).
+Tóku gildi 24. mars 1998. Breytt með l. 59/1999 (tóku gildi 30. mars 1999), l. 87/2001 (tóku gildi 15. júní 2001), l. 90/2002 (tóku gildi 1. jan. 2003), l. 98/2002 (tóku gildi 31. maí 2002), l.164/2002 (tóku gildi 1. jan. 2003), l. 150/2004 (tóku gildi 30. des. 2004) og l. 125/2005 (tóku gildi 30. des. 2005).
 
 ## I. kafli. Markmið, skilgreiningar og framkvæmd.
