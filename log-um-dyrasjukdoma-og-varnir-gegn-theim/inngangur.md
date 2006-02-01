@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 7. apríl 1993. Breytt með l. 87/1995 (tóku gildi 1. júlí 1995), l. 73/1996 (tóku gildi 19. júní 1996), l. 82/1998 (tóku gildi 1. okt. 1998), l. 31/2001 (tóku gildi 16. maí 2001), l. 63/2003 (tóku gildi 7. apríl 2003), bbl. 103/2003 (tóku gildi 1. júlí 2003), l. 116/2003 (tóku gildi 12. nóv. 2003) og l. 76/2005 (taka gildi 1. jan. 2006).
+Tóku gildi 7. apríl 1993. Breytt með l. 87/1995 (tóku gildi 1. júlí 1995), l. 73/1996 (tóku gildi 19. júní 1996), l. 82/1998 (tóku gildi 1. okt. 1998), l. 31/2001 (tóku gildi 16. maí 2001), l. 63/2003 (tóku gildi 7. apríl 2003), bbl. 103/2003 (tóku gildi 1. júlí 2003), l. 116/2003 (tóku gildi 12. nóv. 2003) og l. 76/2005 (tóku gildi 1. jan. 2006).
 
 ## I. kafli. Tilgangur, gildissvið og yfirstjórn.
