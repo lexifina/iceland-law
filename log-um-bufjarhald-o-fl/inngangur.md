@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 6. júní 2002. Breytt með l. 76/2005 (taka gildi 1. jan. 2006).
+Tóku gildi 6. júní 2002. Breytt með l. 76/2005 (tóku gildi 1. jan. 2006).
 
 ## I. kafli. Markmið, yfirstjórn og skilgreiningar.
