@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 7. janúar 1994; komu til framkvæmda skv. fyrirmælum í 4. gr. Breytt með l. 81/1996 (tóku gildi 19. júní 1996) og l. 129/2004 (taka gildi 31. des. 2005).
+Tóku gildi 7. janúar 1994; komu til framkvæmda skv. fyrirmælum í 4. gr. Breytt með l. 81/1996 (tóku gildi 19. júní 1996) og l. 129/2004 (tóku gildi 31. des. 2005).
