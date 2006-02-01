@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 17. september 1987. Breytt með l. 129/2004 (taka gildi 31. des. 2005).
+Tóku gildi 17. september 1987. Breytt með l. 129/2004 (tóku gildi 31. des. 2005).
