@@ -6,7 +6,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Taka gildi 1. janúar 2006.
+Tóku gildi 1. janúar 2006. Breytt með l. 118/2005 (tóku gildi 1. jan. 2006).
 
 I. hluti. Skaðatryggingar.
 
