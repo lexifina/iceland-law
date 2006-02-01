@@ -1,0 +1,9 @@
+# Inngangur
+
+# Lög um fjarskiptasjóð, nr. 132/2005
+
+2005 nr. 132 20. desember
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 30. desember 2005.
