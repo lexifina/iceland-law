@@ -1,6 +1,6 @@
-# Reglugerð um innheimtu sekta og sakarkostnaðar, nr. 208/2006
+# REGLUGERÐ um innheimtu sekta og sakarkostnaðar.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0208-2006/d/2015-01-01>
-- Date: 2015-01-01 (date of the change in the Reglugerðasafn timeline for nr. 208/2006 (amend by reglugerð nr. 1152/2014: Reglugerð um breytingar á reglugerðum er varða sérstök verkefni sýslumanna.) (1 January))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 208/2006, útgefið 2006-03-22. Í gildi frá 2006-03-22.
+
+Heimild: https://island.is/stjornartidindi/nr/74c5df3c-5db4-44a9-95ff-df5d9f237e3a
+PDF: https://adverts.stjornartidindi.is/B_nr_208_2006.pdf
