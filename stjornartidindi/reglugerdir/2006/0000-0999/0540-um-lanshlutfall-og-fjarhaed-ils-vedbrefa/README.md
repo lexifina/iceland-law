@@ -1,6 +1,6 @@
-# Reglugerð um lánshlutfall og fjárhæð ÍLS-veðbréfa, nr. 540/2006
+# REGLUGERÐ um lánshlutfall og fjárhæð ÍLS-veðbréfa.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/0540-2006/d/2021-12-01>
-- Date: 2021-12-01 (date of the change in the Reglugerðasafn timeline for nr. 540/2006 (repeal by reglugerð nr. 1351/2021: Reglugerð um hámarkslánshlutfall og hámarksfjárhæð HMS-veðbréfa.))
-- Text layer: html
-- Units: 5
+Stjórnartíðindi, B deild, nr. 540/2006, útgefið 2006-06-30. Í gildi frá 2006-07-01.
+
+Heimild: https://island.is/stjornartidindi/nr/4eb96f8e-1d36-4be7-bd34-dc915cc53c54
+PDF: https://adverts.stjornartidindi.is/B_nr_540_2006.pdf
