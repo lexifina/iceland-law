@@ -1,0 +1,1 @@
+Skýringar og gildissvið.
