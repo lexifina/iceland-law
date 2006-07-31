@@ -1,6 +1,6 @@
-# Reglugerð um norræna innheimtu sekta og sakarkostnaðar, nr. 664/2006
+# REGLUGERÐ um norræna innheimtu sekta og sakarkostnaðar.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0664-2006/d/2015-01-01>
-- Date: 2015-01-01 (date of the change in the Reglugerðasafn timeline for nr. 664/2006 (amend by reglugerð nr. 1152/2014: Reglugerð um breytingar á reglugerðum er varða sérstök verkefni sýslumanna.) (1 January))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 664/2006, útgefið 2006-07-31. Í gildi frá 2006-07-31.
+
+Heimild: https://island.is/stjornartidindi/nr/efaab13b-657a-4094-89c0-e1f7d2b4b525
+PDF: https://adverts.stjornartidindi.is/B_nr_664_2006.pdf
