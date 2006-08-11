@@ -1,6 +1,6 @@
-# Reglugerð um skipulag vinnutíma farstarfsmanna, nr. 690/2006
+# REGLUGERÐ um skipulag vinnutíma farstarfsmanna.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0690-2006/d/2009-06-30>
-- Date: 2009-06-30 (date of the change in the Reglugerðasafn timeline for nr. 690/2006 (amend by reglugerð nr. 564/2009: Reglugerð um breytingu á reglugerð nr. 690/2006 um skipulag vinnutíma farstarfsmanna.))
-- Text layer: html
-- Units: 13
+Stjórnartíðindi, B deild, nr. 690/2006, útgefið 2006-08-11. Í gildi frá 2006-08-11.
+
+Heimild: https://island.is/stjornartidindi/nr/8c369168-dd6d-4ddb-8f31-c57f4580dd1e
+PDF: https://adverts.stjornartidindi.is/B_nr_690_2006.pdf
