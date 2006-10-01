@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. nóvember 2003. Breytt með l. 115/2003 (tóku gildi 30. október 2003).
+Tóku gildi 1. nóvember 2003. Breytt með l. 115/2003 (tóku gildi 30. október 2003), l. 50/2006 (tóku gildi 1. júlí 2006), l. 65/2006 (tóku gildi 27. júní 2006) og l. 69/2006 (tóku gildi 30. júní 2006).
 
-## I. kafli. Móðerni og faðerni barns.
+## I. kafli. [Foreldrar barns.]
