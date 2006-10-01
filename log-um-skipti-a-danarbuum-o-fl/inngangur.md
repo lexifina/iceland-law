@@ -6,7 +6,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1992.
+Tóku gildi 1. júlí 1992. Breytt með l. 65/2006 (tóku gildi 27. júní 2006).
 
 1. þáttur. Almenn ákvæði um skipti dánarbúa.
 
