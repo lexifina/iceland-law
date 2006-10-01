@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 17. júlí 2001. EES-samningurinn: II. viðauki tilskipun 93/7/EBE.
+Tóku gildi 17. júlí 2001. EES-samningurinn: II. viðauki tilskipun 93/7/EBE. Breytt með l. 40/2006 (tóku gildi 1. sept. 2006).
