@@ -1,0 +1,11 @@
+# Inngangur
+
+# Lög um háskóla, nr. 63/2006
+
+2006 nr. 63 13. júní
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. júlí 2006.
+
+## I. kafli. Gildissvið. Hlutverk háskóla.
