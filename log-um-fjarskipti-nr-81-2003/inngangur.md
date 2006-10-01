@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 25. júlí 2003, sjá þó ákvæði 76. gr. EES-samningurinn: XI. viðauki tilskipun 1999/5/EB, reglugerð 2887/2000/EB, tilskipun 2002/19/EB, 2002/20/EB, 2002/21/EB, 2002/22/EB, 2002/58/EB og 2002/77/EB. Breytt með l. 129/2004 (tóku gildi 31. des. 2005) og l. 78/2005 (tóku gildi 9. júní 2005).
+Tóku gildi 25. júlí 2003, sjá þó ákvæði 76. gr. EES-samningurinn: XI. viðauki tilskipun 1999/5/EB, reglugerð 2887/2000/EB, tilskipun 2002/19/EB, 2002/20/EB, 2002/21/EB, 2002/22/EB, 2002/58/EB og 2002/77/EB. Breytt með l. 129/2004 (tóku gildi 31. des. 2005), l. 78/2005 (tóku gildi 9. júní 2005) og l. 74/2006 (tóku gildi 30. júní 2006).
 
 ## I. kafli. Markmið og gildissvið. Stjórn fjarskiptamála.
