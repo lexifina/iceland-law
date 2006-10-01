@@ -4,4 +4,4 @@
 
 1952 nr. 73 25. nóvember
 
-Tóku gildi 30. desember 1952. Breytt með l. 15/1956 (tóku gildi 24. apríl 1956), l. 16/1963 (tóku gildi 15. maí 1963), l. 87/1973 (tóku gildi 2. nóv. 1973), l. 46/1975 (tóku gildi 11. júní 1975), l. 10/1983 (tóku gildi 25. mars 1983), l. 152/1998 (tóku gildi 1. jan. 1999) og l. 96/2002 (tóku gildi 1. jan. 2003).
+Tóku gildi 30. desember 1952. Breytt með l. 15/1956 (tóku gildi 24. apríl 1956), l. 16/1963 (tóku gildi 15. maí 1963), l. 87/1973 (tóku gildi 2. nóv. 1973), l. 46/1975 (tóku gildi 11. júní 1975), l. 10/1983 (tóku gildi 25. mars 1983), l. 152/1998 (tóku gildi 1. jan. 1999), l. 96/2002 (tóku gildi 1. jan. 2003) og l. 50/2006 (tóku gildi 1. júlí 2006).
