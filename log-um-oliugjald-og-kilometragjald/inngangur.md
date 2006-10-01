@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2005. Breytt með l. 70/2005 (tóku gildi 1. júlí 2005), l. 126/2005 (tóku gildi 30. des. 2005) og l. 136/2005 (tóku gildi 30. des. 2005).
+Tóku gildi 1. júlí 2005. Breytt með l. 70/2005 (tóku gildi 1. júlí 2005), l. 126/2005 (tóku gildi 30. des. 2005), l. 136/2005 (tóku gildi 30. des. 2005) og l. 81/2006 (tóku gildi 30. júní 2006).
 
 ## I. kafli. Vörugjald af olíu, gjaldskylda og fjárhæð gjalds.
