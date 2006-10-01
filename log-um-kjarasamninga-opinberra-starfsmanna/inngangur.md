@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 31. desember 1986. Breytt með l. 128/1989 (tóku gildi 1. jan. 1990), l. 119/1990 (tóku gildi 31. des. 1990), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 119/1992 (tóku gildi 11. jan. 1993), l. 99/1994 (tóku gildi 1. júlí 1994), l. 70/1996 (tóku gildi 1. júlí 1996), l. 150/1996 (tóku gildi 30. des. 1996) og l. 67/2000 (tóku gildi 26. maí 2000).
+Tóku gildi 31. desember 1986. Breytt með l. 128/1989 (tóku gildi 1. jan. 1990), l. 119/1990 (tóku gildi 31. des. 1990), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 119/1992 (tóku gildi 11. jan. 1993), l. 99/1994 (tóku gildi 1. júlí 1994), l. 70/1996 (tóku gildi 1. júlí 1996), l. 150/1996 (tóku gildi 30. des. 1996), l. 67/2000 (tóku gildi 26. maí 2000) og l. 47/2006 (tóku gildi 1. júlí 2006).
 
 ## I. kafli. Gildissvið og samningsaðild.
