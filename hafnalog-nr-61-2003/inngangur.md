@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2003.
+Tóku gildi 1. júlí 2003. Breytt með l. 11/2006 (tóku gildi 28. mars 2006).
 
 ## I. kafli. Almenn ákvæði.
