@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1998. Breytt með l. 65/2000 (tóku gildi 26. maí 2000) og l. 7/2005 (tóku gildi 24. febr. 2005).
+Tóku gildi 1. júlí 1998. Breytt með l. 65/2000 (tóku gildi 26. maí 2000), l. 7/2005 (tóku gildi 24. febr. 2005) og l. 19/2006 (tóku gildi 1. júní 2006).
 
 ## I. kafli. Skilgreiningar.
