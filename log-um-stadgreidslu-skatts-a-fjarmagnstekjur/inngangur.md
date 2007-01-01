@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 25. júní 1996; komu til framkvæmda 1. janúar 1997. Breytt með l. 133/1996 (tóku gildi 18. des. 1996), l. 82/1998 (tóku gildi 1. okt. 1998), l. 90/1998 (tóku gildi 24. júní 1998; komu til framkvæmda skv. fyrirmælum í 4. gr.), l. 84/2000 (tóku gildi 1. ágúst 2000), l. 133/2002 (tóku gildi 1. jan. 2003), l. 129/2004 (tóku gildi 31. des. 2005) og l. 134/2005 (tóku gildi 30. des. 2005).
+Tóku gildi 25. júní 1996; komu til framkvæmda 1. janúar 1997. Breytt með l. 133/1996 (tóku gildi 18. des. 1996), l. 82/1998 (tóku gildi 1. okt. 1998), l. 90/1998 (tóku gildi 24. júní 1998; komu til framkvæmda skv. fyrirmælum í 4. gr.), l. 84/2000 (tóku gildi 1. ágúst 2000), l. 133/2002 (tóku gildi 1. jan. 2003), l. 129/2004 (tóku gildi 31. des. 2005), l. 134/2005 (tóku gildi 30. des. 2005), l. 150/2006 (tóku gildi 30. des. 2006) og l. 174/2006 (tóku gildi 1. jan. 2007 nema 2. gr. og a-liður 8. gr. sem tóku gildi 30. des. 2006 og b-liður 6. gr. sem tekur gildi 1. jan. 2008; koma til framkvæmda skv. fyrirmælum í 10. gr.).
 
 Upphafsákvæði.
