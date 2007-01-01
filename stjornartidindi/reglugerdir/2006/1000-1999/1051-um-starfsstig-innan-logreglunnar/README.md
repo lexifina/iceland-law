@@ -1,6 +1,6 @@
-# Reglugerð um starfsstig innan lögreglunnar, nr. 1051/2006
+# REGLUGERÐ um starfsstig innan lögreglunnar.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/1051-2006/d/2013-11-28>
-- Date: 2013-11-28 (date of the change in the Reglugerðasafn timeline for nr. 1051/2006 (amend by reglugerð nr. 1043/2013: Reglugerð um breytingu á reglugerð nr. 1051 15. desember 2006, um starfsstig innan lögreglunnar.))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 1051/2006, útgefið 2006-12-21. Í gildi frá 2007-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/af726422-62b1-4d47-b21c-653c12b4ad30
+PDF: https://adverts.stjornartidindi.is/B_nr_1051_2006.pdf
