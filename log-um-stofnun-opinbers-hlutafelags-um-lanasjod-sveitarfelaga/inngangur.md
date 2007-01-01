@@ -1,0 +1,9 @@
+# Inngangur
+
+# Lög um stofnun opinbers hlutafélags um Lánasjóð sveitarfélaga, nr. 150/2006
+
+2006 nr. 150 15. desember
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 30. desember 2006.
