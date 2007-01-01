@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. september 2004. EES-samningurinn: XIII. viðauki tilskipun 94/56/EB. Breytt með l. 102/2006 (tóku gildi 30. júní 2006 nema 14. gr. sem tekur gildi 1. jan. 2007)
+Tóku gildi 1. september 2004. EES-samningurinn: XIII. viðauki tilskipun 94/56/EB. Breytt með l. 102/2006 (tóku gildi 30. júní 2006 nema 14. gr. sem tók gildi 1. jan. 2007)
 
 ## I. kafli. Almenn ákvæði.
