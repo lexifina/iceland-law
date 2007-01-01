@@ -4,7 +4,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1999. Breytt með l. 66/2001 (tóku gildi 13. júní 2001; komu til framkvæmda skv. fyrirmælum í 2. gr.), l. 140/2002 (tóku gildi 30. des. 2002) l. 129/2004 (tóku gildi 31. des. 2005), l. 39/2005 (tóku gildi 25. maí 2005), l. 65/2006 (tóku gildi 27. júní 2006) og l. 78/2006 (tóku gildi 30. júní 2006).
+Tóku gildi 1. júlí 1999. Breytt með l. 66/2001 (tóku gildi 13. júní 2001; komu til framkvæmda skv. fyrirmælum í 2. gr.), l. 140/2002 (tóku gildi 30. des. 2002) l. 129/2004 (tóku gildi 31. des. 2005), l. 39/2005 (tóku gildi 25. maí 2005), l. 65/2006 (tóku gildi 27. júní 2006), l. 78/2006 (tóku gildi 30. júní 2006) og l. 167/2006 (tóku gildi 1. jan. 2007).
 
 [I. kafli. Heiti, hlutverk, stjórn, aðild, iðgjöld og innheimta.]
 
@@ -40,9 +40,9 @@ Sjóðfélaga skv. 1. og 4. mgr. þessarar greinar er heimilt að greiða iðgja
 
 Iðgjaldsstofn bænda og maka þeirra, sem starfa að búrekstri, skal vera reiknuð laun þeirra í landbúnaði samkvæmt ákvæðum laga nr. 90/2003, um tekjuskatt. Með búrekstri í þessu sambandi er átt við búrekstur samkvæmt atvinnugreinanúmerum 01, jarðrækt og garðyrkju, þ.m.t. ylrækt og búfjárrækt, og 02, skógrækt, í atvinnugreinaflokkun Hagstofu Íslands, sbr. ÍSAT 95, þó ekki starfsemi í undirflokkum 01.4, 01.5 og 02.02. Iðgjald þeirra bænda og maka þeirra sem reikna sér ekki laun en þiggja laun frá einkahlutafélagi eða öðrum lögaðila sem rekur bú, sbr. 1. mgr. 3. gr., skal reiknað af heildarfjárhæð greiddra launa til þeirra vegna búrekstrar, sbr. 3. gr. laga nr. 129/1997, um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða.
 
-Iðgjald sjóðfélaga skv. 1. og 4. mgr. 3. gr. skal að lágmarki vera 4% af iðgjaldsstofni skv. 1. mgr. þessarar greinar. Á móti iðgjaldi sjóðfélaga skal greitt mótframlag sem skal að lágmarki vera 6% af iðgjaldsstofni skv. 1. mgr. þessarar greinar. Mótframlag skal greitt af sjóðfélaga sé ekki samið um greiðslu þess úr ríkissjóði í búvörusamningi eða með öðrum sambærilegum hætti.
+Iðgjald sjóðfélaga skv. 1. og 4. mgr. 3. gr. skal að lágmarki vera 4% af iðgjaldsstofni skv. 1. mgr. þessarar greinar. Á móti iðgjaldi sjóðfélaga skal greitt mótframlag sem skal að lágmarki vera [8%] af iðgjaldsstofni skv. 1. mgr. þessarar greinar. Mótframlag skal greitt af sjóðfélaga sé ekki samið um greiðslu þess úr ríkissjóði í búvörusamningi eða með öðrum sambærilegum hætti.
 
-Iðgjald sjóðfélaga skv. 3. og 5. mgr. 3. gr. skal að lágmarki vera 10% af heildarlaunum, þ.e. að lágmarki 4% iðgjald sjóðfélaga og að lágmarki 6% mótframlag vinnuveitanda.
+Iðgjald sjóðfélaga skv. 3. og 5. mgr. 3. gr. skal að lágmarki vera [12%] af heildarlaunum, þ.e. að lágmarki 4% iðgjald sjóðfélaga og að lágmarki [8%] mótframlag vinnuveitanda.
 
 Iðgjald skv. 2. og 3. mgr. þessarar greinar skal hvert almanaksár umreiknað til lífeyrisréttinda með jafnri og/eða aldurstengdri réttindaávinnslu samkvæmt nánari ákvæðum í samþykktum fyrir sjóðinn.]
 
