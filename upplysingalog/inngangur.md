@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 1997. Breytt með l. 76/1997 (tóku gildi 1. júlí 1997), l. 83/2000 (tóku gildi 2. júní 2000 nema 1. gr. sem tók gildi 1. jan. 2001) og l. 23/2006 (tóku gildi 3. maí 2006; EES-samningurinn: XX. viðauki tilskipun 2003/4/EB).
+Tóku gildi 1. janúar 1997. Breytt með l. 76/1997 (tóku gildi 1. júlí 1997), l. 83/2000 (tóku gildi 2. júní 2000 nema 1. gr. sem tók gildi 1. jan. 2001), l. 23/2006 (tóku gildi 3. maí 2006; EES-samningurinn: XX. viðauki tilskipun 2003/4/EB) og l. 161/2006 (tóku gildi 1. jan. 2007).
 
 ## I. kafli. Gildissvið laganna.
