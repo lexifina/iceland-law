@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi.
 
-Tóku gildi 6. júní 1978. Breytt með l. 10/1983 (tóku gildi 25. mars 1983).
+Tóku gildi 6. júní 1978. Breytt með l. 10/1983 (tóku gildi 25. mars 1983) og l. 162/2006 (tóku gildi 1. jan. 2007).
