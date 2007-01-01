@@ -1,6 +1,6 @@
-# Reglugerð um veitingu happdrættisleyfa, nr. 1124/2006
+# REGLUGERÐ um veitingu happdrættisleyfa.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/1124-2006/d/2015-01-01>
-- Date: 2015-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1124/2006 (amend by reglugerð nr. 1152/2014: Reglugerð um breytingar á reglugerðum er varða sérstök verkefni sýslumanna.) (1 January))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 1124/2006, útgefið 2006-12-29. Í gildi frá 2007-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/1c61a374-0bd9-426a-a12b-1d5e578c55f4
+PDF: https://adverts.stjornartidindi.is/B_nr_1124_2006.pdf
