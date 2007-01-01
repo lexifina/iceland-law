@@ -4,6 +4,6 @@
 
 1997 nr. 1 10. janúar
 
-Tóku gildi 1. maí 1997. Breytt með l. 142/1997 (tóku gildi 30. des. 1997), l. 84/1998 (tóku gildi 1. jan. 1999), l. 41/2002 (tóku gildi 7. maí 2002), l. 43/2002 (tóku gildi 7. maí 2002), l. 141/2003 (tóku gildi 30. des. 2003), l. 142/2003 (tóku gildi 1. jan. 2004), l. 136/2004 (tóku gildi 1. jan. 2005), l. 47/2006 (tóku gildi 1. júlí 2006) og l. 65/2006 (tóku gildi 27. júní 2006).
+Tóku gildi 1. maí 1997. Breytt með l. 142/1997 (tóku gildi 30. des. 1997), l. 84/1998 (tóku gildi 1. jan. 1999), l. 41/2002 (tóku gildi 7. maí 2002), l. 43/2002 (tóku gildi 7. maí 2002), l. 141/2003 (tóku gildi 30. des. 2003), l. 142/2003 (tóku gildi 1. jan. 2004), l. 136/2004 (tóku gildi 1. jan. 2005), l. 47/2006 (tóku gildi 1. júlí 2006), l. 65/2006 (tóku gildi 27. júní 2006) og l. 167/2006 (tóku gildi 1. jan. 2007).
 
 ## I. kafli. Almenn ákvæði.
