@@ -1,6 +1,6 @@
-# Reglugerð um vörslu og tollmeðferð vöru, nr. 1100/2006
+# REGLUGERÐ um vörslu og tollmeðferð vöru.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/1100-2006/d/2021-01-01>
-- Date: 2021-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1100/2006 (amend by reglugerð nr. 1007/2020: Reglugerð um breytingu á reglugerð nr. 1100/2006 um vörslu og tollmeðferð vöru, með síðari breytingum.) (1 January))
-- Text layer: html
-- Units: 76
+Stjórnartíðindi, B deild, nr. 1100/2006, útgefið 2006-12-28. Í gildi frá 2007-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/47456e07-71e5-4913-a444-18cf22ee8c8c
+PDF: https://adverts.stjornartidindi.is/B_nr_1100_2006.pdf
