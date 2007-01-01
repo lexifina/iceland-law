@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 30. júní 2006 nema 14. gr. sem tekur gildi 1. janúar 2007.
+Tóku gildi 30. júní 2006 nema 14. gr. sem tók gildi 1. janúar 2007.
