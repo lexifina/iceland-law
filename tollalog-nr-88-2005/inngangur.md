@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2006. Breytt með l. 80/2006 (taka gildi 1. jan. 2007 nema 1.–4. gr. og 7.–12. gr. sem tóku gildi 30. júní 2006) og l. 108/2006 (taka gildi um leið og samningur milli ríkisstjórnar Íslands annars vegar og ríkisstjórnar Danmerkur og heimastjórnar Færeyja hins vegar, sem undirritaður var í Hoyvík í Færeyjum 31. ágúst 2005, hefur gengið í gildi).
+Tóku gildi 1. janúar 2006. Breytt með l. 80/2006 (tóku gildi 1. jan. 2007 nema 1.–4. gr. og 7.–12. gr. sem tóku gildi 30. júní 2006), l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006) og l. 146/2006 (tóku gildi 1. jan. 2007).
 
 ## I. kafli. Almenn ákvæði.
