@@ -1,6 +1,6 @@
 # Lög um verðbréfasjóði og fjárfestingarsjóði, nr. 30/2003
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316235824 of http://althingi.is/lagasafn/zip/132b/allt.zip (the Lagasafn edition 132b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/132b/2003030.html>
-- Date: 2006-10-01 (Lagasafn útgáfa 132b, 'Íslensk lög 1. október 2006' (1 October 2006): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316230503 of http://althingi.is/lagasafn/zip/133a/allt.zip (the Lagasafn edition 133a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/133a/2003030.html>
+- Date: 2007-01-01 (Lagasafn útgáfa 133a, 'Íslensk lög 1. janúar 2007' (1 January 2007): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 72
