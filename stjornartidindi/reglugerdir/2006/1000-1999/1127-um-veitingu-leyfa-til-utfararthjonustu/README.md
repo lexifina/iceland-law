@@ -1,6 +1,6 @@
-# Reglugerð um veitingu leyfa til útfararþjónustu, nr. 1127/2006
+# REGLUGERÐ um veitingu leyfa til útfararþjónustu.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/1127-2006/d/2015-01-01>
-- Date: 2015-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1127/2006 (amend by reglugerð nr. 1152/2014: Reglugerð um breytingar á reglugerðum er varða sérstök verkefni sýslumanna.) (1 January))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 1127/2006, útgefið 2006-12-29. Í gildi frá 2007-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/6ad04b76-e8cd-41c8-b217-839c83c91754
+PDF: https://adverts.stjornartidindi.is/B_nr_1127_2006.pdf
