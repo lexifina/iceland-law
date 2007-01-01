@@ -1,6 +1,6 @@
-# Reglugerð um stofnanaþjónustu fyrir aldraða, nr. 1112/2006
+# REGLUGERÐ um stofnanaþjónustu fyrir aldraða.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1112-2006/d/2025-01-01>
-- Date: 2025-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1112/2006 (repeal by reglugerð nr. 1580/2024: Reglugerð um stofnanaþjónustu fyrir aldraða.) (1 January))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 1112/2006, útgefið 2006-12-29. Í gildi frá 2007-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/111110d0-5116-4aed-b382-e39ba3c0fddb
+PDF: https://adverts.stjornartidindi.is/B_nr_1112_2006.pdf
