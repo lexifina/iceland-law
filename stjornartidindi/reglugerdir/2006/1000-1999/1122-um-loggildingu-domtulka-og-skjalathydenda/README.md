@@ -1,6 +1,6 @@
-# Reglugerð um löggildingu dómtúlka og skjalaþýðenda, nr. 1122/2006
+# REGLUGERÐ um löggildingu dómtúlka og skjalaþýðenda.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/1122-2006/d/2015-07-01>
-- Date: 2015-07-01 (date of the change in the Reglugerðasafn timeline for nr. 1122/2006 (amend by reglugerð nr. 545/2015: Reglugerð um breytingu á reglugerð um löggildingu dómtúlka og skjalaþýðenda, nr. 1122/2006, með síðari breytingum.))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 1122/2006, útgefið 2006-12-29. Í gildi frá 2007-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/949aef7b-513a-4015-bd0d-e5fd0ef1080a
+PDF: https://adverts.stjornartidindi.is/B_nr_1122_2006.pdf
