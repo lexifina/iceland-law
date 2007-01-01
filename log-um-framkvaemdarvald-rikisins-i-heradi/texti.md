@@ -4,21 +4,25 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1992. Breytt með l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 133/1993 (tóku gildi 1. jan. 1994; EES-samningurinn: V. viðauki tilskipun 64/221/EBE, VII. viðauki tilskipun 67/43/EBE, V. viðauki tilskipun 68/360/EBE og 72/194/EBE, VIII. viðauki tilskipun 73/148/EBE, 75/34/EBE og 75/35/EBE, VII. viðauki tilskipun 77/249/EBE og 89/48/EBE, VIII. viðauki tilskipun 90/364/EBE, 90/365/EBE og 90/366/EBE), l. 80/1995 (tóku gildi 1. júní 1995), l. 83/1997 (tóku gildi 6. júní 1997), l. 15/1998 (tóku gildi 1. júlí 1998 nema 38. gr. sem tók gildi 3. apríl 1998), l. 95/1999 (tóku gildi 1. jan. 2000) og l. 46/2006 (taka gildi 1. jan. 2007 nema 6. gr. og ákvæði til bráðabirgða sem tóku gildi 16. júní 2006).
+Tóku gildi 1. júlí 1992. Breytt með l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 133/1993 (tóku gildi 1. jan. 1994; EES-samningurinn: V. viðauki tilskipun 64/221/EBE, VII. viðauki tilskipun 67/43/EBE, V. viðauki tilskipun 68/360/EBE og 72/194/EBE, VIII. viðauki tilskipun 73/148/EBE, 75/34/EBE og 75/35/EBE, VII. viðauki tilskipun 77/249/EBE og 89/48/EBE, VIII. viðauki tilskipun 90/364/EBE, 90/365/EBE og 90/366/EBE), l. 80/1995 (tóku gildi 1. júní 1995), l. 83/1997 (tóku gildi 6. júní 1997), l. 15/1998 (tóku gildi 1. júlí 1998 nema 38. gr. sem tók gildi 3. apríl 1998), l. 95/1999 (tóku gildi 1. jan. 2000) og l. 46/2006 (tóku gildi 1. jan. 2007 nema 6. gr. og ákvæði til bráðabirgða sem tóku gildi 16. júní 2006).
 
 [1. gr.] Sýslumenn fara, hver í sínu umdæmi, með stjórnsýslu ríkisins eftir því sem lög og reglugerðir mæla fyrir um. Þar á meðal fara þeir með lögreglustjórn, tollstjórn og innheimtu opinberra gjalda, að því leyti sem hún er ekki falin öðrum, sbr. þó [3. gr.]
 
-[2. gr.] Landið skiptist í [25] stjórnsýsluumdæmi auk Reykjavíkurumdæmis, sem nær yfir Reykjavíkurborg, Seltjarnarneskaupstað, Mosfellsbæ … og Kjósarhrepp. Aðsetur sýslumanna eru sem hér segir: 1. Reykjavík, 2. Akranes, 3. Borgarnes, 4. Stykkishólmur, 5. Búðardalur, 6. Patreksfjörður, 7. Bolungarvík, 8. Ísafjörður, 9. Hólmavík, 10. Blönduós, 11. Sauðárkrókur, 12. Siglufjörður, 13. Ólafsfjörður, 14. Akureyri, 15. Húsavík, 16. Seyðisfjörður, 17. … 18. Eskifjörður, 19. Höfn í Hornafirði, 20. Vík í Mýrdal, 21. Hvolsvöllur, 22. Vestmannaeyjar, 23. Selfoss, 24. Keflavík, 25. Keflavíkurflugvöllur, 26. Hafnarfjörður, 27. Kópavogur. Umdæmi sýslumanna skv. 2.–27. tölul. skulu ákveðin með reglugerð að fenginni umsögn viðkomandi sýslumanna og sveitarstjórna.
+[2. gr.] [Landið skiptist í 24 stjórnsýsluumdæmi auk Reykjavíkurumdæmis, sem nær yfir Reykjavíkurborg, Seltjarnarneskaupstað, Mosfellsbæ og Kjósarhrepp. Aðsetur sýslumanna eru sem hér segir: 1. Reykjavík, 2. Akranes, 3. Borgarnes, 4. Stykkishólmur, 5. Búðardalur, 6. Patreksfjörður, 7. Bolungarvík, 8. Ísafjörður, 9. Hólmavík, 10. Blönduós, 11. Sauðárkrókur, 12. Siglufjörður, 13. Akureyri, 14. Húsavík, 15. Seyðisfjörður, 16. Eskifjörður, 17. Höfn, 18. Vík, 19. Hvolsvöllur, 20. Vestmannaeyjar, 21. Selfoss, 22. Reykjanesbær, 23. Keflavíkurflugvöllur, 24. Hafnarfjörður, 25. Kópavogur. Umdæmi sýslumanna skv. 2.–25. tölul. skulu ákveðin með reglugerð að fenginni umsögn viðkomandi sýslumanna og sveitarstjórna.
 
-Eigi má fækka stjórnsýsluumdæmum eða taka upp ný nema með lögum.
+Eigi má fækka stjórnsýsluumdæmum eða taka upp ný nema með lögum.]
 
-[3. gr.] Með þau verkefni, sem sýslumönnum eru falin í öðrum umdæmum, fara lögreglustjórinn í Reykjavík, tollstjórinn í Reykjavík og sýslumaðurinn í Reykjavík sem hér segir:
+[3. gr.] [Með þau verkefni sem sýslumönnum eru falin í öðrum umdæmum fara lögreglustjórinn á höfuðborgarsvæðinu, lögreglustjórinn á Suðurnesjum, tollstjórinn í Reykjavík og sýslumennirnir í Hafnarfirði, á Keflavíkurflugvelli, í Kópavogi, í Reykjanesbæ og í Reykjavík sem hér segir:
 
-1. Lögreglustjórinn í Reykjavík fer með lögreglustjórn, þar á meðal útlendingaeftirlit, ásamt þeim störfum sem honum eða lögreglustjórum eru almennt falin með fyrirmælum einstakra laga.
+1. Lögreglustjórinn á höfuðborgarsvæðinu og lögreglustjórinn á Suðurnesjum fara með lögreglustjórn, þar á meðal útlendingaeftirlit, ásamt störfum sem þeim eða lögreglustjórum eru almennt falin með fyrirmælum einstakra laga, hvor í sínu umdæmi.
 2. Tollstjórinn í Reykjavík fer með tollstjórn, innheimtu tekna ríkissjóðs, að því leyti sem hún er ekki sérstaklega falin öðrum, og lögskráningu skipshafna, auk starfa samkvæmt fyrirmælum einstakra laga.
-3. Með önnur störf en þau, sem falla innan marka 1. og 2. tölul., fer sýslumaðurinn í Reykjavík.
+3. Með önnur störf en þau sem falla innan marka 1. og 2. tölul. fer sýslumaðurinn í Reykjavík í sínu umdæmi. Með önnur störf en þau sem falla innan marka 1. tölul. fara sýslumennirnir í Hafnarfirði, á Keflavíkurflugvelli, í Kópavogi og í Reykjanesbæ, hver í sínu umdæmi.
 
-Dómsmálaráðherra sker að öðru leyti úr um hvaða verkefni heyri undir einstök embætti skv. 1. mgr.
+Um lögreglustjórn í umdæmum sýslumannanna í Búðardal, á Patreksfirði, í Bolungarvík, á Hólmavík, Siglufirði, Höfn og í Vík fer samkvæmt lögreglulögum.
+
+Dómsmálaráðherra og utanríkisráðherra setja sér sameiginlegar leiðbeinandi reglur um meðferð og úrlausn mála sem varða verksvið lögreglustjórans á Suðurnesjum og sýslumannsins á Keflavíkurflugvelli. Skulu reglur þessar birtar.
+
+Dómsmálaráðherra sker að öðru leyti úr um hvaða verkefni heyri undir einstök embætti skv. 1. mgr.]
 
 [4. gr.] Sýslumaður skal hafa skrifstofur í umdæmi sínu eftir því sem dómsmálaráðherra kveður á um hverju sinni og fé er veitt til á fjárlögum.
 
