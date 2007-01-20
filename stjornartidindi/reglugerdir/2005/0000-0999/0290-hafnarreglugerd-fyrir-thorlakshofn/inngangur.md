@@ -1,5 +1,5 @@
 # Inngangur
 
-# Hafnarreglugerð fyrir Þorlákshöfn.
+# Hafnarreglugerð fyrir Þorlákshöfn
 
-Stjórnartíðindi B, nr. 290/2005, útgefið 2005-03-21.
+Stjórnartíðindi B, nr. 290/2005. Texti í gildi frá 2007-01-20 (breytt með reglugerð nr. 1182/2006).
