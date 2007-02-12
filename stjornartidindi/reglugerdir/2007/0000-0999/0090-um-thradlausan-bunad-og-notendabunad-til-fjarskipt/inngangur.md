@@ -1,0 +1,1 @@
+Gildissvið og skilgreiningar.
