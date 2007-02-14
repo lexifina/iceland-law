@@ -1,0 +1,1 @@
+Tilgangur reglugerðar.
