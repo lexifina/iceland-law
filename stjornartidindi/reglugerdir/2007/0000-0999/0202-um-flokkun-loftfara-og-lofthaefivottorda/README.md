@@ -1,6 +1,6 @@
-# Reglugerð um flokkun loftfara og lofthæfivottorða, nr. 202/2007
+# REGLUGERÐ um flokkun loftfara og lofthæfivottorða.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0202-2007/d/2021-12-09>
-- Date: 2021-12-09 (date of the change in the Reglugerðasafn timeline for nr. 202/2007 (repeal by reglugerð nr. 1405/2021: Reglugerð um brottfall reglugerða á sviði samgangna og póstmál og fjarskipta.))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 202/2007, útgefið 2007-03-14. Í gildi frá 2007-03-15.
+
+Heimild: https://island.is/stjornartidindi/nr/1678b543-c00b-46aa-bd89-d9650418e97f
+PDF: https://adverts.stjornartidindi.is/B_nr_202_2007.pdf
