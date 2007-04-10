@@ -1,0 +1,1 @@
+I. Bann við togveiðum.
