@@ -1,0 +1,1 @@
+Viðurkenning grunnskóla.
