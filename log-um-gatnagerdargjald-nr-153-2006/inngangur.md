@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Taka gildi 1. júlí 2007 nema 1. tölul. ákvæðis til bráðabirgða sem tók gildi 1. janúar 2007.
+Tóku gildi 1. júlí 2007 nema 1. tölul. ákvæðis til bráðabirgða sem tók gildi 1. janúar 2007.
