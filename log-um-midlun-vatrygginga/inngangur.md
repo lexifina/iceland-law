@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 25. maí 2005. EES-samningurinn: IX. viðauki tilskipun 2002/92/EB.
+Tóku gildi 25. maí 2005. EES-samningurinn: IX. viðauki tilskipun 2002/92/EB. Breytt með l. 55/2007 (tóku gildi 3. apríl 2007).
 
 ## I. kafli. Gildissvið og orðskýringar.
