@@ -4,6 +4,6 @@
 
 1903 nr. 42 13. nóvember
 
-Tóku gildi 1. apríl 1902. Breytt með l. 14/1931 (tóku gildi 12. okt. 1931), l. 40/1954 (tóku gildi 1. maí 1954), l. 79/1975 (tóku gildi 1. jan. 1976), l. 57/1982 (tóku gildi 24. maí 1982), l. 75/1982 (tóku gildi 10. júní 1982), l. 19/1991 (tóku gildi 1. júlí 1992 nema 1. og 3. mgr. 29. gr. sem tóku gildi 17. apríl 1991), l. 21/1991 (tóku gildi 1. júlí 1992), l. 91/1991 (tóku gildi 1. júlí 1992) og l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992).
+Tóku gildi 1. apríl 1902. Breytt með l. 14/1931 (tóku gildi 12. okt. 1931), l. 40/1954 (tóku gildi 1. maí 1954), l. 79/1975 (tóku gildi 1. jan. 1976), l. 57/1982 (tóku gildi 24. maí 1982), l. 75/1982 (tóku gildi 10. júní 1982), l. 19/1991 (tóku gildi 1. júlí 1992 nema 1. og 3. mgr. 29. gr. sem tóku gildi 17. apríl 1991), l. 21/1991 (tóku gildi 1. júlí 1992), l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992) og l. 50/2007 (taka gildi 1. jan. 2008).
 
 Fyrsti kafli. Verslanaskrár.
