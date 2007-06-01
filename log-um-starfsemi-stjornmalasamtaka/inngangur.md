@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2007 en ákvæði laganna um prófkjör taka gildi 1. júní 2007.
+Tóku gildi 1. janúar 2007 en ákvæði laganna um prófkjör tóku gildi 1. júní 2007.
 
 ## I. kafli. Almenn ákvæði.
