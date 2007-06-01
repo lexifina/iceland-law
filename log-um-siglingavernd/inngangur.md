@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 14. júní 2004; komu til framkvæmda 1. júlí 2004.
+Tóku gildi 14. júní 2004; komu til framkvæmda 1. júlí 2004. Breytt með l. 18/2007 (tóku gildi 13. mars 2007; EES-samningurinn: XIII. viðauki reglugerð 725/2004 og 884/2005, tilskipun 2005/65/EB).
 
 ## I. kafli. Almenn ákvæði.
