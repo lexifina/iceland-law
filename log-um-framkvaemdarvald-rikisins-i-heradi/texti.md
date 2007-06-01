@@ -4,7 +4,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1992. Breytt með l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 133/1993 (tóku gildi 1. jan. 1994; EES-samningurinn: V. viðauki tilskipun 64/221/EBE, VII. viðauki tilskipun 67/43/EBE, V. viðauki tilskipun 68/360/EBE og 72/194/EBE, VIII. viðauki tilskipun 73/148/EBE, 75/34/EBE og 75/35/EBE, VII. viðauki tilskipun 77/249/EBE og 89/48/EBE, VIII. viðauki tilskipun 90/364/EBE, 90/365/EBE og 90/366/EBE), l. 80/1995 (tóku gildi 1. júní 1995), l. 83/1997 (tóku gildi 6. júní 1997), l. 15/1998 (tóku gildi 1. júlí 1998 nema 38. gr. sem tók gildi 3. apríl 1998), l. 95/1999 (tóku gildi 1. jan. 2000) og l. 46/2006 (tóku gildi 1. jan. 2007 nema 6. gr. og ákvæði til bráðabirgða sem tóku gildi 16. júní 2006).
+Tóku gildi 1. júlí 1992. Breytt með l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 133/1993 (tóku gildi 1. jan. 1994; EES-samningurinn: V. viðauki tilskipun 64/221/EBE, VII. viðauki tilskipun 67/43/EBE, V. viðauki tilskipun 68/360/EBE og 72/194/EBE, VIII. viðauki tilskipun 73/148/EBE, 75/34/EBE og 75/35/EBE, VII. viðauki tilskipun 77/249/EBE og 89/48/EBE, VIII. viðauki tilskipun 90/364/EBE, 90/365/EBE og 90/366/EBE), l. 80/1995 (tóku gildi 1. júní 1995), l. 83/1997 (tóku gildi 6. júní 1997), l. 15/1998 (tóku gildi 1. júlí 1998 nema 38. gr. sem tók gildi 3. apríl 1998), l. 95/1999 (tóku gildi 1. jan. 2000), l. 46/2006 (tóku gildi 1. jan. 2007 nema 6. gr. og ákvæði til bráðabirgða sem tóku gildi 16. júní 2006) og l. 24/2007 (tóku gildi 29. mars 2007).
 
 [1. gr.] Sýslumenn fara, hver í sínu umdæmi, með stjórnsýslu ríkisins eftir því sem lög og reglugerðir mæla fyrir um. Þar á meðal fara þeir með lögreglustjórn, tollstjórn og innheimtu opinberra gjalda, að því leyti sem hún er ekki falin öðrum, sbr. þó [3. gr.]
 
@@ -24,6 +24,8 @@ Dómsmálaráðherra og utanríkisráðherra setja sér sameiginlegar leiðbeina
 
 Dómsmálaráðherra sker að öðru leyti úr um hvaða verkefni heyri undir einstök embætti skv. 1. mgr.]
 
+[Sýslumenn í hverju umdæmi skulu veita leyfisumsóknum viðtöku fyrir hönd lögreglustjóra umdæmisins.]
+
 [4. gr.] Sýslumaður skal hafa skrifstofur í umdæmi sínu eftir því sem dómsmálaráðherra kveður á um hverju sinni og fé er veitt til á fjárlögum.
 
 [5. gr.] [Ráðherra skipar sýslumenn til fimm ára í senn.] Málefni sýslumanna eiga undir dómsmálaráðherra.
@@ -35,6 +37,8 @@ Engan má skipa sýslumann, nema hann fullnægi [almennum skilyrðum til að hlj
 Dómsmálaráðherra getur að tillögu sýslumanns kveðið á um skiptingu sýslumannsembættis í starfsdeildir eftir verkefnum. Heimilt er að [ráða] sérstaka deildarstjóra sem veita viðkomandi starfsdeildum forstöðu á ábyrgð sýslumanns. Ef starfsdeildir við sýslumannsembætti eru fleiri en ein skal einn deildarstjóra teljast staðgengill sýslumanns, enda fullnægi hann hæfisskilyrðum til skipunar í sýslumannsembætti.
 
 Við sýslumannsembætti skal auk sýslumanns vera það starfslið sem [sýslumaður] telur þörf á. Um hæfisskilyrði löglærðra fulltrúa sýslumanns gilda [sömu reglur og um sýslumenn að öðru leyti en um starfsreynslu].
+
+[Sýslumenn og löglærðir fulltrúar þeirra skulu bera einkennisfatnað eftir því sem ráðherra ákveður í reglugerð.]
 
 …
 
