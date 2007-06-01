@@ -1,6 +1,6 @@
 # Lyfjalög, nr. 93/1994
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316234846 of http://althingi.is/lagasafn/zip/132a/allt.zip (the Lagasafn edition 132a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/132a/1994093.html>
-- Date: 2006-02-01 (Lagasafn útgáfa 132a, 'Íslensk lög 1. febrúar 2006' (1 February 2006): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151023102031 of http://www.althingi.is/lagasafn/zip/133b/allt.zip (the Lagasafn edition 133b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/133b/1994093.html>
+- Date: 2007-06-01 (Lagasafn útgáfa 133b, 'Íslensk lög 1. júní 2007' (1 June 2007): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 24
