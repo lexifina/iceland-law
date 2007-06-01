@@ -1,0 +1,11 @@
+# Inngangur
+
+# Lög um heilbrigðisþjónustu, nr. 40/2007
+
+2007 nr. 40 27. mars
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Taka gildi 1. september 2007.
+
+## I. kafli. Gildissvið, stefnumörkun og skilgreiningar.
