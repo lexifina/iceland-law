@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 10. apríl 2003 en komu til framkvæmda 1. júlí sama ár.
+Tóku gildi 10. apríl 2003 en komu til framkvæmda 1. júlí sama ár. Breytt með l. 48/2007 (tóku gildi 3. apríl 2007).
