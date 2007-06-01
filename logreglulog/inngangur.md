@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1997. Breytt með l. 83/1997 (tóku gildi 6. júní 1997), l. 29/1998 (tóku gildi 29. apríl 1998), l. 78/1998 (tóku gildi 1. júlí 1998), l. 121/1999 (tóku gildi 30. des. 1999), l. 15/2000 (tóku gildi 28. apríl 2000), l. 49/2000 (tóku gildi 26. maí 2000), l. 155/2000 (tóku gildi 1. jan. 2001), l. 56/2002 (tóku gildi 14. maí 2002), l. 44/2003 (tóku gildi 3. apríl 2003), l. 56/2004 (tóku gildi 14. júní 2004) og l. 46/2006 (tóku gildi 1. jan. 2007 nema 6. gr. og ákvæði til bráðabirgða sem tóku gildi 16. júní 2006).
+Tóku gildi 1. júlí 1997. Breytt með l. 83/1997 (tóku gildi 6. júní 1997), l. 29/1998 (tóku gildi 29. apríl 1998), l. 78/1998 (tóku gildi 1. júlí 1998), l. 121/1999 (tóku gildi 30. des. 1999), l. 15/2000 (tóku gildi 28. apríl 2000), l. 49/2000 (tóku gildi 26. maí 2000), l. 155/2000 (tóku gildi 1. jan. 2001), l. 56/2002 (tóku gildi 14. maí 2002), l. 44/2003 (tóku gildi 3. apríl 2003), l. 56/2004 (tóku gildi 14. júní 2004), l. 46/2006 (tóku gildi 1. jan. 2007 nema 6. gr. og ákvæði til bráðabirgða sem tóku gildi 16. júní 2006) og l. 85/2007 (tóku gildi 1. júlí 2007).
 
 ## I. kafli. Hlutverk lögreglu o.fl.
