@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 23. júní 2006 nema 12. gr. sem tekur gildi 1. janúar 2007. EES-samningurinn: tilskipun 2005/60/EB.
+Tóku gildi 23. júní 2006 nema 12. gr. sem tók gildi 1. janúar 2007. EES-samningurinn: tilskipun 2005/60/EB.
 
 ## I. kafli. Almenn ákvæði.
