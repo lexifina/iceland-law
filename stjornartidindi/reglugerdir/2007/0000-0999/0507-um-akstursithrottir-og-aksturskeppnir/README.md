@@ -1,6 +1,6 @@
-# Reglugerð um akstursíþróttir og aksturskeppnir, nr. 507/2007
+# REGLUGERÐ um akstursíþróttir og aksturskeppnir.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0507-2007/d/2020-07-04>
-- Date: 2020-07-04 (date of the change in the Reglugerðasafn timeline for nr. 507/2007 (amend by reglugerð nr. 668/2020: Reglugerð um breytingu á reglugerð nr. 507/2007 um akstursíþróttir og aksturskeppni.))
-- Text layer: html
-- Units: 24
+Stjórnartíðindi, B deild, nr. 507/2007, útgefið 2007-06-08. Í gildi frá 2007-06-08.
+
+Heimild: https://island.is/stjornartidindi/nr/69378170-70ce-49c2-a5a2-32d93deef429
+PDF: https://adverts.stjornartidindi.is/B_nr_507_2007.pdf
