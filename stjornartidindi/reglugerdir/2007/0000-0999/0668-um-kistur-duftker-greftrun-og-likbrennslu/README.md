@@ -1,6 +1,6 @@
-# Reglugerð um kistur, duftker, greftrun og líkbrennslu, nr. 668/2007
+# REGLUGERÐ um kistur, duftker, greftrun og líkbrennslu.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0668-2007/d/2020-06-24>
-- Date: 2020-06-24 (date of the change in the Reglugerðasafn timeline for nr. 668/2007 (amend by reglugerð nr. 621/2020: Reglugerð um breytingu á reglugerð um kistur, duftker, greftrun og líkbrennslu, nr. 668/2007.))
-- Text layer: html
-- Units: 20
+Stjórnartíðindi, B deild, nr. 668/2007, útgefið 2007-07-24. Í gildi frá 2007-07-24.
+
+Heimild: https://island.is/stjornartidindi/nr/044997e6-3721-4948-8400-941b2653f51a
+PDF: https://adverts.stjornartidindi.is/B_nr_668_2007.pdf
