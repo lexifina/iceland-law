@@ -1,0 +1,1 @@
+Stjórn safnsins.
