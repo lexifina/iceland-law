@@ -1,6 +1,6 @@
-# Reglugerð um uppboðsmarkaði sjávarafla, nr. 646/2007
+# REGLUGERÐ um uppboðsmarkaði sjávarafla.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0646-2007/d/2021-10-13>
-- Date: 2021-10-13 (date of the change in the Reglugerðasafn timeline for nr. 646/2007 (amend by reglugerð nr. 1153/2021: Reglugerð um breytingu á ýmsum reglugerðum er varða sjávarútveg (viðurlagaákvæði).))
-- Text layer: html
-- Units: 27
+Stjórnartíðindi, B deild, nr. 646/2007, útgefið 2007-07-17. Í gildi frá 2007-09-01.
+
+Heimild: https://island.is/stjornartidindi/nr/76bc5b4e-aff3-4100-99fe-7598334256b9
+PDF: https://adverts.stjornartidindi.is/B_nr_646_2007.pdf
