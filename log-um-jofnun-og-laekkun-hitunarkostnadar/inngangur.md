@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi.
 
-Tóku gildi 16. júní 1980. Breytt með l. 57/1985 (tóku gildi 11. júlí 1985) og l. 75/2007 (taka gildi 1. ágúst 2007).
+Tóku gildi 16. júní 1980. Breytt með l. 57/1985 (tóku gildi 11. júlí 1985) og l. 75/2007 (tóku gildi 1. ágúst 2007).
 
 ## I. kafli. Markmið.
