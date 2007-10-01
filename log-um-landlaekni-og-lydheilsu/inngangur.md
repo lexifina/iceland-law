@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Taka gildi 1. september 2007.
+Tóku gildi 1. september 2007.
 
 ## I. kafli. Markmið, skipun landlæknis og skilgreiningar.
