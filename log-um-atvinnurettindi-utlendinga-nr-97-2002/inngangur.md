@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2003. Breytt með l. 84/2003 (tóku gildi 10. apríl 2003; EES-samningurinn: V eða VIII. viðauki), l. 19/2004 (tóku gildi 1. maí 2004), l. 139/2005 (tóku gildi 30. des. 2005), l. 21/2006 (tóku gildi 1. maí 2006) og l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006).
+Tóku gildi 1. janúar 2003. Breytt með l. 84/2003 (tóku gildi 10. apríl 2003; EES-samningurinn: V eða VIII. viðauki), l. 19/2004 (tóku gildi 1. maí 2004), l. 139/2005 (tóku gildi 30. des. 2005), l. 21/2006 (tóku gildi 1. maí 2006), l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006) og l. 106/2007 (tóku gildi 27. júní 2007).
 
 ## I. kafli. Almenn ákvæði.
