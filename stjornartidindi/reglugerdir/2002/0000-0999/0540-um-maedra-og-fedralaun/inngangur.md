@@ -1,7 +1,7 @@
 # Inngangur
 
-# Reglugerð um mæðra- og feðralaun.
+# Reglugerð um mæðra- og feðralaun
 
-Stjórnartíðindi B, nr. 540/2002, útgefið 2002-07-19.
+Stjórnartíðindi B, nr. 540/2002. Texti í gildi frá 2007-10-09 (breytt með reglugerð nr. 907/2007).
 
 I. KAFLI Almenn ákvæði.

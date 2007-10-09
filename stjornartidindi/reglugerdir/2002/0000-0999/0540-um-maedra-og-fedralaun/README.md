@@ -1,6 +1,6 @@
-# Reglugerð um mæðra- og feðralaun.
+# Reglugerð um mæðra- og feðralaun, nr. 540/2002
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0540-2002/original>
-- Date: 2002-07-19 (effectiveDate 2002-07-19 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2002-07-19))
+- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0540-2002/d/2007-10-09>
+- Date: 2007-10-09 (date of the change in the Reglugerðasafn timeline for nr. 540/2002 (amend by reglugerð nr. 907/2007: Reglugerð um (1.) breytingu á reglugerð nr. 540/2002 um mæðra- og feðralaun.))
 - Text layer: html
-- Units: 8
+- Units: 9
