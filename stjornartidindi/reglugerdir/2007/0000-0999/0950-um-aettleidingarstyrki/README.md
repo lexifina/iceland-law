@@ -1,6 +1,6 @@
-# Reglugerð um ættleiðingarstyrki, nr. 950/2007
+# REGLUGERÐ um ættleiðingarstyrki.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/0950-2007/d/2026-01-01>
-- Date: 2026-01-01 (date of the change in the Reglugerðasafn timeline for nr. 950/2007 (amend by reglugerð nr. 1483/2025: Reglugerð um breytingu á reglugerð nr. 950/2007, um ættleiðingarstyrki.) (1 January))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 950/2007, útgefið 2007-10-19. Í gildi frá 2007-10-19.
+
+Heimild: https://island.is/stjornartidindi/nr/0fa42179-1804-409a-836d-bd462ed0591e
+PDF: https://adverts.stjornartidindi.is/B_nr_950_2007.pdf
