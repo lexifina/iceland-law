@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1985. Breytt með l. 21/1986 (tóku gildi 12. maí 1986), l. 19/1991 (tóku gildi 1. júlí 1992 nema 1. og 3. mgr. 29. gr. sem tóku gildi 17. apríl 1991), l. 90/1991 (tóku gildi 1. júlí 1992), l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 50/1993 (tóku gildi 1. júlí 1993), l. 62/1993 (tóku gildi 1. jan. 1994), l. 7/1996 (tóku gildi 1. okt. 1996), l. 74/1998 (tóku gildi 24. júní 1998), l. 82/1998 (tóku gildi 1. okt. 1998), l. 133/1998 (tóku gildi 1. jan. 1999), l. 69/2000 (tóku gildi 1. sept. 2000), l. 55/2001 (tóku gildi 13. júní 2001) og l. 101/2006 (tóku gildi 30. júní 2006).
+Tóku gildi 1. júlí 1985. Breytt með l. 21/1986 (tóku gildi 12. maí 1986), l. 19/1991 (tóku gildi 1. júlí 1992 nema 1. og 3. mgr. 29. gr. sem tóku gildi 17. apríl 1991), l. 90/1991 (tóku gildi 1. júlí 1992), l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 50/1993 (tóku gildi 1. júlí 1993), l. 62/1993 (tóku gildi 1. jan. 1994), l. 7/1996 (tóku gildi 1. okt. 1996), l. 74/1998 (tóku gildi 24. júní 1998), l. 82/1998 (tóku gildi 1. okt. 1998), l. 133/1998 (tóku gildi 1. jan. 1999), l. 69/2000 (tóku gildi 1. sept. 2000), l. 55/2001 (tóku gildi 13. júní 2001), l. 101/2006 (tóku gildi 30. júní 2006) og l. 159/2007 (taka gildi 1. jan. 2009).
 
 ## I. kafli. Gildissvið laganna o.fl.
