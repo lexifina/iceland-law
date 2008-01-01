@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 30. júní 1995. Breytt með l. 169/2000 (tóku gildi 29. des. 2000), l. 164/2002 (tóku gildi 1. jan. 2003), l. 17/2003 (tóku gildi 1. júlí 2003), l. 76/2005 (tóku gildi 1. jan. 2006) og l. 68/2006 (tóku gildi 30. júní 2006).
+Tóku gildi 30. júní 1995. Breytt með l. 169/2000 (tóku gildi 29. des. 2000), l. 164/2002 (tóku gildi 1. jan. 2003), l. 17/2003 (tóku gildi 1. júlí 2003), l. 76/2005 (tóku gildi 1. jan. 2006), l. 68/2006 (tóku gildi 30. júní 2006) og l. 167/2007 (tóku gildi 1. jan. 2008).
 
 ## I. kafli. Tilgangur og gildissvið.
