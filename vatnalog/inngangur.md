@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Taka gildi 1. nóvember 2007. Breytt með l. 31/2007 (taka gildi 1. nóv. 2007).
+Taka gildi 1. nóvember 2008. Breytt með l. 31/2007 (taka gildi 1. nóv. 2008), l. 133/2007 (tóku gildi 27. okt. 2007) og l. 167/2007 (tóku gildi 1. jan. 2008).
 
 ## I. kafli. Markmið og gildissvið.
