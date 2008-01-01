@@ -1,6 +1,6 @@
 # Lög um náttúruvernd, nr. 44/1999
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151023102031 of http://www.althingi.is/lagasafn/zip/133b/allt.zip (the Lagasafn edition 133b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/133b/1999044.html>
-- Date: 2007-06-01 (Lagasafn útgáfa 133b, 'Íslensk lög 1. júní 2007' (1 June 2007): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000202 of http://althingi.is/lagasafn/zip/135a/allt.zip (the Lagasafn edition 135a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/135a/1999044.html>
+- Date: 2008-01-01 (Lagasafn útgáfa 135a, 'Íslensk lög 1. janúar 2008' (1 January 2008): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 79
