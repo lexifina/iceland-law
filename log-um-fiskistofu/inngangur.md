@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 10. júní 1992; komu til framkvæmda 1. september 1992. Breytt með l. 92/1992 (tóku gildi 1. jan. 1993), l. 144/1995 (tóku gildi 1. jan. 1996; komu til framkvæmda skv. fyrirmælum í 59. gr.) og l. 83/1997 (tóku gildi 6. júní 1997).
+Tóku gildi 10. júní 1992; komu til framkvæmda 1. september 1992. Breytt með l. 92/1992 (tóku gildi 1. jan. 1993), l. 144/1995 (tóku gildi 1. jan. 1996; komu til framkvæmda skv. fyrirmælum í 59. gr.), l. 83/1997 (tóku gildi 6. júní 1997) og l. 167/2007 (tóku gildi 1. jan. 2008).
 
 ## I. kafli.
