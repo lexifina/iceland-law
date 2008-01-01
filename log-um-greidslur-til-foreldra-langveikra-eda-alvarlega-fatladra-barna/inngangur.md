@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2006; koma til framkvæmda skv. fyrirmælum í 19. gr.
+Tóku gildi 1. júlí 2006; komu til framkvæmda skv. fyrirmælum í 19. gr. Breytt með l. 158/2007 (tóku gildi 1. jan. 2008; komu til framkvæmda skv. fyrirmælum í 20. gr.).
 
 ## I. kafli. Gildissvið og markmið.
