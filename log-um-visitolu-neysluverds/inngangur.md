@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. mars 1995. Breytt með l. 27/2007 (taka gildi 1. jan. 2008).
+Tóku gildi 1. mars 1995. Breytt með l. 27/2007 (tóku gildi 1. jan. 2008).
