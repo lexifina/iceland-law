@@ -1,6 +1,6 @@
 # Lög um eldi vatnafiska, nr. 57/2006
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316235824 of http://althingi.is/lagasafn/zip/132b/allt.zip (the Lagasafn edition 132b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/132b/2006057.html>
-- Date: 2006-10-01 (Lagasafn útgáfa 132b, 'Íslensk lög 1. október 2006' (1 October 2006): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000202 of http://althingi.is/lagasafn/zip/135a/allt.zip (the Lagasafn edition 135a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/135a/2006057.html>
+- Date: 2008-01-01 (Lagasafn útgáfa 135a, 'Íslensk lög 1. janúar 2008' (1 January 2008): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 24
