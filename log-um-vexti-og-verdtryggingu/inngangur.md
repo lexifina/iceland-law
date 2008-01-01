@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2001. EES-samningurinn: tilskipun 2000/35/EB. Breytt með l. 51/2007 (taka gildi 1. jan. 2008).
+Tóku gildi 1. júlí 2001. EES-samningurinn: tilskipun 2000/35/EB. Breytt með l. 51/2007 (tóku gildi 1. jan. 2008).
 
 ## I. kafli. Gildissvið.
