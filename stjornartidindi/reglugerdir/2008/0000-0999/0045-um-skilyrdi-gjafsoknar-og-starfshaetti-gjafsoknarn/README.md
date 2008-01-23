@@ -1,6 +1,6 @@
-# Reglugerð um skilyrði gjafsóknar og starfshætti gjafsóknarnefndar, nr. 45/2008
+# REGLUGERÐ um skilyrði gjafsóknar og starfshætti gjafsóknarnefndar.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0045-2008/d/2023-02-03>
-- Date: 2023-02-03 (date of the change in the Reglugerðasafn timeline for nr. 45/2008 (amend by reglugerð nr. 91/2023: Reglugerð um breytingu á reglugerð um skilyrði gjafsóknar og starfshætti gjafsóknarnefndar nr. 45/2008.))
-- Text layer: html
-- Units: 17
+Stjórnartíðindi, B deild, nr. 45/2008, útgefið 2008-01-23. Í gildi frá 2008-01-23.
+
+Heimild: https://island.is/stjornartidindi/nr/f8cc6525-54db-416b-ac4b-0a73932e9b2b
+PDF: https://adverts.stjornartidindi.is/B_nr_45_2008.pdf
