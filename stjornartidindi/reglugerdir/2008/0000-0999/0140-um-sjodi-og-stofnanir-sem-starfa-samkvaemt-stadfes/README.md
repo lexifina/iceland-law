@@ -1,6 +1,6 @@
-# Reglugerð um sjóði og stofnanir sem starfa samkvæmt staðfestri skipulagsskrá, nr. 140/2008
+# REGLUGERÐ um sjóði og stofnanir sem starfa samkvæmt staðfestri skipulagsskrá.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0140-2008/d/2016-10-20>
-- Date: 2016-10-20 (date of the change in the Reglugerðasafn timeline for nr. 140/2008 (amend by reglugerð nr. 859/2016: Reglugerð um breytingu á reglugerð nr. 140/2008 um sjóði og stofnanir sem starfa samkvæmt staðfestri skipulagsskrá.))
-- Text layer: html
-- Units: 17
+Stjórnartíðindi, B deild, nr. 140/2008, útgefið 2008-02-12. Í gildi frá 2008-02-12.
+
+Heimild: https://island.is/stjornartidindi/nr/7a8a97b8-93b6-42cb-aee2-c4df97e749f2
+PDF: https://adverts.stjornartidindi.is/B_nr_140_2008.pdf
