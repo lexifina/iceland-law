@@ -1,6 +1,6 @@
-# Reglugerð um söfnunarkassa, nr. 320/2008
+# REGLUGERÐ um söfnunarkassa.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0320-2008/d/2018-04-24>
-- Date: 2018-04-24 (date of the change in the Reglugerðasafn timeline for nr. 320/2008 (amend by reglugerð nr. 398/2018: Reglugerð um breytingu á reglugerð um söfnunarkassa nr. 320/2008.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 320/2008, útgefið 2008-04-03. Í gildi frá 2008-04-03.
+
+Heimild: https://island.is/stjornartidindi/nr/959ac307-cd7c-48a1-b8ab-5c08e02d127d
+PDF: https://adverts.stjornartidindi.is/B_nr_320_2008.pdf
