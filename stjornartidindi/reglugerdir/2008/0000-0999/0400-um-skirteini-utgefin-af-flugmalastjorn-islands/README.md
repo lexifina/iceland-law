@@ -1,6 +1,6 @@
-# Reglugerð um skírteini útgefin af Flugmálastjórn Íslands, nr. 400/2008
+# REGLUGERÐ um skírteini útgefin af Flugmálastjórn Íslands.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0400-2008/d/2012-05-19>
-- Date: 2012-05-19 (date of the change in the Reglugerðasafn timeline for nr. 400/2008 (amend by reglugerð nr. 439/2012: Reglugerð um breytingu á reglugerð um skírteini útgefin af Flugmálastjórn Íslands, nr. 400/2008.))
-- Text layer: html
-- Units: full text (no article headings found)
+Stjórnartíðindi, B deild, nr. 400/2008, útgefið 2008-04-30. Í gildi frá 2008-04-30.
+
+Heimild: https://island.is/stjornartidindi/nr/f5a0fd62-ac53-45a6-99ca-05c9408dd868
+PDF: https://adverts.stjornartidindi.is/B_nr_400_2008.pdf
