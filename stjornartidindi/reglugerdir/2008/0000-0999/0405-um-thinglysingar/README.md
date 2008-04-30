@@ -1,6 +1,6 @@
-# Reglugerð um þinglýsingar, nr. 405/2008
+# REGLUGERÐ um þinglýsingar.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0405-2008/d/2015-01-01>
-- Date: 2015-01-01 (date of the change in the Reglugerðasafn timeline for nr. 405/2008 (amend by reglugerð nr. 1152/2014: Reglugerð um breytingar á reglugerðum er varða sérstök verkefni sýslumanna.) (1 January))
-- Text layer: html
-- Units: 13
+Stjórnartíðindi, B deild, nr. 405/2008, útgefið 2008-04-30. Í gildi frá 2008-04-30.
+
+Heimild: https://island.is/stjornartidindi/nr/6421ebe5-4d89-48c9-b68d-f447d5826c77
+PDF: https://adverts.stjornartidindi.is/B_nr_405_2008.pdf
