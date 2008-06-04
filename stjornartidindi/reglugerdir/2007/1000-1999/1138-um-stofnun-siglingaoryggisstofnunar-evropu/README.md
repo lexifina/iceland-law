@@ -1,6 +1,6 @@
-# Reglugerð um stofnun Siglingaöryggisstofnunar Evrópu.
+# Reglugerð um stofnun Siglingaöryggisstofnunar Evrópu, nr. 1138/2007
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1138-2007/original>
-- Date: 2007-12-04 (effectiveDate 2007-12-04 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2007-12-03))
+- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1138-2007/d/2008-06-04>
+- Date: 2008-06-04 (date of the change in the Reglugerðasafn timeline for nr. 1138/2007 (amend by reglugerð nr. 521/2008: Reglugerð um breytingu á reglugerð um stofnun Siglingaöryggisstofnunar Evrópu nr. 1138/2007.))
 - Text layer: html
 - Units: 3
