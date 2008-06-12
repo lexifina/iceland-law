@@ -1,6 +1,6 @@
-# Reglugerð um flutning líflamba milli landsvæða, nr. 550/2008
+# REGLUGERÐ um flutning líflamba milli landsvæða.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0550-2008/d/2026-03-18>
-- Date: 2026-03-18 (date of the change in the Reglugerðasafn timeline for nr. 550/2008 (repeal by reglugerð nr. 253/2026: Reglugerð um flutning sauð- og geitfjár yfir varnarlínur.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 550/2008, útgefið 2008-06-12. Í gildi frá 2008-06-12.
+
+Heimild: https://island.is/stjornartidindi/nr/1dc70928-7c3a-4ee3-a64d-316048493bb3
+PDF: https://adverts.stjornartidindi.is/B_nr_550_2008.pdf
