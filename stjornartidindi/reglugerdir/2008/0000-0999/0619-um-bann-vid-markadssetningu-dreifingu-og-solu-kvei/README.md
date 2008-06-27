@@ -1,6 +1,6 @@
-# Reglugerð um bann við markaðssetningu, dreifingu og sölu kveikjara án barnalæsingar og kveikjara með óhefðbundið útlit sem höfða sérstaklega til barna, nr. 619/2008
+# REGLUGERÐ um bann við markaðssetningu, dreifingu og sölu kveikjara án barnalæsingar og kveikjara með óhefðbundið útlit sem höfða sérstaklega til barna.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0619-2008/d/2016-11-05>
-- Date: 2016-11-05 (date of the change in the Reglugerðasafn timeline for nr. 619/2008 (amend by reglugerð nr. 908/2016: Reglugerð um breytingu á reglugerð nr. 619/2008, um bann við markaðssetningu, dreifingu og sölu kveikjara án barnalæsingar og kveikjara með óhefðbundið útlit se))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 619/2008, útgefið 2008-06-27. Í gildi frá 2008-06-27.
+
+Heimild: https://island.is/stjornartidindi/nr/949f5f9a-d01c-4d56-a2dc-a1106d751ebb
+PDF: https://adverts.stjornartidindi.is/B_nr_619_2008.pdf
