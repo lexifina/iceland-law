@@ -1,0 +1,3 @@
+Tollfrjáls farangur.
+
+Gildissvið kaflans.
