@@ -1,6 +1,6 @@
-# Reglugerð um afmörkun siglingaleiða, svæði sem ber að forðast og tilkynningaskyldu skipa fyrir Suðvesturlandi, nr. 524/2008
+# REGLUGERÐ um afmörkun siglingaleiða, svæði sem ber að forðast og tilkynningaskyldu skipa fyrir Suðvesturlandi.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0524-2008/d/2022-11-03>
-- Date: 2022-11-03 (date of the change in the Reglugerðasafn timeline for nr. 524/2008 (amend by reglugerð nr. 1195/2022: Reglugerð um breytingu á reglugerð nr. 524/2008 um afmörkun siglingaleiða, svæði sem ber að forðast og tilkynningaskyldu skipa fyrir Suðvesturlandi.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 524/2008, útgefið 2008-06-05. Í gildi frá 2008-07-01.
+
+Heimild: https://island.is/stjornartidindi/nr/51d1fbce-83a7-4778-9b05-0520b21ff853
+PDF: https://adverts.stjornartidindi.is/B_nr_524_2008.pdf
