@@ -1,6 +1,6 @@
-# Reglugerð um viðmiðun ISN2004, grunnstöðvanet og mælistöðvar til notkunar við landmælingar og kortagerð, nr. 685/2008
+# REGLUGERÐ um viðmiðun ISN2004, grunnstöðvanet og mælistöðvar til notkunar við landmælingar og kortagerð.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0685-2008/d/2008-07-16>
-- Date: 2008-07-16 (date of the change in the Reglugerðasafn timeline for nr. 685/2008 (amend by reglugerð nr. 696/2008: Reglugerð um breytingu á reglugerð nr. 685/2008 um viðmiðun ISN2004, grunnstöðvanet og mælistöðvar til notkunar við landmælingar og kortagerð.))
-- Text layer: html
-- Units: 17
+Stjórnartíðindi, B deild, nr. 685/2008, útgefið 2008-07-10. Í gildi frá 2008-07-10.
+
+Heimild: https://island.is/stjornartidindi/nr/93034f71-b082-4027-95af-55c49cb93d75
+PDF: https://adverts.stjornartidindi.is/B_nr_685_2008.pdf
