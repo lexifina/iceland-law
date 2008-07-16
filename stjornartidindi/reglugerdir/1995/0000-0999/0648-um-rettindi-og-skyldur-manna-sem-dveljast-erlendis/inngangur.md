@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um réttindi og skyldur manna, sem dveljast erlendis við nám, skv. ákvæðum laga um opinber gjöld.
+# Reglugerð um réttindi og skyldur manna, sem dveljast erlendis við nám, skv. ákvæðum laga um opinber gjöld
 
-Stjórnartíðindi B, nr. 648/1995, útgefið 1995-12-29.
+Stjórnartíðindi B, nr. 648/1995. Texti í gildi frá 2008-07-16 (breytt með reglugerð nr. 694/2008).
