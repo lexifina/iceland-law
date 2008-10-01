@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 7. maí 2002, sjá þó 23. gr. EES-samningurinn: tilskipun 96/29 og 97/43.
+Tóku gildi 7. maí 2002, sjá þó 23. gr. EES-samningurinn: tilskipun 96/29 og 97/43. Breytt með l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. Markmið og gildissvið.
