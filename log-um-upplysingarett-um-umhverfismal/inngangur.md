@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 3. maí 2006; EES-samningurinn: XX. viðauki tilskipun 2003/4/EB.
+Tóku gildi 3. maí 2006; EES-samningurinn: XX. viðauki tilskipun 2003/4/EB. Breytt með l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
