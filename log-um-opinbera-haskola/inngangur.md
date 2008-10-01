@@ -1,0 +1,11 @@
+# Inngangur
+
+# Lög um opinbera háskóla, nr. 85/2008
+
+2008 nr. 85 12. júní
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 20. júní 2008.
+
+## I. kafli. Gildissvið o.fl.
