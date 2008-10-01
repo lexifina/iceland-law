@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi.
 
-Tóku gildi 9. júní 1972. Breytt með l. 47/1990 (tóku gildi 31. maí 1990 nema 14. og 15. gr. sem tóku gildi 1. jan. 1991).
+Tóku gildi 9. júní 1972. Breytt með l. 47/1990 (tóku gildi 31. maí 1990 nema 14. og 15. gr. sem tóku gildi 1. jan. 1991) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
