@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 13. júní 1984. Breytt með l. 21/2001 (tóku gildi 16. maí 2001).
+Tóku gildi 13. júní 1984. Breytt með l. 21/2001 (tóku gildi 16. maí 2001) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
