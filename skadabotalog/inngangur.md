@@ -6,7 +6,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1993. Breytt með l. 42/1996 (tóku gildi 1. júlí 1996), l. 149/1997 (tóku gildi 14. jan. 1998), l. 37/1999 (tóku gildi 1. maí 1999) og l. 111/2000 (tóku gildi 1. jan. 2001).
+Tóku gildi 1. júlí 1993. Breytt með l. 42/1996 (tóku gildi 1. júlí 1996), l. 149/1997 (tóku gildi 14. jan. 1998), l. 37/1999 (tóku gildi 1. maí 1999), l. 111/2000 (tóku gildi 1. jan. 2001) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. Bætur fyrir líkamstjón.
 
