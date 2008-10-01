@@ -4,4 +4,4 @@
 
 1944 nr. 34 17. júní
 
-Tóku gildi 24. ágúst 1944. Breytt með l. 67/1998 (tóku gildi 24. júní 1998).
+Tóku gildi 24. ágúst 1944. Breytt með l. 67/1998 (tóku gildi 24. júní 1998) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
