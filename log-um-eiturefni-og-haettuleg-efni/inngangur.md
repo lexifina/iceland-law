@@ -6,7 +6,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1988. Breytt með l. 103/1988 (tóku gildi 30. des. 1988), l. 1/1992 (tóku gildi 27. jan. 1992 nema 13.–17. og 24. gr. sem tóku gildi 1. febr. 1992), l. 51/1993 (tóku gildi 27. maí 1993), l. 93/1995 (tóku gildi 30. júní 1995), l. 82/1998 (tóku gildi 1. okt. 1998), l. 44/1999 (tóku gildi 1. júlí 1999), l. 42/2001 (tóku gildi 13. júní 2001; EES-samningurinn: II. viðauki tilskipun 76/768/EBE), l. 68/2002 (tóku gildi 17. maí 2002; EES-samningurinn: XX. viðauki reglugerð 2037/2000), l. 164/2002 (tóku gildi 1. jan. 2003) og l. 96/2004 (tóku gildi 2. júlí 2004; EES-samningurinn: II. viðauki tilskipun 98/8/EB).
+Tóku gildi 1. júlí 1988. Breytt með l. 103/1988 (tóku gildi 30. des. 1988), l. 1/1992 (tóku gildi 27. jan. 1992 nema 13.–17. og 24. gr. sem tóku gildi 1. febr. 1992), l. 51/1993 (tóku gildi 27. maí 1993), l. 93/1995 (tóku gildi 30. júní 1995), l. 82/1998 (tóku gildi 1. okt. 1998), l. 44/1999 (tóku gildi 1. júlí 1999), l. 42/2001 (tóku gildi 13. júní 2001; EES-samningurinn: II. viðauki tilskipun 76/768/EBE), l. 68/2002 (tóku gildi 17. maí 2002; EES-samningurinn: XX. viðauki reglugerð 2037/2000), l. 164/2002 (tóku gildi 1. jan. 2003), l. 96/2004 (tóku gildi 2. júlí 2004; EES-samningurinn: II. viðauki tilskipun 98/8/EB) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. Upphafsákvæði.
 
