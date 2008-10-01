@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 27. maí 1993. Breytt með l. 10/1997 (tóku gildi 26. mars 1997) og l. 15/2000 (tóku gildi 28. apríl 2000).
+Tóku gildi 27. maí 1993. Breytt með l. 10/1997 (tóku gildi 26. mars 1997), l. 15/2000 (tóku gildi 28. apríl 2000) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 1. hluti. Gildissvið laganna.
