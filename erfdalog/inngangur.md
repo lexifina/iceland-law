@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi.
 
-Tóku gildi 28. september 1962. Breytt með l. 29/1985 (tóku gildi 14. júní 1985), l. 48/1989 (tóku gildi 1. júní 1989), l. 86/1989 (tóku gildi 14. júní 1989), l. 20/1991 (tóku gildi 1. júlí 1992), l. 91/1991 (tóku gildi 1. júlí 1992), l. 174/2000 (tóku gildi 1. jan. 2001) og l. 65/2006 (tóku gildi 27. júní 2006).
+Tóku gildi 28. september 1962. Breytt með l. 29/1985 (tóku gildi 14. júní 1985), l. 48/1989 (tóku gildi 1. júní 1989), l. 86/1989 (tóku gildi 14. júní 1989), l. 20/1991 (tóku gildi 1. júlí 1992), l. 91/1991 (tóku gildi 1. júlí 1992), l. 174/2000 (tóku gildi 1. jan. 2001), l. 65/2006 (tóku gildi 27. júní 2006) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. Um lögarf.
