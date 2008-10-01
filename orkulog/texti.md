@@ -4,7 +4,7 @@
 
 Ferill málsins á Alþingi.
 
-Tóku gildi 1. júlí 1967. Breytt með l. 84/1972 (tóku gildi 26. júní 1972), l. 51/1973 (tóku gildi 24. maí 1973), l. 60/1979 (tóku gildi 14. júní 1979), l. 32/1983 (tóku gildi 14. apríl 1983), l. 53/1985 (tóku gildi 1. júlí 1985), l. 107/1985 (tóku gildi 31. des. 1985), l. 48/1992 (tóku gildi 10. júní 1992; komu til framkvæmda skv. fyrirmælum í 5. gr.), l. 140/1996 (tóku gildi 1. jan. 1997 nema 1. gr. sem tók gildi 30. des. 1996), l. 83/1997 (tóku gildi 6. júní 1997), l. 57/1998 (tóku gildi 18. júní 1998), l. 35/1999 (tóku gildi 30. mars 1999), l. 49/1999 (tóku gildi 30. mars 1999), l. 78/2001 (tóku gildi 15. júní 2001), l. 64/2003 (tóku gildi 7. apríl 2003 en komu til framkvæmda 1. júlí sama ár), l. 87/2003 (breyting skv. lögunum tók gildi 1. júlí 2003), l. 135/2003 (tóku gildi 30. des. 2003), l. 65/2005 (tóku gildi 31. des. 2005) og l. 25/2006 (tóku gildi 3. maí 2006).
+Tóku gildi 1. júlí 1967. Breytt með l. 84/1972 (tóku gildi 26. júní 1972), l. 51/1973 (tóku gildi 24. maí 1973), l. 60/1979 (tóku gildi 14. júní 1979), l. 32/1983 (tóku gildi 14. apríl 1983), l. 53/1985 (tóku gildi 1. júlí 1985), l. 107/1985 (tóku gildi 31. des. 1985), l. 48/1992 (tóku gildi 10. júní 1992; komu til framkvæmda skv. fyrirmælum í 5. gr.), l. 140/1996 (tóku gildi 1. jan. 1997 nema 1. gr. sem tók gildi 30. des. 1996), l. 83/1997 (tóku gildi 6. júní 1997), l. 57/1998 (tóku gildi 18. júní 1998), l. 35/1999 (tóku gildi 30. mars 1999), l. 49/1999 (tóku gildi 30. mars 1999), l. 78/2001 (tóku gildi 15. júní 2001), l. 64/2003 (tóku gildi 7. apríl 2003 en komu til framkvæmda 1. júlí sama ár), l. 87/2003 (breyting skv. lögunum tók gildi 1. júlí 2003), l. 135/2003 (tóku gildi 30. des. 2003), l. 65/2005 (tóku gildi 31. des. 2005), l. 25/2006 (tóku gildi 3. maí 2006), l. 58/2008 (tóku gildi 11. júní 2008; koma til framkvæmda skv. fyrirmælum í 12. gr.) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. …
 
@@ -16,9 +16,11 @@ Tóku gildi 1. júlí 1967. Breytt með l. 84/1972 (tóku gildi 26. júní 1972)
 
 ## V. kafli. Um hitaveitur.
 
-[30. gr.] Ráðherra er heimilt að veita sveitarfélögum eða samtökum þeirra einkaleyfi, með þeim skilyrðum, sem lög þessi ákveða, til þess að starfrækja hitaveitur, sem annist dreifingu eða sölu heits vatns eða gufu til almenningsþarfa á tilteknu veitusvæði, frá jarðhitastöðvum eða hitunarstöðvum með öðrum orkugjafa. Þeir aðilar, sem nú hafa einkaleyfi til að starfrækja hitaveitu, skulu halda þeim rétti.
+[30. gr.] Ráðherra er heimilt að veita sveitarfélögum eða samtökum þeirra einkaleyfi, með þeim skilyrðum, sem lög þessi ákveða, til þess að starfrækja hitaveitur, sem annist dreifingu eða sölu heits vatns eða gufu til almenningsþarfa á tilteknu veitusvæði, frá jarðhitastöðvum eða hitunarstöðvum með öðrum orkugjafa. Þeir aðilar, sem nú hafa einkaleyfi til að starfrækja hitaveitu, skulu halda þeim rétti. [Hitaveitu sem dreifir heitu vatni eða gufu á grundvelli einkaleyfis er óheimilt að stunda aðra starfsemi en þá sem henni er nauðsynleg til að geta rækt skyldur sínar samkvæmt einkaleyfi eða öðrum sérleyfum og lögum þar að lútandi, sbr. þó 1. mgr. 14. gr. raforkulaga. Hitaveitu er þó heimilt að stunda aðra starfsemi sem hefur sambærilega stöðu. Stjórn hitaveitu skal vera sjálfstæð gagnvart öðrum fyrirtækjum sem stunda vinnslu, flutning eða sölu raforku eftir því sem nánar er ákveðið í samþykktum hennar.]
 
 [31. gr.] Einkaleyfi það, sem um ræðir í 27. gr., getur sveitarfélag, með samþykki ráðherra, framselt einstaklingum eða félögum að einhverju eða öllu leyti um ákveðið tímabil í senn með þeim skilyrðum og kvöðum, sem ástæður þykja til.
+
+[Hitaveita sem starfar á grundvelli einkaleyfis skal ávallt vera í meirihlutaeigu ríkis, sveitarfélaga og/eða fyrirtækja sem eru alfarið í eigu þessara aðila.]
 
 [32. gr.] Einkaleyfisumsókn samkvæmt 27. og 28. gr. skulu fylgja fullnægjandi uppdrættir að fyrirhugaðri hitaveitu, kostnaðaráætlun og rekstraráætlun.
 
