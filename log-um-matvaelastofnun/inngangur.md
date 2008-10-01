@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2006. Breytt með l. 60/2006 (tóku gildi 1. júlí 2006), l. 61/2006 (tóku gildi 1. júlí 2006) og l. 167/2007 (tóku gildi 1. jan. 2008).
+Tóku gildi 1. janúar 2006. Breytt með l. 60/2006 (tóku gildi 1. júlí 2006), l. 61/2006 (tóku gildi 1. júlí 2006), l. 167/2007 (tóku gildi 1. jan. 2008) og l. 81/2008 (tóku gildi 1. júlí 2008).
