@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 8. október 2004. EES-samningurinn: XVIII. viðauki tilskipun 2001/86/EB.
+Tóku gildi 8. október 2004. EES-samningurinn: XVIII. viðauki tilskipun 2001/86/EB. Breytt með l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. Markmið og gildissvið.
