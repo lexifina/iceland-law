@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi.
 
-Tóku gildi 24. maí 1973. Breytt með l. 75/1982 (tóku gildi 10. júní 1982).
+Tóku gildi 24. maí 1973. Breytt með l. 75/1982 (tóku gildi 10. júní 1982) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
