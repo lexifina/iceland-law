@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 25. júlí 2003. EES-samningurinn: XI. viðauki tilskipun 90/388/EB, 2002/19/EB, 2002/20/EB, 2002/21/EB og 2002/22/EB. Breytt með l. 172/2006 (tóku gildi 1. jan. 2007).
+Tóku gildi 25. júlí 2003. EES-samningurinn: XI. viðauki tilskipun 90/388/EB, 2002/19/EB, 2002/20/EB, 2002/21/EB og 2002/22/EB. Breytt með l. 172/2006 (tóku gildi 1. jan. 2007), l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008) og l. 117/2008 (tóku gildi 1. okt. 2008).
