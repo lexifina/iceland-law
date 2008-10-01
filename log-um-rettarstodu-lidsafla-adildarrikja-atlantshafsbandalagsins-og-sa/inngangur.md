@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 5. apríl 2007.
+Tóku gildi 5. apríl 2007. Breytt með l. 34/2008 (tóku gildi 31. maí 2008 nema ákvæði til bráðabirgða sem tók gildi 8. maí 2008).
