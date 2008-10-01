@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 13. júní 1984. Breytt með l. 73/1989 (tóku gildi 14. júní 1989), l. 15/1992 (tóku gildi 1. júlí 1992) og l. 41/2007 (tóku gildi 1. sept. 2007).
+Tóku gildi 13. júní 1984. Breytt með l. 73/1989 (tóku gildi 14. júní 1989), l. 15/1992 (tóku gildi 1. júlí 1992), l. 41/2007 (tóku gildi 1. sept. 2007) og l. 12/2008 (tóku gildi 1. apríl 2008).
