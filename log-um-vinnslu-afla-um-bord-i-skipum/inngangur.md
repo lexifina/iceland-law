@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 22. júní 1992. Breytt með l. 109/1993 (tóku gildi 3. nóv. 1993), l. 7/1996 (tóku gildi 1. okt. 1996), l. 58/1996 (tóku gildi 11. júní 1996), l. 34/2000 (tóku gildi 26. maí 2000) og l. 154/2002 (tóku gildi 30. des. 2002).
+Tóku gildi 22. júní 1992. Breytt með l. 109/1993 (tóku gildi 3. nóv. 1993), l. 7/1996 (tóku gildi 1. okt. 1996), l. 58/1996 (tóku gildi 11. júní 1996), l. 34/2000 (tóku gildi 26. maí 2000), l. 154/2002 (tóku gildi 30. des. 2002) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
