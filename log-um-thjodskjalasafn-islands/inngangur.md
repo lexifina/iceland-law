@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 11. júlí 1985. Breytt með l. 108/1988 (tóku gildi 1. jan. 1989), l. 71/1994 (tóku gildi 30. maí 1994), l. 50/1996 (tóku gildi 1. jan. 1997), l. 83/1997 (tóku gildi 6. júní 1997), l. 23/2006 (tóku gildi 3. maí 2006; EES-samningurinn: XX. viðauki tilskipun 2003/4/EB) og l. 36/2007 (tóku gildi 31. mars 2007).
+Tóku gildi 11. júlí 1985. Breytt með l. 108/1988 (tóku gildi 1. jan. 1989), l. 71/1994 (tóku gildi 30. maí 1994), l. 50/1996 (tóku gildi 1. jan. 1997), l. 83/1997 (tóku gildi 6. júní 1997), l. 23/2006 (tóku gildi 3. maí 2006; EES-samningurinn: XX. viðauki tilskipun 2003/4/EB), l. 36/2007 (tóku gildi 31. mars 2007) og l. 123/2008 (tóku gildi 1. okt. 2008).
