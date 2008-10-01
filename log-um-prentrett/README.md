@@ -1,6 +1,6 @@
 # Lög um prentrétt, nr. 57/1956
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316223727 of http://althingi.is/lagasafn/zip/130a/allt.zip (the Lagasafn edition 130a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/130a/1956057.html>
-- Date: 2004-03-01 (Lagasafn útgáfa 130a, 'Íslensk lög 1. mars 2004' (1 March 2004): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317001103 of http://althingi.is/lagasafn/zip/135b/allt.zip (the Lagasafn edition 135b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/135b/1956057.html>
+- Date: 2008-10-01 (Lagasafn útgáfa 135b, 'Íslensk lög 1. október 2008' (1 October 2008): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 31
