@@ -1,6 +1,6 @@
 # Lög um almannatryggingar, nr. 100/2007
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000202 of http://althingi.is/lagasafn/zip/135a/allt.zip (the Lagasafn edition 135a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/135a/2007100.html>
-- Date: 2008-01-01 (Lagasafn útgáfa 135a, 'Íslensk lög 1. janúar 2008' (1 January 2008): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317001103 of http://althingi.is/lagasafn/zip/135b/allt.zip (the Lagasafn edition 135b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/135b/2007100.html>
+- Date: 2008-10-01 (Lagasafn útgáfa 135b, 'Íslensk lög 1. október 2008' (1 October 2008): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
-- Units: 70
+- Units: 59
