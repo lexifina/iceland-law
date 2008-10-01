@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi.
 
-Tóku gildi 18. maí 1978. Breytt með l. 41/2007 (tóku gildi 1. sept. 2007).
+Tóku gildi 18. maí 1978. Breytt með l. 41/2007 (tóku gildi 1. sept. 2007), l. 12/2008 (tóku gildi 1. apríl 2008) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
