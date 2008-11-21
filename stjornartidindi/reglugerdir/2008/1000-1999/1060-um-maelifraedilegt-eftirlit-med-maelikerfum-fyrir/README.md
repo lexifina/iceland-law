@@ -1,6 +1,6 @@
-# Reglugerð um mælifræðilegt eftirlit með mælikerfum fyrir eldsneytisskammtara, tankbifreiðar og mjólk, nr. 1060/2008
+# REGLUGERÐ um mælifræðilegt eftirlit með mælikerfum fyrir eldsneytisskammtara, tankbifreiðar og mjólk.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/1060-2008/d/2009-03-06>
-- Date: 2009-03-06 (date of the change in the Reglugerðasafn timeline for nr. 1060/2008 (amend by reglugerð nr. 252/2009: Reglugerð um breytingu á reglugerðum er varða mælifræðilegt eftirlit.))
-- Text layer: html
-- Units: 25
+Stjórnartíðindi, B deild, nr. 1060/2008, útgefið 2008-11-21. Í gildi frá 2008-11-21.
+
+Heimild: https://island.is/stjornartidindi/nr/715480fa-df57-43b7-bbe4-82faeb8e8794
+PDF: https://adverts.stjornartidindi.is/B_nr_1060_2008.pdf
