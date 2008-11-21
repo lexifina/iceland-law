@@ -1,6 +1,6 @@
-# Reglugerð um mælifræðilegt eftirlit með vatnsmælum, nr. 1062/2008
+# REGLUGERÐ um mælifræðilegt eftirlit með vatnsmælum.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/1062-2008/d/2023-10-13>
-- Date: 2023-10-13 (date of the change in the Reglugerðasafn timeline for nr. 1062/2008 (amend by reglugerð nr. 1072/2023: Reglugerð um breytingu á reglugerð nr. 1062/2008, um mælifræðilegt eftirlit með vatnsmælum, með síðari breytingum.))
-- Text layer: html
-- Units: 26
+Stjórnartíðindi, B deild, nr. 1062/2008, útgefið 2008-11-21. Í gildi frá 2008-11-21.
+
+Heimild: https://island.is/stjornartidindi/nr/7724064d-a740-422d-82d2-21f109717ebd
+PDF: https://adverts.stjornartidindi.is/B_nr_1062_2008.pdf
