@@ -1,6 +1,6 @@
-# Reglugerð um innritun nemenda í framhaldsskóla, nr. 1150/2008
+# REGLUGERÐ um innritun nemenda í framhaldsskóla.
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/1150-2008/d/2018-06-21>
-- Date: 2018-06-21 (date of the change in the Reglugerðasafn timeline for nr. 1150/2008 (amend by reglugerð nr. 634/2018: Reglugerð um breytingu á reglugerð um innritun nemenda í framhaldsskóla, nr. 1150/2008, ásamt síðari breytingum.))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 1150/2008, útgefið 2008-12-19. Í gildi frá 2008-12-19.
+
+Heimild: https://island.is/stjornartidindi/nr/24634547-5300-4303-9f66-a1439a709b30
+PDF: https://adverts.stjornartidindi.is/B_nr_1150_2008.pdf
