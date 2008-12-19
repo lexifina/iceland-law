@@ -1,6 +1,6 @@
-# Reglugerð um gerð gæðavísa sem notaðir eru til að meta gæði og árangur innan heilbrigðisþjónustunnar, nr. 1148/2008
+# REGLUGERÐ um gerð gæðavísa sem notaðir eru til að meta gæði og árangur innan heilbrigðisþjónustunnar.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1148-2008/d/2017-07-08>
-- Date: 2017-07-08 (date of the change in the Reglugerðasafn timeline for nr. 1148/2008 (amend by reglugerð nr. 615/2017: Reglugerð um (1.) breytingu á reglugerð nr. 1148/2008 um gerð gæðavísa sem notaðir eru til að meta gæði og árangur innan heilbrigðisþjónustunnar.))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 1148/2008, útgefið 2008-12-19. Í gildi frá 2008-12-19.
+
+Heimild: https://island.is/stjornartidindi/nr/ec98ae7d-1e50-442c-9d32-768269cbed94
+PDF: https://adverts.stjornartidindi.is/B_nr_1148_2008.pdf
