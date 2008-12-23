@@ -1,6 +1,6 @@
-# Reglugerð um löggæsluskilríki Landhelgisgæslu Íslands, nr. 1170/2008
+# REGLUGERÐ um löggæsluskilríki Landhelgisgæslu Íslands.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/1170-2008/d/2012-03-03>
-- Date: 2012-03-03 (date of the change in the Reglugerðasafn timeline for nr. 1170/2008 (amend by reglugerð nr. 219/2012: Reglugerð um breyting á reglugerð nr. 1170 10. desember 2008, um löggæsluskilríki Landhelgisgæslu Íslands.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 1170/2008, útgefið 2008-12-23. Í gildi frá 2008-12-23.
+
+Heimild: https://island.is/stjornartidindi/nr/69d5099b-7888-48b9-bd25-aff5d76e5f9e
+PDF: https://adverts.stjornartidindi.is/B_nr_1170_2008.pdf
