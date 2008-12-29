@@ -1,6 +1,6 @@
-# Reglugerð um gæði og öryggi við meðhöndlun frumna og vefja úr mönnum, nr. 1188/2008
+# REGLUGERÐ um gæði og öryggi við meðhöndlun frumna og vefja úr mönnum.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1188-2008/d/2017-05-31>
-- Date: 2017-05-31 (date of the change in the Reglugerðasafn timeline for nr. 1188/2008 (amend by reglugerð nr. 453/2017: Reglugerð um (2.) breytingu á reglugerð nr. 1188/2008 um gæði og öryggi við meðhöndlun frumna og vefja úr mönnum.))
-- Text layer: html
-- Units: 30
+Stjórnartíðindi, B deild, nr. 1188/2008, útgefið 2008-12-29. Í gildi frá 2008-12-29.
+
+Heimild: https://island.is/stjornartidindi/nr/abc34b35-af59-4124-8c31-cf3dabdf74cf
+PDF: https://adverts.stjornartidindi.is/B_nr_1188_2008.pdf
