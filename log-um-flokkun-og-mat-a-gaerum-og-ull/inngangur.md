@@ -6,7 +6,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1990. Breytt með l. 144/1995 (tóku gildi 1. jan. 1996; komu til framkvæmda skv. fyrirmælum í 59. gr.), l. 73/1996 (tóku gildi 19. júní 1996), l. 140/1996 (tóku gildi 1. jan. 1997 nema 1. gr. sem tók gildi 30. des. 1996), l. 48/2002 (tóku gildi 7. maí 2002) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 1. júlí 1990. Breytt með l. 144/1995 (tóku gildi 1. jan. 1996; komu til framkvæmda skv. fyrirmælum í 59. gr.), l. 73/1996 (tóku gildi 19. júní 1996), l. 140/1996 (tóku gildi 1. jan. 1997 nema 1. gr. sem tók gildi 30. des. 1996), l. 48/2002 (tóku gildi 7. maí 2002) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. Um flokkun, meðferð og sölumat á gærum.
 
