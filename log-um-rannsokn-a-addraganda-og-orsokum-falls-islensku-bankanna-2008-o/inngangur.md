@@ -1,0 +1,11 @@
+# Inngangur
+
+# Lög um rannsókn á aðdraganda og orsökum falls íslensku bankanna 2008 og tengdra atburða, nr. 142/2008
+
+2008 nr. 142 17. desember
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 18. desember 2008.
+
+## I. kafli. Markmið rannsóknar.
