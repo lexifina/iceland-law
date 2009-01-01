@@ -4,6 +4,6 @@
 
 1975 nr. 37 26. maí
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 11. júní 1975. Breytt með l. 83/1997 (tóku gildi 6. júní 1997).
