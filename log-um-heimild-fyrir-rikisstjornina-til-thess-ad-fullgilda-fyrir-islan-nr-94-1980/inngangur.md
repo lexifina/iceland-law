@@ -4,6 +4,6 @@
 
 1980 nr. 94 31. desember
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 2. janúar 1981. Breytt með l. 24/1990 (tóku gildi 18. maí 1990).
