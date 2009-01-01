@@ -1,0 +1,9 @@
+# Inngangur
+
+# Lög um heimild til fjárhagslegrar fyrirgreiðslu úr ríkissjóði í tengslum við málshöfðun fyrir erlendum dómstólum vegna íþyngjandi stjórnvaldsákvarðana erlendra stjórnvalda á tímabilinu 1. október til 1. desember 2008, nr. 172/2008
+
+2008 nr. 172 29. desember
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. janúar 2009.
