@@ -2,7 +2,7 @@
 
 1968 nr. 10 1. apríl
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 24. apríl 1968.
 
