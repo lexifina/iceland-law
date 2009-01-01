@@ -4,7 +4,7 @@
 
 1965 nr. 38 11. maí
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 12. júní 1965. Breytt með l. 51/1978 (tóku gildi 6. júní 1978) og l. 83/1997 (tóku gildi 6. júní 1997).
 
