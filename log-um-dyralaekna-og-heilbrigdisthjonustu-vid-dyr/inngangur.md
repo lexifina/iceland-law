@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 1999. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003), l. 49/2004 (tóku gildi 14. júní 2004), l. 76/2005 (tóku gildi 1. jan. 2006), l. 167/2007 (tóku gildi 1. jan. 2008) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 1. janúar 1999. Breytt með l. 72/2003 (tóku gildi 10. apríl 2003), l. 49/2004 (tóku gildi 14. júní 2004), l. 76/2005 (tóku gildi 1. jan. 2006), l. 167/2007 (tóku gildi 1. jan. 2008), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008) og l. 173/2008 (tóku gildi 1. jan. 2009; komu til framkvæmda skv. fyrirmælum í 20. gr.).
 
 ## I. kafli. Almenn ákvæði.
