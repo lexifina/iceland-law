@@ -4,4 +4,4 @@
 
 1990 nr. 95 28. september
 
-Upphaflega l. 41/1975. Tóku gildi 11. júní 1975. Endurútgefin, sbr. 6. gr. l. 48/1990, sem l. 95/1990. Breytt með l. 41/2007 (tóku gildi 1. sept. 2007), l. 12/2008 (tóku gildi 1. apríl 2008) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Upphaflega l. 41/1975. Tóku gildi 11. júní 1975. Endurútgefin, sbr. 6. gr. l. 48/1990, sem l. 95/1990. Breytt með l. 41/2007 (tóku gildi 1. sept. 2007), l. 12/2008 (tóku gildi 1. apríl 2008) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
