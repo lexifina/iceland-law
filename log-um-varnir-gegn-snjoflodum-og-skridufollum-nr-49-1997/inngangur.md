@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 29. maí 1997. Breytt með l. 71/2000 (tóku gildi 2. júní 2000), l. 44/2003 (tóku gildi 3. apríl 2003), l. 167/2007 (tóku gildi 1. jan. 2008), l. 41/2008 (tóku gildi 5. júní 2008 nema 2. gr. sem tekur gildi 1. jan. 2009), l. 82/2008 (tóku gildi 1. júní 2008, birt í Stjtíð. 19. júní 2008) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 29. maí 1997. Breytt með l. 71/2000 (tóku gildi 2. júní 2000), l. 44/2003 (tóku gildi 3. apríl 2003), l. 167/2007 (tóku gildi 1. jan. 2008), l. 41/2008 (tóku gildi 5. júní 2008 nema 2. gr. sem tók gildi 1. jan. 2009), l. 82/2008 (tóku gildi 1. júní 2008, birt í Stjtíð. 19. júní 2008) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
