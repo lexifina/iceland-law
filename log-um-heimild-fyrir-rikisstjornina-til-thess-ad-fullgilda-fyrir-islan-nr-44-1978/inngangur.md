@@ -4,6 +4,6 @@
 
 1978 nr. 44 10. maí
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 6. júní 1978.
