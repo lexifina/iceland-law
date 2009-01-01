@@ -4,6 +4,6 @@
 
 1966 nr. 74 13. maí
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 14. október 1966.
