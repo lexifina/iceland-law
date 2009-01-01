@@ -4,6 +4,6 @@
 
 1974 nr. 58 21. maí
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 5. júní 1974.
