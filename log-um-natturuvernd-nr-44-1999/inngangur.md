@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1999. Breytt með l. 140/2001 (tóku gildi 31. des. 2001), l. 90/2002 (tóku gildi 1. jan. 2003), l. 164/2002 (tóku gildi 1. jan. 2003), l. 74/2005 (tóku gildi 1. okt. 2005), l. 20/2006 (taka gildi 1. nóv. 2008), l. 104/2006 (tóku gildi 30. júní 2006), l. 60/2007 (tóku gildi 1. maí 2007), l. 66/2007 (tóku gildi 4. apríl 2007) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 1. júlí 1999. Breytt með l. 140/2001 (tóku gildi 31. des. 2001), l. 90/2002 (tóku gildi 1. jan. 2003), l. 164/2002 (tóku gildi 1. jan. 2003), l. 74/2005 (tóku gildi 1. okt. 2005), l. 20/2006 (taka gildi 1. júlí 2010), l. 104/2006 (tóku gildi 30. júní 2006), l. 60/2007 (tóku gildi 1. maí 2007), l. 66/2007 (tóku gildi 4. apríl 2007) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
