@@ -4,7 +4,7 @@
 
 1976 nr. 112 31. desember
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 31. desember 1976. Breytt með l. 40/1981 (tóku gildi 9. júní 1981) og l. 87/1989 (tóku gildi 1. jan. 1990).
 
