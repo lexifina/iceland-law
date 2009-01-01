@@ -2,7 +2,7 @@
 
 1968 nr. 6 5. apríl
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 7. apríl 1968 kl. 01.00.
 
