@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. október 2004, sjá þó ákvæði 30. gr. Breytt með l. 17/2005 (tóku gildi 31. mars 2005), l. 26/2005 (tóku gildi 25. maí 2005), l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006), l. 143/2006 (tóku gildi 1. jan. 2007), l. 167/2007 (tóku gildi 1. jan. 2008) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 1. október 2004, sjá þó ákvæði 30. gr. Breytt með l. 17/2005 (tóku gildi 31. mars 2005), l. 26/2005 (tóku gildi 25. maí 2005), l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006), l. 143/2006 (tóku gildi 1. jan. 2007), l. 167/2007 (tóku gildi 1. jan. 2008) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. Heimildir til sölu fasteigna, fyrirtækja og skipa.
