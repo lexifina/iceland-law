@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. október 2001, sjá þó 60. gr. EES-samningurinn: XVII. viðauki tilskipun 98/71/EB. Breytt með l. 76/2002 (tóku gildi 17. maí 2002), l. 54/2004 (tóku gildi 14. júní 2004), l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006), l. 167/2007 (tóku gildi 1. jan. 2008) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 1. október 2001, sjá þó 60. gr. EES-samningurinn: XVII. viðauki tilskipun 98/71/EB. Breytt með l. 76/2002 (tóku gildi 17. maí 2002), l. 54/2004 (tóku gildi 14. júní 2004), l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006), l. 167/2007 (tóku gildi 1. jan. 2008) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. Almenn ákvæði.
