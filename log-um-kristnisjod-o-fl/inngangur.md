@@ -4,7 +4,7 @@
 
 1970 nr. 35 9. maí
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 1. júlí 1970. Breytt með l. 4/1984 (tóku gildi 22. mars 1984), l. 25/1985 (tóku gildi 14. júní 1985), l. 62/1990 (tóku gildi 1. júlí 1990), l. 137/1993 (tóku gildi 1. jan. 1994) og l. 78/1997 (tóku gildi 1. jan. 1998).
 
