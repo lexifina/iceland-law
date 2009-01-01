@@ -4,6 +4,6 @@
 
 1979 nr. 19 1. maí
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 2. maí 1979.
