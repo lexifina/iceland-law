@@ -4,6 +4,6 @@
 
 1965 nr. 25 21. apríl
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 12. júní 1965. Breytt með l. 60/1974 (tóku gildi 11. júní 1974), l. 10/1983 (tóku gildi 25. mars 1983) og l. 50/2006 (tóku gildi 1. júlí 2006).
