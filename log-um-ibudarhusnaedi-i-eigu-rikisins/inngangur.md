@@ -4,6 +4,6 @@
 
 1968 nr. 27 25. apríl
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 1. júlí 1968. Breytt með l. 134/1996 (tóku gildi 30. des. 1996).
