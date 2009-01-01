@@ -1,6 +1,6 @@
-# Reglugerð um fjárhæðir frítekjumarka (tekjumarka) almannatrygginga og félagslegrar aðstoðar, nr. 1190/2008
+# REGLUGERÐ um fjárhæðir frítekjumarka (tekjumarka) almannatrygginga og félagslegrar aðstoðar.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/1190-2008/d/2009-07-21>
-- Date: 2009-07-21 (date of the change in the Reglugerðasafn timeline for nr. 1190/2008 (amend by reglugerð nr. 633/2009: Reglugerð um (1.) breytingu á reglugerð nr. 1190/2008 um fjárhæðir frítekjumarka (tekjumarka) almannatrygginga og félagslegrar aðstoðar.))
-- Text layer: html
-- Units: 5
+Stjórnartíðindi, B deild, nr. 1190/2008, útgefið 2008-12-30. Í gildi frá 2009-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/4e1332fa-d8a6-4f6d-a237-a22b6452213c
+PDF: https://adverts.stjornartidindi.is/B_nr_1190_2008.pdf
