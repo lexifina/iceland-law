@@ -4,6 +4,6 @@
 
 1966 nr. 22 16. apríl
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 6. maí 1966.
