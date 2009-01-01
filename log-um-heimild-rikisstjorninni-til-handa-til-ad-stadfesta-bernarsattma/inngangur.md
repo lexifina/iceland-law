@@ -4,6 +4,6 @@
 
 1972 nr. 80 31. maí
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 26. júní 1972.
