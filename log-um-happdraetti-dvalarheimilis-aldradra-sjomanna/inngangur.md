@@ -4,6 +4,6 @@
 
 1973 nr. 16 13. apríl
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 14. maí 1973. Breytt með l. 53/1976 (tóku gildi 11. júní 1976), l. 24/1987 (tóku gildi 30. apríl 1987), l. 21/1997 (tóku gildi 30. apríl 1997), l. 129/2004 (tóku gildi 31. des. 2005) og l. 147/2007 (tóku gildi 29. des. 2007).
