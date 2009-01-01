@@ -1,0 +1,11 @@
+# Inngangur
+
+# Lög um þjónustu- og þekkingarmiðstöð fyrir blinda, sjónskerta og daufblinda einstaklinga, nr. 160/2008
+
+2008 nr. 160 23. desember
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. janúar 2009.
+
+## I. kafli. Hlutverk, markmið, skipulag, stjórn og orðskýringar.
