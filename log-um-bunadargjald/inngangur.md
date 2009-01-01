@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 1998; komu til framkvæmda skv. fyrirmælum í 7. gr. Breytt með l. 139/1997 (tóku gildi 1. jan. 1998), l. 112/1999 (tóku gildi 1. jan. 2000), l. 59/2002 (tóku gildi 17. maí 2002; komu til framkvæmda skv. fyrirmælum í 5. gr.), l. 166/2002 (tóku gildi 30. des. 2002), l. 129/2004 (tóku gildi 31. des. 2005) og l. 120/2005 (tóku gildi 1. jan. 2006; komu til framkvæmda skv. fyrirmælum í 4. gr.).
+Tóku gildi 1. janúar 1998; komu til framkvæmda skv. fyrirmælum í 7. gr. Breytt með l. 139/1997 (tóku gildi 1. jan. 1998), l. 112/1999 (tóku gildi 1. jan. 2000), l. 59/2002 (tóku gildi 17. maí 2002; komu til framkvæmda skv. fyrirmælum í 5. gr.), l. 166/2002 (tóku gildi 30. des. 2002), l. 129/2004 (tóku gildi 31. des. 2005), l. 120/2005 (tóku gildi 1. jan. 2006; komu til framkvæmda skv. fyrirmælum í 4. gr.) og l. 145/2008 (tóku gildi 20. des. 2008).
