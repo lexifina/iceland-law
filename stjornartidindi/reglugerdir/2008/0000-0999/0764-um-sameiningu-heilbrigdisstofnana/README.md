@@ -1,6 +1,6 @@
-# Reglugerð um sameiningu heilbrigðisstofnana, nr. 764/2008
+# REGLUGERÐ um sameiningu heilbrigðisstofnana.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0764-2008/d/2009-06-30>
-- Date: 2009-06-30 (date of the change in the Reglugerðasafn timeline for nr. 764/2008 (amend by reglugerð nr. 562/2009: Reglugerð um (3.) breytingu á reglugerð nr. 764/2008 um sameiningu heilbrigðisstofnana.))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 764/2008, útgefið 2008-07-30. Í gildi frá 2009-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/163e0abf-2166-451d-ab5f-15795bafa400
+PDF: https://adverts.stjornartidindi.is/B_nr_764_2008.PDF
