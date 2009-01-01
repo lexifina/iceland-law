@@ -4,6 +4,6 @@
 
 1963 nr. 32 26. apríl
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 15. maí 1963.
