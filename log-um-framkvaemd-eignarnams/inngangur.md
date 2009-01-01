@@ -4,6 +4,6 @@
 
 1973 nr. 11 6. apríl
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 14. maí 1973. Breytt með l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 61/2006 (tóku gildi 1. júlí 2006) og l. 83/2008 (taka gildi 1. jan. 2009 nema 22. gr. sem tók gildi 20. júní 2008).
+Tóku gildi 14. maí 1973. Breytt með l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 61/2006 (tóku gildi 1. júlí 2006) og l. 83/2008 (tóku gildi 1. jan. 2009 nema 22. gr. sem tók gildi 20. júní 2008).
