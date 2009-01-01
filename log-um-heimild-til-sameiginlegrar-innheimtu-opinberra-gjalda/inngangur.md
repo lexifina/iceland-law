@@ -4,6 +4,6 @@
 
 1962 nr. 68 27. apríl
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 16. maí 1962.
