@@ -4,6 +4,6 @@
 
 1981 nr. 29 26. maí
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 9. júní 1981. Breytt með l. 79/2004 (tóku gildi 1. jan. 2005).
