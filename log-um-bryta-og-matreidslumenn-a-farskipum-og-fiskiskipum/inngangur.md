@@ -4,6 +4,6 @@
 
 1961 nr. 50 29. mars
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 2. maí 1961. Breytt með l. 31/1966 (tóku gildi 14. maí 1966).
