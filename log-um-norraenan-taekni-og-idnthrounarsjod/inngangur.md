@@ -4,6 +4,6 @@
 
 1973 nr. 54 25. apríl
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 24. maí 1973.
