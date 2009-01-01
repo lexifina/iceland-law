@@ -1,6 +1,6 @@
-# Reglugerð um greiðslur úr Fæðingarorlofssjóði og greiðslu fæðingarstyrks, nr. 1218/2008
+# REGLUGERÐ um greiðslur úr Fæðingarorlofssjóði og greiðslu fæðingarstyrks.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/1218-2008/d/2022-12-29>
-- Date: 2022-12-29 (date of the change in the Reglugerðasafn timeline for nr. 1218/2008 (repeal by reglugerð nr. 1510/2022: Reglugerð um fjárhæðir greiðslna úr Fæðingarorlofssjóði og greiðslu fæðingarstyrks.))
-- Text layer: html
-- Units: 25
+Stjórnartíðindi, B deild, nr. 1218/2008, útgefið 2008-12-31. Í gildi frá 2009-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/fdd5436e-ca9c-449d-96d9-1599a4fbc31d
+PDF: https://adverts.stjornartidindi.is/B_nr_1218_2008.pdf
