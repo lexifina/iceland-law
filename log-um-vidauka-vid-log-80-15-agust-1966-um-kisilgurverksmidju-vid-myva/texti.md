@@ -2,7 +2,7 @@
 
 1969 nr. 48 17. maí
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 10. júní 1969.
 
