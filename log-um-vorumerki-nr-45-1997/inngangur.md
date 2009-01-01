@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júní 1997. Breytt með l. 67/1998 (tóku gildi 24. júní 1998), l. 82/1998 (tóku gildi 1. okt. 1998), l. 13/2000 (tóku gildi 28. apríl 2000), l. 54/2004 (tóku gildi 14. júní 2004) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 1. júní 1997. Breytt með l. 67/1998 (tóku gildi 24. júní 1998), l. 82/1998 (tóku gildi 1. okt. 1998), l. 13/2000 (tóku gildi 28. apríl 2000), l. 54/2004 (tóku gildi 14. júní 2004) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. Almenn ákvæði.
