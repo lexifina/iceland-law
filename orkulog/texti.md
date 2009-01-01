@@ -2,9 +2,9 @@
 
 1967 nr. 58 29. apríl
 
-Ferill málsins á Alþingi.
+Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1967. Breytt með l. 84/1972 (tóku gildi 26. júní 1972), l. 51/1973 (tóku gildi 24. maí 1973), l. 60/1979 (tóku gildi 14. júní 1979), l. 32/1983 (tóku gildi 14. apríl 1983), l. 53/1985 (tóku gildi 1. júlí 1985), l. 107/1985 (tóku gildi 31. des. 1985), l. 48/1992 (tóku gildi 10. júní 1992; komu til framkvæmda skv. fyrirmælum í 5. gr.), l. 140/1996 (tóku gildi 1. jan. 1997 nema 1. gr. sem tók gildi 30. des. 1996), l. 83/1997 (tóku gildi 6. júní 1997), l. 57/1998 (tóku gildi 18. júní 1998), l. 35/1999 (tóku gildi 30. mars 1999), l. 49/1999 (tóku gildi 30. mars 1999), l. 78/2001 (tóku gildi 15. júní 2001), l. 64/2003 (tóku gildi 7. apríl 2003 en komu til framkvæmda 1. júlí sama ár), l. 87/2003 (breyting skv. lögunum tók gildi 1. júlí 2003), l. 135/2003 (tóku gildi 30. des. 2003), l. 65/2005 (tóku gildi 31. des. 2005), l. 25/2006 (tóku gildi 3. maí 2006), l. 58/2008 (tóku gildi 11. júní 2008; koma til framkvæmda skv. fyrirmælum í 12. gr.) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 1. júlí 1967. Breytt með l. 84/1972 (tóku gildi 26. júní 1972), l. 51/1973 (tóku gildi 24. maí 1973), l. 60/1979 (tóku gildi 14. júní 1979), l. 32/1983 (tóku gildi 14. apríl 1983), l. 53/1985 (tóku gildi 1. júlí 1985), l. 107/1985 (tóku gildi 31. des. 1985), l. 48/1992 (tóku gildi 10. júní 1992; komu til framkvæmda skv. fyrirmælum í 5. gr.), l. 140/1996 (tóku gildi 1. jan. 1997 nema 1. gr. sem tók gildi 30. des. 1996), l. 83/1997 (tóku gildi 6. júní 1997), l. 57/1998 (tóku gildi 18. júní 1998), l. 35/1999 (tóku gildi 30. mars 1999), l. 49/1999 (tóku gildi 30. mars 1999), l. 78/2001 (tóku gildi 15. júní 2001), l. 64/2003 (tóku gildi 7. apríl 2003 en komu til framkvæmda 1. júlí sama ár), l. 87/2003 (breyting skv. lögunum tók gildi 1. júlí 2003), l. 135/2003 (tóku gildi 30. des. 2003), l. 65/2005 (tóku gildi 31. des. 2005), l. 25/2006 (tóku gildi 3. maí 2006), l. 58/2008 (tóku gildi 11. júní 2008; koma til framkvæmda skv. fyrirmælum í 12. gr.) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
 
 ## I. kafli. …
 
@@ -72,6 +72,6 @@ Rétt á bæjarstjórn eða hreppsnefnd að kaupa slíka hitaveitu eftir mati, e
 
 [82. gr.] Nánari ákvæði um framkvæmd þessara laga skal setja í reglugerð, þar á meðal ákvæði um skyldu einstaklinga, fyrirtækja og stofnana til að láta Orkustofnun í té skýrslur um atriði, er orkumál varða og Orkustofnun þarf á að halda til að geta sinnt hlutverki sínu; um skyldu til samningsgerðar um samrekstur orkuvera, þar sem tveir eða fleiri aðilar annast vinnslu raforku inn á samtengt kerfi.
 
-[83. gr.] Með mál út af brotum á lögum þessum og reglugerðum samkvæmt þeim skal farið að hætti opinberra mála.
+[83. gr.] …
 
 [Ákvæði til bráðabirgða. …]
