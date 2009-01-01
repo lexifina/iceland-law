@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 13. júní 1984. Breytt með l. 15/1992 (tóku gildi 1. júlí 1992), l. 116/1993 (tóku gildi 1. jan. 1994; EES-samningurinn: VII. viðauki tilskipun 80/154/EBE og 80/155/EBE), l. 76/2002 (tóku gildi 17. maí 2002), l. 93/2002 (tóku gildi 31. maí 2002), l. 72/2003 (tóku gildi 10. apríl 2003), l. 41/2007 (tóku gildi 1. sept. 2007), l. 12/2008 (tóku gildi 1. apríl 2008) og l. 88/2008 (taka gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 13. júní 1984. Breytt með l. 15/1992 (tóku gildi 1. júlí 1992), l. 116/1993 (tóku gildi 1. jan. 1994; EES-samningurinn: VII. viðauki tilskipun 80/154/EBE og 80/155/EBE), l. 76/2002 (tóku gildi 17. maí 2002), l. 93/2002 (tóku gildi 31. maí 2002), l. 72/2003 (tóku gildi 10. apríl 2003), l. 41/2007 (tóku gildi 1. sept. 2007), l. 12/2008 (tóku gildi 1. apríl 2008) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
