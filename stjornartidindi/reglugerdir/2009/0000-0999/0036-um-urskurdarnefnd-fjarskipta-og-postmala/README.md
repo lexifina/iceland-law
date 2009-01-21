@@ -1,6 +1,6 @@
-# Reglugerð um úrskurðarnefnd fjarskipta- og póstmála, nr. 36/2009
+# REGLUGERÐ um úrskurðarnefnd fjarskipta- og póstmála.
 
-- Source: Háskóla-, iðnaðar- og nýsköpunarráðuneyti, <https://island.is/reglugerdir/nr/0036-2009/d/2014-06-20>
-- Date: 2014-06-20 (date of the change in the Reglugerðasafn timeline for nr. 36/2009 (amend by reglugerð nr. 581/2014: Reglugerð um breytingu á reglugerð um úrskurðarnefnd fjarskipta- og póstmála, nr. 36/2009.))
-- Text layer: html
-- Units: 20
+Stjórnartíðindi, B deild, nr. 36/2009, útgefið 2009-01-21. Í gildi frá 2009-01-21.
+
+Heimild: https://island.is/stjornartidindi/nr/c016438f-f728-4bd9-b660-87f3422f19dc
+PDF: https://adverts.stjornartidindi.is/B_nr_36_2009.pdf
