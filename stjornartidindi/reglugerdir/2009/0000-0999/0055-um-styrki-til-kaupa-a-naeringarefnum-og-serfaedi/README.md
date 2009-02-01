@@ -1,6 +1,6 @@
-# Reglugerð um styrki til kaupa á næringarefnum og sérfæði, nr. 55/2009
+# REGLUGERÐ um styrki til kaupa á næringarefnum og sérfæði.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0055-2009/d/2022-09-17>
-- Date: 2022-09-17 (date of the change in the Reglugerðasafn timeline for nr. 55/2009 (amend by reglugerð nr. 1047/2022: Reglugerð um (7.) breytingu á reglugerð nr. 55/2009 um styrki til kaupa á næringarefnum og sérfæði.))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 55/2009, útgefið 2009-01-27. Í gildi frá 2009-02-01.
+
+Heimild: https://island.is/stjornartidindi/nr/885bd9f4-b0d8-451f-b92d-4cace8285084
+PDF: https://adverts.stjornartidindi.is/B_nr_55_2009.pdf
