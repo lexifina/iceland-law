@@ -1,6 +1,6 @@
-# Reglugerð um alþjóðlegar öryggisaðgerðir varðandi gereyðingarvopn, nr. 123/2009
+# REGLUGERÐ um alþjóðlegar öryggisaðgerðir varðandi gereyðingarvopn.
 
-- Source: Utanríkisráðuneyti, <https://island.is/reglugerdir/nr/0123-2009/d/2009-03-27>
-- Date: 2009-03-27 (date of the change in the Reglugerðasafn timeline for nr. 123/2009 (amend by reglugerð nr. 325/2009: Reglugerð um breyting á reglugerð nr. 123/2009 um alþjóðlegar öryggisaðgerðir varðandi gereyðingarvopn.))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 123/2009, útgefið 2009-02-06. Í gildi frá 2009-02-06.
+
+Heimild: https://island.is/stjornartidindi/nr/1ab274ad-0971-404a-87e2-12a3e932ef69
+PDF: https://adverts.stjornartidindi.is/B_nr_123_2009.pdf
