@@ -1,6 +1,6 @@
-# Reglugerð um framkvæmd alþjóðlegra þvingunaraðgerða, nr. 119/2009
+# REGLUGERÐ um framkvæmd alþjóðlegra þvingunaraðgerða.
 
-- Source: Utanríkisráðuneyti, <https://island.is/reglugerdir/nr/0119-2009/d/2010-04-10>
-- Date: 2010-04-10 (date of the change in the Reglugerðasafn timeline for nr. 119/2009 (amend by reglugerð nr. 298/2010: Reglugerð um breyting á reglugerð um framkvæmd alþjóðlegra þvingunaraðgerða nr. 119/2009.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 119/2009, útgefið 2009-02-06. Í gildi frá 2009-02-06.
+
+Heimild: https://island.is/stjornartidindi/nr/3d262449-3715-46e5-98a3-415c78ea35b0
+PDF: https://adverts.stjornartidindi.is/B_nr_119_2009.pdf
