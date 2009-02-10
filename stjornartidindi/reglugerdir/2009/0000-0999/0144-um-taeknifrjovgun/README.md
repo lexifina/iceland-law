@@ -1,6 +1,6 @@
-# Reglugerð um tæknifrjóvgun, nr. 144/2009
+# REGLUGERÐ um tæknifrjóvgun.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0144-2009/d/2023-06-29>
-- Date: 2023-06-29 (date of the change in the Reglugerðasafn timeline for nr. 144/2009 (amend by reglugerð nr. 670/2023: Reglugerð um (2.) breytingu á reglugerð nr. 144/2009 um tæknifrjóvgun.))
-- Text layer: html
-- Units: 17
+Stjórnartíðindi, B deild, nr. 144/2009, útgefið 2009-02-10. Í gildi frá 2009-02-10.
+
+Heimild: https://island.is/stjornartidindi/nr/4b087991-756c-4e5d-9679-0d843af835c9
+PDF: https://adverts.stjornartidindi.is/B_nr_144_2009.pdf
