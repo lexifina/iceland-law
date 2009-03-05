@@ -1,6 +1,6 @@
-# Reglugerð um mælifræðilegt eftirlit með sjálfvirkum vogum, nr. 253/2009
+# REGLUGERÐ um mælifræðilegt eftirlit með sjálfvirkum vogum.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0253-2009/d/2009-05-21>
-- Date: 2009-05-21 (date of the change in the Reglugerðasafn timeline for nr. 253/2009 (amend by reglugerð nr. 467/2009: Reglugerð um breytingu á reglugerðum er varða mælifræðilegt eftirlit.))
-- Text layer: html
-- Units: 27
+Stjórnartíðindi, B deild, nr. 253/2009, útgefið 2009-03-05. Í gildi frá 2009-03-05.
+
+Heimild: https://island.is/stjornartidindi/nr/08b43fb4-3de6-41c6-bff3-cdd4b02fa24b
+PDF: https://adverts.stjornartidindi.is/B_nr_253_2009.pdf
