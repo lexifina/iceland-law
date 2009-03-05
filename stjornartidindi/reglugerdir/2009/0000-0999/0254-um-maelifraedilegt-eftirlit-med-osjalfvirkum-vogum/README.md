@@ -1,6 +1,6 @@
-# Reglugerð um mælifræðilegt eftirlit með ósjálfvirkum vogum, nr. 254/2009
+# REGLUGERÐ um mælifræðilegt eftirlit með ósjálfvirkum vogum.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0254-2009/d/2012-08-23>
-- Date: 2012-08-23 (date of the change in the Reglugerðasafn timeline for nr. 254/2009 (amend by reglugerð nr. 712/2012: Reglugerð um breytingu á reglugerð nr. 254/2009, um mælifræðilegt eftirlit með ósjálfvirkum vogum.))
-- Text layer: html
-- Units: 26
+Stjórnartíðindi, B deild, nr. 254/2009, útgefið 2009-03-05. Í gildi frá 2009-03-05.
+
+Heimild: https://island.is/stjornartidindi/nr/fdad6533-7c8c-4fc2-a8fc-cf69dcab60d1
+PDF: https://adverts.stjornartidindi.is/B_nr_254_2009.pdf
