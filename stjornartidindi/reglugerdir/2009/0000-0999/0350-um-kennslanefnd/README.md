@@ -1,6 +1,6 @@
-# Reglugerð um kennslanefnd, nr. 350/2009
+# REGLUGERÐ um kennslanefnd.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0350-2009/d/2024-04-09>
-- Date: 2024-04-09 (date of the change in the Reglugerðasafn timeline for nr. 350/2009 (amend by reglugerð nr. 416/2024: Reglugerð um breytingu á reglugerð nr. 350/2009 um kennslanefnd.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 350/2009, útgefið 2009-04-06. Í gildi frá 2009-04-06.
+
+Heimild: https://island.is/stjornartidindi/nr/176427b9-1e1e-4407-bd63-807e0b93a792
+PDF: https://adverts.stjornartidindi.is/B_nr_350_2009.pdf
