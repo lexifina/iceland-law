@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um öryggisþjónustu.
+# Reglugerð um öryggisþjónustu
 
-Stjórnartíðindi B, nr. 340/1997, útgefið 1997-06-09.
+Stjórnartíðindi B, nr. 340/1997. Texti í gildi frá 2009-04-25 (breytt með reglugerð nr. 401/2009).
