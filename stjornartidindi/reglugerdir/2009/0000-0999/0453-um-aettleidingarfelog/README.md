@@ -1,6 +1,6 @@
-# Reglugerð um ættleiðingarfélög, nr. 453/2009
+# REGLUGERÐ um ættleiðingarfélög.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0453-2009/d/2023-10-01>
-- Date: 2023-10-01 (date of the change in the Reglugerðasafn timeline for nr. 453/2009 (amend by reglugerð nr. 1031/2023: Reglugerð um breytingu á reglugerð um ættleiðingarfélög nr. 453/2009.))
-- Text layer: html
-- Units: 22
+Stjórnartíðindi, B deild, nr. 453/2009, útgefið 2009-05-12. Í gildi frá 2009-05-12.
+
+Heimild: https://island.is/stjornartidindi/nr/c0f8b241-1706-4a2b-9997-7d65e9ae3b51
+PDF: https://adverts.stjornartidindi.is/B_nr_453_2009.pdf
