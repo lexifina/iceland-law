@@ -1,6 +1,6 @@
-# Reglugerð um Nýsköpunarsjóð atvinnulífsins, nr. 451/2009
+# REGLUGERÐ um Nýsköpunarsjóð atvinnulífsins.
 
-- Source: Háskóla-, iðnaðar- og nýsköpunarráðuneyti, <https://island.is/reglugerdir/nr/0451-2009/d/2013-05-01>
-- Date: 2013-05-01 (date of the change in the Reglugerðasafn timeline for nr. 451/2009 (amend by reglugerð nr. 393/2013: Reglugerð um breytingu á reglugerð nr. 451/2009 um Nýsköpunarsjóð atvinnulífsins.))
-- Text layer: html
-- Units: 5
+Stjórnartíðindi, B deild, nr. 451/2009, útgefið 2009-05-12. Í gildi frá 2009-05-12.
+
+Heimild: https://island.is/stjornartidindi/nr/ba74d692-547e-4ad3-b124-d8be1a9bacf9
+PDF: https://adverts.stjornartidindi.is/B_nr_451_2009.pdf
