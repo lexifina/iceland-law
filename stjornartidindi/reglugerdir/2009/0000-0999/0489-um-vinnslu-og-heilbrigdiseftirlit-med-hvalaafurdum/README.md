@@ -1,6 +1,6 @@
-# Reglugerð um vinnslu og heilbrigðiseftirlit með hvalaafurðum, nr. 489/2009
+# REGLUGERÐ um vinnslu og heilbrigðiseftirlit með hvalaafurðum.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0489-2009/d/2018-05-29>
-- Date: 2018-05-29 (date of the change in the Reglugerðasafn timeline for nr. 489/2009 (amend by reglugerð nr. 533/2018: Reglugerð um (1.) breytingu á reglugerð nr. 489/2009 um vinnslu og heilbrigðiseftirlit með hvalaafurðum.))
-- Text layer: html
-- Units: 23
+Stjórnartíðindi, B deild, nr. 489/2009, útgefið 2009-05-29. Í gildi frá 2009-05-29.
+
+Heimild: https://island.is/stjornartidindi/nr/ff77a884-e6b6-4085-a6f5-e8f1bd350145
+PDF: https://adverts.stjornartidindi.is/B_nr_489_2009.pdf
