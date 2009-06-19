@@ -1,6 +1,6 @@
-# Reglugerð um heimakennslu á grunnskólastigi, nr. 531/2009
+# REGLUGERÐ um heimakennslu á grunnskólastigi.
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/0531-2009/d/2018-11-08>
-- Date: 2018-11-08 (date of the change in the Reglugerðasafn timeline for nr. 531/2009 (amend by reglugerð nr. 971/2018: Reglugerð um breytingu á reglugerð nr. 531/2009 um heimakennslu á grunnskólastigi.))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 531/2009, útgefið 2009-06-19. Í gildi frá 2009-06-19.
+
+Heimild: https://island.is/stjornartidindi/nr/e0309764-1df8-46c8-a037-a4f6f7613332
+PDF: https://adverts.stjornartidindi.is/B_nr_531_2009.pdf
