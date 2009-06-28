@@ -1,6 +1,6 @@
-# Reglugerð um íslensk vegabréf, nr. 560/2009
+# REGLUGERÐ um íslensk vegabréf.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0560-2009/d/2024-10-11>
-- Date: 2024-10-11 (date of the change in the Reglugerðasafn timeline for nr. 560/2009 (amend by reglugerð nr. 1125/2024: Reglugerð um breytingu á reglugerð um íslensk vegabréf nr. 560/2009.))
-- Text layer: html
-- Units: 25
+Stjórnartíðindi, B deild, nr. 560/2009, útgefið 2009-06-26. Í gildi frá 2009-06-28.
+
+Heimild: https://island.is/stjornartidindi/nr/97a521cd-ebe6-41df-9a38-50a9f10b74e2
+PDF: https://adverts.stjornartidindi.is/B_nr_560_2009.pdf
