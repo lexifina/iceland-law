@@ -1,6 +1,6 @@
-# Reglugerð um útreikning, endurreikning og uppgjör tekjutengdra bóta og vistunarframlags, nr. 598/2009
+# REGLUGERÐ um útreikning, endurreikning og uppgjör tekjutengdra bóta og vistunarframlags.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/0598-2009/d/2020-01-01>
-- Date: 2020-01-01 (date of the change in the Reglugerðasafn timeline for nr. 598/2009 (amend by reglugerð nr. 1128/2019: Reglugerð um (3.) breytingu á reglugerð nr. 598/2009 um útreikning, endurreikning og uppgjör tekjutengdra bóta og vistunarframlags.) (1 January))
-- Text layer: html
-- Units: 19
+Stjórnartíðindi, B deild, nr. 598/2009, útgefið 2009-07-09. Í gildi frá 2009-07-09.
+
+Heimild: https://island.is/stjornartidindi/nr/aaf921b4-0d7f-4a94-8239-a33438d0ba47
+PDF: https://adverts.stjornartidindi.is/B_nr_598_2009.pdf
