@@ -1,6 +1,6 @@
-# Reglugerð um mat og eftirlit í grunnskólum og upplýsingaskyldu sveitarstjórna um skólahald, nr. 658/2009
+# REGLUGERÐ um mat og eftirlit í grunnskólum og upplýsingaskyldu sveitarstjórna um skólahald.
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/0658-2009/d/2018-11-08>
-- Date: 2018-11-08 (date of the change in the Reglugerðasafn timeline for nr. 658/2009 (amend by reglugerð nr. 973/2018: Reglugerð um breytingu á reglugerð nr. 658/2009 um mat og eftirlit í grunnskólum og upplýsingaskyldu sveitarstjórna um skólahald.))
-- Text layer: html
-- Units: 7
+Stjórnartíðindi, B deild, nr. 658/2009, útgefið 2009-07-24. Í gildi frá 2009-07-24.
+
+Heimild: https://island.is/stjornartidindi/nr/29550f50-0871-4f7a-9d86-4e2de6892e5f
+PDF: https://adverts.stjornartidindi.is/B_nr_658_2009.pdf
