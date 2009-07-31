@@ -1,6 +1,6 @@
-# Reglugerð um raforkuvirki, nr. 678/2009
+# REGLUGERÐ um raforkuvirki.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0678-2009/d/2022-02-16>
-- Date: 2022-02-16 (date of the change in the Reglugerðasafn timeline for nr. 678/2009 (amend by reglugerð nr. 148/2022: Reglugerð um (9.) breytingu á reglugerð nr. 678/2009 um raforkuvirki.))
-- Text layer: html
-- Units: 14
+Stjórnartíðindi, B deild, nr. 678/2009, útgefið 2009-07-31. Í gildi frá 2009-07-31.
+
+Heimild: https://island.is/stjornartidindi/nr/3e6ab417-49ad-4a92-8e7a-5de791654e3e
+PDF: https://adverts.stjornartidindi.is/B_nr_678_2009.pdf
