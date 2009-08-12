@@ -1,6 +1,6 @@
-# Reglugerð um sveinspróf, nr. 698/2009
+# REGLUGERÐ um sveinspróf.
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/0698-2009/d/2018-05-04>
-- Date: 2018-05-04 (date of the change in the Reglugerðasafn timeline for nr. 698/2009 (amend by reglugerð nr. 430/2018: Reglugerð um breytingu á reglugerð um sveinspróf nr. 698/2009.))
-- Text layer: html
-- Units: 21
+Stjórnartíðindi, B deild, nr. 698/2009, útgefið 2009-08-12. Í gildi frá 2009-08-12.
+
+Heimild: https://island.is/stjornartidindi/nr/7809d7cf-44f2-46c3-9ad3-f10c66815897
+PDF: https://adverts.stjornartidindi.is/B_nr_698_2009.pdf
