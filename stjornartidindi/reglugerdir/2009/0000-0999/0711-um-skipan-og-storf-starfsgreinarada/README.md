@@ -1,6 +1,6 @@
-# Reglugerð um skipan og störf starfsgreinaráða, nr. 711/2009
+# REGLUGERÐ um skipan og störf starfsgreinaráða.
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/0711-2009/d/2019-05-24>
-- Date: 2019-05-24 (date of the change in the Reglugerðasafn timeline for nr. 711/2009 (amend by reglugerð nr. 479/2019: Reglugerð um breyting á reglugerð um skipan og störf starfsgreinaráða, nr. 711/2009.))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 711/2009, útgefið 2009-08-19. Í gildi frá 2009-08-19.
+
+Heimild: https://island.is/stjornartidindi/nr/627f7d82-1245-4a48-832f-ff2279f9a454
+PDF: https://adverts.stjornartidindi.is/B_nr_711_2009.pdf
