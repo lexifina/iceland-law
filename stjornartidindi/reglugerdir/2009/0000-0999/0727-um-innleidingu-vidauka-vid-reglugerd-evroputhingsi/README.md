@@ -1,6 +1,6 @@
-# Reglugerð um innleiðingu viðauka við reglugerð Evrópuþingsins og ráðsins (EB) nr. 2006/2004 frá 27. október 2004 um samvinnu milli innlendra yfirvalda sem bera ábyrgð á framkvæmd laga um neytendavernd (reglugerð um samvinnu um neytendavernd), nr. 727/2009
+# REGLUGERÐ um innleiðingu viðauka við reglugerð Evrópuþingsins og ráðsins (EB) nr. 2006/2004 frá 27. október 2004 um samvinnu milli innlendra yfirvalda sem bera ábyrgð á framkvæmd laga um neytendavernd (reglugerð um samvinnu um neytendavernd)
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0727-2009/d/2013-04-24>
-- Date: 2013-04-24 (date of the change in the Reglugerðasafn timeline for nr. 727/2009 (amend by reglugerð nr. 357/2013: Reglugerð um breytingu á reglugerð nr. 727/2009, um innleiðingu viðauka við reglugerð Evrópuþingsins og ráðsins (EB) nr. 2006/2004 frá 27. október 2004 um samvi))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 727/2009, útgefið 2009-08-26. Í gildi frá 2009-08-26.
+
+Heimild: https://island.is/stjornartidindi/nr/e03ab3b0-21c0-4e15-93af-6a93a7c9df79
+PDF: https://adverts.stjornartidindi.is/B_nr_727_2009.pdf
