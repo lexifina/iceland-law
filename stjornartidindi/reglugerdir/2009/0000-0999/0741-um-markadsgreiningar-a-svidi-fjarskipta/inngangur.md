@@ -1,0 +1,1 @@
+Gildissvið, markmið og skilgreiningar.
