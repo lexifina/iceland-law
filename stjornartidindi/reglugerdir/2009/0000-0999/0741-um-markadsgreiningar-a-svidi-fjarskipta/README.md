@@ -1,6 +1,6 @@
-# Reglugerð um markaðsgreiningar á sviði fjarskipta, nr. 741/2009
+# REGLUGERÐ um markaðsgreiningar á sviði fjarskipta.
 
-- Source: Háskóla-, iðnaðar- og nýsköpunarráðuneyti, <https://island.is/reglugerdir/nr/0741-2009/d/2023-06-10>
-- Date: 2023-06-10 (date of the change in the Reglugerðasafn timeline for nr. 741/2009 (repeal by reglugerð nr. 556/2023: Reglugerð um markaðsgreiningar á sviði fjarskipta.))
-- Text layer: html
-- Units: 25
+Stjórnartíðindi, B deild, nr. 741/2009, útgefið 2009-09-01. Í gildi frá 2009-09-01.
+
+Heimild: https://island.is/stjornartidindi/nr/a5248792-48ae-4b74-8e7f-c7b5b281aeea
+PDF: https://adverts.stjornartidindi.is/B_nr_741_2009.pdf
