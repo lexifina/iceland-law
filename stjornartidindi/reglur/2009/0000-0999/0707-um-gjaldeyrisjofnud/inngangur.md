@@ -1,0 +1,1 @@
+Með tilvísun til 13. gr. laga nr. 36/2001 um Seðlabanka Íslands, svo og 8. gr. laga nr. 87/1992 um gjaldeyrismál, hefur Seðlabanki Íslands sett eftirfarandi reglur um gjaldeyrisjöfnuð fjármálafyrirtækja og annarra sem leyfi hafa til milligöngu um gjaldeyrisviðskipti.
