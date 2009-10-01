@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 16. apríl 2002. EES-samningurinn: XI. viðauki tilskipun 2000/31/EB. Breytt með l. 62/2005 (tóku gildi 1. júlí 2005), l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006) og l. 34/2007 (tóku gildi 30. mars 2007).
+Tóku gildi 16. apríl 2002. EES-samningurinn: XI. viðauki tilskipun 2000/31/EB. Breytt með l. 62/2005 (tóku gildi 1. júlí 2005), l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006), l. 34/2007 (tóku gildi 30. mars 2007) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem taka gildi 1. jan. 2010).
 
 ## I. kafli. Almenn ákvæði.
