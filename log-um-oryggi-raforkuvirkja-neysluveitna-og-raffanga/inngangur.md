@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 30. desember 1996. Breytt með l. 62/2005 (tóku gildi 1. júlí 2005), l. 34/2007 (tóku gildi 30. mars 2007), l. 46/2008 (tóku gildi 6. júní 2008) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 30. desember 1996. Breytt með l. 62/2005 (tóku gildi 1. júlí 2005), l. 34/2007 (tóku gildi 30. mars 2007), l. 46/2008 (tóku gildi 6. júní 2008), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008) og l. 29/2009 (tóku gildi 2. apríl 2009).
 
 ## I. kafli. Gildissvið og skilgreiningar.
