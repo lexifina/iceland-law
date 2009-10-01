@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2005. Breytt með l. 34/2007 (tóku gildi 30. mars 2007), l. 57/2007 (tóku gildi 3. apríl 2007), l. 50/2008 (tóku gildi 7. júní 2008; EES-samningurinn: IX. viðauki tilskipun 2005/29/EB) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 1. júlí 2005. Breytt með l. 34/2007 (tóku gildi 30. mars 2007), l. 57/2007 (tóku gildi 3. apríl 2007), l. 50/2008 (tóku gildi 7. júní 2008; EES-samningurinn: IX. viðauki tilskipun 2005/29/EB), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem taka gildi 1. jan. 2010).
 
 ## I. kafli. Almenn ákvæði.
