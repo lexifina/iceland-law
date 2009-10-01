@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 7. apríl 2003 en komu til framkvæmda 1. júlí sama ár, sjá þó breytingar með l. 89/2004. EES-samningurinn: IV. viðauki tilskipun 96/92/EB. Breytt með l. 89/2004 (tóku gildi 2. júlí 2004), l. 149/2004 (tóku gildi 30. des. 2004), l. 30/2008 (tóku gildi 19. apríl 2008; EES-samningurinn: IV. viðauki tilskipun 2001/77/EB), l. 58/2008 (tóku gildi 11. júní 2008; koma til framkvæmda skv. fyrirmælum í 12. gr.), l. 67/2008 (tóku gildi 12. júní 2008) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 7. apríl 2003 en komu til framkvæmda 1. júlí sama ár, sjá þó breytingar með l. 89/2004. EES-samningurinn: IV. viðauki tilskipun 96/92/EB. Breytt með l. 89/2004 (tóku gildi 2. júlí 2004), l. 149/2004 (tóku gildi 30. des. 2004), l. 30/2008 (tóku gildi 19. apríl 2008; EES-samningurinn: IV. viðauki tilskipun 2001/77/EB), l. 58/2008 (tóku gildi 11. júní 2008; komu til framkvæmda skv. fyrirmælum í 12. gr.), l. 67/2008 (tóku gildi 12. júní 2008), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008) og l. 30/2009 (tóku gildi 4. apríl 2009).
 
 ## I. kafli. Markmið og gildissvið.
