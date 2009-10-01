@@ -4,6 +4,6 @@
 
 2001 nr. 6 6. febrúar
 
-Upphaflega l. 94/1976. Tóku gildi 23. júlí 1976. Endurútgefin, sbr. 17. gr. l. 47/2000, sem l. 6/2001. Breytt með l. 61/2001 (tóku gildi 13. júní 2001), l. 139/2004 (tóku gildi 1. jan. 2005), l. 50/2006 (tóku gildi 1. júlí 2006), l. 178/2006 (tóku gildi 1. jan. 2007), l. 165/2007 (tóku gildi 1. jan. 2008), l. 83/2008 (tóku gildi 1. jan. 2009 nema 22. gr. sem tók gildi 20. júní 2008) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Upphaflega l. 94/1976. Tóku gildi 23. júlí 1976. Endurútgefin, sbr. 17. gr. l. 47/2000, sem l. 6/2001. Breytt með l. 61/2001 (tóku gildi 13. júní 2001), l. 139/2004 (tóku gildi 1. jan. 2005), l. 50/2006 (tóku gildi 1. júlí 2006), l. 178/2006 (tóku gildi 1. jan. 2007), l. 165/2007 (tóku gildi 1. jan. 2008), l. 83/2008 (tóku gildi 1. jan. 2009 nema 22. gr. sem tók gildi 20. júní 2008), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem taka gildi 1. jan. 2010).
 
 ## I. kafli. Markmið, skilgreiningar og söfnun skráningaratriða.
