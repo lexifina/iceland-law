@@ -1,6 +1,6 @@
 # Lög um iðnaðarmálagjald, nr. 134/1993
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316234846 of http://althingi.is/lagasafn/zip/132a/allt.zip (the Lagasafn edition 132a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/132a/1993134.html>
-- Date: 2006-02-01 (Lagasafn útgáfa 132a, 'Íslensk lög 1. febrúar 2006' (1 February 2006): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316205403 of http://althingi.is/lagasafn/zip/137/allt.zip (the Lagasafn edition 137 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/137/1993134.html>
+- Date: 2009-10-01 (Lagasafn útgáfa 137, 'Íslensk lög 1. október 2009' (1 October 2009): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 4
