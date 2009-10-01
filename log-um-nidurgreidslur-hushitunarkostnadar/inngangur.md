@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 17. maí 2002. Breytt með l. 58/2004 (tóku gildi 15. júní 2004), l. 86/2006 (tóku gildi 30. júní 2006) og l. 83/2008 (tóku gildi 1. jan. 2009 nema 22. gr. sem tók gildi 20. júní 2008).
+Tóku gildi 17. maí 2002. Breytt með l. 58/2004 (tóku gildi 15. júní 2004), l. 86/2006 (tóku gildi 30. júní 2006), l. 83/2008 (tóku gildi 1. jan. 2009 nema 22. gr. sem tók gildi 20. júní 2008) og l. 41/2009 (tóku gildi 8. apríl 2009).
 
 ## I. kafli. Almenn ákvæði.
