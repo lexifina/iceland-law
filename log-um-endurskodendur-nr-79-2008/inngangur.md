@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2009. EES-samningurinn: XXII. viðauki tilskipun 2006/43/EB.
+Tóku gildi 1. janúar 2009. EES-samningurinn: XXII. viðauki tilskipun 2006/43/EB. Breytt með l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem taka gildi 1. jan. 2010).
 
 ## I. kafli. Almenn ákvæði.
