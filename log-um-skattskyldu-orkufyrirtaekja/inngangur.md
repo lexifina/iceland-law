@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 30. maí 2005; koma til framkvæmda skv. fyrirmælum í 8. gr.
+Tóku gildi 30. maí 2005; komu til framkvæmda skv. fyrirmælum í 8. gr.
 
 ## I. kafli. Gildissvið og skilgreining.
