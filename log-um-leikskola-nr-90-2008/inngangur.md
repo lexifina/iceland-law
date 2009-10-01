@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2008.
+Tóku gildi 1. júlí 2008. Breytt með l. 38/2009 (tóku gildi 8. apríl 2009).
 
 ## I. kafli. Gildissvið og markmið.
