@@ -1,6 +1,6 @@
 # Lög um eftirlaun forseta Íslands, ráðherra, alþingismanna og hæstaréttardómara, nr. 141/2003
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316235824 of http://althingi.is/lagasafn/zip/132b/allt.zip (the Lagasafn edition 132b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/132b/2003141.html>
-- Date: 2006-10-01 (Lagasafn útgáfa 132b, 'Íslensk lög 1. október 2006' (1 October 2006): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316205403 of http://althingi.is/lagasafn/zip/137/allt.zip (the Lagasafn edition 137 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/137/2003141.html>
+- Date: 2009-10-01 (Lagasafn útgáfa 137, 'Íslensk lög 1. október 2009' (1 October 2009): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 23
