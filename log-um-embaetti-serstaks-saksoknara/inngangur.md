@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 12. desember 2008.
+Tóku gildi 12. desember 2008. Breytt með l. 25/2009 (tóku gildi 1. apríl 2009) og l. 80/2009 (tóku gildi 7. ágúst 2009).
