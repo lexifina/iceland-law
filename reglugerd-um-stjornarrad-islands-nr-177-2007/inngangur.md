@@ -4,4 +4,4 @@
 
 2007 nr. 177 31. desember
 
-Tók gildi 1. janúar 2008, birt í Stjtíð 2. janúar 2008.
+Tók gildi 1. janúar 2008, birt í Stjtíð 2. janúar 2008. Breytt með rg. A 101/2009 (tók gildi 1. okt. 2009).
