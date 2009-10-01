@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. október 2008 nema 12. tölul. 59. gr. sem tók gildi 25. september 2008; koma til framkvæmda skv. fyrirmælum í 2. mgr. 56. gr. Breytt með l. 173/2008 (tóku gildi 1. jan. 2009; komu til framkvæmda skv. fyrirmælum í 20. gr.).
+Tóku gildi 1. október 2008 nema 12. tölul. 59. gr. sem tók gildi 25. september 2008; koma til framkvæmda skv. fyrirmælum í 2. mgr. 56. gr. Breytt með l. 173/2008 (tóku gildi 1. jan. 2009; komu til framkvæmda skv. fyrirmælum í 20. gr.) og l. 55/2009 (tóku gildi 1. maí 2009).
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
