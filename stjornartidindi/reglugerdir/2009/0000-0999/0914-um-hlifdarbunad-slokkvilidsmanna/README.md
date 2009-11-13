@@ -1,6 +1,6 @@
-# Reglugerð um hlífðarbúnað slökkviliðsmanna, nr. 914/2009
+# REGLUGERÐ um hlífðarbúnað slökkviliðsmanna.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0914-2009/d/2021-12-01>
-- Date: 2021-12-01 (date of the change in the Reglugerðasafn timeline for nr. 914/2009 (amend by reglugerð nr. 1355/2021: Reglugerð um breytingu á reglugerð nr. 914/2009 um hlífðarbúnað slökkviliðsmanna.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 914/2009, útgefið 2009-11-13. Í gildi frá 2009-11-13.
+
+Heimild: https://island.is/stjornartidindi/nr/da5e6b4f-0e93-4f15-9e1c-afd363a42fa6
+PDF: https://adverts.stjornartidindi.is/B_nr_914_2009.pdf
