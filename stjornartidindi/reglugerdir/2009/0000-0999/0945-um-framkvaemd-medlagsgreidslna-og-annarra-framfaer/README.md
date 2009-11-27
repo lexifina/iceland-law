@@ -1,6 +1,6 @@
-# Reglugerð um framkvæmd meðlagsgreiðslna og annarra framfærsluframlaga, nr. 945/2009
+# REGLUGERÐ um framkvæmd meðlagsgreiðslna og annarra framfærsluframlaga.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/0945-2009/d/2023-05-26>
-- Date: 2023-05-26 (date of the change in the Reglugerðasafn timeline for nr. 945/2009 (amend by reglugerð nr. 498/2023: Reglugerð um breytingu á reglugerð nr. 945/2009 um framkvæmd meðlagsgreiðslna og annarra framfærsluframlaga.))
-- Text layer: html
-- Units: 17
+Stjórnartíðindi, B deild, nr. 945/2009, útgefið 2009-11-27. Í gildi frá 2009-11-27.
+
+Heimild: https://island.is/stjornartidindi/nr/c81cb566-7252-43db-aba7-e33836c33009
+PDF: https://adverts.stjornartidindi.is/B_nr_945_2009.pdf
