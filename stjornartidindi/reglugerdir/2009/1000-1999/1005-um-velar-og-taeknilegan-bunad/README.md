@@ -1,6 +1,6 @@
-# Reglugerð um vélar og tæknilegan búnað, nr. 1005/2009
+# REGLUGERÐ um vélar og tæknilegan búnað.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/1005-2009/d/2017-03-08>
-- Date: 2017-03-08 (date of the change in the Reglugerðasafn timeline for nr. 1005/2009 (amend by reglugerð nr. 181/2017: Reglugerð um breytingu á reglugerð nr. 1005/2009, um vélar og tæknilegan búnað.))
-- Text layer: html
-- Units: 18
+Stjórnartíðindi, B deild, nr. 1005/2009, útgefið 2009-12-21. Í gildi frá 2009-12-29.
+
+Heimild: https://island.is/stjornartidindi/nr/78466787-c0c1-4fcc-a229-0da5b141f4e9
+PDF: https://adverts.stjornartidindi.is/B_nr_1005_2009.pdf
