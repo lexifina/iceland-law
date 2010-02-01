@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 10. apríl 2003, sjá þó 28. gr. EES-samningurinn: XVIII. viðauki tilskipun 80/987/EBE. Breytt með l. 129/2004 (tóku gildi 31. des. 2005), l. 131/2005 (tóku gildi 1. jan. 2006), l. 167/2006 (tóku gildi 1. jan. 2007), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 131/2008 (tóku gildi 21. nóv. 2008) og l. 70/2009 (tóku gildi 30. júní 2009 nema 1.–3. gr., 12.–26. gr. og brbákv. V og VI sem tóku gildi 1. júlí 2009, 4. gr. sem tók gildi 1. sept. 2009 og brbákv. IV sem tók gildi 16. júní 2009; komu til framkvæmda skv. fyrirmælum í 29. gr., sbr. og l. 97/2009 (tóku gildi 3. sept. 2009)).
+Tóku gildi 10. apríl 2003, sjá þó 28. gr. EES-samningurinn: XVIII. viðauki tilskipun 80/987/EBE. Breytt með l. 129/2004 (tóku gildi 31. des. 2005), l. 131/2005 (tóku gildi 1. jan. 2006), l. 167/2006 (tóku gildi 1. jan. 2007), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 131/2008 (tóku gildi 21. nóv. 2008), l. 70/2009 (tóku gildi 30. júní 2009 nema 1.–3. gr., 12.–26. gr. og brbákv. V og VI sem tóku gildi 1. júlí 2009, 4. gr. sem tók gildi 1. sept. 2009 og brbákv. IV sem tók gildi 16. júní 2009; komu til framkvæmda skv. fyrirmælum í 29. gr., sbr. og l. 97/2009 (tóku gildi 3. sept. 2009)) og l. 120/2009 (tóku gildi 1. jan. 2010).
 
 ## I. kafli. Markmið og gildissvið.
