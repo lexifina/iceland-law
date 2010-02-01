@@ -1,6 +1,6 @@
 # Lög um heimild til samninga um álverksmiðju í Reyðarfirði, nr. 12/2003
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316234846 of http://althingi.is/lagasafn/zip/132a/allt.zip (the Lagasafn edition 132a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/132a/2003012.html>
-- Date: 2006-02-01 (Lagasafn útgáfa 132a, 'Íslensk lög 1. febrúar 2006' (1 February 2006): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151023145128 of http://www.althingi.is/lagasafn/zip/138a/allt.zip (the Lagasafn edition 138a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/138a/2003012.html>
+- Date: 2010-02-01 (Lagasafn útgáfa 138a, 'Íslensk lög 1. febrúar 2010' (1 February 2010): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 11
