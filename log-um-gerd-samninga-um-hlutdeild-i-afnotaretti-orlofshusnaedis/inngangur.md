@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 29. apríl 1997. EES-samningurinn: XIX. viðauki tilskipun 94/47/EB. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998), l. 57/2007 (tóku gildi 3. apríl 2007) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem taka gildi 1. jan. 2010).
+Tóku gildi 29. apríl 1997. EES-samningurinn: XIX. viðauki tilskipun 94/47/EB. Breytt með l. 82/1998 (tóku gildi 1. okt. 1998), l. 57/2007 (tóku gildi 3. apríl 2007) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010).
 
 ## I. kafli. Gildissvið og skilgreiningar.
