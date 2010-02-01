@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 1998. Breytt með l. 52/2001 (tóku gildi 13. júní 2001), l. 168/2002 (tóku gildi 1. jan. 2003), l. 129/2004 (tóku gildi 31. des. 2005) og l. 167/2007 (tóku gildi 1. jan. 2008).
+Tóku gildi 1. janúar 1998. Breytt með l. 52/2001 (tóku gildi 13. júní 2001), l. 168/2002 (tóku gildi 1. jan. 2003), l. 129/2004 (tóku gildi 31. des. 2005), l. 167/2007 (tóku gildi 1. jan. 2008) og l. 136/2009 (tóku gildi 1. jan. 2010).
