@@ -1,0 +1,11 @@
+# Inngangur
+
+# Lög um aðgerðir í þágu einstaklinga, heimila og fyrirtækja vegna banka- og gjaldeyrishrunsins, nr. 107/2009
+
+2009 nr. 107 30. október
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 31. október 2009. I. og II. kafli falla brott 31. desember 2011 skv. 10. gr.
+
+## I. kafli. Almenn ákvæði.
