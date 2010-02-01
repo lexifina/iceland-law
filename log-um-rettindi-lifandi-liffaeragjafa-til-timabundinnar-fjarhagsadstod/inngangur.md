@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Taka gildi 1. janúar 2010.
+Tóku gildi 1. janúar 2010.
 
 ## I. kafli. Gildissvið, markmið og orðskýringar.
