@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 30. maí 1994. EES-samningurinn: XIX. viðauki tilskipun 84/450/EBE og 90/314/EBE. Breytt með l. 62/2005 (tóku gildi 1. júlí 2005), l. 34/2007 (tóku gildi 30. mars 2007), l. 167/2007 (tóku gildi 1. jan. 2008) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem taka gildi 1. jan. 2010).
+Tóku gildi 30. maí 1994. EES-samningurinn: XIX. viðauki tilskipun 84/450/EBE og 90/314/EBE. Breytt með l. 62/2005 (tóku gildi 1. júlí 2005), l. 34/2007 (tóku gildi 30. mars 2007), l. 167/2007 (tóku gildi 1. jan. 2008) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010).
 
 ## I. kafli. Gildissvið og orðskýringar.
