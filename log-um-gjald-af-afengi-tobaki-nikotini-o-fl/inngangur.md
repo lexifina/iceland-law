@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. september 1995. Breytt með l. 85/1996 (tóku gildi 19. júní 1996), l. 93/1998 (tóku gildi 1. júlí 1998), l. 104/2000 (tóku gildi 1. júlí 2000), l. 155/2000 (tóku gildi 1. jan. 2001), l. 149/2001 (tóku gildi 1. jan. 2002), l. 122/2002 (tóku gildi 29. nóv. 2002), l. 25/2004 (tóku gildi 1. júlí 2004), l. 118/2004 (tóku gildi 29. nóv. 2004), l. 85/2007 (tóku gildi 1. júlí 2007), l. 136/2008 (tóku gildi 12. des. 2008), l. 167/2008 (tóku gildi 1. jan. 2009) og l. 60/2009 (tóku gildi 30. maí 2009).
+Tóku gildi 1. september 1995. Breytt með l. 85/1996 (tóku gildi 19. júní 1996), l. 93/1998 (tóku gildi 1. júlí 1998), l. 104/2000 (tóku gildi 1. júlí 2000), l. 155/2000 (tóku gildi 1. jan. 2001), l. 149/2001 (tóku gildi 1. jan. 2002), l. 122/2002 (tóku gildi 29. nóv. 2002), l. 25/2004 (tóku gildi 1. júlí 2004), l. 118/2004 (tóku gildi 29. nóv. 2004), l. 85/2007 (tóku gildi 1. júlí 2007), l. 136/2008 (tóku gildi 12. des. 2008), l. 167/2008 (tóku gildi 1. jan. 2009), l. 60/2009 (tóku gildi 30. maí 2009) og l. 130/2009 (tóku gildi 30. des. 2009 nema 7.–9. gr. og 13.–42. gr. sem tóku gildi 1. jan. 2010).
 
 [I. kafli. Áfengisgjald.]
