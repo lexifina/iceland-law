@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 18. desember 2008.
+Tóku gildi 18. desember 2008. Breytt með l. 146/2009 (tóku gildi 1. jan. 2010).
 
 ## I. kafli. Markmið rannsóknar.
