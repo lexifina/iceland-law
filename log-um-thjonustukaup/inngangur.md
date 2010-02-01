@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júní 2001. Breytt með l. 87/2006 (tóku gildi 30. júní 2006) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem taka gildi 1. jan. 2010).
+Tóku gildi 1. júní 2001. Breytt með l. 87/2006 (tóku gildi 30. júní 2006) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010).
 
 ## I. kafli. Gildissvið.
