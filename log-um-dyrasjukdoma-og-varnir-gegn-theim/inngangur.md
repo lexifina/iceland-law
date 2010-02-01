@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 7. apríl 1993. Breytt með l. 87/1995 (tóku gildi 1. júlí 1995), l. 73/1996 (tóku gildi 19. júní 1996), l. 82/1998 (tóku gildi 1. okt. 1998), l. 31/2001 (tóku gildi 16. maí 2001), l. 63/2003 (tóku gildi 7. apríl 2003), bbl. 103/2003 (tóku gildi 1. júlí 2003), l. 116/2003 (tóku gildi 12. nóv. 2003), l. 76/2005 (tóku gildi 1. jan. 2006), l. 167/2007 (tóku gildi 1. jan. 2008) og l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+Tóku gildi 7. apríl 1993. Breytt með l. 87/1995 (tóku gildi 1. júlí 1995), l. 73/1996 (tóku gildi 19. júní 1996), l. 82/1998 (tóku gildi 1. okt. 1998), l. 31/2001 (tóku gildi 16. maí 2001), l. 63/2003 (tóku gildi 7. apríl 2003), bbl. 103/2003 (tóku gildi 1. júlí 2003), l. 116/2003 (tóku gildi 12. nóv. 2003), l. 76/2005 (tóku gildi 1. jan. 2006), l. 167/2007 (tóku gildi 1. jan. 2008), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008) og l. 143/2009 (taka gildi 1. mars 2010 nema II.–IV. kafli sem taka gildi 1. nóv. 2011 (utan 43. gr. í IV. kafla sem tekur gildi 1. mars 2010) og 54. og 55. gr. og 9. efnismgr. 63. gr. sem taka gildi 1. mars 2011; EES-samningurinn: I. og II. viðauki reglugerð 178/2002).
 
 ## I. kafli. Tilgangur, gildissvið og yfirstjórn.
