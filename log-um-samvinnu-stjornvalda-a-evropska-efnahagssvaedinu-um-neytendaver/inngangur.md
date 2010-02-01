@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 3. apríl 2007. EES-samningurinn: XIX. viðauki reglugerð 2006/2004. Breytt með l. 82/2009 (tóku gildi 8. ágúst 2009; EES-samningurinn: IX. og XIX. viðauki tilskipun 2005/29/EB) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem taka gildi 1. jan. 2010).
+Tóku gildi 3. apríl 2007. EES-samningurinn: XIX. viðauki reglugerð 2006/2004. Breytt með l. 82/2009 (tóku gildi 8. ágúst 2009; EES-samningurinn: IX. og XIX. viðauki tilskipun 2005/29/EB) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010).
