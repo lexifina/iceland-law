@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 19. maí 2000. Breytt með l. 15/2003 (tóku gildi 26. mars 2003), l. 50/2006 (tóku gildi 1. júlí 2006), l. 162/2006 (tóku gildi 1. jan. 2007), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 7/2009 (tóku gildi 5. mars 2009, falla úr gildi 1. des. 2009) og l. 16/2009 (tóku gildi 20. mars 2009).
+Tóku gildi 19. maí 2000. Breytt með l. 15/2003 (tóku gildi 26. mars 2003), l. 50/2006 (tóku gildi 1. júlí 2006), l. 162/2006 (tóku gildi 1. jan. 2007), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 7/2009 (tóku gildi 5. mars 2009, féllu úr gildi 1. des. 2009) og l. 16/2009 (tóku gildi 20. mars 2009).
 
 ## I. kafli. Kosningarréttur og kjörgengi.
