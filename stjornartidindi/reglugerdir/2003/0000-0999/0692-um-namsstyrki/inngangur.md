@@ -2,4 +2,4 @@
 
 # Reglugerð um námsstyrki
 
-Stjórnartíðindi B, nr. 692/2003. Texti í gildi frá 2007-10-11 (breytt með reglugerð nr. 922/2007).
+Stjórnartíðindi B, nr. 692/2003. Texti í gildi frá 2010-02-26 (breytt með reglugerð nr. 903/2007).
