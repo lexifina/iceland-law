@@ -1,6 +1,6 @@
-# Reglugerð um innflutning á djúpfrystu svínasæði, nr. 560/2010
+# REGLUGERÐ um innflutning á djúpfrystu svínasæði.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0560-2010/d/2018-11-22>
-- Date: 2018-11-22 (date of the change in the Reglugerðasafn timeline for nr. 560/2010 (amend by reglugerð nr. 1012/2018: Reglugerð um (2.) breytingu á reglugerð nr. 560/2010 um innflutning á djúpfrystu svínasæði.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 560/2010, útgefið 2010-07-05. Í gildi frá 2010-07-05.
+
+Heimild: https://island.is/stjornartidindi/nr/bde68566-a443-4bd7-82d1-ff73c89f34ec
+PDF: https://adverts.stjornartidindi.is/B_nr_560_2010.pdf
