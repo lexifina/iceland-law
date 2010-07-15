@@ -1,7 +1,9 @@
-# Inngangur
+Almenn ákvæði.
 
-# Reglugerð um stuðning við nemendur með sérþarfir í grunnskóla
+1. gr. Gildissvið.
 
-Stjórnartíðindi B, nr. 585/2010. Texti í gildi frá 2018-11-08 (breytt með reglugerð nr. 974/2018).
+Reglugerð þessi tekur til nemenda sem þurfa sérstakan stuðning í námi í samræmi við metnar sérþarfir.
 
-I. KAFLI Almenn ákvæði.
+Ef nemendur þurfa á þjónustu að halda sem er umfram þau mörk sem skylda sveitarfélaga nær til samkvæmt 4. gr. fer um réttindi þeirra skv. gildandi lögum um málefni fatlaðra.
+
+Reglugerð þessi tekur einnig til nemenda með sérþarfir í grunnskólum sem fengið hafa viðurkenningu mennta- og menningarmálaráðherra skv. 43. gr. laga nr. 91/2008 um grunnskóla.
