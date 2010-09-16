@@ -1,6 +1,6 @@
-# Reglugerð um brýna læknismeðferð erlendis þegar ekki er unnt að veita nauðsynlega aðstoð hér á landi, nr. 712/2010
+# REGLUGERÐ um brýna læknismeðferð erlendis þegar ekki er unnt að veita nauðsynlega aðstoð hér á landi.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0712-2010/d/2011-10-07>
-- Date: 2011-10-07 (date of the change in the Reglugerðasafn timeline for nr. 712/2010 (amend by reglugerð nr. 918/2011: Reglugerð um (1.) breytingu á reglugerð nr. 712/2010 um brýna læknismeðferð erlendis þegar ekki er unnt að veita nauðsynlega aðstoð hér á landi.))
-- Text layer: html
-- Units: 14
+Stjórnartíðindi, B deild, nr. 712/2010, útgefið 2010-09-16. Í gildi frá 2010-09-16.
+
+Heimild: https://island.is/stjornartidindi/nr/2b844d23-a33c-447e-b467-4bc9fe4a32dd
+PDF: https://adverts.stjornartidindi.is/B_nr_712_2010.pdf
