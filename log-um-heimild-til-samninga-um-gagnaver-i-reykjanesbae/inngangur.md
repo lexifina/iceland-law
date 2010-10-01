@@ -1,0 +1,9 @@
+# Inngangur
+
+# Lög um heimild til samninga um gagnaver í Reykjanesbæ, nr. 57/2010
+
+2010 nr. 57 14. júní
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 17. júní 2010.
