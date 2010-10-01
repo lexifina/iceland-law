@@ -1,6 +1,6 @@
 # Lög um starfskjör launafólks og skyldutryggingu lífeyrisréttinda, nr. 55/1980
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316213447 of http://althingi.is/lagasafn/zip/136a/allt.zip (the Lagasafn edition 136a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/136a/1980055.html>
-- Date: 2009-01-01 (Lagasafn útgáfa 136a, 'Íslensk lög 1. janúar 2009' (1 January 2009): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029130044 of http://www.althingi.is/lagasafn/zip/138b/allt.zip (the Lagasafn edition 138b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/138b/1980055.html>
+- Date: 2010-10-01 (Lagasafn útgáfa 138b, 'Íslensk lög 1. október 2010' (1 October 2010): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 6
