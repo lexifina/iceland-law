@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 12. júní 1965. Breytt með l. 60/1974 (tóku gildi 11. júní 1974), l. 10/1983 (tóku gildi 25. mars 1983) og l. 50/2006 (tóku gildi 1. júlí 2006).
+Tóku gildi 12. júní 1965. Breytt með l. 60/1974 (tóku gildi 11. júní 1974), l. 10/1983 (tóku gildi 25. mars 1983), l. 50/2006 (tóku gildi 1. júlí 2006) og l. 77/2010 (tóku gildi 1. júlí 2010).
