@@ -1,0 +1,9 @@
+# Inngangur
+
+# Lög um viðurkenningu á faglegri menntun og hæfi til starfa hér á landi, nr. 26/2010
+
+2010 nr. 26 31. mars
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. júlí 2010. EES-samningurinn: VII. viðauki tilskipun 2005/36/EB.
