@@ -4,7 +4,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1999. Breytt með l. 66/2001 (tóku gildi 13. júní 2001; komu til framkvæmda skv. fyrirmælum í 2. gr.), l. 140/2002 (tóku gildi 30. des. 2002) l. 129/2004 (tóku gildi 31. des. 2005), l. 39/2005 (tóku gildi 25. maí 2005), l. 65/2006 (tóku gildi 27. júní 2006), l. 78/2006 (tóku gildi 30. júní 2006) og l. 167/2006 (tóku gildi 1. jan. 2007).
+Tóku gildi 1. júlí 1999. Breytt með l. 66/2001 (tóku gildi 13. júní 2001; komu til framkvæmda skv. fyrirmælum í 2. gr.), l. 140/2002 (tóku gildi 30. des. 2002) l. 129/2004 (tóku gildi 31. des. 2005), l. 39/2005 (tóku gildi 25. maí 2005), l. 65/2006 (tóku gildi 27. júní 2006), l. 78/2006 (tóku gildi 30. júní 2006), l. 167/2006 (tóku gildi 1. jan. 2007) og l. 65/2010 (tóku gildi 27. júní 2010).
 
 [I. kafli. Heiti, hlutverk, stjórn, aðild, iðgjöld og innheimta.]
 
@@ -74,7 +74,7 @@ Setja skal nánari reglur um skipulag sjóðsins og starfsemi auk ákvæða um i
 
 Þeim sem fæddir eru 1914 eða fyrr og hafa verið bændur á lögbýlum og átt þar lögheimili skal tryggður ellilífeyrir í samræmi við ákvæði 9. gr., enda eigi þeir að baki a.m.k. tíu ára réttindatíma, sbr. 3. mgr. Vanti mann sem látið hefur af búskap á árunum 1964–69 brot úr ári til að ná fullum tíu árum veldur það þó ekki réttindamissi ef hann hefur látið af búskap á tímabilinu frá fardögum til ársloka og hefði með búskap til loka þess árs náð fullum tíu árum.
 
-Nú andast maður sem öðlast hafði rétt til lífeyris skv. 1. mgr. eða var að ávinna sér slíkan rétt og hefði getað uppfyllt skilyrði 1. mgr. með áframhaldandi réttindaávinnslu og skal þá eftirlifandi maki eiga rétt til makalífeyris skv. 9. gr., enda hafi hinn látni fallið frá eftir 31. desember 1964 og áunnið sér a.m.k. fimm ára réttindi, sbr. 3. mgr. Það er enn fremur skilyrði að hjónabandið hafi staðið í a.m.k. fimm ár og verið stofnað áður en sjóðfélaginn náði 60 ára aldri. Óvígð sambúð eða staðfest samvist veitir sama rétt og hjúskapur, enda hafi hún verið tilkynnt sjóðnum skriflega fyrir andlátið. Þá er stjórn sjóðsins heimilt að veita aðila sem sannanlega annaðist heimili bónda hliðstæðan lífeyri að honum látnum, enda hafi bæði verið ógift.
+Nú andast maður sem öðlast hafði rétt til lífeyris skv. 1. mgr. eða var að ávinna sér slíkan rétt og hefði getað uppfyllt skilyrði 1. mgr. með áframhaldandi réttindaávinnslu og skal þá eftirlifandi maki eiga rétt til makalífeyris skv. 9. gr., enda hafi hinn látni fallið frá eftir 31. desember 1964 og áunnið sér a.m.k. fimm ára réttindi, sbr. 3. mgr. Það er enn fremur skilyrði að hjónabandið hafi staðið í a.m.k. fimm ár og verið stofnað áður en sjóðfélaginn náði 60 ára aldri. Óvígð sambúð … veitir sama rétt og hjúskapur, enda hafi hún verið tilkynnt sjóðnum skriflega fyrir andlátið. Þá er stjórn sjóðsins heimilt að veita aðila sem sannanlega annaðist heimili bónda hliðstæðan lífeyri að honum látnum, enda hafi bæði verið ógift.
 
 Til réttindatíma skal einungis reikna þann tíma frá og með árinu 1955 sem hlutaðeigandi hefur verið bóndi á lögbýli og átt þar lögheimili. Réttindatími manns sem ekki hafði náð 55 ára aldri í árslok 1954 reiknast frá 1. næsta mánaðar eftir að þeim aldri er náð. Réttindatími reiknast í heilum mánuðum en aldrei skal hann reiknast lengri en 20 ár.
 
@@ -82,7 +82,7 @@ Heimilt er stjórn sjóðsins að víkja frá skilyrðum 1. mgr. um lögheimili 
 
 [9. gr. Lífeyrir.
 
-Fjárhæð elli- og makalífeyris sem veittur er skv. 8. gr. miðast við réttindatíma, sbr. 3. mgr. 8. gr. Makalífeyrir skal enn fremur miðast við 100% grundvallarlaun skv. 1. mgr. 10. gr. og sama gildir um ellilífeyri ef skilyrðum 2. mgr. 8. gr. um hjúskap, óvígða sambúð eða staðfesta samvist er fullnægt, en að öðrum kosti skal lífeyrir miðast við 20% lægri tekjur. Fyrir réttindatíma til ársloka 1980 skal ellilífeyrir nema 1,923% nefndra tekna fyrir hvert réttindaár en makalífeyrir skal til sama tíma nema 5,341% að viðbættu 1,068% fyrir hvert réttindaár. Hafi sjóðfélagi áunnið sér meiri rétt samkvæmt ákvæðum eldri laga um Lífeyrissjóð bænda einstök réttindaár skal þó miðað við þann rétt þau ár og fyrir réttindatíma eftir árslok 1980 skal jafnan miðað við áunninn rétt fyrir hvert einstakt réttindaár eða meðaltal þriggja bestu áranna ef um er að ræða tíma eftir að gjaldskyldu til sjóðsins lauk.
+Fjárhæð elli- og makalífeyris sem veittur er skv. 8. gr. miðast við réttindatíma, sbr. 3. mgr. 8. gr. Makalífeyrir skal enn fremur miðast við 100% grundvallarlaun skv. 1. mgr. 10. gr. og sama gildir um ellilífeyri ef skilyrðum 2. mgr. 8. gr. um hjúskap [eða óvígða sambúð] er fullnægt, en að öðrum kosti skal lífeyrir miðast við 20% lægri tekjur. Fyrir réttindatíma til ársloka 1980 skal ellilífeyrir nema 1,923% nefndra tekna fyrir hvert réttindaár en makalífeyrir skal til sama tíma nema 5,341% að viðbættu 1,068% fyrir hvert réttindaár. Hafi sjóðfélagi áunnið sér meiri rétt samkvæmt ákvæðum eldri laga um Lífeyrissjóð bænda einstök réttindaár skal þó miðað við þann rétt þau ár og fyrir réttindatíma eftir árslok 1980 skal jafnan miðað við áunninn rétt fyrir hvert einstakt réttindaár eða meðaltal þriggja bestu áranna ef um er að ræða tíma eftir að gjaldskyldu til sjóðsins lauk.
 
 Hafi bóndi stundað búskap þar til hann lést og verið yngri en 67 ára skal við ákvörðun hundraðshluta makalífeyris, auk réttindatíma skv. 3. mgr. 8. gr., taka tillit til þess tíma sem eftir var til 67 ára aldurs bóndans.
 
@@ -106,7 +106,7 @@ Lífeyrir greiðist mánaðarlega eftir á, í fyrsta sinn fyrir næsta mánuð 
 
 Þeir bændur, eða eftirlifandi makar, sem telja sig eiga rétt til lífeyris skv. 9. gr. skulu senda stjórn sjóðsins umsókn um hann og láta í té allar upplýsingar sem sjóðstjórnin telur sig þurfa að fá. Stjórn lífeyrissjóðsins úrskurðar um lífeyri skv. 9. gr.
 
-Þeim er nýtur lífeyris skv. 9. gr. og uppfyllir skilyrði 2. mgr. 8. gr. um hjúskap, óvígða sambúð eða staðfesta samvist er skylt að tilkynna stjórn sjóðsins skriflega og án tafar ef maki eða sambúðaraðili fellur frá ellegar hjúskap, óvígðri sambúð eða staðfestri samvist er slitið. Í síðarnefnda tilvikinu skal ellilífeyri skipt að jöfnu.]
+[Þeim er nýtur lífeyris skv. 9. gr. og uppfyllir skilyrði 2. mgr. 8. gr. um hjúskap eða óvígða sambúð er skylt að tilkynna stjórn sjóðsins skriflega og án tafar ef maki eða sambúðaraðili fellur frá ellegar hjúskap eða óvígðri sambúð er slitið.] Í síðarnefnda tilvikinu skal ellilífeyri skipt að jöfnu.]
 
 ## III. kafli. …
 
