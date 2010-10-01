@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. ágúst 2007.
+Tóku gildi 1. ágúst 2007. Breytt með l. 54/2010 (tóku gildi 12. júní 2010).
 
 ## I. kafli. Nýsköpunarmiðstöð Íslands.
