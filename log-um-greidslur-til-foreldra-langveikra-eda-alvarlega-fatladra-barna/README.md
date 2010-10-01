@@ -1,6 +1,6 @@
 # Lög um greiðslur til foreldra langveikra eða alvarlega fatlaðra barna, nr. 22/2006
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000202 of http://althingi.is/lagasafn/zip/135a/allt.zip (the Lagasafn edition 135a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/135a/2006022.html>
-- Date: 2008-01-01 (Lagasafn útgáfa 135a, 'Íslensk lög 1. janúar 2008' (1 January 2008): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029130044 of http://www.althingi.is/lagasafn/zip/138b/allt.zip (the Lagasafn edition 138b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/138b/2006022.html>
+- Date: 2010-10-01 (Lagasafn útgáfa 138b, 'Íslensk lög 1. október 2010' (1 October 2010): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 8
