@@ -1,0 +1,9 @@
+# Inngangur
+
+# Lög um stofnun hlutafélaga um vegaframkvæmdir, nr. 97/2010
+
+2010 nr. 97 28. júní
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 3. júlí 2010.
