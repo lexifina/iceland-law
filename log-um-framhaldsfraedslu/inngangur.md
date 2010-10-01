@@ -1,0 +1,11 @@
+# Inngangur
+
+# Lög um framhaldsfræðslu, nr. 27/2010
+
+2010 nr. 27 31. mars
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 1. október 2010.
+
+## I. kafli. Gildissvið, markmið, skilgreiningar.
