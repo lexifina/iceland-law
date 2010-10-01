@@ -1,0 +1,9 @@
+# Inngangur
+
+# Lög um sanngirnisbætur fyrir misgjörðir á stofnunum eða heimilum sem falla undir lög nr. 26/2007, nr. 47/2010
+
+2010 nr. 47 28. maí
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Tóku gildi 2. júní 2010.
