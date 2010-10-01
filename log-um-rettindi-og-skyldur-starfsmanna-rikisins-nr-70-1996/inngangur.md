@@ -6,7 +6,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1996. Breytt með l. 150/1996 (tóku gildi 30. des. 1996), l. 15/1998 (tóku gildi 1. júlí 1998 nema 38. gr. sem tók gildi 3. apríl 1998), l. 23/1999 (tóku gildi 1. okt. 1999), l. 155/2000 (tóku gildi 1. jan. 2001), l. 93/2002 (tóku gildi 31. maí 2002), l. 96/2002 (tóku gildi 1. jan. 2003), l. 72/2003 (tóku gildi 10. apríl 2003), l. 76/2005 (tóku gildi 1. jan. 2006), l. 46/2006 (tóku gildi 1. jan. 2007 nema 6. gr. og ákvæði til bráðabirgða sem tóku gildi 16. júní 2006), l. 47/2006 (tóku gildi 1. júlí 2006), l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008) og l. 136/2009 (tóku gildi 1. jan. 2010).
+Tóku gildi 1. júlí 1996. Breytt með l. 150/1996 (tóku gildi 30. des. 1996), l. 15/1998 (tóku gildi 1. júlí 1998 nema 38. gr. sem tók gildi 3. apríl 1998), l. 23/1999 (tóku gildi 1. okt. 1999), l. 155/2000 (tóku gildi 1. jan. 2001), l. 93/2002 (tóku gildi 31. maí 2002), l. 96/2002 (tóku gildi 1. jan. 2003), l. 72/2003 (tóku gildi 10. apríl 2003), l. 76/2005 (tóku gildi 1. jan. 2006), l. 46/2006 (tóku gildi 1. jan. 2007 nema 6. gr. og ákvæði til bráðabirgða sem tóku gildi 16. júní 2006), l. 47/2006 (tóku gildi 1. júlí 2006), l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 136/2009 (tóku gildi 1. jan. 2010) og l. 86/2010 (tóku gildi 2. júlí 2010).
 
 I. hluti. Almenn ákvæði.
 
