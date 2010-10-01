@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 1997. Breytt með l. 150/1998 (tóku gildi 30. des. 1998) og l. 50/2006 (tóku gildi 1. júlí 2006).
+Tóku gildi 1. janúar 1997. Breytt með l. 150/1998 (tóku gildi 30. des. 1998), l. 50/2006 (tóku gildi 1. júlí 2006), l. 65/2010 (tóku gildi 27. júní 2010) og l. 77/2010 (tóku gildi 1. júlí 2010).
 
 ## I. kafli. Fullt nafn og nafngjöf.
