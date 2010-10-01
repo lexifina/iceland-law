@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2001. EES-samningurinn: XI. viðauki tilskipun 95/46/EB, XIX. viðauki tilskipun 97/7/EB og XI. viðauki tilskipun 97/66/EB. Breytt með l. 90/2001 (tóku gildi 15. júní 2001; EES-samningurinn: XI. viðauki tilskipun 95/46/EB), l. 30/2002 (tóku gildi 16. apríl 2002), l. 81/2002 (tóku gildi 17. maí 2002; EES-samningurinn: XI. viðauki tilskipun 95/46/EB), l. 46/2003 (tóku gildi 7. apríl 2003) l. 72/2003 (tóku gildi 10. apríl 2003) og l. 50/2006 (tóku gildi 1. júlí 2006).
+Tóku gildi 1. janúar 2001. EES-samningurinn: XI. viðauki tilskipun 95/46/EB, XIX. viðauki tilskipun 97/7/EB og XI. viðauki tilskipun 97/66/EB. Breytt með l. 90/2001 (tóku gildi 15. júní 2001; EES-samningurinn: XI. viðauki tilskipun 95/46/EB), l. 30/2002 (tóku gildi 16. apríl 2002), l. 81/2002 (tóku gildi 17. maí 2002; EES-samningurinn: XI. viðauki tilskipun 95/46/EB), l. 46/2003 (tóku gildi 7. apríl 2003) l. 72/2003 (tóku gildi 10. apríl 2003), l. 50/2006 (tóku gildi 1. júlí 2006) og l. 77/2010 (tóku gildi 1. júlí 2010).
 
 ## I. kafli. Markmið, skilgreiningar og gildissvið.
