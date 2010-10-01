@@ -4,7 +4,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1992. Breytt með l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 133/1993 (tóku gildi 1. jan. 1994; EES-samningurinn: V. viðauki tilskipun 64/221/EBE, VII. viðauki tilskipun 67/43/EBE, V. viðauki tilskipun 68/360/EBE og 72/194/EBE, VIII. viðauki tilskipun 73/148/EBE, 75/34/EBE og 75/35/EBE, VII. viðauki tilskipun 77/249/EBE og 89/48/EBE, VIII. viðauki tilskipun 90/364/EBE, 90/365/EBE og 90/366/EBE), l. 80/1995 (tóku gildi 1. júní 1995), l. 83/1997 (tóku gildi 6. júní 1997), l. 15/1998 (tóku gildi 1. júlí 1998 nema 38. gr. sem tók gildi 3. apríl 1998), l. 95/1999 (tóku gildi 1. jan. 2000), l. 46/2006 (tóku gildi 1. jan. 2007 nema 6. gr. og ákvæði til bráðabirgða sem tóku gildi 16. júní 2006), l. 24/2007 (tóku gildi 29. mars 2007), l. 34/2008 (tóku gildi 31. maí 2008 nema ákvæði til bráðabirgða sem tók gildi 8. maí 2008) og l. 147/2008 (tóku gildi 1. jan. 2009).
+Tóku gildi 1. júlí 1992. Breytt með l. 91/1991 (tóku gildi 1. júlí 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 133/1993 (tóku gildi 1. jan. 1994; EES-samningurinn: V. viðauki tilskipun 64/221/EBE, VII. viðauki tilskipun 67/43/EBE, V. viðauki tilskipun 68/360/EBE og 72/194/EBE, VIII. viðauki tilskipun 73/148/EBE, 75/34/EBE og 75/35/EBE, VII. viðauki tilskipun 77/249/EBE og 89/48/EBE, VIII. viðauki tilskipun 90/364/EBE, 90/365/EBE og 90/366/EBE), l. 80/1995 (tóku gildi 1. júní 1995), l. 83/1997 (tóku gildi 6. júní 1997), l. 15/1998 (tóku gildi 1. júlí 1998 nema 38. gr. sem tók gildi 3. apríl 1998), l. 95/1999 (tóku gildi 1. jan. 2000), l. 46/2006 (tóku gildi 1. jan. 2007 nema 6. gr. og ákvæði til bráðabirgða sem tóku gildi 16. júní 2006), l. 24/2007 (tóku gildi 29. mars 2007), l. 34/2008 (tóku gildi 31. maí 2008 nema ákvæði til bráðabirgða sem tók gildi 8. maí 2008), l. 147/2008 (tóku gildi 1. jan. 2009) og l. 51/2010 (tóku gildi 12. júní 2010).
 
 [1. gr.] Sýslumenn fara, hver í sínu umdæmi, með stjórnsýslu ríkisins eftir því sem lög og reglugerðir mæla fyrir um. Þar á meðal fara þeir með lögreglustjórn … og innheimtu opinberra gjalda, að því leyti sem hún er ekki falin öðrum, sbr. þó [3. gr.]
 
@@ -47,3 +47,7 @@ Við sýslumannsembætti skal auk sýslumanns vera það starfslið sem [sýslum
 …
 
 …
+
+[Ákvæði til bráðabirgða. Ef sýslumanni er veitt lausn frá embætti, leyfi frá störfum eða hann forfallast af öðrum ástæðum getur ráðherra falið öðrum sýslumanni að gegna embættinu til allt að eins árs í senn.
+
+Ákvæði þetta fellur úr gildi 1. janúar 2015.]
