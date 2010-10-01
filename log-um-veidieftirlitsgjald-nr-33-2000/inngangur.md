@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 26. maí 2000. Breytt með l. 142/2000 (tóku gildi 30. nóv. 2000), l. 125/2001 (tóku gildi 30. nóv. 2001), l. 148/2001 (tóku gildi 1. jan. 2002), l. 121/2002 (tóku gildi 29. nóv. 2002), l. 137/2002 (tóku gildi 30. des. 2002) og l. 62/2004 (tóku gildi 1. sept. 2004).
+Tóku gildi 26. maí 2000. Breytt með l. 142/2000 (tóku gildi 30. nóv. 2000), l. 125/2001 (tóku gildi 30. nóv. 2001), l. 148/2001 (tóku gildi 1. jan. 2002), l. 121/2002 (tóku gildi 29. nóv. 2002), l. 137/2002 (tóku gildi 30. des. 2002), l. 62/2004 (tóku gildi 1. sept. 2004) og l. 33/2010 (tóku gildi 1. maí 2010).
