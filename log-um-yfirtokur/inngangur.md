@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. nóvember 2007. EES-samningurinn: IX. viðauki tilskipun 89/298/EBE, 89/592/EBE, 2001/34/EB, 2003/6/EB, 2003/71/EBE, 2003/124/EB og 2003/125/EB, reglugerð 2273/2003, tilskipun 2004/25/EB, 2004/39/EB, 2004/72/EB og 2004/109/EB. Breytt með l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 96/2008 (tóku gildi 24. júní 2008), l. 20/2009 (tóku gildi 27. mars 2009) og l. 22/2009 (tóku gildi 27. mars 2009).
+Tóku gildi 1. nóvember 2007. EES-samningurinn: IX. viðauki tilskipun 89/298/EBE, 89/592/EBE, 2001/34/EB, 2003/6/EB, 2003/71/EBE, 2003/124/EB og 2003/125/EB, reglugerð 2273/2003, tilskipun 2004/25/EB, 2004/39/EB, 2004/72/EB og 2004/109/EB. Breytt með l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 96/2008 (tóku gildi 24. júní 2008), l. 20/2009 (tóku gildi 27. mars 2009), l. 22/2009 (tóku gildi 27. mars 2009) og l. 65/2010 (tóku gildi 27. júní 2010).
 
 ## I. kafli. Gildissvið og orðskýringar.
