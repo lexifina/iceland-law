@@ -1,6 +1,6 @@
-# Reglugerð um lögskráningu sjómanna, nr. 817/2010
+# REGLUGERÐ um lögskráningu sjómanna.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0817-2010/d/2012-04-05>
-- Date: 2012-04-05 (date of the change in the Reglugerðasafn timeline for nr. 817/2010 (amend by reglugerð nr. 322/2012: Reglugerð um breytingu á reglugerð nr. 817/2010 um lögskráningu sjómanna.))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 817/2010, útgefið 2010-10-28. Í gildi frá 2010-11-01.
+
+Heimild: https://island.is/stjornartidindi/nr/24e04487-3a40-4a50-a0f7-8db958b16768
+PDF: https://adverts.stjornartidindi.is/B_nr_817_2010.pdf
