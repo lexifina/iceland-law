@@ -1,6 +1,6 @@
-# Reglugerð um yfirgjaldsþjónustu í tal- og farsímanetum, nr. 780/2010
+# REGLUGERÐ um yfirgjaldsþjónustu í tal- og farsímanetum.
 
-- Source: Háskóla-, iðnaðar- og nýsköpunarráðuneyti, <https://island.is/reglugerdir/nr/0780-2010/d/2025-09-01>
-- Date: 2025-09-01 (date of the change in the Reglugerðasafn timeline for nr. 780/2010 (repeal by reglugerð nr. 636/2025: Reglugerð um yfirgjaldsþjónustu í almennum fjarskiptanetum.))
-- Text layer: html
-- Units: 15
+Stjórnartíðindi, B deild, nr. 780/2010, útgefið 2010-10-15. Í gildi frá 2010-11-01.
+
+Heimild: https://island.is/stjornartidindi/nr/a9ca2307-0502-4b8e-b78d-31be5da20a3c
+PDF: https://adverts.stjornartidindi.is/B_nr_780_2010.pdf
