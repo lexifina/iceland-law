@@ -1,0 +1,1 @@
+Markmið, gildissvið og skilgreiningar.
