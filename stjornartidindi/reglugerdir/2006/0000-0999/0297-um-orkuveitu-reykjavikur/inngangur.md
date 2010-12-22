@@ -1,7 +1,7 @@
 # Inngangur
 
-# Reglugerð um Orkuveitu Reykjavíkur.
+# Reglugerð um Orkuveitu Reykjavíkur
 
-Stjórnartíðindi B, nr. 297/2006, útgefið 2006-04-12.
+Stjórnartíðindi B, nr. 297/2006. Texti í gildi frá 2010-12-22 (breytt með reglugerð nr. 992/2010).
 
 I. Almennt.
