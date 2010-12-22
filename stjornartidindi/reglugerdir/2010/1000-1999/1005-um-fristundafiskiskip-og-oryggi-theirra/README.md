@@ -1,6 +1,6 @@
-# Reglugerð um frístundafiskiskip og öryggi þeirra, nr. 1005/2010
+# REGLUGERÐ um frístundafiskiskip og öryggi þeirra.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1005-2010/d/2020-08-01>
-- Date: 2020-08-01 (date of the change in the Reglugerðasafn timeline for nr. 1005/2010 (amend by reglugerð nr. 761/2020: Reglugerð um breytingu á reglugerð nr. 1005/2010 um frístundafiskiskip og öryggi þeirra.))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 1005/2010, útgefið 2010-12-22. Í gildi frá 2010-12-22.
+
+Heimild: https://island.is/stjornartidindi/nr/63c79ad7-0b2b-4ee9-b2bf-4a21bc2cb9da
+PDF: https://adverts.stjornartidindi.is/B_nr_1005_2010.pdf
