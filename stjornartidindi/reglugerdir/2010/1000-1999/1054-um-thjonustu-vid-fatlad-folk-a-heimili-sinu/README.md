@@ -1,6 +1,6 @@
-# Reglugerð um þjónustu við fatlað fólk á heimili sínu, nr. 1054/2010
+# REGLUGERÐ um þjónustu við fatlað fólk á heimili sínu.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/1054-2010/d/2026-05-30>
-- Date: 2026-05-30 (date of the change in the Reglugerðasafn timeline for nr. 1054/2010 (repeal by reglugerð nr. 576/2026: Reglugerð um brottfall reglugerða á sviði félagsþjónustu og þjónustu við fatlað fólk með langvarandi stuðningsþarfir.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 1054/2010, útgefið 2010-12-30. Í gildi frá 2011-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/985f373c-97f3-45e6-9f6b-63df858f05f6
+PDF: https://adverts.stjornartidindi.is/B_nr_1054_2010.pdf
