@@ -1,0 +1,1 @@
+Gildissvið, stofnun og starfræksla.
