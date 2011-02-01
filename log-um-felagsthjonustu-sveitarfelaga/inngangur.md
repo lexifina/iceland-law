@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 17. apríl 1990 (á að vera 17. apríl 1991). Breytt með l. 31/1994 (tóku gildi 2. maí 1994), l. 130/1995 (tóku gildi 19. des. 1995), l. 34/1997 (tóku gildi 29. maí 1997), l. 65/2006 (tóku gildi 27. júní 2006), l. 65/2010 (tóku gildi 27. júní 2010) og l. 66/2010 (tóku gildi 1. júlí 2010).
+Tóku gildi 17. apríl 1990 (á að vera 17. apríl 1991). Breytt með l. 31/1994 (tóku gildi 2. maí 1994), l. 130/1995 (tóku gildi 19. des. 1995), l. 34/1997 (tóku gildi 29. maí 1997), l. 65/2006 (tóku gildi 27. júní 2006), l. 65/2010 (tóku gildi 27. júní 2010), l. 66/2010 (tóku gildi 1. júlí 2010), l. 152/2010 (tóku gildi 1. jan. 2011) og l. 162/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli. Markmið laganna.
