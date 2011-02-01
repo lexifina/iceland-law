@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1999. Breytt með l. 71/2004 (tóku gildi 1. jan. 2005), l. 173/2006 (tóku gildi 1. júlí 2007) og l. 167/2007 (tóku gildi 1. jan. 2008).
+Tóku gildi 1. júlí 1999. Breytt með l. 71/2004 (tóku gildi 1. jan. 2005), l. 173/2006 (tóku gildi 1. júlí 2007), l. 167/2007 (tóku gildi 1. jan. 2008) og l. 162/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli. Gildissvið, hlutverk og yfirstjórn.
