@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2007 en ákvæði laganna um prófkjör tóku gildi 1. júní 2007. Breytt með l. 99/2009 (tóku gildi 8. sept. 2009) og l. 119/2010 (tóku gildi 1. okt. 2010).
+Tóku gildi 1. janúar 2007 en ákvæði laganna um prófkjör tóku gildi 1. júní 2007. Breytt með l. 99/2009 (tóku gildi 8. sept. 2009), l. 119/2010 (tóku gildi 1. okt. 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli. Almenn ákvæði.
