@@ -1,6 +1,6 @@
 # Lög um Strandarkirkju og sandgræðslu í Strandarlandi, nr. 50/1928
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316231944 of http://althingi.is/lagasafn/zip/128b/allt.zip (the Lagasafn edition 128b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/128b/1928050.html>
-- Date: 2003-07-01 (Lagasafn útgáfa 128b, 'Uppfært til 1. júlí 2003' (1 July 2003): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000238 of http://althingi.is/lagasafn/zip/139a/allt.zip (the Lagasafn edition 139a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/139a/1928050.html>
+- Date: 2011-02-01 (Lagasafn útgáfa 139a, 'Íslensk lög 1. febrúar 2011' (1 February 2011): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 4
