@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. október 2004, sjá þó 29. gr. Breytt með l. 114/2004 (tóku gildi 13. nóv. 2004), l. 68/2006 (tóku gildi 30. júní 2006) og l. 166/2008 (tóku gildi 1. jan. 2009).
+Tóku gildi 1. október 2004, sjá þó 29. gr. Breytt með l. 114/2004 (tóku gildi 13. nóv. 2004), l. 68/2006 (tóku gildi 30. júní 2006), l. 166/2008 (tóku gildi 1. jan. 2009) og l. 162/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
