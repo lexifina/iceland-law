@@ -4,4 +4,4 @@
 
 1931 nr. 17 6. júlí
 
-Tóku gildi 12. október 1931.
+Tóku gildi 12. október 1931. Breytt með l. 162/2010 (tóku gildi 1. jan. 2011).
