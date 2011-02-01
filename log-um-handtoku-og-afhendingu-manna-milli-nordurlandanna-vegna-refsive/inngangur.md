@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Taka gildi þegar samningur um framsal vegna refsiverðra verknaða milli Norðurlandanna (norræn handtökuskipun) tekur gildi í öllum aðildarríkjunum, sbr. 23. gr.
+Taka gildi þegar samningur um framsal vegna refsiverðra verknaða milli Norðurlandanna (norræn handtökuskipun) tekur gildi í öllum aðildarríkjunum, sbr. 23. gr. Breytt með l. 162/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli. Almenn ákvæði.
