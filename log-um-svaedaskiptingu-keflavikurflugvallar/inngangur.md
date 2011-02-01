@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 30. desember 2006. Breytt með l. 34/2008 (tóku gildi 31. maí 2008 nema ákvæði til bráðabirgða sem tók gildi 8. maí 2008), l. 76/2008 (tóku gildi 19. júní 2008) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010).
+Tóku gildi 30. desember 2006. Breytt með l. 34/2008 (tóku gildi 31. maí 2008 nema ákvæði til bráðabirgða sem tók gildi 8. maí 2008), l. 76/2008 (tóku gildi 19. júní 2008), l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
