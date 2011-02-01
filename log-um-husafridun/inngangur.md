@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 17. júlí 2001.
+Tóku gildi 17. júlí 2001. Breytt með l. 160/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli Yfirstjórn og skipulag.
