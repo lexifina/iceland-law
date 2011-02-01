@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 9. mars 1995. Breytt með l. 84/2005 (tóku gildi 9. júní 2005), l. 115/2005 (tóku gildi 30. des. 2005) og l. 167/2007 (tóku gildi 1. jan. 2008).
+Tóku gildi 9. mars 1995. Breytt með l. 84/2005 (tóku gildi 9. júní 2005), l. 115/2005 (tóku gildi 30. des. 2005), l. 167/2007 (tóku gildi 1. jan. 2008) og l. 162/2010 (tóku gildi 1. jan. 2011).
