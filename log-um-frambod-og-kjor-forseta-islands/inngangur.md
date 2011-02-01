@@ -4,4 +4,4 @@
 
 1945 nr. 36 12. febrúar
 
-Tóku gildi 12. febrúar 1945. Breytt með l. 39/1963 (tóku gildi 15. maí 1963), l. 6/1984 (tóku gildi 28. mars 1984), l. 43/1996 (tóku gildi 17. maí 1996), l. 24/2000 (tóku gildi 19. maí 2000) og l. 9/2004 (tóku gildi 24. mars 2004).
+Tóku gildi 12. febrúar 1945. Breytt með l. 39/1963 (tóku gildi 15. maí 1963), l. 6/1984 (tóku gildi 28. mars 1984), l. 43/1996 (tóku gildi 17. maí 1996), l. 24/2000 (tóku gildi 19. maí 2000), l. 9/2004 (tóku gildi 24. mars 2004) og l. 162/2010 (tóku gildi 1. jan. 2011).
