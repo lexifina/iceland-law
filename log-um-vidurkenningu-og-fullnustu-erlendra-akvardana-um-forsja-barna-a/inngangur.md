@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 11. janúar 1996. Breytt með l. 76/2003 (tóku gildi 1. nóv. 2003).
+Tóku gildi 11. janúar 1996. Breytt með l. 76/2003 (tóku gildi 1. nóv. 2003) og l. 162/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli. Gildissvið.
