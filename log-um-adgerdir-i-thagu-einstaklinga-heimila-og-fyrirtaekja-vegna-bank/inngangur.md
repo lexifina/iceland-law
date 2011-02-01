@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 31. október 2009. I. og II. kafli falla brott 31. desember 2011 skv. 10. gr.
+Tóku gildi 31. október 2009. I. og II. kafli falla brott 31. desember 2011 skv. 10. gr. Breytt með l. 151/2010 (tóku gildi 29. des. 2010).
 
 ## I. kafli. Almenn ákvæði.
