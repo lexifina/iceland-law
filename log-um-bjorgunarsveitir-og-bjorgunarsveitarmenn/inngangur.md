@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2003. Breytt með l. 23/2004 (tóku gildi 11. maí 2004), l. 46/2006 (tóku gildi 1. jan. 2007 nema 6. gr. og ákvæði til bráðabirgða sem tóku gildi 16. júní 2006) og l. 82/2008 (tóku gildi 1. júní 2008, birt í Stjtíð. 19. júní 2008).
+Tóku gildi 1. júlí 2003. Breytt með l. 23/2004 (tóku gildi 11. maí 2004), l. 46/2006 (tóku gildi 1. jan. 2007 nema 6. gr. og ákvæði til bráðabirgða sem tóku gildi 16. júní 2006), l. 82/2008 (tóku gildi 1. júní 2008, birt í Stjtíð. 19. júní 2008) og l. 162/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli. Gildissvið og skilgreiningar.
