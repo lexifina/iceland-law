@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1998, sjá þó 32. gr. Breytt með l. 8/1999 (tóku gildi 17. mars 1999), l. 17/2003 (tóku gildi 1. júlí 2003), l. 129/2004 (tóku gildi 31. des. 2005), l. 40/2005 (tóku gildi 25. maí 2005), l. 85/2007 (tóku gildi 1. júlí 2007) og l. 136/2009 (tóku gildi 1. jan. 2010).
+Tóku gildi 1. júlí 1998, sjá þó 32. gr. Breytt með l. 8/1999 (tóku gildi 17. mars 1999), l. 17/2003 (tóku gildi 1. júlí 2003), l. 129/2004 (tóku gildi 31. des. 2005), l. 40/2005 (tóku gildi 25. maí 2005), l. 85/2007 (tóku gildi 1. júlí 2007), l. 136/2009 (tóku gildi 1. jan. 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli. Almenn ákvæði.
