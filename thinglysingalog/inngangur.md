@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 1979. Breytt með l. 63/1988 (tóku gildi 1. jan. 1989), l. 85/1989 (tóku gildi 1. júlí 1992), l. 31/1990 (tóku gildi 1. júlí 1992), l. 20/1991 (tóku gildi 1. júlí 1992), l. 90/1991 (tóku gildi 1. júlí 1992), l. 91/1991 (tóku gildi 1. júlí 1992), l. 6/1992 (tóku gildi 1. júlí 1992), l. 37/1993 (tóku gildi 1. jan. 1994), l. 45/2000 (tóku gildi 1. jan. 2001; komu til framkvæmda skv. fyrirmælum í 13. gr.), l. 69/2008 (tóku gildi 1. júní 2008, birt í Stjtíð. 13. júní 2008), l. 83/2008 (tóku gildi 1. jan. 2009 nema 22. gr. sem tók gildi 20. júní 2008) og l. 77/2010 (tóku gildi 1. júlí 2010).
+Tóku gildi 1. janúar 1979. Breytt með l. 63/1988 (tóku gildi 1. jan. 1989), l. 85/1989 (tóku gildi 1. júlí 1992), l. 31/1990 (tóku gildi 1. júlí 1992), l. 20/1991 (tóku gildi 1. júlí 1992), l. 90/1991 (tóku gildi 1. júlí 1992), l. 91/1991 (tóku gildi 1. júlí 1992), l. 6/1992 (tóku gildi 1. júlí 1992), l. 37/1993 (tóku gildi 1. jan. 1994), l. 45/2000 (tóku gildi 1. jan. 2001; komu til framkvæmda skv. fyrirmælum í 13. gr.), l. 69/2008 (tóku gildi 1. júní 2008, birt í Stjtíð. 13. júní 2008), l. 83/2008 (tóku gildi 1. jan. 2009 nema 22. gr. sem tók gildi 20. júní 2008), l. 77/2010 (tóku gildi 1. júlí 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli. [Þinglýsingarstjórar.]
