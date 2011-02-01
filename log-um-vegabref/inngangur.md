@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júní 1999. Breytt með l. 23/1999 (tóku gildi 1. okt. 1999), l. 15/2000 (tóku gildi 28. apríl 2000), l. 96/2002 (tóku gildi 1. jan. 2003), l. 72/2006 (tóku gildi 30. júní 2006), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008) og l. 77/2010 (tóku gildi 1. júlí 2010).
+Tóku gildi 1. júní 1999. Breytt með l. 23/1999 (tóku gildi 1. okt. 1999), l. 15/2000 (tóku gildi 28. apríl 2000), l. 96/2002 (tóku gildi 1. jan. 2003), l. 72/2006 (tóku gildi 30. júní 2006), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 77/2010 (tóku gildi 1. júlí 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
