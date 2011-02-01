@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2004. EES-samningurinn: VIII. viðauki tilskipun 97/70/EB, 98/18/EB og 1999/35/EB. Breytt með l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 139/2008 (tóku gildi 13. des. 2008) og l. 36/2010 (taka gildi 1. nóv. 2010).
+Tóku gildi 1. janúar 2004. EES-samningurinn: VIII. viðauki tilskipun 97/70/EB, 98/18/EB og 1999/35/EB. Breytt með l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 139/2008 (tóku gildi 13. des. 2008), l. 36/2010 (tóku gildi 1. nóv. 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli. Gildissvið og orðskýringar.
