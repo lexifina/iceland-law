@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. ágúst 2010 nema brbákv. II sem tók gildi 6. júlí 2010.
+Tóku gildi 1. ágúst 2010 nema brbákv. II sem tók gildi 6. júlí 2010. Breytt með l. 135/2010 (tóku gildi 2. des. 2010), l. 151/2010 (tóku gildi 29. des. 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
