@@ -1,11 +1,11 @@
 # Inngangur
 
-# Lög um málefni fatlaðra, nr. 59/1992
+# [Lög um málefni fatlaðs fólks], nr. 59/1992
 
 1992 nr. 59 2. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. september 1992, að undanskildum 2. mgr. 35. gr. og 1. mgr. 51. gr. sem tóku gildi 1. janúar 1993. Breytt með l. 127/1993 (tóku gildi 1. jan. 1994), l. 148/1994 (tóku gildi 1. jan. 1995), l. 140/1996 (tóku gildi 1. jan. 1997), l. 161/1996 (tóku gildi 2. jan. 1997 nema 2. og 3. gr. sem tóku gildi 1. jan. 1997), l. 130/1997 (tóku gildi 1. jan. 1998 nema 12. gr. sem tók gildi 30. des. 1997), l. 156/1998 (tóku gildi 30. des. 1998), l. 52/1999 (tóku gildi 30. mars 1999), l. 174/2000 (tóku gildi 1. jan. 2001), l. 93/2002 (tóku gildi 31. maí 2002), l. 95/2002 (tóku gildi 31. maí 2002) og l. 83/2003 (tóku gildi 1. júní 2003).
+Tóku gildi 1. september 1992, að undanskildum 2. mgr. 35. gr. og 1. mgr. 51. gr. sem tóku gildi 1. janúar 1993. Breytt með l. 127/1993 (tóku gildi 1. jan. 1994), l. 148/1994 (tóku gildi 1. jan. 1995), l. 140/1996 (tóku gildi 1. jan. 1997), l. 161/1996 (tóku gildi 2. jan. 1997 nema 2. og 3. gr. sem tóku gildi 1. jan. 1997), l. 130/1997 (tóku gildi 1. jan. 1998 nema 12. gr. sem tók gildi 30. des. 1997), l. 156/1998 (tóku gildi 30. des. 1998), l. 52/1999 (tóku gildi 30. mars 1999), l. 174/2000 (tóku gildi 1. jan. 2001), l. 93/2002 (tóku gildi 31. maí 2002), l. 95/2002 (tóku gildi 31. maí 2002), l. 83/2003 (tóku gildi 1. júní 2003), l. 152/2010 (tóku gildi 1. jan. 2011), l. 160/2010 (tóku gildi 1. jan. 2011) og l. 162/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli. Markmið og skilgreining.
