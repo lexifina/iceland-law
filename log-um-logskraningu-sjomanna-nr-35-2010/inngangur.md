@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Taka gildi 1. nóvember 2010.
+Tóku gildi 1. nóvember 2010.
