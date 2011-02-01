@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 1998. Breytt með l. 73/2002 (tóku gildi 4. nóv. 2002, sbr. l. 111/2002).
+Tóku gildi 1. janúar 1998. Breytt með l. 73/2002 (tóku gildi 4. nóv. 2002, sbr. l. 111/2002) og l. 162/2010 (tóku gildi 1. jan. 2011).
