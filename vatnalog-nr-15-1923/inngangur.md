@@ -5,6 +5,6 @@
 1923 nr. 15 20. júní
 
 Tóku gildi 1. janúar 1924. Breytt með l. 61/1932 (tóku gildi 1. jan. 1933; komu til framkvæmda skv. fyrirmælum í 95. gr.), l. 90/1938 (tóku gildi 11. júní 1938), l. 129/1941 (tóku gildi 31. des. 1941), l. 93/1947 (tóku gildi 5. júní 1947), l. 108/1988 (tóku gildi 1. jan. 1989), l. 116/1990 (tóku gildi 31. des. 1990), l. 19/1991 (tóku gildi 1. júlí 1992 nema 1. og 3. mgr. 29. gr. sem tóku gildi 17. apríl 1991), l. 20/1991 (tóku gildi 1. júlí 1992), l. 21/1991 (tóku gildi 1. júlí 1992), l. 81/1991 (tóku gildi 1. jan. 1992), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 137/1995 (tóku gildi 29. des. 1995), l. 82/1998 (tóku gildi 1. okt. 1998), l. 64/2003 (tóku gildi 7. apríl 2003 en komu til framkvæmda 1. júlí sama ár), l. 58/2008 (tóku gildi 11. júní 2008; komu til framkvæmda skv. fyrirmælum í 12. gr.) og l. 9/2009 (tóku gildi 13. mars 2009).
-Falla úr gildi 1. júlí 2010 skv. l. 20/2006, 42. gr.
+Falla úr gildi 1. okt. 2011 skv. l. 79/2010, 1. gr.
 
 ## I. kafli. Orðaskýringar.
