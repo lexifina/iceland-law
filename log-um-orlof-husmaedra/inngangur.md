@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 9. júní 1972. Breytt með l. 94/1975 (tóku gildi 1. jan. 1976) og l. 61/1978 (tóku gildi 1. jan. 1979).
+Tóku gildi 9. júní 1972. Breytt með l. 94/1975 (tóku gildi 1. jan. 1976), l. 61/1978 (tóku gildi 1. jan. 1979) og l. 162/2010 (tóku gildi 1. jan. 2011).
