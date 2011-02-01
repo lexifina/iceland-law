@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2001. Breytt með l. 164/2002 (tóku gildi 1. jan. 2003), l. 67/2007 (tóku gildi 4. apríl 2007), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 166/2008 (tóku gildi 1. jan. 2009) og l. 29/2009 (tóku gildi 2. apríl 2009).
+Tóku gildi 1. janúar 2001. Breytt með l. 164/2002 (tóku gildi 1. jan. 2003), l. 67/2007 (tóku gildi 4. apríl 2007), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 166/2008 (tóku gildi 1. jan. 2009), l. 29/2009 (tóku gildi 2. apríl 2009), l. 161/2010 (tóku gildi 1. jan. 2011) og l. 162/2010 (tóku gildi 1. jan. 2011).
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
