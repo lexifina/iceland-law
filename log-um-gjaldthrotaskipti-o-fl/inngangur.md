@@ -6,7 +6,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1992. Breytt með l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 26/1998 (tóku gildi 29. apríl 1998), l. 32/2000 (tóku gildi 26. maí 2000), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 23/2009 (tóku gildi 31. mars 2009), l. 24/2009 (tóku gildi 1. apríl 2009), l. 31/2010 (tóku gildi 27. apríl 2010), l. 60/2010 (tóku gildi 19. júní 2010), l. 95/2010 (tóku gildi 3. júlí 2010) og l. 101/2010 (tóku gildi 1. ágúst 2010).
+Tóku gildi 1. júlí 1992. Breytt með l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 26/1998 (tóku gildi 29. apríl 1998), l. 32/2000 (tóku gildi 26. maí 2000), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 23/2009 (tóku gildi 31. mars 2009), l. 24/2009 (tóku gildi 1. apríl 2009), l. 31/2010 (tóku gildi 27. apríl 2010), l. 60/2010 (tóku gildi 19. júní 2010), l. 95/2010 (tóku gildi 3. júlí 2010), l. 101/2010 (tóku gildi 1. ágúst 2010), l. 135/2010 (tóku gildi 2. des. 2010), l. 142/2010 (tóku gildi 29. des. 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
 
 1. þáttur. Almenn ákvæði.
 
