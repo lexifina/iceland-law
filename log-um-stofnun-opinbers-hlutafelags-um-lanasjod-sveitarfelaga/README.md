@@ -1,6 +1,6 @@
 # Lög um stofnun opinbers hlutafélags um Lánasjóð sveitarfélaga, nr. 150/2006
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000202 of http://althingi.is/lagasafn/zip/135a/allt.zip (the Lagasafn edition 135a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/135a/2006150.html>
-- Date: 2008-01-01 (Lagasafn útgáfa 135a, 'Íslensk lög 1. janúar 2008' (1 January 2008): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000238 of http://althingi.is/lagasafn/zip/139a/allt.zip (the Lagasafn edition 139a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/139a/2006150.html>
+- Date: 2011-02-01 (Lagasafn útgáfa 139a, 'Íslensk lög 1. febrúar 2011' (1 February 2011): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 5
