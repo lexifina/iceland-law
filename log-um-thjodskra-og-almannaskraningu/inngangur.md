@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 16. maí 1962. Breytt með l. 10/1983 (tóku gildi 25. mars 1983), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 61/1998 (tóku gildi 1. jan. 1999), l. 96/2002 (tóku gildi 1. jan. 2003), l. 129/2004 (tóku gildi 31. des. 2005), l. 51/2006 (tóku gildi 1. júlí 2006), l. 143/2006 (tóku gildi 1. jan. 2007), l. 65/2010 (tóku gildi 27. júní 2010) og l. 77/2010 (tóku gildi 1. júlí 2010).
+Tóku gildi 16. maí 1962. Breytt með l. 10/1983 (tóku gildi 25. mars 1983), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 61/1998 (tóku gildi 1. jan. 1999), l. 96/2002 (tóku gildi 1. jan. 2003), l. 129/2004 (tóku gildi 31. des. 2005), l. 51/2006 (tóku gildi 1. júlí 2006), l. 143/2006 (tóku gildi 1. jan. 2007), l. 65/2010 (tóku gildi 27. júní 2010), l. 77/2010 (tóku gildi 1. júlí 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
