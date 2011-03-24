@@ -1,6 +1,6 @@
-# Reglugerð um aksturs- og hvíldartíma ökumanna, notkun ökurita og eftirlit.
+# Reglugerð um aksturs- og hvíldartíma ökumanna, notkun ökurita og eftirlit, nr. 605/2010
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0605-2010/original>
-- Date: 2010-07-21 (effectiveDate 2010-07-21 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2010-07-20))
+- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0605-2010/d/2011-03-24>
+- Date: 2011-03-24 (date of the change in the Reglugerðasafn timeline for nr. 605/2010 (amend by reglugerð nr. 290/2011: Reglugerð um breytingu á reglugerð nr. 605/2010 um aksturs- og hvíldartíma ökumanna, notkun ökurita og eftirlit.))
 - Text layer: html
 - Units: 57
