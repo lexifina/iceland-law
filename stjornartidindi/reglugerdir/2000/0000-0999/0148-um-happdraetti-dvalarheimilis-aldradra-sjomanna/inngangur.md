@@ -2,6 +2,6 @@
 
 # Reglugerð um happdrætti Dvalarheimilis aldraðra sjómanna
 
-Stjórnartíðindi B, nr. 148/2000. Texti í gildi frá 2006-04-20 (breytt með reglugerð nr. 306/2006).
+Stjórnartíðindi B, nr. 148/2000. Texti í gildi frá 2011-04-20 (breytt með reglugerð nr. 401/2011).
 
 I. KAFLI Yfirstjórn.
