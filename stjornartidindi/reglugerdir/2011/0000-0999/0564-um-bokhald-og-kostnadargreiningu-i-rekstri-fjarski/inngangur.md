@@ -1,0 +1,1 @@
+Gildissvið og tilgangur.
