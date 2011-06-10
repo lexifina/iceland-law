@@ -1,6 +1,6 @@
-# Reglugerð um viðurkenningu á menntun og starfsreynslu til starfa í löggiltri iðn hér á landi, nr. 585/2011
+# REGLUGERÐ um viðurkenningu á menntun og starfsreynslu til starfa í löggiltri iðn hér á landi.
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/0585-2011/d/2024-02-01>
-- Date: 2024-02-01 (date of the change in the Reglugerðasafn timeline for nr. 585/2011 (amend by reglugerð nr. 1699/2023: Reglugerð um breyting á reglugerð nr. 585/2011 um viðurkenningu á menntun og starfsreynslu til starfa í löggiltri iðn hér á landi.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 585/2011, útgefið 2011-06-10. Í gildi frá 2011-06-10.
+
+Heimild: https://island.is/stjornartidindi/nr/92963683-1422-41d7-9ce1-784940b31bf7
+PDF: https://adverts.stjornartidindi.is/B_nr_585_2011.pdf
