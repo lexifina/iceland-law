@@ -1,6 +1,6 @@
-# Reglugerð um Launasjóð stórmeistara í skák, nr. 600/2011
+# REGLUGERÐ um Launasjóð stórmeistara í skák.
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/0600-2011/d/2017-11-24>
-- Date: 2017-11-24 (date of the change in the Reglugerðasafn timeline for nr. 600/2011 (amend by reglugerð nr. 1002/2017: Reglugerð um breytingu á reglugerð um Launasjóð stórmeistara í skák, nr. 600/2011.))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 600/2011, útgefið 2011-06-23. Í gildi frá 2011-06-23.
+
+Heimild: https://island.is/stjornartidindi/nr/8e3326f5-91dd-4559-b2ed-4e91062adae2
+PDF: https://adverts.stjornartidindi.is/B_nr_600_2011.pdf
