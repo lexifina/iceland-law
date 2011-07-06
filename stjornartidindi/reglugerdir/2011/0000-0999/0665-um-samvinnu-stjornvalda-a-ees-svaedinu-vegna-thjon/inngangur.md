@@ -1,0 +1,1 @@
+Gagnkvæm aðstoð – almennar skuldbindingar.
