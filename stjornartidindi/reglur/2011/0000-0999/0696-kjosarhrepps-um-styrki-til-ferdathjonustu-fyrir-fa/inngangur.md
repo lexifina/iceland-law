@@ -1,0 +1,1 @@
+Markmið, hlutverk og skipulag.
