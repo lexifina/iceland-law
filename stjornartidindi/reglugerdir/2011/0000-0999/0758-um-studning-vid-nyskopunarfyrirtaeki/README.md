@@ -1,6 +1,6 @@
-# Reglugerð um stuðning við nýsköpunarfyrirtæki, nr. 758/2011
+# REGLUGERÐ um stuðning við nýsköpunarfyrirtæki.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0758-2011/d/2024-12-31>
-- Date: 2024-12-31 (date of the change in the Reglugerðasafn timeline for nr. 758/2011 (amend by reglugerð nr. 1666/2024: Reglugerð um breytingu á reglugerð um stuðning við nýsköpunarfyrirtæki, nr. 758/2011.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 758/2011, útgefið 2011-07-26. Í gildi frá 2011-07-26.
+
+Heimild: https://island.is/stjornartidindi/nr/3c18c112-bd63-4753-ac33-bb0161f0d424
+PDF: https://adverts.stjornartidindi.is/B_nr_758_2011.pdf
