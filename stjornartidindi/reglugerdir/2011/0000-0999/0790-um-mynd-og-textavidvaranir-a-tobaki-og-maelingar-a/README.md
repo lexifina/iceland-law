@@ -1,6 +1,6 @@
-# Reglugerð um mynd- og textaviðvaranir á tóbaki og mælingar á hámarki skaðlegra tóbaksefna, nr. 790/2011
+# REGLUGERÐ um mynd- og textaviðvaranir á tóbaki og mælingar á hámarki skaðlegra tóbaksefna.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0790-2011/d/2011-12-31>
-- Date: 2011-12-31 (date of the change in the Reglugerðasafn timeline for nr. 790/2011 (amend by reglugerð nr. 1250/2011: Reglugerð um breytingu á reglugerð nr. 790/2011, um mynd- og textaviðvaranir á tóbaki og mælingar á hámarki skaðlegra tóbaksefna.))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 790/2011, útgefið 2011-08-19. Í gildi frá 2011-08-19.
+
+Heimild: https://island.is/stjornartidindi/nr/2822b0f2-b75d-4d34-a11c-108e96e285d0
+PDF: https://adverts.stjornartidindi.is/B_nr_790_2011.pdf
