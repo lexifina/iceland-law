@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. september 2000. Breytt með l. 57/2003 (tóku gildi 7. apríl 2003), l. 12/2006 (tóku gildi 28. mars 2006), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008) og l. 162/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 1. september 2000. Breytt með l. 57/2003 (tóku gildi 7. apríl 2003), l. 12/2006 (tóku gildi 28. mars 2006), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 162/2010 (tóku gildi 1. jan. 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
