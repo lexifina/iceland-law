@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2010. EES-samningurinn: VII. viðauki tilskipun 2005/36/EB.
+Tóku gildi 1. júlí 2010. EES-samningurinn: VII. viðauki tilskipun 2005/36/EB. Breytt með l. 126/2011 (tóku gildi 30. sept. 2011).
