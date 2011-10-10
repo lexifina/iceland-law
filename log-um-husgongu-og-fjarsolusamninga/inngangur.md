@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júní 2000. EES-samningurinn: XIX. viðauki tilskipun 85/577/EBE og 97/7/EB. Breytt með l. 62/2005 (tóku gildi 1. júlí 2005), l. 50/2006 (tóku gildi 1. júlí 2006), l. 34/2007 (tóku gildi 30. mars 2007), l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 1. júní 2000. EES-samningurinn: XIX. viðauki tilskipun 85/577/EBE og 97/7/EB. Breytt með l. 62/2005 (tóku gildi 1. júlí 2005), l. 50/2006 (tóku gildi 1. júlí 2006), l. 34/2007 (tóku gildi 30. mars 2007), l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010), l. 162/2010 (tóku gildi 1. jan. 2011), l. 120/2011 (taka gildi 1. des. 2011; EES-samningurinn: IX. viðauki tilskipun 2007/64/EB) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
 ## I. kafli. Gildissvið og skilgreiningar.
