@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2010. Breytt með l. 165/2010 (tóku gildi og komu til framkvæmda skv. fyrirmælum í 69. gr.).
+Tóku gildi 1. janúar 2010. Breytt með l. 165/2010 (tóku gildi og komu til framkvæmda skv. fyrirmælum í 69. gr.), l. 73/2011 (tóku gildi 28. júní 2011 nema 2. og 5. gr. sem taka gildi 1. jan. 2012; koma til framkvæmda skv. fyrirmælum í 13. gr.) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
 ## I. kafli. Almenn ákvæði.
