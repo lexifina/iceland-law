@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 6. júní 1997. Breytt með l. 102/2004 (tóku gildi 2. júlí 2004).
+Tóku gildi 6. júní 1997. Breytt með l. 102/2004 (tóku gildi 2. júlí 2004) og l. 126/2011 (tóku gildi 30. sept. 2011).
