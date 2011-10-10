@@ -1,6 +1,6 @@
 # Erindisbréf handa biskupum, nr. 17/1746
 
-1746 nr. 17 1. júlí
+1746 nr. 17 nr. 1. júlí
 
 Breytt með l. 46/1905 (tóku gildi 23. febr. 1905), l. 47/1907 (tóku gildi 25. mars 1908) og l. 116/1990 (tóku gildi 31. des. 1990).
 
@@ -49,6 +49,6 @@ d. skipulegt sálnaregistur, einkum yfir nöfn æskulýðsins, aldur, lestur og 
 
 42) Biskup skal eigi dirfast að vígja nokkurn mann til prests, sem eigi hefur náð, lögum samkvæmt, 25 ára aldri.
 
-43) Próf það, er biskup heldur yfir prestsefni, er sækir um prestakall, skal haldið með samviskusemi og án manngreinarálits, og skal þess vandlega gæta, að prestaköllin séu veitt mönnum sem til þeirra eru hæfir, bæði að lærdómi og líferni. Auk annars skal reyna það vandlega í prófi þessu, hverja þekkingu candidatus hefur til að bera in theologicis & biblicis, svo og í samþykktum játningarritum kirkju vorrar, og má halda próf þetta skriflega, svo að síðar megi, ef þess er óskað, sjá hæfileika prestsefnisins. …
+43) Próf það, er biskup heldur yfir prestsefni, er sækir um prestakall, skal haldið með samviskusemi og án manngreinarálits, og skal þess vandlega gæta, að prestaköllin séu veitt mönnum sem til þeirra eru hæfir, bæði að lærdómi og líferni. Auk annars skal reyna það vandlega í prófi þessu, hverja þekkingu candidatus hefur til að bera in theologicis [amp] biblicis, svo og í samþykktum játningarritum kirkju vorrar, og má halda próf þetta skriflega, svo að síðar megi, ef þess er óskað, sjá hæfileika prestsefnisins. …
 
 45) Jafnskjótt sem einhver hefur fengið veitingu fyrir prestakalli, skal hann þegar snúa sér til biskups, sem … vígir hann og eiðfestir og fær honum vígslubréf til þess safnaðar, er hann á að gæta. Þó skal slíkur kandidat rita ævisögu sína á latínu í þar til gerða bók, er geymd skal með skjölum stiftisins. …
