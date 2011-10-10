@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1998, sjá þó 34. gr. Breytt með l. 47/2006 (tóku gildi 1. júlí 2006), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 147/2009 (tóku gildi 1. jan. 2010), l. 45/2010 (tóku gildi 29. maí 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 1. júlí 1998, sjá þó 34. gr. Breytt með l. 47/2006 (tóku gildi 1. júlí 2006), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 147/2009 (tóku gildi 1. jan. 2010), l. 45/2010 (tóku gildi 29. maí 2010), l. 162/2010 (tóku gildi 1. jan. 2011), l. 12/2011 (tóku gildi 17. febr. 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
 ## I. kafli. Dómstólaskipanin.
