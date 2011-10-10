@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 18. júní 1981. Breytt með l. 57/2002 (tóku gildi 14. maí 2002).
+Tóku gildi 18. júní 1981. Breytt með l. 57/2002 (tóku gildi 14. maí 2002) og l. 126/2011 (tóku gildi 30. sept. 2011).
