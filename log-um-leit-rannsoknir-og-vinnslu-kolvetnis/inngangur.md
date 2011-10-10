@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 16. maí 2001. EES-samningurinn: XVI. viðauki tilskipun 93/38/EBE og IV. viðauki tilskipun 94/22/EB. Breytt með l. 49/2007 (tóku gildi 3. apríl 2007), l. 166/2008 (tóku gildi 1. jan. 2009) og l. 8/2009 (tóku gildi 7. mars 2009).
+Tóku gildi 16. maí 2001. EES-samningurinn: XVI. viðauki tilskipun 93/38/EBE og IV. viðauki tilskipun 94/22/EB. Breytt með l. 49/2007 (tóku gildi 3. apríl 2007), l. 166/2008 (tóku gildi 1. jan. 2009), l. 8/2009 (tóku gildi 7. mars 2009), l. 105/2011 (tóku gildi 9. sept. 2011), l. 126/2011 (tóku gildi 30. sept. 2011) og l. 131/2011 (taka gildi 1. jan. 2012).
 
 ## I. kafli. Gildissvið og skilgreiningar.
