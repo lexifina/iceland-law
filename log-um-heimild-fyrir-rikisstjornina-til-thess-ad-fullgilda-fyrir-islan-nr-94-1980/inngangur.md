@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 2. janúar 1981. Breytt með l. 24/1990 (tóku gildi 18. maí 1990).
+Tóku gildi 2. janúar 1981. Breytt með l. 24/1990 (tóku gildi 18. maí 1990) og l. 126/2011 (tóku gildi 30. sept. 2011).
