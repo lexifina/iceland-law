@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 16. maí 1962.
+Tóku gildi 16. maí 1962. Breytt með l. 126/2011 (tóku gildi 30. sept. 2011).
