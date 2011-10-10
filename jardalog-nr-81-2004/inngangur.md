@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2004. Breytt með l. 68/2005 (tóku gildi 9. júní 2005), l. 50/2006 (tóku gildi 1. júlí 2006), l. 158/2006 (tóku gildi 1. jan. 2007), l. 83/2008 (tóku gildi 1. jan. 2009 nema 22. gr. sem tók gildi 20. júní 2008), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 77/2010 (tóku gildi 1. júlí 2010) og l. 123/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 1. júlí 2004. Breytt með l. 68/2005 (tóku gildi 9. júní 2005), l. 50/2006 (tóku gildi 1. júlí 2006), l. 158/2006 (tóku gildi 1. jan. 2007), l. 83/2008 (tóku gildi 1. jan. 2009 nema 22. gr. sem tók gildi 20. júní 2008), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 77/2010 (tóku gildi 1. júlí 2010), l. 123/2010 (tóku gildi 1. jan. 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
 ## I. kafli. Markmið, skilgreiningar, gildissvið og yfirstjórn.
