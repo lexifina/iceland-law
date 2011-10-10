@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 25. maí 2005. EES-samningurinn: IX. viðauki tilskipun 2002/92/EB. Breytt með l. 55/2007 (tóku gildi 3. apríl 2007), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008) og l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010).
+Tóku gildi 25. maí 2005. EES-samningurinn: IX. viðauki tilskipun 2002/92/EB. Breytt með l. 55/2007 (tóku gildi 3. apríl 2007), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
 ## I. kafli. Gildissvið og orðskýringar.
