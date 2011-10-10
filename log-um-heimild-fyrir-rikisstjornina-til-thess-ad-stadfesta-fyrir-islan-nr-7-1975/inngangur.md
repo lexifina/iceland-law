@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 17. mars 1975. Breytt með l. 56/1986 (tóku gildi 21. maí 1986), l. 25/1990 (tóku gildi 18. maí 1990), l. 19/1993 (tóku gildi 7. apríl 1993), l. 123/2001 (tóku gildi 30. nóv. 2001), l. 10/2006 (tóku gildi 28. mars 2006) og l. 162/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 17. mars 1975. Breytt með l. 56/1986 (tóku gildi 21. maí 1986), l. 25/1990 (tóku gildi 18. maí 1990), l. 19/1993 (tóku gildi 7. apríl 1993), l. 123/2001 (tóku gildi 30. nóv. 2001), l. 10/2006 (tóku gildi 28. mars 2006), l. 162/2010 (tóku gildi 1. jan. 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
