@@ -1,6 +1,6 @@
 # Lög um Listasafn Íslands, nr. 58/1988
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316234846 of http://althingi.is/lagasafn/zip/132a/allt.zip (the Lagasafn edition 132a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/132a/1988058.html>
-- Date: 2006-02-01 (Lagasafn útgáfa 132a, 'Íslensk lög 1. febrúar 2006' (1 February 2006): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316224716 of http://althingi.is/lagasafn/zip/139b/allt.zip (the Lagasafn edition 139b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/139b/1988058.html>
+- Date: 2011-10-10 (Lagasafn útgáfa 139b, 'Íslensk lög 10. október 2011' (10 October 2011): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: 16
