@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 18. júní 1998. Breytt með l. 5/2006 (tóku gildi 18. febr. 2006), l. 58/2008 (tóku gildi 11. júní 2008; komu til framkvæmda skv. fyrirmælum í 12. gr.), l. 68/2008 (tóku gildi 12. júní 2008) og l. 123/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 18. júní 1998. Breytt með l. 5/2006 (tóku gildi 18. febr. 2006), l. 58/2008 (tóku gildi 11. júní 2008; komu til framkvæmda skv. fyrirmælum í 12. gr.), l. 68/2008 (tóku gildi 12. júní 2008), l. 123/2010 (tóku gildi 1. jan. 2011), l. 36/2011 (tóku gildi 19. apríl 2011; EES-samningurinn: XX. viðauki tilskipun 2000/60/EB, 2006/118/EB, 2008/105/EB, 2009/90/EB), l. 126/2011 (tóku gildi 30. sept. 2011) og l. 131/2011 (taka gildi 1. jan. 2012).
 
 ## I. kafli. Gildissvið og skilgreiningar.
