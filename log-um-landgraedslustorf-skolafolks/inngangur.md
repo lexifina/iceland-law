@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 5. júní 1974.
+Tóku gildi 5. júní 1974. Breytt með l. 126/2011 (tóku gildi 30. sept. 2011).
