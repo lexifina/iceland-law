@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 1999. Breytt með l. 93/2002 (tóku gildi 31. maí 2002).
+Tóku gildi 1. janúar 1999. Breytt með l. 93/2002 (tóku gildi 31. maí 2002) og l. 28/2011 (tóku gildi 1. maí 2011).
 
 Ritun dánarvottorðs.
