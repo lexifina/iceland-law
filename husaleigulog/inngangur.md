@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 1995. Breytt með l. 65/2006 (tóku gildi 27. júní 2006), l. 65/2010 (tóku gildi 27. júní 2010), l. 66/2010 (tóku gildi 1. júlí 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 1. janúar 1995. Breytt með l. 65/2006 (tóku gildi 27. júní 2006), l. 65/2010 (tóku gildi 27. júní 2010), l. 66/2010 (tóku gildi 1. júlí 2010), l. 162/2010 (tóku gildi 1. jan. 2011), l. 77/2011 (tóku gildi 29. júní 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
 ## I. kafli. Gildissvið laganna o.fl.
