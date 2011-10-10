@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 8. apríl 2009. Breytt með l. 77/2009 (tóku gildi 31. júlí 2009) og l. 26/2010 (tóku gildi 1. júlí 2010; EES-samningurinn: VII. viðauki tilskipun 2005/36/EB).
+Tóku gildi 8. apríl 2009. Breytt með l. 77/2009 (tóku gildi 31. júlí 2009), l. 26/2010 (tóku gildi 1. júlí 2010; EES-samningurinn: VII. viðauki tilskipun 2005/36/EB) og l. 126/2011 (tóku gildi 30. sept. 2011).
