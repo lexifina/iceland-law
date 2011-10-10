@@ -6,7 +6,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 17. apríl 2007 nema 2. og 3. málsl. 2. mgr. 19. gr. sem tóku gildi 1. janúar 2008. EES-samningurinn: XVI. viðauki tilskipun 2004/18/EB.
+Tóku gildi 17. apríl 2007 nema 2. og 3. málsl. 2. mgr. 19. gr. sem tóku gildi 1. janúar 2008. EES-samningurinn: XVI. viðauki tilskipun 2004/18/EB. Breytt með l. 56/2011 (tóku gildi 1. júní 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
 1. þáttur. Almenn ákvæði.
 
