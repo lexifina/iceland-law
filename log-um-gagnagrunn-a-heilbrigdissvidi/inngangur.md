@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 30. desember 1998. Breytt með l. 77/2000 (tóku gildi 1. jan. 2001), l. 55/2009 (tóku gildi 1. maí 2009) og l. 162/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 30. desember 1998. Breytt með l. 77/2000 (tóku gildi 1. jan. 2001), l. 55/2009 (tóku gildi 1. maí 2009), l. 162/2010 (tóku gildi 1. jan. 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
 ## I. kafli. Almenn ákvæði.
