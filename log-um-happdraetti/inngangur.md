@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2005. Breytt með l. 143/2006 (tóku gildi 1. jan. 2007), l. 61/2010 (tóku gildi 19. júní 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 1. júlí 2005. Breytt með l. 143/2006 (tóku gildi 1. jan. 2007), l. 61/2010 (tóku gildi 19. júní 2010), l. 162/2010 (tóku gildi 1. jan. 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
