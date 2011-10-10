@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. september 2006.
+Tóku gildi 1. september 2006. Breytt með l. 61/2011 (tóku gildi 15. júní 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
