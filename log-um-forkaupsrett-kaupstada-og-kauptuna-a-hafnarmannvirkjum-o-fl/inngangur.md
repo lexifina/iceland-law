@@ -4,4 +4,4 @@
 
 1932 nr. 22 23. júní
 
-Tóku gildi 28. september 1932.
+Tóku gildi 28. september 1932. Breytt með l. 126/2011 (tóku gildi 30. sept. 2011).
