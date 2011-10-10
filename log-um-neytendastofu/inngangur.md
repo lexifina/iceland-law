@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2005, nema ákvæði til bráðabirgða sem tók gildi 25. maí 2005. Breytt með l. 47/2006 (tóku gildi 1. júlí 2006), l. 34/2007 (tóku gildi 30. mars 2007), l. 29/2009 (tóku gildi 2. apríl 2009), l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010) og l. 162/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 1. júlí 2005, nema ákvæði til bráðabirgða sem tók gildi 25. maí 2005. Breytt með l. 47/2006 (tóku gildi 1. júlí 2006), l. 34/2007 (tóku gildi 30. mars 2007), l. 29/2009 (tóku gildi 2. apríl 2009), l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010), l. 162/2010 (tóku gildi 1. jan. 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
