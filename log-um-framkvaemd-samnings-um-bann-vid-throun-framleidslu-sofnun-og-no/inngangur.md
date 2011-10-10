@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 28. apríl 2000. Breytt með l. 164/2002 (tóku gildi 1. jan. 2003) og l. 162/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 28. apríl 2000. Breytt með l. 164/2002 (tóku gildi 1. jan. 2003), l. 162/2010 (tóku gildi 1. jan. 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
