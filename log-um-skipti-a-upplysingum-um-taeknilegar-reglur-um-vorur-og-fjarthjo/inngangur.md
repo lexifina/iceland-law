@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 26. maí 2000. EES-samningurinn: II eða XI. viðauki tilskipun 98/34/EB. Breytt með l. 76/2002 (tóku gildi 17. maí 2002).
+Tóku gildi 26. maí 2000. EES-samningurinn: II. eða XI. viðauki tilskipun 98/34/EB. Breytt með l. 76/2002 (tóku gildi 17. maí 2002) og l. 126/2011 (tóku gildi 30. sept. 2011).
