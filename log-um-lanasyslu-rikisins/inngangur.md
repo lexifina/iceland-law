@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 22. maí 1990. Breytt með l. 83/1997 (tóku gildi 6. júní 1997) og l. 138/2007 (tóku gildi 1. jan. 2008).
+Tóku gildi 22. maí 1990. Breytt með l. 83/1997 (tóku gildi 6. júní 1997), l. 138/2007 (tóku gildi 1. jan. 2008) og l. 126/2011 (tóku gildi 30. sept. 2011).
