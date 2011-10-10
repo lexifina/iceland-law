@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 1991. Breytt með l. 83/1997 (tóku gildi 6. júní 1997).
+Tóku gildi 1. janúar 1991. Breytt með l. 83/1997 (tóku gildi 6. júní 1997) og l. 126/2011 (tóku gildi 30. sept. 2011).
