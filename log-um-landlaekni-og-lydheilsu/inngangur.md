@@ -1,11 +1,11 @@
 # Inngangur
 
-# Lög um landlækni, nr. 41/2007
+# [Lög um landlækni og lýðheilsu], nr. 41/2007
 
 2007 nr. 41 27. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. september 2007. Breytt með l. 12/2008 (tóku gildi 1. apríl 2008), l. 112/2008 (tóku gildi 1. okt. 2008 nema 12. tölul. 59. gr. sem tók gildi 25. sept. 2008; komu til framkvæmda skv. fyrirmælum í 2. mgr. 56. gr.) og l. 162/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 1. september 2007. Breytt með l. 12/2008 (tóku gildi 1. apríl 2008), l. 112/2008 (tóku gildi 1. okt. 2008 nema 12. tölul. 59. gr. sem tók gildi 25. sept. 2008; komu til framkvæmda skv. fyrirmælum í 2. mgr. 56. gr.), l. 162/2010 (tóku gildi 1. jan. 2011), l. 28/2011 (tóku gildi 1. maí 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
-## I. kafli. Markmið, skipun landlæknis og skilgreiningar.
+## I. kafli. [Markmið, skipun landlæknis, skilgreiningar og hlutverk.]
