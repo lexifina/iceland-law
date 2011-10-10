@@ -4,7 +4,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1999. Breytt með l. 66/2001 (tóku gildi 13. júní 2001; komu til framkvæmda skv. fyrirmælum í 2. gr.), l. 140/2002 (tóku gildi 30. des. 2002) l. 129/2004 (tóku gildi 31. des. 2005), l. 39/2005 (tóku gildi 25. maí 2005), l. 65/2006 (tóku gildi 27. júní 2006), l. 78/2006 (tóku gildi 30. júní 2006), l. 167/2006 (tóku gildi 1. jan. 2007) og l. 65/2010 (tóku gildi 27. júní 2010).
+Tóku gildi 1. júlí 1999. Breytt með l. 66/2001 (tóku gildi 13. júní 2001; komu til framkvæmda skv. fyrirmælum í 2. gr.), l. 140/2002 (tóku gildi 30. des. 2002) l. 129/2004 (tóku gildi 31. des. 2005), l. 39/2005 (tóku gildi 25. maí 2005), l. 65/2006 (tóku gildi 27. júní 2006), l. 78/2006 (tóku gildi 30. júní 2006), l. 167/2006 (tóku gildi 1. jan. 2007), l. 65/2010 (tóku gildi 27. júní 2010) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
 [I. kafli. Heiti, hlutverk, stjórn, aðild, iðgjöld og innheimta.]
 
@@ -20,7 +20,7 @@ Hlutverk sjóðsins er að tryggja sjóðfélögum, eftirlifandi mökum þeirra 
 
 [2. gr. Stjórn.
 
-Fjármálaráðherra skipar stjórn lífeyrissjóðsins til fjögurra ára í senn. Skal stjórnin skipuð fimm mönnum. Skal einn þeirra tilnefndur af Hæstarétti og skal hann vera formaður stjórnarinnar. Einn skal tilnefndur af landbúnaðarráðherra, tveir af stjórn Bændasamtaka Íslands en einn skipaður án tilnefningar. Varamenn skulu tilnefndir og skipaðir á sama hátt.
+[Ráðherra] skipar stjórn lífeyrissjóðsins til fjögurra ára í senn. Skal stjórnin skipuð fimm mönnum. Skal einn þeirra tilnefndur af Hæstarétti og skal hann vera formaður stjórnarinnar. Einn skal tilnefndur af [ráðherra er fer með málefni landbúnaðar], tveir af stjórn Bændasamtaka Íslands en einn skipaður án tilnefningar. Varamenn skulu tilnefndir og skipaðir á sama hátt.
 
 Stjórn sjóðsins ber ábyrgð á starfsemi hans í samræmi við ákvæði laga nr. 129/1997, um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða, sbr. ákvæði í samþykktum fyrir sjóðinn.]
 
@@ -56,7 +56,7 @@ Leiði eftirlit ríkisskattstjóra skv. 6. gr. laga nr. 129/1997, um skyldutrygg
 
 Um innheimtu iðgjalda og framlaga fer að öðru leyti samkvæmt ákvæðum í lögum nr. 129/1997, um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða, og nánari ákvæðum í samþykktum fyrir sjóðinn.
 
-Fjármálaráðherra er heimilt að setja í reglugerð nánari reglur um iðgjaldagreiðslur, innheimtu, innheimtuþóknun, dráttarvexti og annað er varðar framkvæmd þessarar greinar.]
+[Ráðherra] er heimilt að setja í reglugerð nánari reglur um iðgjaldagreiðslur, innheimtu, innheimtuþóknun, dráttarvexti og annað er varðar framkvæmd þessarar greinar.]
 
 [6. gr. Sérákvæði.
 
@@ -66,7 +66,7 @@ Við slit hjúskapar eða óvígðrar sambúðar sem tilkynnt var til sjóðsins
 
 [7. gr. Samþykktir.
 
-Setja skal nánari reglur um skipulag sjóðsins og starfsemi auk ákvæða um iðgjald, mótframlag og lífeyrisréttindi í samþykktir sem fjármálaráðherra staðfestir að fenginni umsögn Fjármálaeftirlitsins. Komi til breytinga á samþykktum sjóðsins skal fjármálaráðherra staðfesta þær að nýju að fenginni umsögn Fjármálaeftirlitsins. Sjóðurinn skal tilkynna Fjármálaeftirlitinu um breytingar á stjórn, framkvæmdastjóra, endurskoðanda og tryggingafræðingi.]
+Setja skal nánari reglur um skipulag sjóðsins og starfsemi auk ákvæða um iðgjald, mótframlag og lífeyrisréttindi í samþykktir sem [ráðherra] staðfestir að fenginni umsögn Fjármálaeftirlitsins. Komi til breytinga á samþykktum sjóðsins skal [ráðherra] staðfesta þær að nýju að fenginni umsögn Fjármálaeftirlitsins. Sjóðurinn skal tilkynna Fjármálaeftirlitinu um breytingar á stjórn, framkvæmdastjóra, endurskoðanda og tryggingafræðingi.]
 
 [II. kafli. Eftirlaun til aldraðra í Lífeyrissjóði bænda.]
 
