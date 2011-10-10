@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 14. janúar 1991. Breytt með l. 83/1997 (tóku gildi 6. júní 1997) og l. 162/2010 (tóku gildi 1. jan. 2011).
+Tóku gildi 14. janúar 1991. Breytt með l. 83/1997 (tóku gildi 6. júní 1997), l. 162/2010 (tóku gildi 1. jan. 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
 ## I. kafli. Markmið og gildissvið.
