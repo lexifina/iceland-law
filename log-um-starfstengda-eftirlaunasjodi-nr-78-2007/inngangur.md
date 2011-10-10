@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2007. EES-samningurinn: IX. viðauki tilskipun 2003/41/EB.
+Tóku gildi 1. júlí 2007. EES-samningurinn: IX. viðauki tilskipun 2003/41/EB. Breytt með l. 126/2011 (tóku gildi 30. sept. 2011).
