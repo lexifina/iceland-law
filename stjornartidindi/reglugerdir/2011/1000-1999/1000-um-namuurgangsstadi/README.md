@@ -1,6 +1,6 @@
-# Reglugerð um námuúrgangsstaði, nr. 1000/2011
+# REGLUGERÐ um námuúrgangsstaði.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/1000-2011/d/2014-11-20>
-- Date: 2014-11-20 (date of the change in the Reglugerðasafn timeline for nr. 1000/2011 (amend by reglugerð nr. 1014/2014: Reglugerð um (1.) breytingu á reglugerð nr. 1000/2011 um námuúrgangsstaði.))
-- Text layer: html
-- Units: 20
+Stjórnartíðindi, B deild, nr. 1000/2011, útgefið 2011-10-28. Í gildi frá 2011-10-28.
+
+Heimild: https://island.is/stjornartidindi/nr/745db1e8-7246-4bcd-a066-40b8212106a4
+PDF: https://adverts.stjornartidindi.is/B_nr_1000_2011.pdf
