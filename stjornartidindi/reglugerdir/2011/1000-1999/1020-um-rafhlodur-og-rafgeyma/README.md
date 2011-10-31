@@ -1,6 +1,6 @@
-# Reglugerð um rafhlöður og rafgeyma, nr. 1020/2011
+# REGLUGERÐ um rafhlöður og rafgeyma.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/1020-2011/d/2023-05-31>
-- Date: 2023-05-31 (date of the change in the Reglugerðasafn timeline for nr. 1020/2011 (amend by reglugerð nr. 518/2023: Reglugerð um (4.) breytingu á reglugerð nr. 1020/2011 um rafhlöður og rafgeyma.))
-- Text layer: html
-- Units: 23
+Stjórnartíðindi, B deild, nr. 1020/2011, útgefið 2011-10-31. Í gildi frá 2011-10-31.
+
+Heimild: https://island.is/stjornartidindi/nr/82c11013-0106-4e51-8abe-497bfb48d15e
+PDF: https://adverts.stjornartidindi.is/B_nr_1020_2011.pdf
