@@ -1,6 +1,6 @@
-# Reglugerð um ábyrgð og skyldur aðila skólasamfélagsins í grunnskólum, nr. 1040/2011
+# REGLUGERÐ um ábyrgð og skyldur aðila skólasamfélagsins í grunnskólum.
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/1040-2011/d/2018-11-08>
-- Date: 2018-11-08 (date of the change in the Reglugerðasafn timeline for nr. 1040/2011 (amend by reglugerð nr. 975/2018: Reglugerð um breytingu á reglugerð nr. 1040/2011 um ábyrgð og skyldur aðila skólasamfélagsins í grunnskólum.))
-- Text layer: html
-- Units: 17
+Stjórnartíðindi, B deild, nr. 1040/2011, útgefið 2011-11-07. Í gildi frá 2011-11-07.
+
+Heimild: https://island.is/stjornartidindi/nr/4fb9f77c-ab7b-4bdb-97dd-2ae65f44cc2e
+PDF: https://adverts.stjornartidindi.is/B_nr_1040_2011.pdf
