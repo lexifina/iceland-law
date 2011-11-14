@@ -1,6 +1,6 @@
-# Reglugerð um vöktun súna (sjúkdóma sem smitast á milli manna og dýra) og súnuvalda, nr. 1048/2011
+# REGLUGERÐ um vöktun súna (sjúkdóma sem smitast á milli manna og dýra) og súnuvalda.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/1048-2011/d/2026-02-28>
-- Date: 2026-02-28 (date of the change in the Reglugerðasafn timeline for nr. 1048/2011 (amend by reglugerð nr. 194/2026: Reglugerð um (2.) breytingu á reglugerð nr. 1048/2011 um vöktun súna (sjúkdóma sem smitast á milli manna og dýra) og súnuvalda.))
-- Text layer: html
-- Units: 12
+Stjórnartíðindi, B deild, nr. 1048/2011, útgefið 2011-11-14. Í gildi frá 2011-11-14.
+
+Heimild: https://island.is/stjornartidindi/nr/658ec765-2389-478b-a737-bfe232a76d13
+PDF: https://adverts.stjornartidindi.is/B_nr_1048_2011.pdf
