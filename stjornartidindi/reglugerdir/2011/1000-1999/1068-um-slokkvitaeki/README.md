@@ -1,6 +1,6 @@
-# Reglugerð um slökkvitæki, nr. 1068/2011
+# REGLUGERÐ um slökkvitæki.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1068-2011/d/2021-12-01>
-- Date: 2021-12-01 (date of the change in the Reglugerðasafn timeline for nr. 1068/2011 (amend by reglugerð nr. 1354/2021: Reglugerð um breytingu á reglugerð nr. 1068/2011 um slökkvitæki.))
-- Text layer: html
-- Units: 13
+Stjórnartíðindi, B deild, nr. 1068/2011, útgefið 2011-11-23. Í gildi frá 2011-11-23.
+
+Heimild: https://island.is/stjornartidindi/nr/fcefde08-b82a-438a-ab8a-6fdd0f804dbd
+PDF: https://adverts.stjornartidindi.is/B_nr_1068_2011.pdf
