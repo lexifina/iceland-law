@@ -1,6 +1,6 @@
-# Reglugerð um þjónustuaðila brunavarna, nr. 1067/2011
+# REGLUGERÐ um þjónustuaðila brunavarna.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1067-2011/d/2021-12-01>
-- Date: 2021-12-01 (date of the change in the Reglugerðasafn timeline for nr. 1067/2011 (amend by reglugerð nr. 1353/2021: Reglugerð um breytingu á reglugerð nr. 1067/2011 um þjónustuaðila brunavarna.))
-- Text layer: html
-- Units: 18
+Stjórnartíðindi, B deild, nr. 1067/2011, útgefið 2011-11-23. Í gildi frá 2011-11-23.
+
+Heimild: https://island.is/stjornartidindi/nr/fa69aa77-3259-49f6-8f5d-ef2c06b9ac67
+PDF: https://adverts.stjornartidindi.is/B_nr_1067_2011.pdf
