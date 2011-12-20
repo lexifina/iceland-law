@@ -1,6 +1,6 @@
-# Reglugerð um mælieiningar, nr. 1160/2011
+# REGLUGERÐ um mælieiningar.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/1160-2011/d/2020-03-12>
-- Date: 2020-03-12 (date of the change in the Reglugerðasafn timeline for nr. 1160/2011 (amend by reglugerð nr. 199/2020: Reglugerð um breytingu á reglugerð nr. 1160/2011 um mælieiningar.))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 1160/2011, útgefið 2011-12-20. Í gildi frá 2011-12-20.
+
+Heimild: https://island.is/stjornartidindi/nr/8e4a14ec-a713-436a-8689-859374947a70
+PDF: https://adverts.stjornartidindi.is/B_nr_1160_2011.pdf
