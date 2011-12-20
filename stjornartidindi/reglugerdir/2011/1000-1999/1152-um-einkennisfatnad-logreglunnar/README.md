@@ -1,6 +1,6 @@
-# Reglugerð um einkennisfatnað lögreglunnar, nr. 1152/2011
+# REGLUGERÐ um einkennisfatnað lögreglunnar.
 
-- Source: Stjórnarráð Íslands, <https://island.is/reglugerdir/nr/1152-2011/d/2021-06-12>
-- Date: 2021-06-12 (date of the change in the Reglugerðasafn timeline for nr. 1152/2011 (repeal by reglugerð nr. 690/2021: Reglugerð um einkennisfatnað lögreglunnar.))
-- Text layer: html
-- Units: 20
+Stjórnartíðindi, B deild, nr. 1152/2011, útgefið 2011-12-20. Í gildi frá 2011-12-20.
+
+Heimild: https://island.is/stjornartidindi/nr/e6de6dcf-cf36-42de-997d-40c23d634953
+PDF: https://adverts.stjornartidindi.is/B_nr_1152_2011.pdf
