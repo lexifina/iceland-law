@@ -1,6 +1,6 @@
-# Reglugerð um framhaldsfræðslu, nr. 1163/2011
+# REGLUGERÐ um framhaldsfræðslu.
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/1163-2011/d/2014-10-29>
-- Date: 2014-10-29 (date of the change in the Reglugerðasafn timeline for nr. 1163/2011 (amend by reglugerð nr. 931/2014: Reglugerð um breytingu á reglugerð um framhaldsfræðslu, nr. 1163/2011.))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 1163/2011, útgefið 2011-12-20. Í gildi frá 2011-12-20.
+
+Heimild: https://island.is/stjornartidindi/nr/4c2fae94-fd0d-4d07-aa5e-c45c393f2a56
+PDF: https://adverts.stjornartidindi.is/B_nr_1163_2011.pdf
