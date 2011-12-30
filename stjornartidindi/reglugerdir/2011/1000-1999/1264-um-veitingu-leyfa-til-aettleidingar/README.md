@@ -1,6 +1,6 @@
-# Reglugerð um veitingu leyfa til ættleiðingar, nr. 1264/2011
+# REGLUGERÐ um veitingu leyfa til ættleiðingar.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/1264-2011/d/2015-01-01>
-- Date: 2015-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1264/2011 (amend by reglugerð nr. 1152/2014: Reglugerð um breytingar á reglugerðum er varða sérstök verkefni sýslumanna.) (1 January))
-- Text layer: html
-- Units: 3
+Stjórnartíðindi, B deild, nr. 1264/2011, útgefið 2011-12-30. Í gildi frá 2011-12-30.
+
+Heimild: https://island.is/stjornartidindi/nr/e6fef274-f8c7-4dd6-b16c-eafa31ab07b3
+PDF: https://adverts.stjornartidindi.is/B_nr_1264_2011.pdf
