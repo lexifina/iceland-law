@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Taka gildi 1. nóvember 2011. EES-samningurinn: IX. viðauki tilskipun 2007/16/EB.
+Tóku gildi 1. nóvember 2011. EES-samningurinn: IX. viðauki tilskipun 2007/16/EB.
 
 ## I. kafli. Almenn ákvæði.
