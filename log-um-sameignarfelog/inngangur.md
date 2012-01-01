@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2008. Breytt með l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010), l. 49/2011 (taka gildi 1. jan. 2012 nema a-liður 3. gr. og 4. gr. sem taka gildi 1. sept. 2013) og l. 126/2011 (tóku gildi 30. sept. 2011).
+Tóku gildi 1. janúar 2008. Breytt með l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010), l. 49/2011 (tóku gildi 1. jan. 2012 nema a-liður 3. gr. og 4. gr. sem taka gildi 1. sept. 2013) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
 ## I. kafli. Almenn ákvæði.
