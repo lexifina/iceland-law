@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 28. september 2011.
+Tóku gildi 28. september 2011. Breytt með l. 173/2011 (tóku gildi 30. des. 2011).
 
 ## I. kafli. Um Stjórnarráð Íslands.
