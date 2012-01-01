@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 30. desember 2010. Breytt með l. 73/2011 (tóku gildi 28. júní 2011 nema 2. og 5. gr. sem taka gildi 1. jan. 2012; koma til framkvæmda skv. fyrirmælum í 13. gr.) og l. 126/2011 (tóku gildi 30. sept. 2011).
+Tóku gildi 30. desember 2010. Breytt með l. 73/2011 (tóku gildi 28. júní 2011 nema 2. og 5. gr. sem tóku gildi 1. jan. 2012; komu til framkvæmda skv. fyrirmælum í 13. gr.), l. 126/2011 (tóku gildi 30. sept. 2011) og l. 164/2011 (tóku gildi 30. des. 2011 nema 1.–2., 4.–5., 7., 15.–21., 24.–27., 29.–30. og 34.–39. gr. sem tóku gildi 1. jan. 2012; komu til framkvæmda skv. fyrirmælum í 40. gr.).
