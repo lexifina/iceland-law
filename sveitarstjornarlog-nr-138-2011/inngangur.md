@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Taka gildi 1. janúar 2012.
+Tóku gildi 1. janúar 2012. Breytt með l. 159/2011 (tóku gildi 1. jan. 2012).
 
 ## I. kafli. Almenn ákvæði um sveitarfélög.
