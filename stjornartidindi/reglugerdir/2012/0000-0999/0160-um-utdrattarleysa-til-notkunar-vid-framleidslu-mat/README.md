@@ -1,6 +1,6 @@
-# Reglugerð um útdráttarleysa til notkunar við framleiðslu matvæla og innihaldsefna í matvælum, nr. 160/2012
+# REGLUGERÐ um útdráttarleysa til notkunar við framleiðslu matvæla og innihaldsefna í matvælum.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0160-2012/d/2023-12-01>
-- Date: 2023-12-01 (date of the change in the Reglugerðasafn timeline for nr. 160/2012 (amend by reglugerð nr. 1306/2023: Reglugerð um (2.) breytingu á reglugerð nr. 160/2012 um útdráttarleysa til notkunar við framleiðslu matvæla og innihaldsefna í matvælum.))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 160/2012, útgefið 2012-02-21. Í gildi frá 2012-02-21.
+
+Heimild: https://island.is/stjornartidindi/nr/6f65c9f3-0e13-4ab3-9434-42bbf11d1dcd
+PDF: https://adverts.stjornartidindi.is/B_nr_160_2012.pdf
