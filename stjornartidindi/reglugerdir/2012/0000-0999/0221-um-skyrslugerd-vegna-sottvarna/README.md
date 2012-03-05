@@ -1,6 +1,6 @@
-# Reglugerð um skýrslugerð vegna sóttvarna, nr. 221/2012
+# REGLUGERÐ um skýrslugerð vegna sóttvarna.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0221-2012/d/2026-09-17>
-- Date: 2026-09-17 (date of the change in the Reglugerðasafn timeline for nr. 221/2012 (repeal by reglugerð nr. 1000/2026: Reglugerð um smitsjúkdóma og tilkynningarskylda sjúkdóma eða atburði sem falla undir sóttvarnalög.))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 221/2012, útgefið 2012-03-05. Í gildi frá 2012-03-05.
+
+Heimild: https://island.is/stjornartidindi/nr/4550db9e-4571-4575-9457-2f714d636474
+PDF: https://adverts.stjornartidindi.is/B_nr_221_2012.pdf
