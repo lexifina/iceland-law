@@ -1,0 +1,1 @@
+Gildissvið, orðskýring og merkingar.
