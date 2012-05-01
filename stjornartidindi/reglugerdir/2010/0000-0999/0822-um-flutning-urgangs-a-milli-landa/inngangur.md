@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um flutning úrgangs á milli landa.
+# Reglugerð um flutning úrgangs á milli landa
 
-Stjórnartíðindi B, nr. 822/2010, útgefið 2010-10-28.
+Stjórnartíðindi B, nr. 822/2010. Texti í gildi frá 2012-05-01 (breytt með reglugerð nr. 389/2012).
