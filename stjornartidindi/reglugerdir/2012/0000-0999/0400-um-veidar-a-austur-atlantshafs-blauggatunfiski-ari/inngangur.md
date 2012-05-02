@@ -1,0 +1,1 @@
+Leyfi til veiða.
