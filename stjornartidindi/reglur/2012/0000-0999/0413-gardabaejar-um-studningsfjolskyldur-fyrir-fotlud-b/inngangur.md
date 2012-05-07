@@ -1,0 +1,1 @@
+Samkvæmt 21. gr. laga um málefni fatlaðs fólks nr. 59/1992 þá skulu fjölskyldur fatlaðra barna eiga kost á þjónustu stuðningsfjölskyldna eftir því sem þörf krefur. Þörf fyrir þjónustu er metin í hverju tilfelli fyrir sig út frá fötlun barns og aðstæðum fjölskyldu.
