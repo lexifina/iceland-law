@@ -1,6 +1,6 @@
 # Reglugerð um skírteini útgefin af Flugmálastjórn Íslands
 
-Stjórnartíðindi B, nr. 400/2008. Texti í gildi frá 2009-07-11 (breytt með reglugerð nr. 600/2009).
+Stjórnartíðindi B, nr. 400/2008. Texti í gildi frá 2012-05-19 (breytt með reglugerð nr. 439/2012).
 
 I. KAFLI Almenn ákvæði.
 
@@ -502,7 +502,7 @@ Til þess að fullnægja kröfum um heilbrigði, sem gerðar eru vegna útgáfu 
 
 1.2.4.4 Flugmálastjórn tilnefnir hæfa fluglækna til að kanna heilsufar umsækjenda vegna útgáfu eða endurnýjunar á skírteinum eða áritunum sem tilgreind eru í II. og III. kafla þessarar reglugerðar og reglugerð um heilbrigðiskröfur flugliða og reglugerð um skírteini flugumferðarstjóra. Skrá um fluglækna sem Flugmálastjórn Íslands hefur samþykkt er að finna í AIC og upplýsingar fást einnig hjá Flugmálastjórn í skírteinadeild flugöryggissviðs.
 
-1.2.4.4.1 Fluglæknar og trúnaðarlæknir heilbrigðisskorar skulu hafa fengið þjálfun í fluglæknisfræði í samræmi við ákvæði reglugerðar um heilbrigðiskröfur flugliða (JAR-FCL 3). Fluglæknar og trúnaðarlæknir skulu fá upprifjunarþjálfun með reglulegu millibili. Áður en þeir eru samþykktir skulu þeir sýna fram á nægilega þekkingu í fluglæknisfræði.
+1.2.4.4.1 Fluglæknar og trúnaðarlæknir heilbrigðisskorar skulu hafa fengið þjálfun í fluglæknisfræði í samræmi við ákvæði reglugerðar um heilbrigðiskröfur flugliða (JAR-FCL 3). Fluglæknar og trúnaðarlæknir skulu fá upprifjunarþjálfun með reglulegu millibili. Áður en þeir eru samþykktir skulu þeir sýna fram á nægilega þekkingu í fluglæknisfræði. Fluglæknir sem annast útgáfu 3. flokks heilbrigðisvottorðs samkvæmt reglugerð um skírteini flugumferðarstjóra skal uppfylla sömu skilyrði og fluglæknir sem annast útgáfu 1. flokks heilbrigðisvottorðs samkvæmt reglugerð um heilbrigðiskröfur flugliða.
 
 1.2.4.4.2 Fluglæknar og trúnaðarlæknir Flugmálastjórnar skulu afla sér þekkingar á og reynslu af því umhverfi þar sem handhafar atvinnuskírteina og áritana þeirra vinna störf sín.
 
@@ -1842,16 +1842,70 @@ f) Nánari kröfur um tilkynningaskyldu er að finna í reglugerð um heilbrigð
 
 7.6.7 Ef skírteini hefur verið afturkallað eða hlutaðeigandi fyrirgert heimildum, sem í því felast, skal hann tafarlaust afhenda það Flugmálastjórn eða trúnaðarmanni hennar.
 
-VIII. KAFLI Lokaákvæði.
+VIII. Kafli Aðilar sem annast mat á tungumálakunnáttu (Language assessment bodies).
 
-8.1 Viðurlög.
+8.1 Almennar reglur um aðila sem annast mat á tungumálakunnáttu.
+
+8.1.1 Leyfi til að meta tungumálakunnáttu sem krafist er af flugliðum og flugumferðarstjórum skv. gildandi reglugerðum er eingöngu veitt aðila sem uppfyllir skilyrði þessa kafla.
+
+8.1.2 Leyfi til að annast mat á tungumálakunnáttu er gefið út til allt að þriggja ára. Leyfið má fella úr gildi ef kröfur til starfseminnar eru ekki lengur uppfylltar.
+
+8.1.3 Mat á tungumálakunnáttu skal reka sjálfstætt óháð tungumálakennslu, þar sem slík kennsla fer fram hjá sama aðila, bæði hvað varðar skipulag og mönnun.
+
+8.2 Stjórnun og skipulag.
+
+8.2.1 Aðili sem vill sækja um leyfi til að annast mat á tungumálakunnáttu samkvæmt reglugerð þessari skal sýna fram á að:
+
+a. stjórn og mönnun sé fullnægjandi;
+
+b. gæðakerfi sé fyrir hendi sem tryggir að starfsemin fullnægi öllum kröfum og reglum.
+
+8.2.2 Gæðakerfi skv. 8.2.1 gr. skal taka til a.m.k eftirfarandi atriða:
+
+a. stjórnunar, skipulags og stefnumörkunar;
+
+b. vinnuferla;
+
+c. eftirfylgni við viðeigandi lög, reglur og viðmið;
+
+d. skilgreiningar ábyrgðar fyrir þróun og rekstur gæðakerfis;
+
+e. skjalfestingar;
+
+f. gæðatryggingaráætlunar;
+
+g. menntunar og þjálfunar matsmanna;
+
+h. þeirra krafna sem gerðar eru til mats á tungumálakunnáttu;
+
+i. ánægju viðskiptavina.
+
+8.3 Vistun gagna.
+
+8.3.1 Aðili sem annast mat á tungumálakunnáttu samkvæmt reglugerð þessari skal vista gögn um niðurstöðu mats í að minnsta kosti sex ár.
+
+8.4 Mat á tungumálakunnáttu.
+
+8.4.1 Með mati á tungumálakunnáttu skal ákveða hæfni skírteinishafa/umsækjanda til að tala og skilja það tungumál sem notað er í talfjarskiptum samkvæmt þeim kröfum sem gerðar eru í reglugerðum um skírteini gefnum út af Flugmálastjórn.
+
+8.5 Matsmenn í tungumálakunnáttu.
+
+8.5.1 Leyfi til að meta tungumálakunnáttu samkvæmt reglugerðinni er háð því að hjá umsækjanda starfi hæfur matsmaður með fullnægjandi tungumálakunnáttu. Matsmaður í tungumálakunnáttu skal annaðhvort hafa sérfræðiþekkingu á sviði flugmála eða sérfræðiþekkingu á sviði tungumála að viðbættri flugtengdri þekkingu.
+
+8.5.2 Matsmaður í tungumálakunnáttu skal hafa fengið viðurkennda þjálfun og sýnt fram á hæfni sína í að meta tungumálakunnáttu.
+
+8.5.3 Leyfi matsmanna gildir í þrjú ár í senn og má fella úr gildi ef matsmaður uppfyllir ekki lengur gildandi kröfur.
+
+IX. KAFLI Lokaákvæði.
+
+9.1 Viðurlög.
 
 Brot gegn reglugerð þessari varðar refsingu skv. 141. gr. laga nr. 60/1998 um loftferðir með síðari breytingum.
 
-8.2 Kæruréttur.
+9.2 Kæruréttur.
 
 Ákvarðanir Flugmálastjórnar Íslands sæta kæru samkvæmt almennum reglum stjórnsýslulaga.
 
-8.3 Gildistaka.
+9.3 Gildistaka.
 
 Reglugerð þessi er sett samkvæmt 31. gr. og 73. gr., sbr. 145. gr. laga nr. 60/1998 um loftferðir og tekur þegar gildi. Samhliða fellur úr gildi auglýsing nr. 418/1999 um gildistöku reglugerðar um skírteini útgefin af Flugmálastjórn Íslands og reglugerð nr. 419/1999 um skírteini gefin út af Flugmálastjórn Íslands ásamt síðari breytingum.
