@@ -1,6 +1,6 @@
-# Reglugerð um færni- og heilsumat vegna dvalar- og hjúkrunarrýma, nr. 466/2012
+# REGLUGERÐ um færni- og heilsumat vegna dvalar- og hjúkrunarrýma.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/0466-2012/d/2026-03-04>
-- Date: 2026-03-04 (date of the change in the Reglugerðasafn timeline for nr. 466/2012 (amend by reglugerð nr. 207/2026: Reglugerð um (2.) breytingu á reglugerð nr. 466/2012, um færni- og heilsumat vegna dvalar- og hjúkrunarrýma.))
-- Text layer: html
-- Units: 22
+Stjórnartíðindi, B deild, nr. 466/2012, útgefið 2012-05-31. Í gildi frá 2012-06-01.
+
+Heimild: https://island.is/stjornartidindi/nr/3ac0417f-8f11-4e52-9dd8-546db10f659a
+PDF: https://adverts.stjornartidindi.is/B_nr_466_2012.pdf
