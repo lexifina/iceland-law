@@ -1,0 +1,1 @@
+Færni- og heilsumatsnefndir.
