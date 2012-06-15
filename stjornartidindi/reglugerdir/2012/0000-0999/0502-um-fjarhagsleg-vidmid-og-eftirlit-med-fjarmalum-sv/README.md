@@ -1,6 +1,6 @@
-# Reglugerð um fjárhagsleg viðmið og eftirlit með fjármálum sveitarfélaga, nr. 502/2012
+# REGLUGERÐ um fjárhagsleg viðmið og eftirlit með fjármálum sveitarfélaga.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0502-2012/d/2018-05-09>
-- Date: 2018-05-09 (date of the change in the Reglugerðasafn timeline for nr. 502/2012 (amend by reglugerð nr. 458/2018: Reglugerð um breytingu á reglugerð um fjárhagsleg viðmið og eftirlit með fjármálum sveitarfélaga, nr. 502/2012.))
-- Text layer: html
-- Units: 27
+Stjórnartíðindi, B deild, nr. 502/2012, útgefið 2012-06-14. Í gildi frá 2012-06-15.
+
+Heimild: https://island.is/stjornartidindi/nr/15f0bd93-3b05-41a6-958f-8f8585af85bf
+PDF: https://adverts.stjornartidindi.is/B_nr_502_2012.pdf
