@@ -1,6 +1,6 @@
-# Reglugerð um skólagöngu fósturbarna í grunnskólum, nr. 547/2012
+# REGLUGERÐ um skólagöngu fósturbarna í grunnskólum.
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/0547-2012/d/2018-11-08>
-- Date: 2018-11-08 (date of the change in the Reglugerðasafn timeline for nr. 547/2012 (amend by reglugerð nr. 976/2018: Reglugerð um breytingu á reglugerð nr. 547/2012 um skólagöngu fósturbarna í grunnskólum.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 547/2012, útgefið 2012-06-25. Í gildi frá 2012-06-25.
+
+Heimild: https://island.is/stjornartidindi/nr/5aafe3c3-d431-46cb-9153-fb46f443efcd
+PDF: https://adverts.stjornartidindi.is/B_nr_547_2012.pdf
