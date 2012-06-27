@@ -1,6 +1,6 @@
-# Reglugerð um mat á vegnum fjármagnskostnaði sem viðmið um leyfða arðsemi við ákvörðun tekjumarka sérleyfisfyrirtækja í flutningi og dreifingu á raforku, nr. 550/2012
+# REGLUGERÐ um mat á vegnum fjármagnskostnaði sem viðmið um leyfða arðsemi við ákvörðun tekjumarka sérleyfisfyrirtækja í flutningi og dreifingu á raforku.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0550-2012/d/2015-04-07>
-- Date: 2015-04-07 (date of the change in the Reglugerðasafn timeline for nr. 550/2012 (amend by reglugerð nr. 150/2015: Reglugerð um breytingu á reglugerð nr. 550/2012, um mat á vegnum fjármagnskostnaði sem viðmið um leyfða arðsemi við ákvörðun tekjumarka sérleyfisfyrirtækja í fl))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 550/2012, útgefið 2012-06-27. Í gildi frá 2012-06-27.
+
+Heimild: https://island.is/stjornartidindi/nr/01ba6a76-aa4b-4180-8adc-9a8329ed471b
+PDF: https://adverts.stjornartidindi.is/B_nr_550_2012.pdf
