@@ -1,6 +1,6 @@
-# Reglugerð um kröfur um heilbrigði dýra og manna vegna viðskipta með afurðir innan Evrópska efnahagssvæðisins og innflutning afurða frá ríkjum utan svæðisins, nr. 570/2012
+# REGLUGERÐ um kröfur um heilbrigði dýra og manna vegna viðskipta með afurðir innan Evrópska efnahagssvæðisins og innflutning afurða frá ríkjum utan svæðisins.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0570-2012/d/2012-09-19>
-- Date: 2012-09-19 (date of the change in the Reglugerðasafn timeline for nr. 570/2012 (amend by reglugerð nr. 760/2012: Reglugerð um (1.) breytingu á reglugerð nr. 570/2012 um kröfur um heilbrigði dýra og manna vegna viðskipta með afurðir innan Evrópska efnahagssvæðisins og innfl))
-- Text layer: html
-- Units: 12
+Stjórnartíðindi, B deild, nr. 570/2012, útgefið 2012-07-03. Í gildi frá 2012-07-03.
+
+Heimild: https://island.is/stjornartidindi/nr/7bad8511-7e46-4292-a465-750bd4f927e3
+PDF: https://adverts.stjornartidindi.is/B_nr_570_2012.pdf
