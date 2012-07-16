@@ -1,6 +1,6 @@
-# Reglugerð um takmarkanir á veiðum íslenskra skipa úr deilistofnum í lögsögu annarra ríkja, nr. 620/2012
+# REGLUGERÐ um takmarkanir á veiðum íslenskra skipa úr deilistofnum í lögsögu annarra ríkja.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0620-2012/d/2013-05-28>
-- Date: 2013-05-28 (date of the change in the Reglugerðasafn timeline for nr. 620/2012 (amend by reglugerð nr. 487/2013: Reglugerð um (1.) breytingu á reglugerð nr. 620/2012, um takmarkanir á veiðum íslenskra skipa úr deilistofnum í lögsögu annarra ríkja.))
-- Text layer: html
-- Units: 3
+Stjórnartíðindi, B deild, nr. 620/2012, útgefið 2012-07-16. Í gildi frá 2012-07-16.
+
+Heimild: https://island.is/stjornartidindi/nr/ee4c5621-6d7e-4a60-ab39-757a43a256e1
+PDF: https://adverts.stjornartidindi.is/B_nr_620_2012.pdf
