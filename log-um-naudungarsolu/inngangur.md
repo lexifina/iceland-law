@@ -6,7 +6,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1992. Breytt með l. 90/1996 (tóku gildi 1. júlí 1997), l. 69/2008 (tóku gildi 1. júní 2008, birt í Stjtíð. 13. júní 2008), l. 23/2009 (tóku gildi 31. mars 2009), l. 108/2009 (tóku gildi 7. nóv. 2009), l. 11/2010 (tóku gildi 27. febr. 2010), l. 60/2010 (tóku gildi 19. júní 2010), l. 129/2010 (tóku gildi 1. nóv. 2010), l. 162/2010 (tóku gildi 1. jan. 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
+Tóku gildi 1. júlí 1992. Breytt með l. 90/1996 (tóku gildi 1. júlí 1997), l. 69/2008 (tóku gildi 1. júní 2008, birt í Stjtíð. 13. júní 2008), l. 23/2009 (tóku gildi 31. mars 2009), l. 108/2009 (tóku gildi 7. nóv. 2009), l. 11/2010 (tóku gildi 27. febr. 2010), l. 60/2010 (tóku gildi 19. júní 2010), l. 129/2010 (tóku gildi 1. nóv. 2010), l. 162/2010 (tóku gildi 1. jan. 2011), l. 126/2011 (tóku gildi 30. sept. 2011) og l. 72/2012 (tóku gildi 4. júlí 2012 nema 7. gr. sem tók gildi 15. júlí 2012).
 
 1. þáttur. Almennar reglur um nauðungarsölu.
 
