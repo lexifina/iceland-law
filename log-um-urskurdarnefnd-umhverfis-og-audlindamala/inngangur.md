@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2012 nema brbákv. I sem tók gildi 30. september 2011.
+Tóku gildi 1. janúar 2012 nema brbákv. I sem tók gildi 30. september 2011. Breytt með l. 21/2012 (tóku gildi 16. mars 2012).
