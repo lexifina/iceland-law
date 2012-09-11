@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júní 2002, sjá þó 101. gr. Breytt með l. 62/2006 (tóku gildi 1. júlí 2006), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 52/2009 (tóku gildi 1. maí 2009), l. 162/2010 (tóku gildi 1. jan. 2011), l. 80/2011 (tóku gildi 29. júní 2011 nema a-liður 45. gr., 50.–52. gr., a-liður 53. gr. og 1., 3. og 4. málsl. b-liðar 53. gr. sem taka gildi 1. jan. 2013), l. 85/2011 (tóku gildi 30. júní 2011), l. 126/2011 (tóku gildi 30. sept. 2011) og l. 138/2011 (tóku gildi 1. jan. 2012).
+Tóku gildi 1. júní 2002, sjá þó 101. gr. Breytt með l. 62/2006 (tóku gildi 1. júlí 2006), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 52/2009 (tóku gildi 1. maí 2009), l. 162/2010 (tóku gildi 1. jan. 2011), l. 80/2011 (tóku gildi 29. júní 2011 nema a-liður 45. gr., 50.–52. gr., a-liður 53. gr. og 1., 3. og 4. málsl. b-liðar 53. gr. sem taka gildi 1. jan. 2013), l. 85/2011 (tóku gildi 30. júní 2011), l. 126/2011 (tóku gildi 30. sept. 2011), l. 138/2011 (tóku gildi 1. jan. 2012) og l. 58/2012 (tóku gildi 27. júní 2012).
 
 ## I. kafli. Markmið barnaverndarlaga o.fl.
