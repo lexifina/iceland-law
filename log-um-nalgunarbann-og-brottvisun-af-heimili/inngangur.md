@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 30. júní 2011.
+Tóku gildi 30. júní 2011. Breytt með l. 39/2012 (tóku gildi 9. júní 2012).
 
 ## I. kafli. Skilgreiningar og aðild.
