@@ -8,4 +8,4 @@ Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 4. apríl 2007. Breytt með l. 64/2011 (tóku gildi 16. júní 2011; EES-samningurinn: XX. viðauki tilskipun 2003/87/EB) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
-## I. kafli. Almenn ákvæði.
+…
