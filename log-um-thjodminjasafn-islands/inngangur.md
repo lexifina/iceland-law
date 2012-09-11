@@ -6,6 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Taka gildi 1. janúar 2013.
+Taka gildi 1. janúar 2013. Breytt með l. 21/2012 (tóku gildi 16. mars 2012).
 
 ## I. kafli. Stjórnsýsla.
