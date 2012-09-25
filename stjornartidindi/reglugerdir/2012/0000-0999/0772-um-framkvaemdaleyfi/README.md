@@ -1,6 +1,6 @@
-# Reglugerð um framkvæmdaleyfi, nr. 772/2012
+# REGLUGERÐ um framkvæmdaleyfi.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0772-2012/d/2020-04-25>
-- Date: 2020-04-25 (date of the change in the Reglugerðasafn timeline for nr. 772/2012 (amend by reglugerð nr. 378/2020: Reglugerð um breytingu á reglugerð nr. 772/2012, um framkvæmdaleyfi.))
-- Text layer: html
-- Units: 19
+Stjórnartíðindi, B deild, nr. 772/2012, útgefið 2012-09-25. Í gildi frá 2012-09-25.
+
+Heimild: https://island.is/stjornartidindi/nr/65ba7e84-f54c-4be0-918e-ef9fbc43bcc2
+PDF: https://adverts.stjornartidindi.is/B_nr_772_2012.pdf
