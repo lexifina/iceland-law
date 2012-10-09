@@ -1,6 +1,6 @@
-# Reglugerð um sóttvarnaráðstafanir, nr. 817/2012
+# REGLUGERÐ um sóttvarnaráðstafanir.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0817-2012/d/2021-10-02>
-- Date: 2021-10-02 (date of the change in the Reglugerðasafn timeline for nr. 817/2012 (amend by reglugerð nr. 1104/2021: Reglugerð um (8.) breytingu á reglugerð nr. 817/2012, um sóttvarnaráðstafanir.))
-- Text layer: html
-- Units: 13
+Stjórnartíðindi, B deild, nr. 817/2012, útgefið 2012-10-09. Í gildi frá 2012-10-09.
+
+Heimild: https://island.is/stjornartidindi/nr/d07d1268-a093-4103-94cf-04bc589f179f
+PDF: https://adverts.stjornartidindi.is/B_nr_817_2012.pdf
