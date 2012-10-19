@@ -1,6 +1,6 @@
-# Reglugerð um mjólkurvörur, nr. 851/2012
+# REGLUGERÐ um mjólkurvörur.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0851-2012/d/2016-12-30>
-- Date: 2016-12-30 (date of the change in the Reglugerðasafn timeline for nr. 851/2012 (amend by reglugerð nr. 1201/2016: Reglugerð um (1.) breytingu á reglugerð nr. 851/2012 um mjólkurvörur.))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 851/2012, útgefið 2012-10-19. Í gildi frá 2012-10-19.
+
+Heimild: https://island.is/stjornartidindi/nr/99d474c6-6f43-4c91-97f6-dc462822abee
+PDF: https://adverts.stjornartidindi.is/B_nr_851_2012.pdf
