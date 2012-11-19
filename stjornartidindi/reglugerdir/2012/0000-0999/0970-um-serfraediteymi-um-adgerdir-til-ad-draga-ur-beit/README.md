@@ -1,6 +1,6 @@
-# Reglugerð um sérfræðiteymi um aðgerðir til að draga úr beitingu nauðungar í þjónustu við fatlað fólk, nr. 970/2012
+# REGLUGERÐ um sérfræðiteymi um aðgerðir til að draga úr beitingu nauðungar í þjónustu við fatlað fólk.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/0970-2012/d/2016-01-09>
-- Date: 2016-01-09 (date of the change in the Reglugerðasafn timeline for nr. 970/2012 (amend by reglugerð nr. 1254/2015: Reglugerð um breytingu á reglugerð um sérfræðiteymi um aðgerðir til að draga úr beitingu nauðungar í þjónustu við fatlað fólk nr. 970/2012.))
-- Text layer: html
-- Units: 7
+Stjórnartíðindi, B deild, nr. 970/2012, útgefið 2012-11-19. Í gildi frá 2012-11-19.
+
+Heimild: https://island.is/stjornartidindi/nr/a2d5af2c-f830-4139-bdc1-f6617ba851ef
+PDF: https://adverts.stjornartidindi.is/B_nr_970_2012.pdf
