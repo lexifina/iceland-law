@@ -2,4 +2,4 @@
 
 # Reglugerð um jöfnunarframlög Jöfnunarsjóðs sveitarfélaga til reksturs grunnskóla
 
-Stjórnartíðindi B, nr. 351/2002. Texti í gildi frá 2011-01-01 (breytt með reglugerð nr. 962/2010).
+Stjórnartíðindi B, nr. 351/2002. Texti í gildi frá 2012-12-19 (breytt með reglugerð nr. 1115/2012).
