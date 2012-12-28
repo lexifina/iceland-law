@@ -1,0 +1,1 @@
+Rekstrarform, tilgangur o.fl.
