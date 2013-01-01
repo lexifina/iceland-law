@@ -1,6 +1,6 @@
-# Reglugerð um menntun, réttindi og skyldur lyfjafræðinga og skilyrði til að hljóta starfsleyfi og sérfræðileyfi, nr. 1090/2012
+# REGLUGERÐ um menntun, réttindi og skyldur lyfjafræðinga og skilyrði til að hljóta starfsleyfi og sérfræðileyfi.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1090-2012/d/2020-05-01>
-- Date: 2020-05-01 (date of the change in the Reglugerðasafn timeline for nr. 1090/2012 (amend by reglugerð nr. 401/2020: Reglugerð um breytingu á ýmsum reglugerðum vegna útgáfu starfsleyfa og sérfræðileyfa heilbrigðisstétta.))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 1090/2012, útgefið 2012-12-17. Í gildi frá 2013-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/11539ddb-b849-4325-8c30-a8a4467342e1
+PDF: https://adverts.stjornartidindi.is/B_nr_1090_2012.pdf
