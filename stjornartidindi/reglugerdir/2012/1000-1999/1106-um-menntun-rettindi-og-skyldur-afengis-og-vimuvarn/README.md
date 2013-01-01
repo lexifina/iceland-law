@@ -1,6 +1,6 @@
-# Reglugerð um menntun, réttindi og skyldur áfengis- og vímuefnaráðgjafa og skilyrði til að hljóta starfsleyfi, nr. 1106/2012
+# REGLUGERÐ um menntun, réttindi og skyldur áfengis- og vímuvarnaráðgjafa og skilyrði til að hljóta starfsleyfi.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1106-2012/d/2024-06-27>
-- Date: 2024-06-27 (date of the change in the Reglugerðasafn timeline for nr. 1106/2012 (amend by reglugerð nr. 748/2024: Reglugerð um (3.) breytingu á reglugerð nr. 1106/2012, um menntun, réttindi og skyldur áfengis- og vímuefnaráðgjafa og skilyrði til að hljóta starfsleyfi.))
-- Text layer: html
-- Units: 13
+Stjórnartíðindi, B deild, nr. 1106/2012, útgefið 2012-12-18. Í gildi frá 2013-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/6d5f8949-942f-4a21-986b-b151ffd797e0
+PDF: https://adverts.stjornartidindi.is/B_nr_1106_2012.pdf
