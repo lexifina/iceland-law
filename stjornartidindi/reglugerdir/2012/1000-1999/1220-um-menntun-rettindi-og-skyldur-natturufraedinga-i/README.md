@@ -1,6 +1,6 @@
-# Reglugerð um menntun, réttindi og skyldur náttúrufræðinga í heilbrigðisþjónustu og skilyrði til að hljóta starfsleyfi, nr. 1220/2012
+# REGLUGERÐ um menntun, réttindi og skyldur náttúrufræðinga í heilbrigðisþjónustu og skilyrði til að hljóta starfsleyfi.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1220-2012/d/2020-05-01>
-- Date: 2020-05-01 (date of the change in the Reglugerðasafn timeline for nr. 1220/2012 (amend by reglugerð nr. 401/2020: Reglugerð um breytingu á ýmsum reglugerðum vegna útgáfu starfsleyfa og sérfræðileyfa heilbrigðisstétta.))
-- Text layer: html
-- Units: 12
+Stjórnartíðindi, B deild, nr. 1220/2012, útgefið 2012-12-31. Í gildi frá 2013-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/a9372c19-a5e9-4405-89af-dcaa4907ab2d
+PDF: https://adverts.stjornartidindi.is/B_nr_1220_2012.pdf
