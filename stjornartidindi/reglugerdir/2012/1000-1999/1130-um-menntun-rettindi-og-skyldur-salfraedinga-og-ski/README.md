@@ -1,6 +1,6 @@
-# Reglugerð um menntun, réttindi og skyldur sálfræðinga og skilyrði til að hljóta starfsleyfi og sérfræðileyfi, nr. 1130/2012
+# REGLUGERÐ um menntun, réttindi og skyldur sálfræðinga og skilyrði til að hljóta starfsleyfi og sérfræðileyfi.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1130-2012/d/2024-06-21>
-- Date: 2024-06-21 (date of the change in the Reglugerðasafn timeline for nr. 1130/2012 (amend by reglugerð nr. 720/2024: Reglugerð um (7.) breytingu á reglugerð nr. 1130/2012 um menntun, réttindi og skyldur sálfræðinga og skilyrði til að hljóta starfsleyfi og sérfræðileyfi.))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 1130/2012, útgefið 2012-12-19. Í gildi frá 2013-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/c3e8968e-ee8d-43e2-af19-6de3c502d6b7
+PDF: https://adverts.stjornartidindi.is/B_nr_1130_2012.pdf
