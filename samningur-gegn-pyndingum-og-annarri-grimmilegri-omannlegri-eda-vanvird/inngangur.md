@@ -5,6 +5,7 @@
 1996 nr. 19 25. október
 
 Tók gildi 22. nóvember 1996.
+
 Ríki þau sem aðilar eru að samningi þessum,
 sem telja, í samræmi við meginreglur þær er fram koma í sáttmála Sameinuðu þjóðanna, að viðurkenning á jöfnum og óafsalanlegum réttindum allra manna sé undirstaða frelsis, réttlætis og friðar í heiminum,
 viðurkenna að réttindi þessi grundvallist á meðfæddri göfgi mannsins,
