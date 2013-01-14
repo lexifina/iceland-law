@@ -1,6 +1,6 @@
 # Lög um aðgerðir gegn peningaþvætti og fjármögnun hryðjuverka, nr. 64/2006
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151023122541 of http://www.althingi.is/lagasafn/zip/140b/allt.zip (the Lagasafn edition 140b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/140b/2006064.html>
-- Date: 2012-09-11 (Lagasafn útgáfa 140b, 'Íslensk lög 11. september 2012' (11 September 2012): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029045008 of http://www.althingi.is/lagasafn/zip/141a/allt.zip (the Lagasafn edition 141a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/141a/2006064.html>
+- Date: 2013-01-14 (Lagasafn útgáfa 141a, 'Íslensk lög 14. janúar 2013' (14 January 2013): the edition's own currency date; the act itself took effect 23. júní 2006 nema 12. gr. sem tók gildi 1. janúar 2007)
 - Text layer: html
 - Units: 30
