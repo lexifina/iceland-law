@@ -2,6 +2,8 @@
 
 # Lög um Blindrabókasafn Íslands, nr. 35/1982
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1982 nr. 35 7. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
