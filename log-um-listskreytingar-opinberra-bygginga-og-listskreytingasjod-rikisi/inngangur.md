@@ -2,6 +2,8 @@
 
 # Lög um listskreytingar opinberra bygginga og Listskreytingasjóð ríkisins, nr. 46/1998
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1998 nr. 46 11. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
