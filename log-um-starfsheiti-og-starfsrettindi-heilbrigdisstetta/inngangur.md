@@ -2,6 +2,8 @@
 
 # Lög um starfsheiti og starfsréttindi heilbrigðisstétta, nr. 24/1985
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1985 nr. 24 28. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
