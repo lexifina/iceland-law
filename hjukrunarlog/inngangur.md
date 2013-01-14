@@ -2,6 +2,8 @@
 
 # Hjúkrunarlög, nr. 8/1974
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1974 nr. 8 13. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
