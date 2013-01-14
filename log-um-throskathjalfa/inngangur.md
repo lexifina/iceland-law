@@ -2,6 +2,8 @@
 
 # Lög um þroskaþjálfa, nr. 18/1978
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1978 nr. 18 28. apríl
 
 Ferill málsins á Alþingi. Frumvarp til laga.
