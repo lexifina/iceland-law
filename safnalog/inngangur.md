@@ -2,6 +2,8 @@
 
 # Safnalög, nr. 106/2001
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 2001 nr. 106 31. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
