@@ -3,6 +3,7 @@
 2012 nr. 99 30. ágúst
 
 Tók gildi 1. september 2012.
+
 Samkvæmt tillögu forsætisráðherra og með skírskotun til 15. gr. stjórnarskrárinnar, og laga um Stjórnarráð Íslands, skiptist Stjórnarráð Íslands í ráðuneyti sem hér segir:
 
 1. forsætisráðuneyti,
