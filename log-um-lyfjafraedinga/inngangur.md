@@ -2,6 +2,8 @@
 
 # Lög um lyfjafræðinga, nr. 35/1978
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1978 nr. 35 11. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
