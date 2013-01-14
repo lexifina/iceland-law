@@ -2,6 +2,8 @@
 
 # Lög um starfsréttindi tannsmiða, nr. 109/2000
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 2000 nr. 109 25. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
