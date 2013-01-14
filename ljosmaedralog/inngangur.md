@@ -2,6 +2,8 @@
 
 # Ljósmæðralög, nr. 67/1984
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1984 nr. 67 28. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
