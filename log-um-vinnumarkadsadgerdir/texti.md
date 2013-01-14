@@ -1,8 +1,10 @@
 # Lög um vinnumarkaðsaðgerðir, nr. 13/1997
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1997 nr. 13 13. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1997. Breytt með l. 130/1997 (tóku gildi 1. jan. 1998 nema 12. gr. sem tók gildi 30. des. 1997).
-Felld úr gildi skv. l. 55/2006, 21. gr.
+Felld úr gildi skv. l. 55/2006, 21. gr. Síðustu útgáfu laganna í lagasafni má finna
+hér.
