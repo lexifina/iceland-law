@@ -2,6 +2,8 @@
 
 # Lög um sjúkraliða, nr. 58/1984
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1984 nr. 58 28. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
