@@ -1,5 +1,7 @@
 # Lög um uppbót á eftirlaun, nr. 84/2008
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 2008 nr. 84 12. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
