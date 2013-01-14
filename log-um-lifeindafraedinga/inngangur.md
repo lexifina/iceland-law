@@ -2,6 +2,8 @@
 
 # [Lög um lífeindafræðinga], nr. 99/1980
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1980 nr. 99 29. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
