@@ -2,6 +2,8 @@
 
 # Lög um tannlækningar, nr. 38/1985
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1985 nr. 38 12. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
