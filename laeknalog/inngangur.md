@@ -2,6 +2,8 @@
 
 # Læknalög, nr. 53/1988
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1988 nr. 53 19. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
