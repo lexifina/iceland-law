@@ -3,6 +3,7 @@
 2010 nr. 6 20. janúar
 
 Tók gildi 23. janúar 2010.
+
 Samkvæmt tillögu utanríkisráðherra og með vísan til 4. gr. laga nr. 39/1971 um utanríkisþjónustu Íslands eru hér með sett eftirfarandi ákvæði:
 
 1. a. Sendiráð skulu vera í Berlín, Brussel, Helsinki, Kampala, Kaupmannahöfn, Lilongwe, London, Mapútó, Moskvu, Nýju-Delhi, Ottawa, Ósló, París, Peking, Stokkhólmi, Tókýó, Vín, Washington og Windhoek. Sendiráðin í Brussel, London, Ósló, París og Vín skulu jafnframt gegna hlutverki fastanefnda gagnvart nánar tilteknum alþjóðastofnunum.
