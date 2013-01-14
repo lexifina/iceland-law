@@ -2,6 +2,8 @@
 
 # Lög um aðgerðir í þágu einstaklinga, heimila og fyrirtækja vegna banka- og gjaldeyrishrunsins, nr. 107/2009
 
+**Felld úr gildi skv. 12. gr. og skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 2009 nr. 107 30. október
 
 Ferill málsins á Alþingi. Frumvarp til laga.
