@@ -6,6 +6,8 @@ Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 1. júlí 1999. Breytt með l. 66/2001 (tóku gildi 13. júní 2001; komu til framkvæmda skv. fyrirmælum í 2. gr.), l. 140/2002 (tóku gildi 30. des. 2002) l. 129/2004 (tóku gildi 31. des. 2005), l. 39/2005 (tóku gildi 25. maí 2005), l. 65/2006 (tóku gildi 27. júní 2006), l. 78/2006 (tóku gildi 30. júní 2006), l. 167/2006 (tóku gildi 1. jan. 2007), l. 65/2010 (tóku gildi 27. júní 2010) og l. 126/2011 (tóku gildi 30. sept. 2011).
 
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+
 [I. kafli. Heiti, hlutverk, stjórn, aðild, iðgjöld og innheimta.]
 
 [1. gr. Heiti og hlutverk.
