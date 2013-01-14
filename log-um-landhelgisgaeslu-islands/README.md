@@ -1,6 +1,6 @@
 # Lög um Landhelgisgæslu Íslands, nr. 25/1967
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316235824 of http://althingi.is/lagasafn/zip/132b/allt.zip (the Lagasafn edition 132b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/132b/1967025.html>
-- Date: 2006-10-01 (Lagasafn útgáfa 132b, 'Íslensk lög 1. október 2006' (1 October 2006): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029045008 of http://www.althingi.is/lagasafn/zip/141a/allt.zip (the Lagasafn edition 141a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/141a/1967025.html>
+- Date: 2013-01-14 (Lagasafn útgáfa 141a, 'Íslensk lög 14. janúar 2013' (14 January 2013): the edition's own currency date; the act is printed there as repealed: Felld úr gildi skv.)
 - Text layer: html
 - Units: full text (no article headings found)
