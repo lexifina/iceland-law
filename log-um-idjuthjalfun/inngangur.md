@@ -2,6 +2,8 @@
 
 # Lög um iðjuþjálfun, nr. 75/1977
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1977 nr. 75 31. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
