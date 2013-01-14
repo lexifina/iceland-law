@@ -6,4 +6,4 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Taka gildi um leið og endurskoðaður Lúganósamningur öðlast gildi að því er Ísland varðar, nema 1. gr. sem tók gildi 11. febrúar 2011.
+Tóku gildi 1. maí 2011, nema 1. gr. sem tók gildi 11. febrúar 2011, skv. augl. A 118/2012.
