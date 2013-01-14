@@ -2,6 +2,8 @@
 
 # Lög um framsal sakamanna til Danmerkur, Finnlands, Noregs og Svíþjóðar, nr. 7/1962
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1962 nr. 7 14. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
