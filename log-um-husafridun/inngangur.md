@@ -2,6 +2,8 @@
 
 # Lög um húsafriðun, nr. 104/2001
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 2001 nr. 104 31. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
