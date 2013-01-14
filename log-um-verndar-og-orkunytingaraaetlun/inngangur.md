@@ -6,4 +6,6 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-1.–3. gr. tóku gildi 20. maí 2011. Að öðru leyti taka lögin gildi þegar Alþingi hefur samþykkt tillögu til þingsályktunar skv. 3. gr., sbr. ákvæði til bráðabirgða. Breytt með l. 126/2011 (tóku gildi 30. sept. 2011).
+1.–3. gr. tóku gildi 20. maí 2011 en að öðru leyti tóku lögin gildi 14. janúar 2013 þegar Alþingi samþykkti tillögu til þingsályktunar skv. 3. gr. Breytt með l. 126/2011 (tóku gildi 30. sept. 2011) og l. 157/2012 (tóku gildi 3. jan. 2013).
+
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
