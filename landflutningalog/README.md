@@ -1,6 +1,6 @@
 # Landflutningalög, nr. 40/2010
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029130044 of http://www.althingi.is/lagasafn/zip/138b/allt.zip (the Lagasafn edition 138b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/138b/2010040.html>
-- Date: 2010-10-01 (Lagasafn útgáfa 138b, 'Íslensk lög 1. október 2010' (1 October 2010): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029045008 of http://www.althingi.is/lagasafn/zip/141a/allt.zip (the Lagasafn edition 141a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/141a/2010040.html>
+- Date: 2013-01-14 (Lagasafn útgáfa 141a, 'Íslensk lög 14. janúar 2013' (14 January 2013): the edition's own currency date; the act itself took effect 22. maí 2010)
 - Text layer: html
 - Units: 33
