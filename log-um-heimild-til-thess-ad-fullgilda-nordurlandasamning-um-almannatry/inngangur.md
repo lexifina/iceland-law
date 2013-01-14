@@ -2,6 +2,8 @@
 
 # Lög um heimild til þess að fullgilda Norðurlandasamning um almannatryggingar, nr. 46/1993
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1993 nr. 46 6. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
