@@ -2,6 +2,8 @@
 
 # Lög um sálfræðinga, nr. 40/1976
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141a, Íslensk lög 14. janúar 2013)
+
 1976 nr. 40 23. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
