@@ -7,4 +7,5 @@
 Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 27. maí 1993.
+
 Gildissvið.
