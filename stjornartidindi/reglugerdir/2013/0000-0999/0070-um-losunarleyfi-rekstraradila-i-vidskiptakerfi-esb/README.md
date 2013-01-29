@@ -1,6 +1,6 @@
-# Reglugerð um losunarleyfi rekstraraðila í viðskiptakerfi ESB með losunarheimildir, nr. 70/2013
+# REGLUGERÐ um losunarleyfi rekstraraðila í viðskiptakerfi ESB með losunarheimildir.
 
-- Source: Stjórnarráð Íslands, <https://island.is/reglugerdir/nr/0070-2013/d/2021-05-29>
-- Date: 2021-05-29 (date of the change in the Reglugerðasafn timeline for nr. 70/2013 (repeal by reglugerð nr. 606/2021: Reglugerð um viðskiptakerfi Evrópusambandsins með losunarheimildir.))
-- Text layer: html
-- Units: 20
+Stjórnartíðindi, B deild, nr. 70/2013, útgefið 2013-01-29. Í gildi frá 2013-01-29.
+
+Heimild: https://island.is/stjornartidindi/nr/d0f62e9f-afea-410f-b8a1-9673b595cf82
+PDF: https://adverts.stjornartidindi.is/B_nr_70_2013.pdf
