@@ -1,0 +1,1 @@
+Könnun á hjónavígsluskilyrðum.
