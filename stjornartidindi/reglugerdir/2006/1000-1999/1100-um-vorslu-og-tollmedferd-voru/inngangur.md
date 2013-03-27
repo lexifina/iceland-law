@@ -2,6 +2,6 @@
 
 # Reglugerð um vörslu og tollmeðferð vöru
 
-Stjórnartíðindi B, nr. 1100/2006. Texti í gildi frá 2012-11-23 (breytt með reglugerð nr. 982/2012).
+Stjórnartíðindi B, nr. 1100/2006. Texti í gildi frá 2013-03-27 (breytt með reglugerð nr. 279/2013).
 
 I. KAFLI Tollhafnir og tollafgreiðslutími.
