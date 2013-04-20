@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2012-12-22 (breytt með reglugerð nr. 1173/2012).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2013-04-20 (breytt með reglugerð nr. 350/2013).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -144,8 +144,6 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Neysluvatnslagnir: Lagnir innan mannvirkis sem flytja heitt vatn og kalt vatn til neyslu, baða, almenns hreinlætis og matargerðar.
 
-- Nýtingarhlutfall: Hlutfall milli brúttóflatarmáls bygginga og byggingahluta í lokunarflokkum A og B, sbr. ÍST 50:1998, á lóð eða reit og flatarmáls lóðar eða reits.
-
 - Opin brunastúka: Millirými milli tveggja brunahólfa þar sem auknar kröfur eru gerðar til að hindra útbreiðslu elds. Opin brunastúka er slíkt millirými þar sem farið er út undir bert loft, t.d. svalir.
 
 - Portbyggt ris: Rishæð, þar sem útveggir ná upp fyrir efstu gólfplötu á alla vegu.
@@ -222,7 +220,7 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 1.2.2. gr. Staðlar og tilvísanir.
 
-Staðlar sem Staðlaráð Íslands hefur staðfest eða sett um tæknilega útfærslu eða annað sem snýr að mannvirkjum eru almennt leiðbeinandi við gerð mannvirkja. Sé vísað til ákveðins staðals í þessari reglugerð gildir hann sem lágmarksákvæði. Yfirlit yfir samhæfða staðla um byggingarvörur er birt á vefsíðu Mannvirkjastofnunar.
+Staðlar sem Staðlaráð Íslands hefur staðfest eða sett um tæknilega útfærslu eða annað sem snýr að mannvirkjum eru almennt leiðbeinandi við gerð mannvirkja. Sé vísað til ákveðins staðals í þessari reglugerð teljast ákvæði reglugerðarinnar uppfyllt ef fylgt er ákvæðum staðalsins. Sé öðrum aðferðum eða stöðlum beitt skal rökstutt að kröfur séu uppfylltar með sambærilegum hætti. Byggingarvörur skulu þó ávallt uppfylla ákvæði samhæfðra staðla sem gefnir eru út á grundvelli tilskipunar nr. 89/106/EBE, með síðari breytingum, sbr. XIII. kafla laga um mannvirki. Yfirlit yfir samhæfða staðla um byggingarvörur er birt á vefsíðu Mannvirkjastofnunar.
 
 Á þeim sviðum sem íslenskir staðlar taka ekki til skulu ákvæði norrænna staðla og ISO-staðlar vera leiðbeinandi. Við notkun staðla ber ávallt að tryggja samræmi með tilliti til íslenskra aðstæðna.
 
@@ -916,7 +914,7 @@ Verði byggingarfulltrúi þess var að byggingarleyfisskyld framkvæmd sé hafi
 
 4.1.1. gr. Ábyrgð og hlutverk hönnuða.
 
-Hönnuðir sem hafa fengið löggildingu, sbr. 25. og 26. gr. laga um mannvirki, skulu gera aðal- og séruppdrætti hver á sínu sviði.
+Hönnuðir sem hafa fengið löggildingu, sbr. 25. og 26. gr. laga um mannvirki, skulu gera aðal- og séruppdrætti hver á sínu sviði og tilheyrandi hluta- og deiliuppdrætti.
 
 Hönnuðir bera ábyrgð á því gagnvart eiganda mannvirkis að hönnun þeirra sé faglega unnin og mannvirkið standist þær kröfur sem til þess eru gerðar í lögum um mannvirki og reglugerðum settum samkvæmt þeim enda hafi verið fylgt að fullu uppdráttum hönnuðar, verklýsingu, skriflegum fyrirmælum og viðurkenndum starfsvenjum. Hönnuðir skulu árita uppdrætti sína eigin hendi og þannig staðfesta ábyrgð sína.
 
@@ -1004,7 +1002,7 @@ Uppdrætti skal gera í mælikvörðum 1:500, 1:200, 1:100, 1:50, 1:20, 1:10, 1:
 
 Aðaluppdrættir eru heildaruppdrættir að mannvirki ásamt afstöðumynd þess. Aðaluppdráttur skal vera í mælikvarða 1:100 en afstöðumynd í mælikvarða 1:500. Nota skal mátkerfi ÍST 20 eftir því sem við á.
 
-Aðaluppdráttur að húsi skal sýna grunnflöt allra hæða þess og milliflata, mismunandi sneiðar húss og lóðar og allar hliðar. Ennfremur skal á uppdrætti, er sýnir grunnflöt jarðhæðar, gera grein fyrir hæðarlegu lóðar eins og hún er og eins og ætlast er til að hún verði gagnvart götu og lóðum sem að henni liggja. Ef hús er í samfelldri húsaröð skal sýna aðlægar húshliðar. Á grunnmyndum skal sýna fastar innréttingar og mögulegt fyrirkomulag húsgagna. Jafnframt skal sýna fyrirkomulag póstkassa og dyrasíma. Á uppdrátt skal rita mál í metramáli og til hvers nota skal hvert einstakt herbergi og enn fremur nettóflatarmál hvers þeirra, sbr. ÍST 50. Sýna skal með strikalínu á grunnmynd og í sniði hvar salarhæð er 1,80 m, í þeim tilvikum sem lofthæð er lægri. Eins skal merkja sérstaklega þau rými sem kunna að vera óuppfyllt innan sökkla.
+Aðaluppdráttur að húsi skal sýna grunnflöt allra hæða þess og milliflata, mismunandi sneiðar húss og lóðar og allar hliðar. Ennfremur skal á uppdrætti, er sýnir grunnflöt jarðhæðar, gera grein fyrir hæðarlegu lóðar eins og hún er og eins og ætlast er til að hún verði gagnvart götu og lóðum sem að henni liggja. Ef hús er í samfelldri húsaröð skal sýna aðlægar húshliðar. Á grunnmyndum skal sýna fastar innréttingar og mögulegt fyrirkomulag húsgagna. Jafnframt skal sýna fyrirkomulag póstkassa og dyrasíma. Á uppdrátt skal rita mál í metramáli og til hvers nota skal hvert einstakt herbergi og enn fremur nettóflatarmál hvers þeirra, sbr. ÍST 50. Sýna skal með strikalínu á grunnmynd og í sniði hvar salarhæð er 1,80 m, í þeim tilvikum sem salarhæð er lægri í hluta rýmis. Eins skal merkja sérstaklega þau rými sem kunna að vera óuppfyllt innan sökkla.
 
 Afstöðumynd í mælikvarða 1:500 skal sýna áttir og afstöðu til aðliggjandi mannvirkja, gatna, nágrannalóða og útivistarsvæða í 30 m fjarlægð frá mannvirki. Á afstöðumynd skal skrá númer lóða og götuheiti. Þá skal og sýna byggingarreit innan lóðar samkvæmt deiliskipulagi, bílastæði á lóð og aðkomu að mannvirkinu. Sérstaklega skal gera grein fyrir bílastæðum hreyfihamlaðra, þegar við á.
 
@@ -1106,31 +1104,21 @@ Með uppdráttum af breytingum á mannvirkjum skal fylgja skráningartafla þega
 
 4.4. KAFLI Aðrir uppdrættir.
 
-4.4.1. gr. Séruppdrættir.
+4.4.1. gr. Séruppdrættir og aðrir uppdrættir.
 
-Á séruppdráttum skal gera grein fyrir því hvernig kröfur reglugerðar þessarar eru uppfylltar. Jafnframt skal á séruppdráttum gera grein fyrir málsetningum, frágangi einstakra byggingarhluta, tæknibúnaði og öðru sem nauðsynlegt er til að fullgera mannvirki að utan og innan.
+Á uppdráttum sem tilgreindir eru í þessum kafla skal gera grein fyrir því hvernig kröfur reglugerðar þessarar eru uppfylltar. Jafnframt skal gera grein fyrir málsetningum, frágangi einstakra byggingarhluta, tæknibúnaði og öðru sem nauðsynlegt er til að fullgera mannvirki að utan og innan.
 
-Séruppdrættir eru háðir samþykki leyfisveitanda og skulu áritaðir af honum því til staðfestingar.
+Uppdrættir sem tilgreindir eru í þessum kafla eru háðir samþykki leyfisveitanda og skulu áritaðir af honum því til staðfestingar.
 
-Hjá leyfisveitanda skulu ávallt liggja fyrir samþykktir og samræmdir séruppdrættir, eftir því sem við á.
+Séruppdráttur er uppdráttur sem sýnir m.a. útfærslu einstakra byggingar- og mannvirkjahluta og tæknibúnaðar og skipulag lóða, ásamt tilvísunum í staðla um efniskröfur og annað sem þarf til að fullgera mannvirki að utan og innan. Séruppdrættir eru eftir eðli máls m.a. lóðaruppdrættir, burðarvirkisuppdrættir og lagnakerfauppdrættir. Séruppdrættir skulu vera með tilheyrandi deiliuppdráttum.
 
-Séruppdrættir skulu vera með tilheyrandi deiliuppdráttum. Séruppdrættir eru eftir eðli máls m.a.:
-
-- Byggingaruppdrættir,
-
-- lóðaruppdrættir,
-
-- burðarvirkisuppdrættir og
-
-- lagnakerfauppdrættir.
-
-Hlutauppdrættir og deiliuppdrættir til nánari skýringar á séruppdráttum skulu vera í mælikvarða 1:20, 1:10, 1:5 og 1:1 eftir því sem við á.
+Hlutauppdrættir og deiliuppdrættir til nánari skýringar á aðal- og séruppdráttum skulu vera í mælikvarða 1:20, 1:10, 1:5 og 1:1 eftir því sem við á.
 
 Óheimilt er að gera einstaka áfangaúttekt á mannvirki nema fyrir liggi samþykktir og samræmdir séruppdrættir vegna viðkomandi verkþáttar. Liggi slíkir uppdrættir ekki fyrir við úttekt ber leyfisveitanda að stöðva viðkomandi verkþátt þar til bætt hefur verið úr.
 
-Leyfisveitandi getur krafist þess að umsækjandi byggingarleyfis láti í té séruppdrætti í tilteknum mælikvarða af einstökum hlutum mannvirkis og láti að öðru leyti í té þær upplýsingar sem hann telur þörf á og máli geta skipt við mat á því hvort mannvirkið uppfylli kröfur.
+Leyfisveitandi getur krafist þess að umsækjandi byggingarleyfis láti í té uppdrætti í tilteknum mælikvarða af einstökum hlutum mannvirkis og láti að öðru leyti í té þær upplýsingar sem hann telur þörf á og máli geta skipt við mat á því hvort mannvirkið uppfylli kröfur.
 
-Þegar um er að ræða sérstök mannvirki s.s. fjarskiptamöstur, brýr, virkjanir o.fl. ber að skila inn viðeigandi séruppdráttum þar sem gerð er grein fyrir einstökum hönnunarþáttum mannvirkisins.
+Þegar um er að ræða sérstök mannvirki, s.s. fjarskiptamöstur, brýr, virkjanir o.fl. ber að skila inn viðeigandi séruppdráttum þar sem gerð er grein fyrir einstökum hönnunarþáttum mannvirkisins.
 
 4.4.2. gr. Byggingaruppdrættir.
 
@@ -1304,7 +1292,7 @@ Eftirfarandi telst til smærri bygginga skv. 1. mgr.:
 
 - Viðbygging við landbúnaðarbyggingu, allt að 500 m² að flatarmáli eða nýbygging samsvarandi verks sem er innan þessara stærðarmarka.
 
-- Garðhýsi, allt að 35 m² að flatarmáli eða önnur smærri mannvirki á lóð.
+- Lítið hús, allt að 35 m² að flatarmáli eða önnur smærri mannvirki á lóð.
 
 Það brýtur ekki í bága við ákvæði 1. málsl. 1. mgr. þó að byggingarstjóri mannvirkis, hönnuður þess og eða iðnmeistarar sem ábyrgð bera á einstökum verkþáttum þess starfi hjá sama fyrirtæki né ef hönnuður mannvirkis eða iðnmeistarar þess eru starfsmenn fyrirtækis sem ábyrgð ber sem byggingarstjóri mannvirkisins skv. heimild í 4.7.6. gr.
 
@@ -1660,6 +1648,8 @@ Við byggingar eða innan þeirra skal vera fullnægjandi aðstaða fyrir reiðh
 
 Þess skal gætt að byggingar hafi eðlilega tengingu við lóð og annað umhverfi. Við hönnun og byggingu þeirra skal huga að eðlilegum innbrotavörnum.
 
+Við breytingar á eldri byggingum skal gæta að varðveislugildi þeirra.
+
 6.1.2. gr. Almennt um algilda hönnun.
 
 Með algildri hönnun skal tryggt að fólki sé ekki mismunað um aðgengi og almenna notkun bygginga á grundvelli fötlunar, skerðinga eða veikinda og það geti með öruggum hætti komist inn og út úr byggingum, jafnvel við óvenjulegar aðstæður, t.d. í eldsvoða.
@@ -1722,19 +1712,19 @@ Við breytta notkun þegar byggðra mannvirkja sem almenningur hefur aðgang að
 
 Við breytingu á mannvirki sem byggt er í gildistíð eldri byggingarreglugerða skal eftir því sem unnt er byggja á sjónarmiðum algildrar hönnunar.
 
-Ef sérstökum erfiðleikum er bundið að uppfylla ákvæði þessa hluta reglugerðarinnar án þess að breyta að verulegu leyti megin gerð mannvirkis, burðarvirki, útliti, innra skipulagi eða öðrum sérkennum sem vert er að varðveita, getur leyfisveitandi heimilað að vikið sé frá einstökum ákvæðum þessa hluta reglugerðarinnar. Í slíkum tilvikum skal hönnuður skila sérstakri greinargerð um það hvaða ákvæðum óskað er eftir að víkja frá, um ástæður þess að ekki er unnt að uppfylla þau og hvort unnt er með öðrum hætti að tryggja aðgengi þannig að markmið þessa hluta reglugerðarinnar séu uppfyllt.
+Ef sérstökum erfiðleikum er bundið að uppfylla ákvæði þessa hluta reglugerðarinnar án þess að breyta að verulegu leyti megin gerð mannvirkis, burðarvirki, útliti, innra skipulagi eða öðrum sérkennum sem vert er að varðveita, getur leyfisveitandi heimilað að vikið sé frá einstökum ákvæðum þessa hluta reglugerðarinnar. Í slíkum tilvikum skal hönnuður skila sérstakri greinargerð um það hvaða ákvæðum óskað er eftir að víkja frá, um ástæður þess að ekki er unnt að uppfylla þau og hvort unnt er með öðrum hætti að tryggja aðgengi þannig að markmið þessa hluta reglugerðarinnar séu uppfyllt. Taka skal sérstakt tillit til mannvirkja sem falla undir ákvæði laga um menningarminjar.
+
+6.1.6. gr. Framsetning krafna.
+
+Um þau ákvæði þessa hluta reglugerðarinnar sem skipast í meginreglur og viðmiðunarreglur gildir að meginreglur eru ávallt ófrávíkjanlegar en viðmiðunarreglur eru frávíkjanlegar ef sýnt er fram á að aðgengi og öryggi sé tryggt með jafngildum hætti og meginregla viðkomandi ákvæðis uppfyllt. Í slíkum tilvikum skal hönnuður skila með hönnunargögnum greinargerð þar sem gerð er grein fyrir því og rökstutt með hvaða hætti meginregla ákvæðisins er uppfyllt og aðgengi og öryggi tryggt. Önnur ákvæði þessa hluta reglugerðarinnar eru ófrávíkjanleg nema annað sé sérstaklega tekið fram í viðkomandi ákvæði.
 
 6.2. KAFLI Aðkoma og staðsetning.
 
 6.2.1. gr. Staðsetning byggingar.
 
-Byggingu skal staðsetja og fella að landi innan byggingarreits þannig að góð tenging sé milli umhverfis, útisvæðis byggingarinnar og byggingarinnar sjálfrar. Þá skal gæta að gæðum byggingarlistar, öryggi, hollustu, heilsu, umhverfi, aðgengi, notagildi og orkunotkun.
+Meginreglur: Byggingu skal staðsetja og fella að landi innan byggingarreits þannig að góð tenging sé milli umhverfis, útisvæðis byggingarinnar og byggingarinnar sjálfrar. Þá skal gæta að gæðum byggingarlistar, öryggi, hollustu, heilsu, umhverfi, aðgengi, notagildi og orkunotkun. Byggingu skal staðsetja með tilliti til vindátta, birtuskilyrða og skuggavarps þannig að sólar og skjóls njóti á sem heppilegastan hátt á leik- og dvalarsvæðum. Að auki skal tekið tillit til hljóðvistar. Bygging á lóðarmörkum að gangstétt, við gatnamót eða að almennum gangstíg má aldrei hindra útsýni yfir götu eða gangstíg þar sem gera má ráð fyrir akandi umferð, né valda hættu fyrir gangandi umferð með útitröppum, útskagandi byggingarhlutum, veggsvölum, opnanlegum gluggum eða hurðum. Um hæð bygginga og afstöðu þeirra á lóð gilda ákvæði deiliskipulags.
 
-Byggingu skal staðsetja með tilliti til vindátta, birtuskilyrða og skuggavarps þannig að sólar og skjóls njóti á sem heppilegastan hátt á leik- og dvalarsvæðum. Að auki skal tekið tillit til hljóðvistar.
-
-Bygging á lóðarmörkum að gangstétt, við gatnamót eða að almennum gangstíg má aldrei hindra útsýni yfir götu eða gangstíg þar sem gera má ráð fyrir akandi umferð, né valda hættu fyrir gangandi umferð með útitröppum, útskagandi byggingarhlutum, opnanlegum gluggum eða hurðum. Útskagandi byggingarhlutar skulu aldrei vera lægri en í 2,4 m hæð frá jörðu við umferðarleiðir, nema settar séu upp varnir þannig að ekki sé slysahætta vegna umferðar. Þetta gildir þó ekki ef hinn útskagandi byggingarhluti er minna en 0,9 m frá jörðu.
-
-Um hæð bygginga og afstöðu þeirra á lóð gilda ákvæði deiliskipulags.
+Viðmiðunarreglur: Lágmarkshæð undir útskagandi byggingarhluta skal ekki vera lægri en í 2,4 m hæð frá jörðu við umferðarleiðir, nema settar séu upp varnir þannig að ekki sé slysahætta vegna umferðar. Þetta gildir þó ekki ef hinn útskagandi byggingarhluti er minna en 0,7 m frá jörðu.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -1762,17 +1752,17 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.2.4. gr. Gönguleið að byggingum.
 
-Almennt skal gæta þess að ekki séu þrep í gönguleiðum að inngangi bygginga Hæðarmun skal jafna með halla sem samsvarar kröfum til halla skábrautar skv. reglugerð þessari.
+Almennt skal gæta þess að ekki séu þrep í gönguleiðum að inngangi bygginga. Hæðarmun skal jafna þannig að allir þeir sem ætla má að fari að inngangi byggingar komist auðveldlega um.
 
 Heimilt er að víkja frá ákvæðum 1. mgr. ef lóðir eru of brattar til að unnt sé að uppfylla þær kröfur með góðu móti.
 
+Frágangur gönguleiða að byggingum skal vera með þeim hætti að yfirborð þeirra henti ætlaðri umferð, t.d. með leiðarlistum fyrir blinda og sjónskerta, merkingum o.þ.h. þar sem gerð er krafa um algilda hönnun. Hæðarbreytingar gönguleiða að byggingum skal merkja greinilega og í samræmi við þá umferð sem ætla má að fari þar um.
+
 Frágangur gönguleiða og aðkomu að byggingum skal vera þannig að þar verði ekki uppsöfnun vatns.
 
-Þar sem því verður við komið skulu aðalgönguleiðir að byggingum vera upphitaðar í fulla breidd gönguleiðar.
+Þar sem því verður við komið með hagkvæmum hætti skulu aðalgönguleiðir bygginga þar sem gerð er krafa um algilda hönnun vera upphitaðar í fulla breidd gönguleiðar.
 
-Hæðarbreytingar gönguleiða að byggingum skal merkja á áberandi hátt í samræmi við leiðbeiningar sem Mannvirkjastofnun gefur út.
-
-Frágangur gönguleiða að byggingum skal vera með þeim hætti að yfirborð þeirra henti umferð einstaklinga sem taldir eru upp í 6.1.2. gr., s.s. með leiðarlistum fyrir blinda og sjónskertra, merkingum o.þ.h.
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.2.5. gr. Umferðarsvæði innan lóðar.
 
@@ -1800,7 +1790,7 @@ Bílastæði hreyfihamlaðra og umferðarleiðir frá þeim að aðalinngangi by
 
 Bílastæði hreyfihamlaðra skulu vera 3,8 m x 5,0 m að stærð með tryggu aðgengi að gönguleiðum. Eitt af hverjum fimm bílastæðum fyrir hreyfihamlaða, þó aldrei færri en eitt, skal vera 4,5 m x 5,0 m að stærð og við enda þeirra athafnasvæði, um 3 m að lengd. Bílastæði hreyfihamlaðra sem eru samsíða akbraut skulu vera 2,5 m x 8,0 m að stærð og þess gætt að hindrunarlaust svæði sé samsíða stæðunum gangstéttarmegin 2,0 m x 8,0 m að stærð.
 
-Þegar fjöldi bílastæða á lóð er ákvarðaður í skipulagi skal lágmarksfjöldi bílastæða fyrir hreyfihamlaða á lóð annarra húsa en sérbýlishúsa vera skv. töflu 6.01. Þegar um fleiri stæði er að ræða bætist við eitt stæði fyrir hver byrjuð 200 stæði.
+Þegar fjöldi bílastæða á lóð er ákvarðaður í skipulagi skal lágmarksfjöldi bílastæða fyrir hreyfihamlaða á lóð annarra húsa en sérbýlishúsa vera skv. töflu 6.01 nema tafla 6.03 eigi við. Þegar um fleiri stæði er að ræða bætist við eitt stæði fyrir hver byrjuð 200 stæði. Ætíð skal þó að lágmarki gera ráð fyrir einu stæði fyrir hreyfihamlaða.
 
 Tafla 6.01 Bílastæði hreyfihamlaðra sem hlutfall af almennum stæðum.
 
@@ -1928,15 +1918,15 @@ Umferðarleiðir bygginga skulu vel skipulagðar og auðrataðar með merkingum 
 
 Breidd og hæð inngangsdyra/útidyra skal vera þannig að fullnægt sé þörf vegna þeirrar umferðar sem gert er ráð fyrir í byggingu svo og þörf vegna rýmingar, sbr. 9. hluta þessarar reglugerðar.
 
-Breidd hurðarblaða allra inngangsdyra/útidyra bygginga, þ.m.t. svala- og garðdyra, skal minnst vera 0,90 m og samsvarandi hæð minnst 2,10 m.
+Breidd hurðarblaða allra inngangsdyra/útidyra bygginga, þ.m.t. svala- og garðdyra, skal minnst vera 0,90 m og samsvarandi hæð minnst 2,10 m, enda sé þess gætt að hindrunarlaus umferðarbreidd sé ekki minni en 0,83 m.
 
 Inngangsdyr/útidyr skulu þannig frágengnar að allir, þar með talið fólk í hjólastól, geti opnað þær án erfiðleika. Miða skal við að átak við að opna hurð sé mest 25 N á handfangi og mesti þrýstingur eða tog ekki yfir 40 N.
 
 Þar sem gerð er krafa um algilda hönnun bygginga skal eftirfarandi uppfyllt:
 
-- Utan við aðalinngang skal vera láréttur flötur, minnst 1,80 m x 1,80 m að stærð, utan opnunarsvæðis inngangsdyra.
+- Utan við aðalinngang skal vera láréttur flötur, minnst 1,80 m x 1,80 m að stærð, utan opnunarsvæðis inngangsdyra. Heimilt er að víkja frá þessu á svalagangi ef gangurinn er a.m.k. 1,50 m breiður.
 
-- Útidyr og inngangsdyr í aðalumferðarleiðum skulu vera með sjálfvirkum opnunarbúnaði. Þar sem rofi er fyrir opnunarbúnað skal hann vera í u.þ.b. 1,0 m hæð. Sé um að ræða hurð á lömum skal rofinn vera staðsettur skráarmegin við dyr og skal fjarlægð rofa frá næsta innhorni eða kverk vera a.m.k. 0,50 m. Ákvæði þetta gildir ekki um sérbýlishús eða inngangsdyr íbúða.
+- Gert skal ráð fyrir sjálfvirkum opnunarbúnaði fyrir útidyr og inngangsdyr í aðalumferðarleiðum. Þar sem rofi er fyrir opnunarbúnað skal hann vera í u.þ.b. 1,0 m hæð. Sé um að ræða hurð á lömum skal rofinn vera staðsettur skráarmegin við dyr og skal fjarlægð rofa frá næsta innhorni eða kverk vera a.m.k. 0,50 m. Ákvæði þetta gildir ekki um sérbýlishús eða inngangsdyr íbúða.
 
 - Gera skal ráð fyrir a.m.k. 0,70 m hliðarrými skráarmegin utan við inngangshurð, sem athafnarými fyrir einstaklinga í hjólastól.
 
@@ -1948,7 +1938,7 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 Breidd og hæð innihurða skal vera þannig að fullnægt sé þörf vegna þeirrar umferðar sem gert er ráð fyrir innan byggingarinnar.
 
-Breidd hurðarblaða allra dyra í byggingum skal minnst vera 0,90 m og samsvarandi hæð minnst 2,10 m. Heimilt er að dyr séu minni í rýmum sem telja má sem innbyggða skápa, s.s. litla ræstiklefa, lítil tæknirými o.þ.h.
+Breidd hurðarblaða allra dyra í byggingum þar sem krafist er algildrar hönnunar skal minnst vera 0,90 m og samsvarandi hæð minnst 2,10 m, enda sé þess gætt að hindrunarlaus umferðarbreidd sé ekki minni en 0,83 m. Í öðrum byggingum skal breidd hurðarblaða vera að lágmarki 0,80 m og samsvarandi hæð minnst 2,10 m. Heimilt er að dyr séu minni í rýmum sem telja má sem innbyggða skápa, s.s. litla ræstiklefa, lítil tæknirými o.þ.h.
 
 Dyr í byggingum skulu þannig frágengnar að allir, þar með talið fólk í hjólastól, geti opnað þær án erfiðleika. Miða skal við að átak við að opna hurð sé mest 25 N á handfangi og mesti þrýstingur eða tog ekki yfir 40 N.
 
@@ -1960,19 +1950,33 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.4.4. gr. Gangar og anddyri.
 
-Breidd ganga og annarra umferðarleiða skal vera fullnægjandi svo þeir anni þeirri umferð sem gert er ráð fyrir að verði innan byggingarinnar.
+Meginreglur: Eftirfarandi meginreglur gilda um anddyri og ganga:
 
-Frágangur umferðarleiða innan bygginga skal vera þannig að yfirborð þeirra henti umferð allra einstaklinga. Í stórum, opnum rýmum skal því m.a. gera ráð fyrir leiðarlistum fyrir blinda og sjónskerta.
+- Breidd ganga og annarra umferðarleiða skal vera fullnægjandi svo þeir anni þeirri umferð sem gert er ráð fyrir að verði innan byggingarinnar.
 
-Innan byggingar, sem hönnuð er á grundvelli algildrar hönnunar, þar sem umferð telst mikil eða þar sem umferðarleið innan byggingar er löng, án sérstakra útskota til mætingar hjólastóla, skal hindrunarlaus breidd umferðarleiða ekki minni en 1,80 m.
+- Innan íbúða skal breidd ganga vera a.m.k. 1,10 m.
 
-Innan byggingar, sem hönnuð er á grundvelli algildrar hönnunar, þar sem umferð telst fremur lítil, s.s. minni og meðalstórra íbúðarbygginga og atvinnuhúsnæðis þar sem umferð er takmörkuð, skal hindrunarlaus breidd ganga og svalaganga minnst vera 1,30 m enda sé tryggt að breidd gangs framan við hurðir sé ekki minni en 1,80 m x 1,80 m og að jafn stór svæði til mætingar hjólastóla séu ekki sjaldnar en með u.þ.b. 10 m millibili.
+- Frágangur umferðarleiða innan bygginga skal vera þannig að yfirborð þeirra henti umferð allra einstaklinga.
 
-Innan íbúða skal breidd ganga vera a.m.k. 1,10 m. Sé íbúð hönnuð á grundvelli algildrar hönnunar skal tryggt fullnægjandi athafnasvæði fyrir hjólastól, minnst 1,50 m x 1,50 m framan við hurðir.
+- Um byggingar sem hannaðar eru á grundvelli algildrar hönnunar gildir eftirfarandi:
 
-Anddyri innan íbúða skulu vera með hindrunarlausu svæði sem er a.m.k. 1,50 m x 1,50 m. Hurð skal vera milli anddyris og aðliggjandi rýmis íbúðar nema þar sem anddyri liggur að lokuðum stigagangi, þar er nægjanlegt að vera með hurð að íbúð sem uppfyllir hljóðvistar- og eldvarnarkröfur.
+- Hindrunarlaus breidd ganga og svalaganga skal að lágmarki vera 1,30 m þar sem umferð telst fremur lítil, s.s. í minni og meðalstórum íbúðarbyggingum og atvinnuhúsnæði þar sem umferð er takmörkuð, sbr. þó b- og c-lið.
 
-Leyfisveitanda er heimilt að krefja hönnuð byggingar um skriflega greinargerð þar sem rökstutt er, t.d. með tilvísun í staðla eða leiðbeiningar, að rýmisstærðir umferðarleiða séu fullnægjandi.
+- Utan við hurðir, á gangi eða svalagangi, skal vera hindrunarlaus flötur, minnst 1,80 m x 1,80 m. Heimilt er að víkja frá þessu ef gangur er a.m.k. 1,50 m breiður.
+
+- Á göngum sem eru mjórri en 1,50 m skal vera mætingarsvæði hjólastóla, 1,80 m x 1,80 m að stærð með hæfilegu millibili miðað við þá umferð sem vænta má um ganginn.
+
+- Innan íbúða skal skal tryggt fullnægjandi athafnasvæði fyrir hjólastól, minnst 1,50 m x 1,50 m framan við hurðir.
+
+- Andyri innan íbúða skulu vera með hindrunarlausu svæði sem er a.m.k. 1,50 m x 1,50 m að stærð.
+
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um anddyri og ganga:
+
+- Innan byggingar, sem hönnuð er á grundvelli algildrar hönnunar, þar sem umferð telst mikil eða þar sem umferðarleið innan byggingar er löng og án sérstakra útskota til mætingar hjólastóla, skal hindrunarlaus breidd umferðarleiða ekki vera minni en 1,80 m.
+
+- Á göngum og svalagöngum sem eru mjórri en 1,50 m skal vera mætingarsvæði hjólastóla, 1,80 m x 1,80 m að stærð með mest 10 m millibili.
+
+- Í stórum opnum rýmum skal gera ráð fyrir leiðarlistum fyrir blinda og sjónskerta.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -2054,29 +2058,31 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.4.11. gr. Skábrautir og hæðarmunur.
 
-Skábrautir fyrir hjólastóla skulu að jafnaði ekki vera brattari en 1:20. Ef umferðarleið er styttri en 3 m er þó heimilt að halli hennar sé mest 1:12. Að auki gildir eftirfarandi um skábrautir:
+Meginregla: Skábrautir fyrir hjólastóla skulu hannaðar þannig að þær séu þægilegar í notkun og öruggar.
 
-- Sléttur láréttur flötur 1,5 m x 1,5 m að stærð skal vera við báða enda skábrautar.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um hönnun skábrauta fyrir hjólastóla:
 
-- Þar sem jafnaður er hæðarmunur sem er meiri en 0,5 m skulu vera hvíldarpallar við a.m.k. hverja 0,60 m hækkun. Hvíldarpallur skal vera jafn breiður skábrautinni og a.m.k. 1,80 m að lengd.
+- Skábrautir skulu að jafnaði ekki vera brattari en 1:20. Ef umferðarleið er styttri en 3 m er þó heimilt að halli skábrautar sé mest 1:12.
+
+- Sléttur láréttur flötur, að lágmarki 1,50 m x 1,50 m að stærð, skal vera við báða enda skábrautar.
+
+- Þar sem skábraut kemur að útidyrum skal vera sléttur láréttur flötur utan opnunarsvæðis dyra, a.m.k. 1,80 x 1,80 m að stærð.
+
+- Þar sem jafnaður er hæðarmunur sem er meiri en 0,50 m skulu vera hvíldarpallar við a.m.k. hverja 0,50 m hækkun. Hvíldarpallur skal vera jafn breiður skábrautinni og a.m.k. 1,80 m að lengd.
 
 - Ef nauðsynlegt er að breyta um stefnu í skábraut skal þar vera snúningsflötur með a.m.k. 1,80 m þvermáli.
 
-- Breidd skábrauta skal vera minnst 0,9 og ekki minni en 1,30 m á lengri leiðum mælt á milli handlista.
+- Breidd skábrauta skal vera minnst 0,90 og ekki minni en 1,30 m á lengri leiðum mælt á milli handlista.
 
-- Engar hindranir mega vera á skábrautum.
+- Engar hindranir mega vera á skábrautum.Yfirborð skábrautar skal vera nægilega hrjúft til að það verði ekki hált í bleytu.
 
-- Yfirborð skábrautar skal vera nægilega hrjúft til að það verði ekki hált í bleytu.
-
-- Vatnshalli (hliðarhalli), a.m.k. 1:50 (2%), skal vera á öllum flötum skábrauta utanhúss.Yfirborðsvatni skal veitt til hliðar og tryggt að ekki myndist svell á láréttum flötum í og við skábrautir. Þar sem því verður við komið skal setja snjóbræðslu undir yfirborð ef skábrautin er utanhúss og þá undir allri skábrautinni og nánasta umhverfi hennar.
+- Vatnshalli (hliðarhalli), a.m.k. 1:50 (2%), skal vera á öllum flötum skábrauta utanhúss. Yfirborðsvatni skal veitt til hliðar og tryggt að ekki myndist svell á láréttum flötum í og við skábrautir. Þar sem því verður við komið skal setja snjóbræðslu undir yfirborð ef skábrautin er utanhúss og þá undir allri skábrautinni og nánasta umhverfi hennar.
 
 - Við hliðar skábrauta skal vera kantur (upphækkun) minnst 40 mm að hæð nema handrið sé þannig frágengið að hjólastóll geti ekki runnið út af skábrautinni.
 
-- Handrið skal vera beggja vegna við skábrautir með handlistum í 0,70 og 0,90 m hæð. Ekki er þörf á handriðum á skábrautum sem jafna minni hæðarmun en 0,25 m og eru með minni halla en 1:20.
+- Handrið skal vera beggja vegna við skábrautir með handlistum í 0,70 m og 0,90 m hæð. Ekki er þörf á handriðum á skábrautum sem jafna minni hæðarmun en 0,25 m og eru með minni halla en 1:20.
 
 - Handlisti skal ná 300 mm fram fyrir báða enda skábrautar og/eða palls.
-
-- Þar sem skábraut kemur að útidyrum skal vera sléttur láréttur flötur utan opnunarsvæðis dyra, a.m.k. 1,80 x 1,80 m að stærð.
 
 - Hæðarmismun við skábrautir skal auðkenna fyrir sjónskerta og blinda.
 
@@ -2086,35 +2092,33 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.4.12. gr. Lyftur og lyftupallar.
 
-Kröfur þessarar greinar gilda ekki fyrir einbýlishús, raðhús né parhús. Kröfurnar eru lágmarkskröfur. Hönnuðum ber því að meta hverju sinni þörf fyrir lyftur í fyrirhugaðri byggingu umfram lágmarkskröfur.
+Meginreglur: Eftirfarandi meginreglur gilda um lyftur og lyftupalla:
 
-Staðsetja ber lyftur þannig að nýting þeirra verði sem best með tilliti til umferðar innan byggingarinnar. Greið leið skal vera að lyftum og merkingar sem vísa til þeirra skulu vera fullnægjandi að fjölda og gerð. Lyftur til fólksflutninga skulu þannig hannaðar og frágengnar að þær uppfylli kröfur til algildrar hönnunar.
+- Lyftur skulu vera í mannvirkjum, öðrum en einbýlishúsum, raðhúsum og parhúsum, í samræmi við ákvæði þessarar reglugerðar. Kröfurnar eru lágmarkskröfur og ber hönnuðum ávallt að meta þörf fyrir lyftur í mannvirki umfram lágmarkskröfur með hliðsjón af fyrirhugaðri notkun.
 
-Lyftur skulu þjóna hverri hæð bygginga. Þar sem bílgeymslur, almennar geymslur, þvottahús eða önnur starfsemi er í rými undir aðalinngangshæð skal lyftan staðnæmast þar. Sama gildir um ris og annað þakrými séu þar íbúðir, starfsemi eða geymslur.
+- Aðgengi milli hæða í nýbyggingum skal ekki leysa á annan hátt en með stigum og stokkalyftum. Í áður byggðu húsnæði, þar sem erfitt er að koma fyrir stokkalyftu, má leysa aðgengi milli hæða með hjólastólapallslyftu, stigalyftu fyrir hjólastól eða sætislyftu sem komið er fyrir í stiga. Þá skulu þær þannig gerðar að notandi geti nýtt sér búnaðinn án aðstoðar. Umfang flatarins (virks svæðis) á hjólastólapallslyftu skal vera minnst 0,90 x 1,40 m og á stigalyftu fyrir hjólastól minnst 0,80 x 1,20 m.
 
-Minnst ein lyfta skal vera í öllum byggingum sem eru tvær eða fleiri hæðir og hýsa opinbera starfsemi, hótel, samkomuhús, veitingastaði eða annað þjónustuhúsnæði s.s. skrifstofur, þjónusturými iðnaðarhúsa og verslanir svo og starfsemi sem almenningur hefur aðgang að. Burðargeta lyftu skal vera að lágmarki 1.000 kg og með hindrunarlaust innanmál minnst 1,10 m x 2,10 m.
+- Staðsetja ber lyftur þannig að nýting þeirra verði sem best með tilliti til umferðar innan byggingarinnar. Greið leið skal vera að lyftum og merkingar sem vísa til þeirra skulu vera fullnægjandi að fjölda og gerð. Lyftur til fólksflutninga og aðkoma að þeim skulu þannig hannaðar og frágengnar að þær henti til notkunar fyrir þá einstalinga sem taldir eru upp í 6.1.2. gr. Hindrunarlaust umferðarmál dyraops að lyftu skal að lágmarki vera 0,90 m að breidd og 2,10 m að hæð.
 
-Í öllum byggingum sem eru þrjár hæðir eða hærri skal minnst vera ein lyfta sem er með innanmál minnst 1,10 m x 2,10 m. Burðargeta lyftu skal vera að lágmarki 1.000 kg. Ekki þarf þó lyftu í þriggja hæða íbúðarhús ef hvergi í byggingunni er meira en ein hæð milli aðalaðkomuleiðar og inngangs annars vegar og inngangs að íbúð hins vegar, t.d ef bygging stendur í halla og aðalinngangur er á miðhæð.
+- Minnst ein lyfta skal vera í öllum byggingum sem eru tvær eða fleiri hæðir og hýsa opinbera starfsemi, hótel, samkomuhús, veitingastaði eða annað þjónustuhúsnæði s.s. skrifstofur, þjónusturými iðnaðarhúsa og verslanir svo og starfsemi sem almenningur hefur aðgang að.
 
-Í byggingum sem eru átta hæðir eða hærri skulu minnst vera tvær lyftur með innanmál minnst 1,10 m x 2,10 m og með burðargetu a.m.k. 1.000 kg. Leyfisveitandi getur gert frekari kröfur um lyftur þar sem aðstæður gefa tilefni til.
+- Í öllum byggingum sem eru þrjár hæðir eða hærri skal minnst vera ein lyfta. Ekki þarf þó lyftu í þriggja hæða íbúðarhús ef hvergi í byggingunni er meira en ein hæð milli aðalaðkomuleiðar og inngangs annars vegar og inngangs að íbúð hins vegar, t.d. ef bygging stendur í halla og aðalinngangur er á miðhæð.
 
-Kjallari íbúðarhúss undir aðalinngangshæð, þar sem einungis eru bílgeymsla, geymslur eða þess háttar rými, telst ekki til hæðar í skilningi 5. mgr. Sama gildir um viðbótarhæð eða ris sem einungis er aðgengilegt frá íbúð. Telja skal allar hæðir atvinnuhúsnæðis, þ.m.t. kjallara og ris, sem hæð í skilningi 5. og 6. mgr. Aðgengi milli hæða í nýbyggingum skal ekki leysa á annan hátt en með stigum og stokkalyftum skv. ofangreindum liðum. Í áður byggðu húsnæði, þar sem erfitt er að koma fyrir stokkalyftu, má leysa aðgengi milli hæða með hjólastólapallslyftu, stigalyftu fyrir hjólastól eða sætislyftu sem komið er fyrir í stiga. Þá skulu þær þannig gerðar að notandi geti nýtt sér búnaðinn án aðstoðar. Umfang flatarins (virks svæðis) á hjólastólapallslyftu skal vera minnst 0,90 x 1,40 m og á stigalyftu fyrir hjólastól minnst 0,80 x 1,20 m.
+- Í byggingum sem eru átta hæðir eða hærri skulu minnst vera tvær lyftur. Leyfisveitandi getur gert frekari kröfur um lyftur þar sem aðstæður gefa tilefni til.
 
-Lyftur má ekki nota í eldsvoða nema þær séu sérstaklega hannaðar og byggðar til slíkra nota. Skal skýrri og áberandi aðvörun um að slík notkun sé óheimilt komið fyrir við lyftudyr.
+- Lyftur skv. 4.-6. lið skulu vera með innanmál minnst 1,10 m x 2,10 m og burðargetu að lágmarki 1.000 kg.
 
-Um kröfur til ýmiss frágangs, s.s. öryggisrými, loftræsingu lyftu o.fl. sem hönnuði ber að gera grein fyrir á aðaluppdráttum gilda ákvæði 14.11.1 og 14.11.2. gr.
+- Séu fleiri lyftur til fólksflutninga innan mannvirkis en lágmarkskröfur þessarar reglugerðar kveða á um, skal stærð þeirra vera þannig að þær henti til notkunar fyrir fólk í hjólastól.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+- Lyftur skulu þjóna hverri hæð bygginga.
 
-6.4.13. gr. Ýmsar kröfur um frágang lyfta.
+- Lyftur má ekki nota í eldsvoða nema þær séu sérstaklega hannaðar og byggðar til slíkra nota. Skal skýrri og áberandi aðvörun um að slík notkun sé óheimil komið fyrir við lyftudyr.
 
-Lyftur skulu uppfylla eftirtalin skilyrði:
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um lyftur og lyftupalla:
 
-- Séu fleiri lyftur til fólksflutninga innan byggingar en lágmarkskrafa þessarar reglugerðar kveður á um, skal stærð þeirra vera þannig að þær henti til notkunar fyrir fólk í hjólastól og skal gerð grein fyrir því í greinargerð hönnuðar.
+- Lyfta skal staðnæmast á hæð undir aðalinngangshæð þar sem eru bílgeymslur, almennar geymslur, þvottahús eða önnur starfsemi. Sama gildir um ris og annað þakrými séu þar íbúðir, starfsemi eða geymslur.
 
-- Hindrunarlaus umferðarmál dyraops að lyftu skulu vera minnst 0,90 m að breidd og 2,10 m að hæð.
-
-- Þegar lyftudyr opnast skal það gefið til kynna með hljóði. Hljóðið getur verið hljóðmerki eða rödduð tilkynning.
+- Þegar lyftudyr opnast skal það gefið til kynna með hljóði. Hljóðið getur verið hljóðmerki eða töluð skilaboð. Staðsetning lyftu á hæð skal tilgreind með hljóð- og ljósmerki, bæði í lyftu og framan við lyftu.
 
 - Á minnst einum vegg í lyftu skal vera handlisti í hæfilegri hæð.
 
@@ -2122,13 +2126,11 @@ Lyftur skulu uppfylla eftirtalin skilyrði:
 
 - Hnappaborð í lyftu skal staðsetja minnst 0,50 m frá innhorni og í minnst 0,70 m og mest 1,20 m hæð frá gólfi og skal gerð þeirra vera í samræmi við leiðbeiningar Mannvirkjastofnunar.
 
-- Hindrunarlaust athafnasvæði fyrir hjólastóla framan við lyftu skal vera minnst 1,80 m að breidd meðfram lyftudyrum og skal lengd þess minnst vera 2,00 m.
-
-- Staðsetning lyftu á hæð skal tilgreind með hljóð- og ljósmerki, bæði í lyftu og framan við lyftu.
+- Hindrunarlaust athafnasvæði fyrir hjólastóla framan við lyftu skal vera minnst 1,80 m að breidd meðfram lyftudyrum og lengd þess minnst 2,00 m.
 
 - Sé gert ráð fyrir að samskipti við lyftunotanda, sem hefur ýtt á neyðarhnapp, fari fram í gegnum samtalskerfi sem tengir lyftuklefa við þjónustumiðstöð skal samtalskerfið vera þannig að ljós kvikni þegar upplýsingar um neyðarkall eru mótteknar.
 
-- Svæði framan við lyftudyr sem ætlaðar eru til flutninga, þ.m.t. sjúkraflutninga, skal vera nægjanlega stórt til að hægt sé að athafna sig með flutning, þ.m.t. eru sjúkrabörur og eftir atvikum sjúkrarúm.
+- Svæði framan við lyftudyr sem ætlaðar eru til flutninga, þ.m.t. sjúkraflutninga, skal vera nægjanlega stórt til að hægt sé að athafna sig með flutning, þ.m.t. sjúkrabörur og eftir atvikum sjúkrarúm.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -2140,7 +2142,7 @@ Handrið skal vera á öllum svölum bygginga, stigum, tröppum, pöllum, skábr
 
 Handrið og handlistar skulu vera af fullnægjandi efnisgæðum og styrk og uppfylla allar kröfur til burðarþols og endingar sem fram koma í þessari reglugerð og þeim stöðlum sem hún vísar til. Handrið skal hanna þannig að það verji fólk falli og að ekki séu möguleikar á að klifra í því.
 
-Handrið/handlistar skulu vera báðum megin á öllum stigum/tröppum og skábrautum. Á stiga eða tröppu sem er 0,9 m breið eða mjórri, sbr. 6.4.8. gr., og liggur að vegg er þó heimilt að hafa eitt handrið/handlista.
+Handrið/handlistar skulu vera báðum megin á öllum stigum/tröppum og skábrautum. Á stiga eða tröppu sem er 0,9 m breið eða mjórri, sbr. 6.4.8. gr., og liggur að vegg er þó heimilt að hafa eitt handrið/handlista. Einnig er heimilt, í byggingum þar sem ekki er gerð krafa um algilda hönnun, að sleppa öðrum handlista í stigum sem eru mjórri en 1,30 m og liggja að vegg, ef sýnt er fram á að unnt sé að koma handlista fyrir síðar þannig að uppfylltar séu kröfur um lágmarksbreidd stiga.
 
 Mesta bil milli handriða í stigum/tröppum/skábrautum má vera 2,70 m. Fari breiddin yfir það skal bæta við auka handlistum.
 
@@ -2164,7 +2166,7 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.5.3. gr. Frágangur handriðs.
 
-Þannig skal gengið frá handriðum bygginga að fullt öryggi sé tryggt. Op í handriði mega ekki vera meiri en 89 mm. Við þrep skal gæta þess sérstaklega að bil milli handriðs og þreps sé hvergi meira en 89 mm. Sama gildir um bil milli handriðs og stigapalls, svala o.þ.h. sem og þar sem handrið kemur að vegg.
+Þannig skal gengið frá handriðum bygginga að fullt öryggi sé tryggt. Op í handriði mega ekki vera meira en 89 mm að breidd upp að 0,80 m hæð frá gólfi eða frambrún þreps/palls. Við þrep skal gæta þess sérstaklega að bil milli handriðs og þreps sé hvergi meira en 89 mm. Sama gildir um bil milli handriðs og stigapalls, svala o.þ.h. sem og þar sem handrið kemur að vegg.
 
 Sé handrið utanáliggjandi skal bil milli handriðs og stiga eða svalaplötu ekki vera meira en 50 mm.
 
@@ -2178,11 +2180,11 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 Hæð handriða í stigum og tröppum byggingar skal bæði mæla frá fremstu brún þreps og frá yfirborði stigapalls að efri brún handriðs.
 
-Handrið innan íbúðar skal minnst vera 0,90 m að hæð. Önnur handrið stiga, stigapalla og svala skulu minnst vera 1,10 m að hæð, nema á hæðum ofan 2. hæðar þar sem hæð handriðs skal minnst vera 1,20 m.
+Handrið innan íbúðar skal minnst vera 0,90 m að hæð. Handrið stigapalla, stiga og trappa utan íbúða skulu aldrei vera lægri en 0,90 m. Þar sem ljósop stigapípu er breiðara en 0,30 m eða stigi snúinn skal handrið vera minnst 1,20 m á 3. hæð byggingar og ofar. Handrið veggsvala skulu vera minnst 1,10 m að hæð, nema á hæðum ofan 2. hæðar, þar sem hæð handriðs skal vera minnst 1,20 m.
 
 Þar sem aðalinngangur íbúðar er um svalagang skal handrið svalaganga ekki vera lægra en 1,20 m.
 
-Handrið á útitröppum skulu vera í samræmi við kröfur reglugerðarinnar um hæð annarra handriða og aldrei vera lægri en 0,90 m. Þar sem ekki er fallhætta til hliðar í útitröppum er gerð krafa um handlista.
+Handrið á útitröppum skulu vera í samræmi við kröfur reglugerðarinnar um hæð annarra handriða og aldrei vera lægri en 0,90 m. Þar sem ekki er fallhætta til hliðar í útitröppum er gerð krafa um handlista og skal hann aldrei vera lægri en 0,90 m.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -2194,15 +2196,19 @@ Innan íbúða, frístundahúsa o.þ.h, skal handrið stiga þannig gert að hæ
 
 6.6.1. gr. Almennar kröfur.
 
-Innan bygginga þar sem gerð er krafa um algilda hönnun skulu skilti og aðrar leiðbeiningar í umferðarleiðum vera eins einfaldar og auðlesnar og framast er unnt. Litamunur leturs og grunnflatar skilta skal vera afgerandi svo lestur sé auðveldur sjónskertum. Upplýsingar skulu einnig vera skráðar með punktaletri eða þannig framsettar að blindir hafi aðgang að þeim upplesnum.
+Meginreglur: Eftirfarandi meginreglur gilda um merkingar, leiðbeiningar, handföng o.fl.:
 
-Öll handföng, takkar, stýringar, stillingar, læsingar o.þ.h. innan bygginga þar sem krafist er algildrar hönnunar skulu vera einfaldar að gerð og einfaldar í notkun og þannig gerðar að þær henti sem fjölbreyttustum hópi fatlaðra einstaklinga.
+- Innan bygginga þar sem gerð er krafa um algilda hönnun skulu skilti og aðrar leiðbeiningar í umferðarleiðum vera eins einfaldar og auðlesnar og framast er unnt. Litamunur leturs og grunnflatar skilta skal vera afgerandi svo lestur sé auðveldur sjónskertum. Upplýsingar skulu einnig vera skráðar með punktaletri eða þannig framsettar að blindir hafi aðgang að þeim upplesnum.
 
-Á snyrtingum og baðaðstöðu fatlaðra á vinnustöðum eða í opinberum byggingum skulu blöndunartæki vera þannig að hægt sé að stjórna þeim með annarri hendi og í baðaðstöðu skulu tækin vera með hitastýringu.
+- Öll handföng, rofar, tenglar, stýringar, stillingar, læsingar o.þ.h. innan bygginga þar sem krafist er algildrar hönnunar skulu vera einfaldar að gerð og einfaldar í notkun og þannig gerðar og þannig staðsettar að þær henti sem fjölbreyttustum hópi fatlaðra einstaklinga. Handföng skulu vera þannig gerð að auðvelt sé að taka á þeim og stjórna.
 
-Handföng, stýringar, takkar og slíkur búnaður í byggingum þar sem krafist er algildrar hönnunar skal almennt staðsettur á bilinu frá 0,70 m til 1,20 m ofan við frágengið gólf. Handföng skulu vera þannig gerðar að auðvelt sé að taka á þeim og stjórna.
+- Á snyrtingum og baðaðstöðu fatlaðra á vinnustöðum eða í opinberum byggingum skulu blöndunartæki vera þannig að hægt sé að stjórna þeim með annarri hendi og í baðaðstöðu skulu tækin vera með hitastýringu.
 
-Rafmagnsinnstungur í byggingum skulu ekki hafðar nær innhorni en 0,50 m.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um skilti, leiðbeiningar, handföng o.fl.:
+
+- Handföng, stýringar, rofar og slíkur búnaður í byggingum þar sem krafist er algildrar hönnunar skal almennt staðsettur á bilinu frá 0,70 m til 1,20 m ofan við frágengið gólf.
+
+- Rafmagnstenglar í byggingum sem hannaðar eru á grundvelli algildrara hönnunar skulu almennt ekki hafðir nær innhorni en 0,50 m.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -2230,13 +2236,13 @@ Ef íbúð uppfyllir ekki forsendur algildrar hönnunar á aðaluppdráttum sem 
 
 Hver einstök íbúð skal sérstaklega afmörkuð með gólfi, lofti og veggjum ásamt hurðum og gluggum, sem hver um sig uppfyllir ákvæði reglugerðar þessarar um hljóðvist, eldvarnir og varmaeinangrun. Íbúðir skulu loftræstar skv. ákvæðum reglugerðar þessarar.
 
-Anddyri skal vera í íbúðum nema gengið sé inn í þær úr sameiginlegu lokuðu stigahúsi eða milligangi enda séu kröfur um hljóðvist og eldvarnir uppfylltar á annan fullnægjandi hátt.
+Anddyri skal vera í íbúðum. Heimilt er að sleppa andyri ef hönnuður sýnir fram á að unnt sé að koma því fyrir síðar, að kröfur um hljóðvist og eldvarnir séu uppfylltar og að öryggi vegna vindálags sé tryggt.
 
 Í hverri íbúð skulu vera læsanlegir skápar fyrir geymslu á lyfjum og öðrum efnum hættulegum börnum, reykskynjari og slökkvitæki.
 
 Hverri íbúð skal að jafnaði fylgja hæfilega stór skápur eða geymsla undir nauðsynleg ræstingatæki.
 
-Íbúðum skal fylgja aðstaða til flokkunar og geymslu á sorpi. Hindrunarlaust aðgengi skal vera að flokkunaraðstöðu sorps.
+Íbúðum skal fylgja aðstaða til flokkunar og geymslu á sorpi. Hindrunarlaust aðgengi skal vera að sorpgeymslu og flokkunaraðstöðu sorps.
 
 6.7.4. gr. Íbúðir í kjallara og á jarðhæð.
 
@@ -2258,9 +2264,7 @@ Hönnuði ber að gera sérstaka grein fyrir því að ekki sé rakaþrýstingur
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-6.7.5. gr. Íbúð í timburhúsi og í risi.
-
-Óheimilt er að hafa sjálfstæða íbúð á efri hæð timburhúss, nema fyrir liggi sérstök greinargerð hönnuðar um að ákvæði 9. hluta þessarar reglugerðar um brunamótstöðu til íbúða í fjölbýlishúsum sem og hljóðvistarkröfur skv. 11. hluta þessarar reglugerðar séu uppfyllt.
+6.7.5. gr. Íbúð í risi.
 
 Óheimilt er að hafa sjálfstæða íbúð í þakrými þar sem eingöngu eru þakgluggar.
 
@@ -2270,7 +2274,7 @@ Lofthæð í íbúðarherbergjum og vistarverum skal vera a.m.k. 2,50 m að inna
 
 Í þakherbergjum og kvistherbergjum íbúða má meðalhæð minnst vera 2,20 m, enda sé lofthæðin minnst 2,50 m í að minnsta kosti þriðjungi herbergis.
 
-Geymslur og tæknirými bygginga, s.s. inntaks-, kyndiklefar, skulu vera manngeng og lofthæð ekki minni en 2,50 m.
+Geymslur skulu vera manngengar.
 
 Samanlagt ljósop glugga hvers íbúðarherbergis skal ekki vera minna en sem svarar til 1/10 af gólffleti þess, þó aldrei minna en 1 m².
 
@@ -2283,8 +2287,6 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 6.7.7. gr. Eldhús.
 
 Eldhús íbúða skulu vera nægjanlega stór þannig að þar rúmist innréttingar af þeim gerðum sem henta stærð íbúða. Þau skulu þó ekki vera minni en 7 m². Heimilt er að víkja frá lágmarksstærð eldhúsa í íbúðum minni en 55 m² og skal hönnuður þá rökstyðja skriflega að rýmið sé fullnægjandi að stærð.
-
-Í eldhúsi íbúðar skal vera vaskur, eldavél, bakaraofn, rými fyrir kæliskáp og uppþvottavél, eðlilegt vinnurými og aðstaða til að matast ef ekki er gert ráð fyrir henni annars staðar í íbúðinni. Í íbúðum minni en 55 m² þarf ekki að gera ráð fyrir rými fyrir uppþvottavél.
 
 Þegar eldhús íbúðar er sameinað stofu er heimilt að samnýta borðkrók.
 
@@ -2306,7 +2308,7 @@ Svefnherbergi íbúðar skulu ekki vera hvert inn af öðru og er óheimilt að 
 
 Íbúðarherbergi skal ekki vera mjórra en 2,40 m né minna en 8 m² að flatarmáli.
 
-Innan íbúðar sem er 55 m² að stærð og stærri, skal minnst vera eitt svefnherbergi, auk stofu sem ekki er minni en 18 m². Í a.m.k. einu svefnherbergi slíkra íbúða skal vera rými fyrir tvíbreitt rúm og fataskáp.
+Innan íbúðar sem er 55 m² að stærð og stærri, skal minnst vera eitt svefnherbergi, auk stofu sem ekki er minni en 18 m².
 
 Íbúðir sem eru hannaðar á grundvelli algildrar hönnunar skulu uppfylla eftirfarandi kröfur:
 
@@ -2348,7 +2350,7 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.7.11. gr. Þvottaherbergi íbúða.
 
-Þvottaherbergi skal fylgja hverri íbúð, ýmist sem sjálfstætt herbergi innan íbúðar, sjálfstætt herbergi utan íbúðar eða sem eignarhluti í sameiginlegu þvottahúsi innan fjölbýlishúss.
+Þvottaherbergi skal fylgja hverri íbúð, ýmist sem sjálfstætt herbergi innan íbúðar, hluti baðherbergis, sjálfstætt herbergi utan íbúðar eða sem eignarhluti í sameiginlegu þvottahúsi innan fjölbýlishúss.
 
 Í þvottaherbergi íbúðar skal vera hægt að koma fyrir þvottavél, þurrkara, ræstivaski og aðstöðu til að þurrka þvott. Lágmarksstærð þvottaherbergis innan íbúðar skal vera a.m.k. 1,8 m x 1,8 m. Innan íbúða sem hannaðar eru á grundvelli algildrar hönnunar skal þvottaherbergi vera að lágmarki 5,0 m².
 
@@ -2360,7 +2362,7 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.7.12. gr. Sameiginleg þvottaherbergi.
 
-Stærð sameiginlegra þvottaherbergja skal vera í samræmi við stærð og fjölda íbúða. Á aðaluppdráttum skal koma fram hvort hver íbúð sé með eigin þvottavél og þurrkara eða hvort gert sé ráð fyrir sameiginlegum vélakosti. Jafnframt skal gera ráð fyrir sameiginlegu þurrkrými fyrir þvott þar sem þvottaherbergi er sameiginlegt. Í sameiginlegum þvottaherbergjum skal koma fyrir skolvaski. Minnsta stærð sameiginlegra þvottaherbergja er 8,0 m² fyrir allt að þrjár íbúðir. Bæta skal við 2,0 m² fyrir hverja íbúð umfram það, ef ekki er sameiginlegur vélakostur. Sameiginleg þvottaherbergi skal hanna á grundvelli algildrar hönnunar.
+Stærð sameiginlegra þvottaherbergja skal vera í samræmi við stærð og fjölda íbúða. Á aðaluppdráttum skal koma fram hvort hver íbúð sé með eigin þvottavél og þurrkara eða hvort gert sé ráð fyrir sameiginlegum vélakosti. Jafnframt skal gera ráð fyrir sameiginlegu þurrkrými fyrir þvott þar sem þvottaherbergi er sameiginlegt. Í sameiginlegum þvottaherbergjum skal koma fyrir skolvaski. Minnsta stærð sameiginlegra þvottaherbergja er 8,0 m² fyrir allt að þrjár íbúðir. Sameiginleg þvottaherbergi skal hanna á grundvelli algildrar hönnunar.
 
 Þvottaherbergi og þurrkrými skulu uppfylla kröfur til votrýma og skulu loftræst skv. ákvæðum 10.2. kafla.
 
@@ -2389,31 +2391,21 @@ Minni en 45 2,5
 
 Í íbúðum þar sem gerð er krafa um algilda hönnun skal tryggja aðgengi hreyfihamlaðra að geymslum.
 
-Veggir í geymslum íbúða skulu vera gegnheilir eða tveggja byrða. Veggir skulu hafa nægjanlegan styrk til að bera hillur.
-
 Sérgeymslur skulu ekki vera sameiginlegar þvottaherbergjum íbúða.
 
 Í íbúðum sem hannaðar eru á grundvelli algildrar hönnunar skulu geymslur vera með hurð sem opnast út eða rennihurð.
 
-Hverri íbúð í fjölbýlishúsi skal fylgja geymsla fyrir barnavagna, reiðhjól og þess háttar. Stærð geymslunnar skal vera a.m.k. 2,0 m² á hverja íbúð þegar um sameiginlega geymslu er að ræða. Geymslan má vera í tvennu lagi og aðgengi um sameign allra eða utan frá. Aðgengi að geymslu um sameiginlega bílgeymslu er óheimilt. Aðgengi að reiðhjólageymslu um sameiginlega bílgeymslu er heimilt ef umferðarleið að reiðhjólageymslu er aðskilin umferðarleiðum ökutækja.
+Hverri íbúð í fjölbýlishúsi skal fylgja geymsla fyrir barnavagna, reiðhjól og þess háttar. Stærð geymslunnar skal vera a.m.k. 2,0 m² á hverja íbúð þegar um sameiginlega geymslu er að ræða eða jafnstór viðbót við sérgeymslu, sbr. 1. mgr. Sameiginleg geymsla má vera í tvennu lagi og aðgengi um sameign allra eða utan frá. Aðgengi að geymslu fyrir barnavagna um sameiginlega bílgeymslu er óheimilt. Aðgengi að reiðhjólageymslu um sameiginlega bílgeymslu er heimilt ef umferðarleið að reiðhjólageymslu er aðskilin umferðarleiðum ökutækja.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.7.14. gr. Veggsvalir.
 
-Veggsvalir bygginga skulu vera a.m.k. 4,0 m² að stærð og ekki mjórri en 1,60 m.
+Á öllum íbúðum og á öllum hæðum íbúðarbygginga, þ.e. 2. hæð og upp úr, skulu vera veggsvalir a.m.k. 4,0 m² að stærð og ekki mjórri en 1,60 m. Útgangur á svalir skal að jafnaði vera frá stofu.
 
 Gólf í veggsvölum skal vera vatnsþétt. Skal gólfið halla frá húsi og skal vatni af því veitt um niðurfall í frárennsliskerfi.
 
-Í byggingum sem hannaðar eru með hliðsjón af algildri hönnun skal þannig gengið frá aðkomu að svölum að þröskuldur eða kantur sé eigi hærri en 25 mm enda halli svalagólf frá dyrum og húsi.
-
-Á veggsvölum skal vera handrið í samræmi við ákvæði þessarar reglugerðar og að þeim skulu vera dyr með hurðarblaði minnst 0,90 m að breidd og minnst 2,10 m að hæð.
-
-Útskagandi veggsvalir í umferðarleiðum skulu aldrei vera lægri en í 2,4 m hæð frá jörðu, nema settar séu upp varnir þannig að ekki sé slysahætta vegna umferðar. Þetta gildir þó ekki ef veggsvalirnar eru minna en 0,9 m frá jörðu.
-
-Í fjölbýlishúsum skal eftir atvikum gert ráð fyrir að hægt sé að koma fyrir svalaskýli með hagkvæmum hætti.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Í byggingum sem hannaðar eru á grundvelli algildrar hönnunar skal þannig gengið frá aðkomu að svölum að þröskuldur eða kantur sé eigi hærri en 25 mm.
 
 6.7.15. gr. Svalaskýli.
 
@@ -2435,9 +2427,9 @@ Flutningaleiðir fyrir aðföng og úrgang innan og við byggingar sem falla und
 
 6.8.2. gr. Lofthæð og birtuskilyrði.
 
-Í atvinnuhúsnæði skal lofthæð vera a.m.k. 2,80 m að innanmáli frá fullfrágengnu gólfi að fullfrágengnu lofti. Þó má lofthæð ýmissa sérrýma svo sem snyrtinga, ræstiherbergja, búningsherbergja, baðaðstöðu, ganga o.þ.h. vera a.m.k. 2,50 m. Í húsnæði sem byggt er fyrir árið 2012 er heimilt að hafa lofthæð a.m.k. 2,50 m að innanmáli frá fullfrágengnu gólfi að fullfrágengnu lofti.
+Í atvinnuhúsnæði skal lofthæð vera a.m.k. 2,50 m að innanmáli frá fullfrágengnu gólfi að fullfrágengnu lofti nema fyrirhuguð starfsemi sé þess eðlis að þörf sé á meiri lofthæð.
 
-Við staðsetningu rýma skal tekið mið af dagsbirtu og útsýni eftir því sem starfsemin gefur tilefni til. Í atvinnuhúsnæði ber að leitast við að dagsbirtu gæti sem víðast innan byggingarinnar og skulu uppfyllt ákvæði reglna Vinnueftirlits ríkisins þar að lútandi.
+Við staðsetningu rýma skal tekið mið af dagsbirtu og útsýni eftir því sem starfsemin gefur tilefni til.
 
 6.8.3. gr. Algild hönnun snyrtinga og baðherbergja.
 
@@ -2495,7 +2487,7 @@ Baðaðstaða á vinnustöðum skal uppfylla kröfur til votrýma. Baðaðstaða
 
 Gólf baðherbergja og baðaðstöðu á vinnustöðum skulu uppfylla kröfur til votrýma og skulu þannig frágengin að ekki sé hætta á hálku í bleytu.
 
-Í byggingum vinnustaða sem hannaðar eru á grundvelli algildrar hönnunar skal vera búningsaðstaða fyrir hreyfihamlaðra með hindrunarlausu athafnarými sem er a.m.k. 1,80 m að þvermáli.
+Í búningsaðstöðu vinnustaðar þar sem gerð er krafa um algilda hönnun skal vera hindrunarlaust athafnarými sem er a.m.k. 1,80 m að þvermáli.
 
 Um fjölda sturta og handlauga í tengslum við búningsherbergi starfsmanna skal fylgja ákvæðum í reglum um húsnæði vinnustaða.
 
@@ -2547,7 +2539,7 @@ Gistiherbergi og baðherbergi þeirra sem ætluð eru hreyfihömluðum skulu upp
 
 - Baðaðstaða skal vera þrepa- og þröskuldalaus.
 
-- Í gistiherbergjum sem hönnuð eru með hliðsjón af algildri hönnun skal þannig gengið frá aðkomu að svölum að þröskuldur/kantur sé eigi hærri en 25 mm enda halli svalagólf frá dyrum og húsi. Breidd hurðarblaða svaladyra skal minnst vera 0,90 m og hæð minnst 2,10 m.
+- Í gistiherbergjum sem hönnuð eru á grundvelli algildrar hönnunar skal þannig gengið frá aðkomu að svölum að þröskuldur/kantur sé eigi hærri en 25 mm. Breidd hurðarblaða svaladyra skal minnst vera 0,90 m og hæð minnst 2,10 m enda sé hindrunarlaust umferðarmál a.m.k. 0,83 m.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -2559,13 +2551,13 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.10.3. gr. Gististarfsemi.
 
-Öll gistiherbergi skulu vera með glugga á útvegg.
+Öll gistiherbergi skulu vera með opnanlegan glugga á útvegg.
 
 Eitt af hverjum fimm gistiherbergjum í byggingu þar sem rekin er gististarfsemi skal innréttað fyrir hreyfihamlaða þó aldrei færri en eitt.
 
 6.10.4. gr. Íbúðir og heimavistir fyrir námsmenn (stúdentagarðar).
 
-Innan stúdentagarða skal ein af hverjum átta íbúðum og eitt af hverjum átta herbergjum á heimavistum henta þörfum hreyfihamlaðra. Á þeim hæðum þar sem ein eða fleiri íbúðir eða herbergi uppfylla ekki kröfur um baðherbergi fyrir hreyfihamlaða skal vera í sameign ein snyrting fyrir hreyfihamlaða með aðgengi beggja vegna salernis.
+Innan stúdentagarða skal ein af hverjum átta íbúðum og eitt af hverjum átta herbergjum á heimavistum henta þörfum hreyfihamlaðra, þó aldrei færri en ein/eitt. Á þeim hæðum þar sem ein eða fleiri íbúðir eða herbergi uppfylla ekki kröfur um baðherbergi fyrir hreyfihamlaða skal vera í sameign ein snyrting fyrir hreyfihamlaða með aðgengi beggja vegna salernis.
 
 Íbúð fyrir námsmenn skal vera að lágmarki 37,0 m² að nettó flatarmáli. Ef gengið er inn í íbúð utan frá eða af svalagangi skal vera anddyri a.m.k. 1,5 m x 1,5 m að stærð. Hverri íbúð skal fylgja hæfilegt geymslurými í sameign, sameiginlegt þvottahús og sameiginleg hjóla- og vagnageymsla.
 
@@ -2579,17 +2571,19 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.11.1. gr. Frístundahús.
 
-Almennar hollustuháttakröfur íbúða gilda um frístundahús. Rýmiskröfur íbúða gilda ekki um frístundahús, nema gagnvart umferðarleiðum hreyfihamlaðra.
+Almennar hollustuháttakröfur íbúða gilda um frístundahús. Rýmiskröfur íbúða gilda ekki um frístundahús.
 
 Um öflun vatns, hreinlæti og rotþrær við frístundahús fer eftir ákvæðum laga um hollustuhætti og mengunarvarnir og laga um fráveitur. Hreinlætisaðstaða skal vera í samræmi við fyrirhugaða notkun, að lágmarki fullbúin snyrting ásamt baðaðstöðu.
 
 Frístundahús skulu einangruð skv. ákvæðum 13. hluta þessarar reglugerðar.
 
-Þar sem frístundahús eru til útleigu skal að minnsta kosti eitt frístundahús af hverjum átta, sem eru í eigu sama aðila, vera hannað á grundvelli algildrar hönnunar og skal það að lágmarki uppfylla eftirfarandi kröfur:
+Þar sem frístundahús eru til útleigu í atvinnuskyni eða á vegum félagasamtaka, s.s. stéttarfélaga, skal að minnsta kosti eitt frístundahús af hverjum átta sem eru í eigu sama aðila, þó aldrei færri en eitt, vera hannað á grundvelli algildrar hönnunar.
 
-- Aðkomuleiðir skulu vera skv. 6.2. kafla.
+Frístundahús sem hönnuð eru á grundvelli algildrar hönnunar skulu að lágmarki uppfylla eftirfarandi kröfur:
 
-- Hurðarblað allra hurða skal vera minnst 0,90 m breitt og minnst 2,10 m hátt.
+- Aðkomuleiðir skulu uppfylla ákvæði 6.2. kafla.
+
+- Hurðarblað allra hurða skal vera minnst 0,90 m breitt og minnst 2,10 m hátt enda sé þess gætt að hindrunarlaus umferðarbreidd sé ekki minni en 0,83 m.
 
 - Þröskuldar skulu ekki vera hærri en 25 mm.
 
@@ -2602,6 +2596,8 @@ Frístundahús skulu einangruð skv. ákvæðum 13. hluta þessarar reglugerðar
 - Staðsetning búnaðar og tækja í baðherbergjum skal vera skv. leiðbeiningum Mannvirkjastofnunar.
 
 - Baðaðstaða skal vera þrepa- og þröskuldalaus.
+
+- Umferðarleiðir skulu henta hreyfihömluðum.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -2629,13 +2625,15 @@ Birgðageymslur fyrir gas, sprengiefni, olíu, bensín o.þ.h. vörur eru ávall
 
 6.11.5. gr. Bílgeymslur.
 
-Bílgeymslur skal loftræsa á fullnægjandi hátt þannig að allar hættulegar og sprengifimar lofttegundir séu fjarlægðar og tryggt sé með fullnægjandi hætti að ekki safnist hættulegar lofttegundir við gólfyfirborð. Sérstök aðgát skal höfð við hönnun og frágang loftræsingar í bílgeymslum þegar gólf er niðurgrafið. Kerfið skal hannað í samræmi við kröfur og staðla sem gilda um slík kerfi. Mannvirkjastofnun gefur út leiðbeiningar um loftræsingu bílgeymsla.
+Bílgeymslur skal loftræsa á fullnægjandi hátt þannig að allar hættulegar og sprengifimar lofttegundir séu fjarlægðar og tryggt sé með fullnægjandi hætti að hættulegar lofttegundir safnist ekki fyrir. Sérstök aðgát skal höfð við hönnun og frágang loftræsingar í bílgeymslum þegar gólf er niðurgrafið. Kerfið skal hannað í samræmi við kröfur og staðla sem gilda um slík kerfi.
 
-Gólf bílgeymslna skulu vera vatnsþétt með halla að niðurföllum sem staðsett eru með hæfilegu millibili þannig að vatn liggi ekki á gólffletinum. Veggir, gólf og loft skulu gerð úr efnum sem þola það raka- og brunaálag sem gera má ráð fyrir að verði í bílgeymslunni.
+Í bílgeymslum í notkunarflokki 1 eða 2 skal vera sjálfstætt loftræsikerfi sem skal geta fjarlægt sprengifimar og hættulegar lofttegundir úr geymslunni. Loftræsikerfið skal vera sjálfvirkt, tryggja fullnægjandi loftgæði og að ekki skapist sprengihætta eða hætta fyrir fólk. Sleppa má slíku kerfi í bílgeymslum minni en 600 m² með gólf yfir jörð, ef á gagnstæðum hliðum hennar eru loftræsiop jafndreifð við gólf og loft, samanlagt minnst 0,5% af gólffleti bílgeymslunnar.
 
-Í sameiginlegum bílgeymslum er ekki heimilt að nota bílgeymslu til annars en geymslu á ökutækjum.
+Gólf bílgeymslna skulu vera vatnsþétt með halla að niðurföllum sem staðsett eru með hæfilegu millibili þannig að vatn liggi ekki á gólffletinum. Veggir, gólf og loft skulu gerð úr efnum sem þola það álag vegna bruna og raka sem gera má ráð fyrir að verði í bílgeymslunni.
 
-Bílgeymslur og umferðarleiðir að og frá þeim skulu hannaðar á grundvelli algildrar hönnunar þar sem bygging sem hún tilheyrir fellur undir ákvæði um algilda hönnun.
+Ekki má nota sameiginlega bílgeymslu til annars en geymslu á ökutækjum og því sem þeim fylgir.
+
+Bílgeymslur og umferðarleiðir að og frá þeim skulu hannaðar á grundvelli algildrar hönnunar þegar bygging sem hún tilheyrir fellur undir ákvæði um algilda hönnun.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -2669,7 +2667,7 @@ Um öflun vatns og rotþrær gilda ákvæði laga um hollustuhætti og mengunarv
 
 Meta skal þörf fyrir herbergi sem henta hreyfihömluðum í samræmi við fyrirhugaða notkun starfsmannabúðanna, stærð þeirra og hversu lengi þeim er ætlað að standa. Ef gert er ráð fyrir herbergi sem henta hreyfihömluðum skulu gangar hafa lágmarksbreidd 1,1 m enda sé tryggt að svæði framan við hurðir sé 1,5 m x 1,5 m. Í sameiginlegu rými starfsmannabúða skal eftir atvikum vera snyrting fyrir fatlaða með 0,90 m hliðarsvæði beggja vegna salernis.
 
-Byggingar sem tilgreindar eru í 1. mgr. skulu uppfylla kröfur þessarar reglugerðar í samræmi við áformaða notkun. Þær byggingar þar sem seld er gisting og/eða þar sem veitingasala fer fram skulu uppfylla kröfur þessarar reglugerðar til veitingastaða, hótela og gististaða eftir því sem við á.
+Byggingar sem tilgreindar eru í 1. mgr. skulu uppfylla kröfur þessarar reglugerðar í samræmi við áformaða notkun.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -2679,7 +2677,7 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 Tæknirými bygginga skulu henta fyrir fyrirhugaða starfsemi og vera þannig gerð að auðvelt sé að komast að öllum tækjum og búnaði sem þar kann að vera.
 
-Tæknirými bygginga skulu vera vel manngeng og lofthæð ekki minni en 2,50 m.
+Tæknirými bygginga skulu vera vel manngeng.
 
 Í tæknirýmum bygginga skal vera fullnægjandi lýsing og þau loftræst. Almennt skulu þau einnig upphituð nema eðli starfseminnar sé þannig að hún leyfi annað.
 
@@ -2715,7 +2713,7 @@ Gólfniðurfall skal vera í klefa eða herbergi fyrir loftræsitæki og skulu g
 
 6.12.5. gr. Ræstiklefar.
 
-Í öðrum byggingum en þeim sem ætlaðar eru til íbúðar skulu vera fullnægjandi loftræstir ræstiklefar sem rúma ræstivask og ræstibúnað. Í ræstiklefa skal vera vaskur og gólfniðurfall. Lofthæð skal vera a.m.k. 2,50 m. Miða skal við að ræstiklefi fylgi hverjum eignarhluta eða hæð í byggingu. Hurðir í dyrum ræstiklefa skulu almennt opnast út og vera læsanlegar.
+Í öðrum byggingum en þeim sem ætlaðar eru til íbúðar skulu vera fullnægjandi loftræstir ræstiklefar sem rúma ræstivask og ræstibúnað. Í ræstiklefa skal vera vaskur og gólfniðurfall. Miða skal við að ræstiklefi fylgi hverjum eignarhluta eða hæð í byggingu. Hurðir í dyrum ræstiklefa skulu almennt opnast út og vera læsanlegar.
 
 Ræstiklefi skal vera á hverri hæð byggingar eða aðgangur að lyftu þannig að greiður aðgangur sé að ræstiklefa.
 
@@ -2763,7 +2761,7 @@ Sorpgerði/sorpskýli skal þannig frágengið að ekki sé hætta á að rusl g
 
 Sorpgerði/sorpskýli skal almennt ekki vera fjær inngangi byggingar en sem svarar 25 m og þannig staðsett að aðkoma vegna sorphreinsunar sé óhindruð.
 
-Gólf í sorpgerði/sorpskýli skal vera steinsteypt eða hellulagt og með niðurfalli sé það 6 m² eða stærra.
+Gólf í sorpgerði/sorpskýli skal vera úr efni sem auðvelt er að þrífa og með niðurfalli sé það 6 m² eða stærra.
 
 Vegna sorpgerðis/sorpskýlis skal gert ráð fyrir vatnskrana og slöngu við byggingu, þannig staðsettri að hægt sé að nota slönguna við að þrífa sorpgerðið/sorpskýlið.
 
@@ -2831,7 +2829,7 @@ Um gönguleiðir og frágang þeirra og um skábrautir, tröppur og stiga gilda 
 
 Lýsing umferðarleiða útisvæða skal henta þeirri umferð sem þar er gert ráð fyrir. Huga skal sérstaklega að merkingum fyrir blinda og sjónskerta og einnig skal lögð sérstök áhersla á að lýsing henti þörfum hreyfihamlaðra.
 
-Koma skal fyrir bekkjum með u.þ.b. 150 m millibili meðfram gönguleiðum innan útisvæða við mannvirki.
+Á útisvæðum sem hönnuð eru á grundvelli algildrar hönnunar skal koma fyrir bekkjum með u.þ.b. 150 m millibili meðfram gönguleiðum.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um nánari framkvæmd þessarar greinar.
 
@@ -2993,32 +2991,30 @@ Við útreikninga á svignun og hliðarfærslu burðarvirkja skal stuðst við e
 
 Svignun burðarvirkja og annarra byggingarhluta skal vera minni en fram kemur í töflu 8.01.
 
-Tafla 8.01 Kröfur um hámarksformbreytingar byggingarhluta***.
+Tafla 8.01 Kröfur um hámarksformbreytingar byggingarhluta (1).
 
-Flokkur/álag Þök/ loftplötur* Gólfplötur Veggir (inn-
-og útveggir) Bitar og gólf-
-plötur sem
-bera lóðrétt burðarvirki Stórar hurðir
-> 3 m á breidd Glugga póstar/ karmar**
-(lengri kantur á rúðu) Handrið****
+Flokkur/álag Þök/loft-plötur (2) Gólfplötur (3) Veggir (inn- og útveggir) (4) Bitar og gólf-
+plötur sem bera lóðrétt burðarvirki Stórar hurðir
+> 3 m á breidd Glugga póstar/karmar (5)
+(lengri kantur á rúðu) Handrið (6)
 
 A Heildarálag L/200 L/250 og
-20 mm L/200 L/400 og
+(20 mm) L/200 L/400 og
 20 mm - L/300 og
 8 mm
 
 Hreyfanlegt álag L/400 L/500 og
-20 mm L/400 L/500 og
+(20 mm) L/400 L/500 og
 15 mm L/200 L/300 og
 8 mm L/75 og 16 mm
 
 B Heildarálag L/200 L/200 og
-35 mm L/200 L/300 og
+(35 mm) L/200 L/300 og
 35 mm - L/300 og
 8 mm
 
 Hreyfanlegt álag L/300 L/400 og
-35 mm L/300 L/400 og
+(35 mm) L/300 L/400 og
 35 mm L/150 L/300 og
 8 mm L/75 og 16 mm
 
@@ -3030,13 +3026,20 @@ Hreyfanlegt álag L/200 L/300 L/200 L/300 L/150 L/300 og
 
 L = Haflengd burðareiningar.
 
-*) Ef gert er ráð fyrir umferð fólks á þaki gildir formbreytingarkrafan um gólfplötur fyrir þakið/loftplötuna. Einnig ber að tryggja nægan þakhalla eða nægan stífleika þaks og þá þannig að ekki sé hætta á að vatn sitji á þaki vegna formbreytinga þess.
+(1) Hámarkssvignun er efnisháð og því þarf hönnuður að sýna fram á að efnið þoli þá svignun sem hér er leyfð.
 
-**) Hámarkssvignun miðast við að formbreyting hvers kants á rúðu verði aldrei meiri en L/300 og aldrei meiri en 8 mm. Gagnvart glerveggjum gildir einnig ákvæðið um formbreytingar veggja. Gagnvart glerþökum gildir einnig ákvæðið um formbreytingar þaka.
+(2) Ef gert er ráð fyrir umferð fólks á þaki gildir formbreytingarkrafan um gólfplötur fyrir þakið/loftplötuna. Einnig ber að tryggja nægan þakhalla eða nægan stífleika þaks og þá þannig að ekki sé hætta á að vatn sitji á þaki vegna formbreytinga þess.
 
-***) Hámarkssvignun er efnisháð og því þarf hönnuður að sýna fram á að efnið þoli þá svignun sem hér er leyfð.
+(3) Þegar reiknuð formbreyting gólfplötu er meiri en 20 mm fyrir mannvirki í flokki A eða meiri en 35 mm fyrir mannvirki í flokki B ber hönnuði að leggja fram rökstuðning sem sýni að reiknuð formbreyting muni ekki valda skaða á öðrum byggingarhlutum s.s. innveggjum, né valda óþægindum s.s. vegna titrings.
 
-****) Efnisval og hönnun handriða skal vera þannig að ekki sé hætta á stökku broti við skilgreint álag.
+(4) Heimilt er að víkja frá þessu ákvæði gagnvart innveggjum úr einföldu gleri og miða þar við að formbreyting geti að hámarki orðið L/70 og mest 25 mm enda sé eftirfarandi uppfyllt:
+a. Allur frágangur og tengingar milli glerskífa skal vera þannig að tryggð sé full samverkun svo ekki skapist slysahætta ef þær svigna undan álagi, s.s. að ekki sé hætta á að fólk geti klemmt sig þegar skífur ganga á misvíxl undan álagi.
+b. Glergerð skal valin í samræmi við grein 8.5.2. og þannig að ekki sé hætta á glerskurðarslysum við brot.
+d. Framleiðandi glersins staðfesti að glerið sé framleitt til að þola framangreinda formbreytingu.
+
+(5) Hámarkssvignun miðast við að formbreyting hvers kants á rúðu verði aldrei meiri en L/300 og aldrei meiri en 8 mm. Gagnvart glerveggjum gildir einnig ákvæðið um formbreytingar veggja. Gagnvart glerþökum gildir einnig ákvæðið um formbreytingar þaka.
+
+(6) Efnisval og hönnun handriða skal vera þannig að ekki sé hætta á stökku broti við skilgreint álag.
 
 Um töflu 8.01 gildir eftirfarandi:
 
@@ -3282,11 +3285,7 @@ Við hönnun mannvirkja skal ávallt gert ráð fyrir að eldur geti komið upp 
 
 Brunavarnir mannvirkis ákvarðast af notkun þess með tilliti til öryggis fólks og dýra. Miðað er við sex notkunarflokka mannvirkja í þessum hluta reglugerðarinnar, sbr. töflu 9.01. Flokkun ákvarðast af því hvort sofið er innan mannvirkjanna, hvort fólk sem þar er þekkir flóttaleiðir innan þeirra og hvort það geti sjálft bjargað sér út úr mannvirkinu við eldsvoða.
 
-Fleiri en einn notkunarflokkur getur verið innan hvers mannvirkis. Til að slíkt sé heimilt þurfa eftirfarandi skilyrði að vera uppfyllt:
-
-- Að rými hvers notkunarflokks sé sjálfstætt brunahólf með sjálfstæðri flóttaleið, þ.e. flóttaleiðin sé óháð flóttaleiðum annarra notkunarflokka innan mannvirkisins, og
-
-- að aðskilnaður milli notkunarflokka uppfylli brunakröfu þess notkunarflokks þar sem strangari krafa er gerð um brunamótstöðu. Brunamótstaða milli notkunarflokka má þó aldrei vera lakari en EI 60.
+Ef mannvirki fellur undir fleiri en einn notkunarflokk skal það ekki leiða til þess að öryggi gagnvart bruna sé síður tryggt innan hvers notkunarflokks, sbr. 1. mgr. 9.1.1. gr., en ef mannvirkið félli eingöngu innan eins notkunarflokks. Séu flóttaleiðir sameiginlegar skal miða við ströngustu kröfur.
 
 9.1.3. gr. Notkunarflokkar.
 
@@ -3325,7 +3324,7 @@ Sameiginlegar bílgeymslur fjölbýlishúsa. Nei Já Já
 
 2 Mannvirki þar sem gert er ráð fyrir að fólk geti safnast saman, s.s. fyrirlestrasalir, kirkjur, kvikmyndahús, leikhús, veitingastaðir, diskótek, íþróttasalir, vöruhús, stærri verslanir og verslanamiðstöðvar, aðstaða fyrir dans, nám og frístundastarf og bílgeymslur aðrar en í notkunarflokki 1 eða 3. Nei Nei Já
 
-3 Mannvirki þar sem fólk býr, s.s. einbýlishús og fjölbýlishús***, frístundahús og einstök gistiherbergi, þ.m.t. heimagisting. Já Já Já
+3 Mannvirki þar sem fólk býr, s.s. einbýlishús og fjölbýlishús***, frístundahús og einstök gistiherbergi, þ.m.t. heimagisting****. Já Já Já
 
 4 Mannvirki þar sem gisting er boðin, s.s. hótel og aðrir gististaðir, frístundahús til útleigu og skálar til útleigu og húsnæði þar sem boðin er tilfallandi gisting, þ.m.t. í skólum. Já Nei Já
 
@@ -3336,44 +3335,45 @@ Sameiginlegar bílgeymslur fjölbýlishúsa. Nei Já Já
 * Almennir skólar og frístundaheimili falla undir notkunarflokk 1.
 ** Flokkunin miðast við starfsmenn í þessum húsum.
 *** Stakar bílgeymslur, þ.e. fyrir einn notanda, teljast hluti einbýlis- og fjölbýlishúsa.
+**** Ef gestafjöldi er yfir 10 manns telst húsnæðið í notkunarflokki 4.
+
+9.1.4. gr. Sérstök ákvæði um einstök mannvirki.
+
+Sérbýlishús, frístundahús, stakar íbúðir og stök herbergi til skammtímaleigu og húsnæði til heimagistingar skulu uppfylla ákvæði þessarar reglugerðar um eldvarnir í íbúðarhúsum, þ.e. í notkunarflokki 3. Sama gildir um eldvarnir sameignar ef húsnæðið er í fjöleignarhúsi. Ef gestafjöldi er yfir 10 manns telst húsnæðið í notkunarflokki 4 og skal uppfylla ákvæði reglugerðar þessarar fyrir þann notkunarflokk. Gestafjöldi í íbúðum og stökum herbergjum skal ekki vera meiri en eðlilegt getur talist.
+
+Fjallaskálar, skíðaskálar, veiðihús og önnur áþekk hús, þar sem seld er gisting, skulu uppfylla kröfur fyrir notkunarflokk 4 eftir því sem tök eru á. Þar sem erfitt er að hafa t.d. klæðningar í flokki 1 vegna raka, fullgilt brunaviðvörunarkerfi, neyðarlýsingu eða aðra rafknúna öryggisþætti sem kveðið er á um, skal bæta það upp með auknum útgöngum og samtengingu stakra reykskynjara. Sé slíkt húsnæði með svefnrými á 2. hæð skal af hæðinni vera neyðarútgangur með stiga til jarðar. Ekki er heimilt að svefnrými í slíku húsnæði sé ofan annarrar hæðar.
 
 9.2. KAFLI Hönnun brunavarna.
 
-9.2.1. gr. Markmið.
+9.2.1. gr. Almennt.
 
-Með hönnun brunavarna bygginga og annarra mannvirkja skal vera tryggt og sýnt fram á að öryggi viðkomandi mannvirkja sé fullnægjandi og uppfyllt séu öll markmiðsákvæði þessa hluta reglugerðarinnar.
+Með hönnun brunavarna bygginga og annarra mannvirkja skal vera tryggt og sýnt fram á að öryggi viðkomandi mannvirkja sé fullnægjandi og uppfyllt séu meginmarkmið og önnur ákvæði þessa hluta reglugerðarinnar.
 
-9.2.2. gr. Almennt.
+Um þau ákvæði þessa hluta reglugerðarinnar sem skipast í meginreglur og viðmiðunarreglur, eða innihalda einungis viðmiðunarreglur, gildir að meginreglur eru ávallt ófrávíkjanlegar en viðmiðunarreglur eru frávíkjanlegar með tækniskiptum, sbr. b-lið 9.2.2. gr., eða brunahönnun, sbr. c-lið 9.2.2. gr., enda sé sýnt fram á að brunaöryggi sé ekki skert og uppfyllt séu meginmarkmið reglugerðar þessarar og meginreglur þeirra ákvæða sem vikið er frá. Önnur ákvæði þessa hluta reglugerðarinnar eru ófrávíkjanleg nema annað sé sérstaklega tekið fram í viðkomandi ákvæði.
+
+9.2.2. gr. Aðferðir við hönnun brunavarna.
 
 Við hönnun brunavarna mannvirkis skal einni af eftirtöldum aðferðum beitt:
 
-- Ákvarða brunavarnir eingöngu á grundvelli almennra ákvæða þessarar reglugerðar.
+- Ákvarða brunavarnir eingöngu á grundvelli ákvæða þessarar reglugerðar.
 
-- Ákvarða brunavarnir á grundvelli almennra ákvæða þessarar reglugerðar með tilgreindum frávikum (tækniskiptum) sem sýna skal fram á að uppfylli markmiðsákvæði reglugerðarinnar og gefi jafn mikið brunaöryggi og fengist við að ákvarða brunavarnirnar á grundvelli a-liðar. Á aðaluppdráttum skal gera grein fyrir þeim tækniskiptum sem beitt hefur verið skv. þessari grein.
+- Ákvarða brunavarnir á grundvelli ákvæða þessarar reglugerðar með tilgreindum frávikum frá viðmiðunarreglum (með tækniskiptum) sem sýnt er fram á að uppfylli meginmarkmið reglugerðarinnar og meginreglur viðkomandi ákvæða. Brunaöryggi skal vera jafn mikið og fengist við að ákvarða brunavarnir á grundvelli a-liðar. Á aðaluppdráttum skal gera grein fyrir þeim tækniskiptum sem beitt hefur verið skv. þessari grein.
 
-- Ákvarða brunavarnir á grundvelli brunahönnunar sem getur falist í einni eða fleiri af eftirfarandi aðferðum:
+- Ákvarða brunavarnir á grundvelli brunahönnunar sem sýnt er fram á að uppfylli meginmarkmið reglugerðarinnar og meginreglur viðkomandi ákvæða. Slíkt getur falist í einni eða fleiri af eftirfarandi aðferðum:
 
-- Lausn sem byggir á notkun almennra ákvæða þessarar reglugerðar með frávikum sem sýnt er fram á að uppfylli markmið reglugerðarinnar um brunaöryggi.
+- Lausn sem byggir á ákvæðum þessarar reglugerðar með frávikum frá viðmiðunarreglum.
 
 - Lausn sem byggir á brunatæknilegum útreikningum.
 
 - Lausn sem byggist á áhættugreiningu.
 
-Við brunahönnun ber hönnuði að styðjast við þá staðla um hönnun brunavarna sem reglugerð þessi heimilar að notaðir séu við mannvirkjagerð og beita aðferðum sem almennt eru viðurkenndar, sbr. 1.2.2. gr. Ákvæði þeirra staðla sem vísað er til í þessum hluta reglugerðarinnar eru lágmarksákvæði.
-
-Í viðauka II við reglugerð þessa eru tilgreind þau ákvæði reglugerðarinnar sem heimilt er að víkja frá með tækniskiptum, sbr. b-lið 1. mgr., eða brunahönnun, sbr. c-lið 1. mgr., enda sé sýnt fram á að brunaöryggi sé ekki skert og uppfyllt séu markmiðsákvæði reglugerðar þessarar.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
 9.2.3. gr. Greinargerð og sannprófun lausna.
 
 Hönnuður brunavarna mannvirkis skal leggja fram greinargerð sem lýsir brunavörnum mannvirkisins, gerir grein fyrir vali á þeim og sýnir fram á að þær uppfylli kröfur þessa hluta reglugerðarinnar um brunaöryggi.
 
-Umfang greinargerðar hönnuðar skal m.a. taka mið af stærð og mikilvægi mannvirkisins, umfangi hönnunar og umfangi frávika frá almennum ákvæðum. Gera skal grein fyrir notkunarforsendum og takmörkun á notkun.
+Umfang greinargerðar hönnuðar skal m.a. taka mið af stærð og mikilvægi mannvirkisins, umfangi hönnunar og umfangi frávika frá viðmiðunarreglum. Gera skal grein fyrir notkunarforsendum og takmörkun á notkun.
 
 Sannprófun lausna skal einnig taka til líklegra frávika frá þeirri lausn sem sannreynd er.
-
-Í byggingum þar sem raunbrunaferill er notaður við brunahönnun skal nota allan brunaferilinn.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -3381,7 +3381,7 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 Leyfisveitandi getur ávallt farið fram á að gerð sé brunahönnun og áhættumat fyrir mannvirki og lóðir í tengslum við veitingu byggingarleyfis. Slík krafa skal rökstudd af hálfu leyfisveitanda sé þess óskað.
 
-Ávallt skal krafist brunahönnunar vegna eftirfarandi flokka mannvirkja:
+Ávallt skal krafist brunahönnunar vegna eftirfarandi mannvirkja:
 
 - Mannvirkja þar sem vænta má mikils mannsöfnuðar eða þar sem geymd eru mikil verðmæti.
 
@@ -3399,31 +3399,27 @@ Leyfisveitandi getur ávallt farið fram á að gerð sé brunahönnun og áhæt
 
 - Mannvirkja sem eru þannig gerðar, staðsett eða starfsemi innan þeirra þess eðlis að slökkvilið sé á einhvern hátt vanbúið til að ráða við eld í því.
 
+- Háhýsa.
+
 Ávallt skal vinna áhættumat fyrir mannvirki og starfsemi á lóðum sem talin eru sérlega varasöm m.t.t. eld- eða sprengihættu, eru samfélagslega mikilvæg, geta skapað almannahættu, geta haft mikil áhrif á mögulega landnotkun eða geta valdið alvarlegum umhverfisspjöllum við bruna.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.2.5. gr. Staðfesting brunavarna vegna breytinga á þegar byggðum mannvirkjum.
 
-Við breytingu á þegar byggðu mannvirki eða við breytta notkun skal hönnuður aðaluppdráttar, eða annar hönnuður sem tekur að sér ábyrgð á brunahönnun, staðfesta að brunavarnir uppfylli kröfur þessarar reglugerðar og þeirra staðla sem hún vísar til. Slík staðfesting skal fela í sér eftirfarandi:
+Við breytingu á þegar byggðu mannvirki eða við breytta notkun skal hönnuður aðaluppdráttar, eða annar hönnuður sem tekur að sér ábyrgð á brunahönnun, staðfesta að brunavarnir uppfylli kröfur þessarar reglugerðar, sbr. þó 2. og 3. mgr.
 
-- Við breytta notkun mannvirkis skal hönnuður aðaluppdrátta eða hönnuður brunavarna sýna á uppdráttum eða staðfesta á annan fullnægjandi hátt að uppfylltar séu allar þær kröfur sem gerðar eru til brunavarna mannvirkisins vegna hinnar breyttu notkunar.
+Ef minniháttar breyting er gerð á þáttum er varða brunavarnir í þegar byggðu mannvirki skal hönnuður sýna á uppdráttum eða staðfesta á annan fullnægjandi hátt að brunavarnir mannvirkisins eftir breytinguna séu fullnægjandi og að breytingin hafi ekki leitt til þess að brunavarnir mannvirkisins eða einstakra hluta þess sé skert.
 
-- Sé minniháttar breyting gerð á þáttum er varða brunavarnir í þegar byggðu mannvirki skal hönnuður sýna á uppdráttum eða staðfesta á annan fullnægjandi hátt að brunavarnir mannvirkisins eftir breytinguna séu fullnægjandi og að breytingin hafi ekki leitt til þess að brunavarnir mannvirkisins eða einstakra hluta þess sé skert.
-
-- Sé breyting gerð á þegar byggðu mannvirki sem ekki telst vera minniháttar skal staðfesta með fullnægjandi hætti að brunavarnir mannvirkisins eftir breytinguna uppfylli kröfur um brunavarnir.
-
-- Sé byggt við mannvirki eða hluti þess endurnýjaður eða brunavörnum þess breytt ber hönnuði að staðfesta að brunavarnir þessara nýju, breyttu eða endurnýjuðu þátta fullnægi þeim kröfum sem gerðar eru til brunavarna vegna þeirrar starfsemi sem fyrirhuguð er í mannvirkinu. Jafnframt skal staðfest að breytingin hafi ekki leitt til skerðingar á brunavörnum annarra þátta mannvirkisins.
+Ef sérstökum erfiðleikum er bundið að uppfylla ákvæði þessa hluta reglugerðarinnar án þess að breyta að verulegu leyti megingerð mannvirkis, burðarvirki, útliti, innra skipulagi eða öðrum sérkennum sem vert er að varðveita, getur leyfisveitandi heimilað að vikið sé frá einstökum ákvæðum þessa hluta reglugerðarinnar. Í slíkum tilvikum skal hönnuður skila sérstakri greinargerð um það hvernig brunaöryggi er tryggt og meginmarkmið 9.1.1. gr. eru uppfyllt. Umfang slíkrar greinargerðar skal vera í samræmi við umfang breytinganna. Taka skal sérstakt tillit til mannvirkja sem falla undir ákvæði laga um menningarminjar.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.2.6. gr. Þátttaka slökkviliðs í björgun.
 
-Við ákvörðun brunavarna í mannvirki skal taka tillit til getu slökkviliðs í viðkomandi sveitarfélagi og mögulega aðstoð annarra liða og skal getið um með hvaða hætti slíkt er gert í greinargerð þess hönnuðar sem ábyrgð ber á brunavörnum.
+Meginreglur: Við ákvörðun brunavarna í mannvirki skal taka tillit til getu slökkviliðs í viðkomandi sveitarfélagi, útkallstíma og mögulega aðstoð annarra slökkviliða og skal þess getið með hvaða hætti slíkt er gert í greinargerð þess hönnuðar sem ábyrgð ber á brunavörnum. Á þeim stöðum þar sem útkallstími slökkviliðs er yfir 15 mín eða slökkviliðið er á einhvern hátt vanbúið til að ráða við eld í mannvirki af þessari gerð skulu brunavarnir mannvirkis auknar sem áhrifum þessa nemur. Byggt skal á upplýsingum í brunavarnaáætlun viðkomandi slökkviliðs.
 
-Á þeim stöðum þar sem útkallstími slökkviliðs er yfir 15 mín. eða slökkviliðið er á einhvern hátt vanbúið til að ráða við eld í mannvirki af þessari gerð skulu brunavarnir mannvirkis auknar sem áhrifum þessa vanbúnaðar nemur. Byggt skal á upplýsingum í brunavarnaáætlun viðkomandi slökkviliðs.
-
-Ekki er heimilt að hanna byggingar með rýmingu um svalir ofan þeirrar hæðar sem búnaður viðkomandi slökkviliðs ræður við. Umfang rýmingar um svalir skal takmarka við afkastagetu slökkviliðs til björgunar af svölum.
+Viðmiðunarreglur: Ekki er heimilt að hanna byggingar með rýmingu um svalir ofan þeirrar hæðar sem búnaður viðkomandi slökkviliðs ræður við. Umfang rýmingar um svalir skal takmarka við afkastagetu slökkviliðs til björgunar af svölum.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -3435,95 +3431,35 @@ Kröfur þessa hluta reglugerðarinnar miðast við stærð flata í mannvirki. 
 
 9.3.2. gr. Veggsvalir, svalagangar og millipallar innanhúss.
 
-Veggsvalir, millipallar og svalagangar innanhúss sem eru án brunahólfandi veggja að undirliggjandi hæð, skulu alltaf reiknast sem sjálfstæð hæð þegar stærð þeirra er yfir 50% af flatarmáli undirliggjandi hæðar eða meiri en 200 m² í notkunarflokki 1 eða meiri en 100 m² í öðrum notkunarflokkum.
+Veggsvalir, millipallar og svalagangar innanhúss sem eru án brunahólfandi veggja að undirliggjandi hæð, skulu alltaf reiknast sem sjálfstæð hæð þegar stærð þeirra er yfir 50% af flatarmáli undirliggjandi hæðar, meiri en 200 m² í notkunarflokki 1 eða meiri en 100 m² í öðrum notkunarflokkum.
 
-9.3.3. gr. Brunaálag.
-
-Brunaálag mannvirkja miðast alltaf við nettó gólfflatarmál (MJ/m²). Hönnunargildi brunaálags miðast við 80% hlutfallsmark.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-9.3.4. gr. Brunatákn og flokkun byggingarhluta og -efna.
+9.3.3. gr. Brunatákn og flokkun byggingarhluta og -efna.
 
 Flokkun byggingarhluta og viðbragð byggingarefna við eldi skal gerð samkvæmt flokkunarstaðlinum ÍST EN 13501. Brunatákn sem fram koma í reglugerð þessari og skal nota eru tilgreind í viðauka 1.
 
-9.3.5. gr. Klæðningar á veggi, loft og þök og gólfefni.
+9.3.4. gr. Stigahús 1.
 
-Klæðningar í flokki 1 skulu uppfylla skilyrði ÍST EN 13501-1 um flokkunina K210 B-s1,d0.
+Meginreglur: Stigahús 1 í byggingum skal vera sjálfstætt brunahólf, minnst EI 60, og varið þannig að eldur og reykur komist ekki inn í stigahúsið. Brunahólfun skal ráðast af þeirri starfsemi sem tengist stigahúsinu.
 
-Klæðningar í flokki 2 skulu uppfylla skilyrði ÍST EN 13501-1 um flokkunina K210 D-s2,d0.
+Viðmiðunarreglur: Stigahús 1 má ekki vera í meira en fjögurra hæða eða 12 m háu húsi.
 
-Gólfefni í flokki G skulu uppfylla skilyrði ÍST EN 13501-1 um flokkunina Dfl-s1.
+9.3.5. gr. Stigahús 2.
 
-Þakklæðningar í flokki T skulu uppfylla skilyrði ÍST EN 13501-5 um flokkunina B(roof) (t2).
+Meginreglur: Stigahús 2 í byggingum skal vera sjálfstætt brunahólf, minnst EI 60, og skal sérstaklega varið þannig að eldur og reykur komist ekki inn í stigahúsið. Brunahólfun skal ráðast af þeirri starfsemi sem tengist stigahúsinu. Gengið skal inn í stigahús 2 um brunastúku eða milligang sem er sérstakt brunahólf.
 
-9.3.6. gr. Brunastúkur.
+Viðmiðunarreglur: Stigahús 2 má vera í allt að sjö hæða eða 23 m háu húsi. Samband milli kjallara og stigahúss 2 skal vera um útisvæði eða brunastúku.
 
-Brunastúkur í mannvirkjum skulu vera sjálfstæð brunahólf og skulu hurðir á þeim samanlagt hafa minnst sömu brunamótstöðu og skilin milli brunahólfana.
+9.3.6. gr. Stigahús 3.
 
-Brunastúkur í mannvirkjum skulu ekki vera mjórri en 1,3 m og lengd þeirra vera á bilinu frá 2 m til 6 m. Einungis mega tvennar dyr vera á brunastúku. Við brunahólfun 60 mín eða meiri skal önnur hurðin hafa brunamótstöðu minnst EI 60-CSm en hin má vera allt að einum flokki lægri. Allar klæðningar á veggjum og í lofti skulu vera í flokki 1 og gólfefni í flokki G.
+Meginreglur: Stigahús 3 í byggingum skal vera sjálfstætt brunahólf og skal sérstaklega varið þannig að eldur og reykur komist ekki inn í stigahúsið. Brunahólfandi skil stigahússins skulu standa jafn lengi og meginburðarvirki byggingarinnar. Brunahólfun skal vera nægjanleg til að tryggja rýmingu og ekki auka líkur á útbreiðslu elds milli annarra brunahólfa. Gengið skal í og úr stigahúsi 3 um opið svæði eða yfirþrýsta brunastúku. Stigahús 3 má ekki tengjast kjallara. Sé brunastúka að stigahúsi 3 yfirþrýst skal tryggt að yfirþrýstingur haldist þann tíma sem slökkvistarf tekur, þó ekki minna en í 60 mín.
 
-9.3.7. gr. Brunahólfun.
+Viðmiðunarreglur: Mesta fjarlægð frá dyrum notkunareiningar að svölum eða brunastúku við stigahús 3 skal vera 10 metrar.
 
-Brunahólfun í byggingum skulu uppfylla viðeigandi kröfur um einangrun og heilleika. Brunahólfun skal ávallt ná út að ystu vegg- og þakklæðningum eða út í gegnum þær. Frágangur við hólfun yfir EI 60 skal vera samskonar og við eldvarnarveggi, sbr. 9.3.8. gr.
+9.3.7. gr. Stigar utanhúss.
 
-Sé ekki annað tekið fram skal brunamótstaða brunahólfs eigi vera lakari en 60 mínútur hvað varðar heilleika og einangrun, þ.e. EI 60.
+Meginreglur: Stigar utanhúss á byggingum skulu vera jafn öruggir og aðrar flóttaleiðir.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-9.3.8. gr. Eldvarnarveggur.
-
-Eldvarnarveggir í byggingum skulu varna því að eldur breiðist út frá þeim stað sem er að brenna, án inngrips frá slökkviliði. Veggurinn skal halda stöðugleika sínum þótt sú bygging sem áföst er við hann brenni til grunna.
-
-Eldvarnarveggur skal vera minnst REI 120–M, A2-s1,d0 á sjálfstæðri undirstöðu. Ef bygging er með brunaálag yfir 800 MJ/m² skal þó ávallt ákveða aukna brunamótstöðu og frágang veggjar með brunahönnun.
-
-Eldvarnarveggur skal gerður með þeim hætti, eða merktur sérstaklega utan á húsi, að slökkvilið sjái hvar hann er staðsettur.
-
-Reykháfar, lagnir og raufar fyrir tæknibúnað og þess háttar mega ekki skerða brunamótstöðu eldvarnarveggjar.
-
-Frágangur þar sem eldvarnarveggur kemur að þaki skal vera með þeim hætti að brunamótstaða hans skerðist ekki. Þak skal hafa brunamótstöðu REI 60 á a.m.k. 1,2 m svæði beggja vegna eldvarnarveggjarins. Þegar eldvarnarveggurinn er útveggur skal brunamótstaða þaksins vera REI 60 á a.m.k. 1,2 m inn á þakið. Einnig er heimilt að eldvarnarveggurinn nái minnst 300 mm upp fyrir frágengið yfirborð þaks, mælt hornrétt á þakflötinn og út úr útvegg og rjúfi þakkant.
-
-9.3.9. gr. Brunaeiginleikar einangrunar.
-
-Einangrunarefni húsa skulu vera óbrennanleg nema í eftirtöldum rýmum eða með eftirfarandi undantekningum:
-
-- Undir steyptum gólfplötum á fyllingu.
-
-- Í útveggjum á undirlagi úr steinsteypu eða öðru jafngóðu óbrennanlegu efni þar sem einangrunin er klædd af með klæðningu í flokki 1 sem liggur þétt að einangruninni. Ekkert holrúm má vera í slíkum vegg.
-
-- Nota má stálklæddar húseiningar sem uppfylla ákvæði ÍST EN 14509 með brennanlegri einangrun í þök og veggi einnar hæðar húsa í notkunarflokkum 1 og 2 og aðeins þar sem rökstutt er að slíkt sé talið hættulítið. Slíkar einingar skulu uppfylla að lágmarki flokk C-s2,d0 og mega ekki vera með einangrun sem bráðnar við hita.
-
-Brennanlega einangrun má ekki nota í léttbyggð þök eða veggi eða óvarða ofan á steypta loftplötu að þakrými. Nota má brennanlega einangrun ofan á steypta þakplötu utanhúss enda komi þakklæðning í flokki B(roof) (t2) ofan á einangrunina.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-9.3.10. gr. Stigahús 1.
-
-Stigahús 1 í byggingum skal vera sjálfstætt brunahólf, minnst EI 60, og varið þannig að eldur og reykur komist ekki inn í stigahúsið. Brunahólfun skal ráðast af þeirri starfsemi sem er í þeim rýmum, sem tengjast stigahúsinu. Slík stigahús mega ekki vera í meira en fjörurra hæða eða 12 m háu húsi.
-
-Í mannvirkjum sem eru fjórar hæðir eða lægri í notkunarflokki 3 og í notkunarflokki 1, öðrum en skólum, er heimilt að hafa dyr beint úr stigahúsi 1 inn í íbúðir og skrifstofur. Hurðir skulu vera EI2 30-C5Sm en EI2 60-C2Sm að kjallara og þakrými.
-
-9.3.11. gr. Stigahús 2.
-
-Stigahús 2 í byggingum skal vera sjálfstætt brunahólf, minnst EI 60, og skal sérstaklega varið þannig að eldur og reykur komist ekki inn í stigahúsið. Brunahólfun skal ráðast af þeirri starfsemi sem tengist stigahúsinu.
-
-Gengið skal inn í stigahús 2 um brunastúku eða milligang sem er sérstakt brunahólf og má slíkt stigahús vera í allt að sjö hæða eða 23 m háu húsi.
-
-Samband milli kjallara og stigahúss 2 skal annaðhvort vera um útisvæði eða brunastúku með hurðum minnst EI2 60-C2Sm.
-
-9.3.12. gr. Stigahús 3.
-
-Stigahús 3 í byggingum skal vera sjálfstætt brunahólf og skal sérstaklega varið þannig að eldur og reykur komist ekki inn í stigahúsið. Brunahólfandi skil stigahússins skulu standa í sama tíma og meginburðarvirki byggingarinnar. Brunahólfun skal vera nægjanleg til að tryggja rýmingu og ekki auka líkur á útbreiðslu elds milli annarra brunahólfa. Gengið skal í og úr stigahúsi 3 um opið svæði eða yfirþrýsta brunastúku. Stigahús 3 má ekki tengjast kjallara. Í byggingum með stigahús 3 skal vera stigleiðsla.
-
-Sé brunastúka að stigahúsi 3 yfirþrýst skal tryggt að yfirþrýstingur haldist í a.m.k. 60 mín.
-
-Mesta fjarlægð frá dyrum notkunareiningar að svölum eða brunastúku við stigahús 3 skal vera 10 metrar.
-
-9.3.13. gr. Stigar utanhúss.
-
-Stigar utanhúss á byggingum skulu vera jafn öruggir og aðrar flóttaleiðir.
-
-Útveggir að eða við stiga utanhúss og minnst 1,8 m út frá þeim skulu hafa brunamótstöðu minnst EI 60. Hurð að stiga skal minnst hafa brunamótstöðu EI2 30-C og gluggar minnst EW 30.
+Viðmiðunarreglur: Útveggir að eða við stiga utanhúss og minnst 1,8 m út frá þeim skulu hafa brunamótstöðu minnst EI 60. Hurð að stiga skal minnst hafa brunamótstöðu EI2 30-C og gluggar minnst EW 30.
 
 9.4. KAFLI Öryggisbúnaður vegna brunavarna í byggingum.
 
@@ -3533,126 +3469,122 @@ Stigar utanhúss á byggingum skulu vera jafn öruggir og aðrar flóttaleiðir.
 
 9.4.2. gr. Sjálfvirk brunaviðvörun.
 
-Í byggingar skal nota staka brunaskynjara eða skynjara sem eru samtengdir í sameiginlega stjórnstöð sem sjálfvirka brunaviðvörun og ræðst val þeirra af notkunarflokki byggingarinnar, fólksfjölda og stærð hennar skv. ákvæðum í töflu 9.02. Brunaviðvörunin skal hæfa viðkomandi mannvirki og starfsemi þess. Hún skal geta gefið viðvörun um eld í mannvirkinu það tímanlega að allir innan þess geti komið sér út úr mannvirkinu af eigin rammleik eða með aðstoð annarra áður en hættuástand skapast. Brunaviðvörunin skal virka þó rafmagn fari af húsinu.
+Meginreglur: Eftirfarandi meginreglur gilda um sjálfvirka brunaviðvörun:
+
+- Setja skal sjálfvirkan búnað til að uppgötva eld á byrjunarstigi í öll mannvirki þar sem það er nauðsynlegt til að tryggja öryggi lífs, umhverfis og eigna. Brunaviðvörunin skal hæfa viðkomandi mannvirki og starfsemi þess. Hún skal geta gefið viðvörun um eld í mannvirkinu það tímanlega að allir innan þess geti komið sér út úr mannvirkinu af eigin rammleik eða með aðstoð annarra áður en hættuástand skapast. Brunaviðvörunin skal virka þó rafmagn fari af húsinu.
+
+- Brunaviðvörun skal henta þeim sem nota mannvirkið og skal vera greinileg í öllum rýmum þar sem slíks kerfis er krafist. Hljóðmerki skulu ávallt vera vel aðgreinanleg frá öðrum hljóðmerkjum og styrkur þeirra ákveðinn m.a. með hliðsjón af hávaða í byggingunni. Í starfsemi með miklum fólksfjölda eða sérstökum aðstæðum þar sem tryggja þarf skjót viðbrögð skal brunaviðvörun vera töluð skilaboð eða annað sambærilegt. Í mannvirkjum sem hönnuð eru á grundvelli algildrar hönnunar skal til viðbótar hljóðmerkjum bæta við annarri brunaviðvörun, s.s. ljósmerkjum vegna heyrnardaufra.
+
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um sjálfvirka brunaviðvörun:
+
+- Í mannvirki skal nota staka brunaskynjara eða skynjara sem eru samtengdir í sameiginlega stjórnstöð og ræðst val þeirra af notkunarflokki mannvirkisins, fólksfjölda og stærð þess skv. ákvæðum í töflu 9.02.
 
 Tafla 9.02 Krafa um sjálfvirka brunaviðvörun.
 
-Notkunar-flokkur Krafa um sjálfvirkt brunaviðvörunarkerfi Krafa um staka skynjara skv. 9.4.3. gr.
+Notkunar-flokkur A. Krafa um sjálfvirkt brunaviðvörunarkerfi B. Krafa um staka reykskynjara
+sbr. 9.4.3. gr.
 
-1 Mannvirki sem eru þrjár hæðir eða hærri, yfir 1.000 m² eða þegar fólksfjöldi er yfir 50 manns í hverjum notkunarflokki. Mannvirki sem eru tvær hæðir eða lægri, minni en 1.000 m² eða þegar fólksfjöldi er 50 manns eða færri í hverjum notkunarflokki.
+1 Meginbrunahólf stærri en 1.000 m² eða þar sem fólksfjöldi er yfir 100 manns.
+Skólar og starfsemi þeim tengd þar sem fólksfjöldi er yfir 50 manns. Mannvirki þar sem fólksfjöldi er 50 manns eða færri að undanskildu iðnaðarhúsnæði, lager og bílgeymslum starfsmanna.
 
-2 1. hæð í mannvirkjum þar sem fólksfjöldi er yfir 50 manns, en þó ætíð ef starfsemi er á 2. hæð eða ofar eða í kjallara. 1. hæð í mannvirkjum þar sem fólksfjöldi er 50 manns eða færri.
+2 Mannvirki þar sem fólksfjöldi er yfir 50 manns. Mannvirki þar sem fólksfjöldi er 50 manns eða færri.
 
-3 Öll mannvirki.
+3 Öll mannvirki (ófrávíkjanlegt sbr. 1. mgr. 9.4.3. gr.).
 
-4 Mannvirki þar sem fólksfjöldi er fleiri en 10 gestir. Mannvirki þar sem fólksfjöldi er 10 gestir eða færri.
+4 Mannvirki þar sem fólksfjöldi er yfir 20 manns. Mannvirki þar sem fólksfjöldi er 10 manns eða færri.
 
 5 Öll mannvirki.
 
 6 Öll mannvirki.
 
-Hönnun og uppsetning sjálfvirks brunaviðvörunarkerfis skal vera í samræmi við ÍST EN 54. Þar sem í reglugerð þessari er krafist brunaviðvörunarkerfis í byggingu er heimilt að hafa í staðinn, að öllu leyti eða hluta, viðurkennt slökkvikerfi, enda sé sýnt fram á að viðvörun verði innan ásættanlegra marka.
+- Í mannvirkjum þar sem í reglugerð þessari er krafist brunaviðvörunarkerfis er heimilt að hafa í staðinn, að öllu leyti eða hluta, viðurkennt slökkvikerfi, enda sé sýnt fram á að viðvörun verði innan ásættanlegra marka.
 
-Brunaviðvörun skal henta þeim sem nota bygginguna. Hljóðmerki skulu ávallt vera vel aðgreinanleg frá öðrum hljóðmerkjum og styrkur þeirra ákveðinn m.a. með hliðsjón af hávaða í byggingunni.
+- Í mannvirkjum sem eru yfir þeim mörkum sem greinir í dálki B í töflu 9.02 en undir mörkum í dálki A skal nota sambyggð bruna- og innbrotaviðvörunarkerfi eða sjálfvirkt brunaviðvörunarkerfi. Allur búnaður skal uppfylla viðkomandi EN staðla og skal viðvörun frá honum, uppsetning, allur rekstur og viðhald vera í samræmi við leiðbeiningar Mannvirkjastofnunar.
 
-Í mannvirkjum sem hönnuð eru á grundvelli algildrar hönnunar skal til viðbótar hljóðmerkjum bæta við annarri brunaviðvörun, s.s. ljósmerkjum vegna heyrnardaufra.
-
-Í byggingum í notkunarflokkum 2 og 4 þar sem tryggja þarf skjót viðbrögð skal brunaviðvörun vera töluð skilaboð eða annað sambærilegt.
+- Hönnun, uppsetning og viðhald sjálfvirks brunaviðvörunarkerfis skal vera í samræmi við ÍST EN 54.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.4.3. gr. Stakir reykskynjarar.
 
-Staka reykskynjara með hljóðgjafa og eftir atvikum með ljósmerkjum skal setja í byggingar þar sem slíkt er talið nauðsynlegt vegna brunavarna þar sem ekki er krafist brunaviðvörunarkerfis. Þá skal velja með hliðsjón af aðstæðum og staðsetja þannig að þeir geti með sem bestum hætti skynjað og látið vita af eldi.
+Meginreglur: Staka reykskynjara með hljóðgjafa og eftir atvikum með ljósmerkjum skal setja í byggingar þar sem slíkt er talið nauðsynlegt vegna brunavarna þar sem ekki er krafist sjálfvirks brunaviðvörunarkerfis. Þá skal velja með hliðsjón af aðstæðum og staðsetja þannig að þeir geti með sem bestum hætti skynjað og látið vita af eldi. Staka reykskynjara með hljóðgjafa skal setja í hverja íbúð og notkunareiningu í notkunarflokki 3. Staka reykskynjara með hljóðgjafa skal ennfremur setja í hvert herbergi þar sem boðið er upp á heimagistingu nema sjálfvirkt brunaviðvörunarkerfi sé í byggingunni.
 
-Staka reykskynjara með hljóðgjafa skal setja í öll mannvirki í notkunarflokki 3 þannig að ekki sé minna en einn skynjari fyrir hverja 80 m², og minnst einn á hverri hæð og í hverri íbúð eða notkunareiningu. Fjöldi og staðsetning reykskynjara skal valinn þannig að hjóðstyrkur í hverju einstöku svefnherbergi sé ekki undir 75 dB(A). Reykskynjararnir skulu vera tengdir rafkerfi hússins en að auki hafa rafhlöðu.
-
-Reykskynjarar skulu vera í samræmi við ÍST EN 14604.
+Viðmiðunarreglur: Fjöldi og staðsetning reykskynjara skulu valin þannig að ekki sé minna en einn skynjari fyrir hverja 80 m² í notkunarflokki 3, minnst einn á hverri hæð og hljóðstyrkur hans í hverju einstöku svefnherbergi sé ekki undir 75 dB(A).
 
 9.4.4. gr. Handslökkvitæki.
 
-Í öllum byggingum skulu vera handslökkvitæki sem samræmast ákvæðum reglugerðar um slökkvitæki. Handslökkvitæki skulu vera í öllum rýmum þar sem slíkt er nauðsynlegt til að tryggja brunavarnir. Þau skulu valin með hliðsjón af þeirri gerð elds sem líklegt er að geti orðið í viðkomandi rými.
+Í öllum byggingum skulu vera handslökkvitæki sem samræmast ákvæðum reglugerðar um slökkvitæki. Handslökkvitæki skulu vera í öllum rýmum þar sem slíkt er nauðsynlegt til að tryggja brunavarnir. Þau skulu valin með hliðsjón af þeirri gerð elds sem líklegt er að geti orðið í viðkomandi rými. Handslökkvitæki skal vera í hverri íbúð í notkunarflokki 3 og í öllum bílgeymslum.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.4.5. gr. Slöngukefli.
 
-Setja skal slöngukefli innanhúss í mannvirkjum þegar slíkt er nauðsynlegt til að tryggja brunavarnir. Þar sem slöngukefli eru staðsett skal vera hægt að ná með slöngunni út í öll horn viðkomandi rýma. Slöngukefli skal staðsetja þannig að ekki sé hætta á að notandi þeirra teppist inni vegna reyks eða elds.
+Meginreglur: Setja skal slöngukefli innanhúss í mannvirkjum þegar slíkt er nauðsynlegt til að tryggja brunavarnir. Þar sem slöngukefli eru staðsett skal vera hægt að ná með slöngunni út í öll horn viðkomandi rýma. Slöngukefli skal staðsetja þannig að ekki sé hætta á að notandi þeirra teppist inni vegna reyks eða elds. Slöngukefli skulu vera í samræmi við ákvæði reglugerðar um slökkvitæki.
 
-Slöngukefli skulu sett í byggingar í notkunarflokki 1 og 2 sem eru stærri en 200 m² svo og í byggingar í öðrum notkunarflokkum en notkunarflokki 3 þar sem þess er þörf vegna brunaálags.
+Viðmiðunarreglur: Slöngukefli skulu sett í notkunareiningar í notkunarflokki 1 og 2 sem eru stærri en 500 m² svo og í byggingar í öðrum notkunarflokkum en notkunarflokki 3, þar sem þess er þörf vegna brunaálags og brunaáhættu. Lagnir að slöngukeflum skulu gerðar með þeim hætti að nægjanlegt vatnsrennsli að þeim sé tryggt í minnst 15 mínútur. Við val á slöngukefli skal miða við eftirfarandi lágmarkskröfur fyrir vatnsrennsli og þrýsting:
 
-Slöngukefli skulu vera í samræmi við ákvæði reglugerðar um slökkvitæki. Lagnir að þeim skulu gerðar með þeim hætti að nægjanlegt vatnsrennsli að þeim sé tryggt í minnst 15 mín.
+- Fyrir aðrar byggingar en tilgreindar eru í b-lið skal miðað við 20 l/mín vatnsrennsli og 9 m kastlengd.
 
-Við val á slöngukefli skal miða við eftirfarandi lágmarksákvæði fyrir vatnsrennsli og þrýsting:
-
-- Fyrir almennar byggingar skal miðað við 20 l/mín vatnsrennsli og 9 m kastlengd.
-
-- Fyrir stór iðnaðar- og geymsluhús og byggingar þar sem eldhætta er mjög mikil og brunaálag yfir 800 MJ/m² skal miða við 40 l/mín vatnsrennsli við og 9 m kastlengd.
+- Fyrir stór iðnaðar- og geymsluhús og byggingar þar sem eldhætta er mjög mikil og brunaálag yfir 800 MJ/m² skal miða við 40 l/mín vatnsrennsli og 9 m kastlengd.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.4.6. gr. Sjálfvirk slökkvikerfi.
 
-Sjálfvirk slökkvikerfi í mannvirkjum skulu þannig útfærð að þau geti slökkt eða takmarkað eld í mannvirkinu í viðunandi tíma. Þau skulu geta farið í gang innan nægjanlega skamms tíma og með nægu öryggi til að uppfylla kröfur. Kerfin skulu vera varin gegn því að eldur geri þau óvirk. Virkni búnaðarins skal vera trygg þegar rafmagn er á byggingunni og hafa skal viðeigandi varnir gegn rafmagnsleysi.
+Meginreglur: Setja skal sjálfvirkan búnað til að slökkva eld þar sem það er nauðsynlegt til að tryggja öryggi lífs, umhverfis og eigna. Sjálfvirk slökkvikerfi í mannvirkjum skulu þannig útfærð að þau geti slökkt eða takmarkað eld í mannvirkinu í viðunandi langan tíma. Þau skulu geta farið í gang innan nægjanlega skamms tíma og með nægu öryggi til að uppfylla kröfur. Kerfin skulu vera varin gegn því að eldur geri þau óvirk. Virkni búnaðarins skal vera trygg þegar rafmagn er á byggingunni og hafa skal viðeigandi varnir gegn rafmagnsleysi.
 
-Sjálfvirk úðakerfi skulu hönnuð í samræmi við staðalinn ÍST EN 12845 og ÍST EN 12259. Byggingarfulltrúi getur óskað eftir staðfestingu frá Mannvirkjastofnun um áhættuflokk kerfanna. Sjálfvirk úðakerfi skulu vera í mannvirkjum skv. því sem tilgreint er í töflu 9.03.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um sjálfvirk slökkvikerfi:
 
-Í byggingum þar sem krafist er sjálfvirks úðakerfis kann að þurfa að setja upp annars konar slökkvikerfi í hluta mannvirkis ef starfsemi er með þeim hætti að ekki megi nota vatn sem slökkvimiðil.
+- Sjálfvirk úðakerfi skulu vera í mannvirkjum skv. því sem tilgreint er í töflu 9.03.
 
 Tafla 9.03 Krafa um sjálfvirk úðakerfi í mannvirkjum.
 
 Notkunar-flokkur Stærðarmörk
 
-1 Lager- og iðnaðarhúsnæði yfir 500 m² með brunaálag meira en 800 MJ/m², stærri en 1.000 m² og brunaálag meira en 400 MJ/m² og öll slík hús stærri en 2.000 m².
-Skólar > 1.000 m² þar sem opið er á milli tveggja hæða eða fleiri og aðrir skólar yfir 2.000 m².
+1 Lager- og iðnaðarhúsnæði yfir 2.000 m².
 Bílgeymslur með loft undir yfirborði jarðar.
-Bílgeymsla > 600 m² með gólf undir yfirborði jarðar, en loft við eða yfir yfirborði jarðar.
-Bílgeymsla > 2.000 m² með gólf yfir yfirborði jarðar nema hún sé búin reyklosun skv. 9.8.6. gr.
+Bílgeymsla > 600 m² með gólf undir yfirborði jarðar, en loft við eða yfir yfirborði jarðar nema hún sé búin reyklosun skv. 9.8.4. gr. Gólf má telja ofanjarðar ef a.m.k. tvær hliðar eða hálft ummálið (á neðstu hæð) er alveg upp úr jörð.
+Bílgeymsla > 2.000 m² með gólf yfir yfirborði jarðar nema hún sé búin reyklosun skv. 9.8.4. gr.
 
 2 Leiksvið > 100 m².
 Verslanir > 2.000 m² á einni hæð og > 1.000 m² á tveimur hæðum eða fleiri.
-Skólar, sömu kröfur og fyrir skóla sem falla undir notkunarflokk 1.
 Bílgeymslur, sömu kröfur og fyrir bílgeymslur sem falla undir notkunarflokk 1.
 
 3 Engin krafa.
 
-4 Mannvirki yfir fjórar hæðir.
+4 Engin krafa.
 
-5 Meðferðar- og legudeildir sjúkrahúsa og stofnanir fyrir aldraða og fatlaða.
+5 Sjúkrahús og stofnanir fyrir aldraða og fatlaða.
 
 6 Lokaðar deildir sjúkrahúsa o.þ.h.
 
-Þokukerfi skal hanna í samræmi við leiðbeiningar sem Mannvirkjastofnun gefur út. Heimilt er að úðakerfi í íbúðum í notkunarflokkum 3 og í notkunarflokkum 5 og 6 séu gerð í samræmi við INSTA 900 og eftirfarandi ákvæði:
+- Í byggingum þar sem krafist er sjálfvirks úðakerfis kann að þurfa að setja upp annars konar slökkvikerfi í hluta mannvirkis ef starfsemi er með þeim hætti að ekki megi nota vatn sem slökkvimiðil.
 
-- Fyrir mannvirki mest tvær hæðir skal nota kerfi skv. flokki 1.
+- Sjálfvirk úðakerfi skulu hönnuð og þeim viðhaldið í samræmi við staðalinn ÍST EN 12845 og ÍST EN 12259 eða aðra staðla sem Mannvirkjastofnun viðurkennir.
 
-- Fyrir mannvirki mest átta hæðir skal nota kerfi skv. flokki 2.
+- Þokukerfi skal hanna í samræmi við leiðbeiningar sem Mannvirkjastofnun gefur út.
 
-- Fyrir mannvirki yfir átta hæðir skal nota kerfi skv. flokki 3.
+- Heimilt er að úðakerfi í íbúðum í notkunarflokkum 3 og í notkunarflokkum 5 og 6 séu gerð í samræmi við INSTA 900.
 
-Slökkvikerfi í eldhúsháfa og slökkvikerfi sem nota aðrar gerðir slökkvimiðla skulu gerð í samræmi við leiðbeiningar Mannvirkjastofnunar.
+- Slökkvikerfi í eldhúsháfa og slökkvikerfi sem nota aðrar gerðir slökkvimiðla skulu gerð í samræmi við leiðbeiningar Mannvirkjastofnunar.
+
+- Byggingarfulltrúi getur óskað eftir staðfestingu frá Mannvirkjastofnun um áhættuflokk sjálfvirkra slökkvikerfa.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.4.7. gr. Hurðalokari (pumpa).
 
-Setja skal hurðalokara í byggingar þar sem slíkt er nauðsynlegt til að tryggja að reykflæði verði ekki á milli brunahólfa. Tryggja skal að hurðir með hurðalokurum sé ekki unnt að festa opnar.
+Meginreglur: Setja skal hurðalokara í byggingar þar sem slíkt er nauðsynlegt til að tryggja að reykflæði verði ekki á milli brunahólfa. Tryggja skal að hurðir með hurðalokurum sé ekki unnt að festa opnar. Setja skal sjálfvirka lokara á allar brunaflokkaðar hurðir nema þar sem krafa er um að hurðir séu læstar, s.s. í spennistöðvum og tæknirýmum fyrir lyftur, eða þar sem starfsemi er með þeim hætti að gera má ráð fyrir að hurðir séu ávallt lokaðar.
 
-Setja skal sjálfvirka lokara á allar brunaflokkaðar hurðir nema þar sem krafa er um að hurðir séu læstar, s.s. í spennistöðvum og tæknirýmum fyrir lyftur, eða þar sem starfsemi er með þeim hætti að gera má ráð fyrir að hurðir séu ávallt lokaðar.
-
-Á hurð sem er í mikilli notkun skal lokari vera í flokki C5 skv. ÍST EN 14600 en nota má flokk C2 eða betri á hurð sem yfirleitt stendur opin á hurðasegli. Þar sem ekki er skilgreint við hurð hvaða flokk á að nota skal hönnuður velja viðkomandi flokk með tilliti til umferðar um hurð.
+Viðmiðunarreglur: Á hurð sem er í mikilli notkun skal lokari vera í flokki C5 skv. ÍST EN 14600 en nota má flokk C2 eða betri á hurð sem yfirleitt stendur opin á hurðarsegli. Þar sem ekki er skilgreint hvaða flokk á að nota skal hönnuður velja viðkomandi flokk með tilliti til umferðar um hurð.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.4.8. gr. Sjálfvirk reyklosun.
 
-Markmið með sjálfvirkri reyklosun úr mannvirki er að losa út reyk og hita áður en hætta skapast fyrir fólk, dýr eða eignir. Sjálfvirk reyklosun skal geta opnast eins fljótt og mikið og þörf er á og halda virkni sinni í þann tíma sem nauðsynlegur er til að tryggja brunavarnir. Virkni búnaðarins skal vera trygg þegar rafmagn er á byggingunni og hafa skal viðeigandi varnir gegn rafmagnsleysi.
+Meginreglur: Markmið með sjálfvirkri reyklosun úr mannvirki er að losa út reyk og hita áður en hætta skapast fyrir fólk, dýr eða eignir. Sjálfvirk reyklosun skal geta opnast eins fljótt og mikið og þörf er á og halda virkni sinni í þann tíma sem nauðsynlegur er til að tryggja brunavarnir. Virkni búnaðarins skal vera trygg þegar rafmagn er á byggingunni og hafa skal viðeigandi varnir gegn rafmagnsleysi. Við hönnun og val á sjálfvirkum reyklosunarbúnaði skal tekið tillit til vind- og snjóálags. Kerfið skal vera varið gegn því að eldur geri það óvirkt. Reyklosun sem byggir á gegnumbruna á léttbyggðum þakeiningum eða gluggum húsa skal aðeins leyfð þar sem sýnt er fram á að hún virki nægjanlega hratt og tryggi nægjanlega reykræsingu.
 
-Við hönnun og val á sjálfvirkum reyklosunarbúnaði skal tekið tillit til vind- og snjóálags. Kerfið skal vera varið gegn því að eldur geri það óvirkt.
-
-Reyklosun sem byggir á gegnumbruna á léttbyggðum þakeiningum eða gluggum húsa skal aðeins leyfð þar sem sýnt er fram á að hún virki nægjanlega hratt og tryggi nægjanlega reykræsingu.
-
-Sjálfvirk reyklosun úr mannvirki skal gerð í samræmi við ÍST EN 12101.
+Viðmiðunarreglur: Sjálfvirk reyklosun úr mannvirki skal hönnuð í samræmi við ÍST EN 12101. Í gluggalausum samkomusölum í notkunarflokki 2, sem eru stærri en 200 m², skal setja reyklosunarbúnað á þak eða upp fyrir þak. Samanlagt opnunarflatarmál skal vera a.m.k. 0,5% af gólffleti. Búnaðurinn skal vera sjálfvirkur og stjórnað af reykskynjara.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -3660,39 +3592,33 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 Reyktálmar í mannvirkjum skulu hafa nægjanlega brunamótstöðu og þéttleika til að hindra útbreiðslu reyks í þann tíma sem brunahönnun tilgreinir. Sé virkni reyktálma háð rafmagni skulu þeir búnir varaafli sem heldur þeim virkum hvort sem straumrofið orsakast af bruna eða öðrum orsökum.
 
-Reyktálmar skulu gerðir í samræmi við ÍST EN 12101-1.
-
 9.4.10. gr. Yfirþrýst rými.
 
-Ef yfirþrýst rými í mannvirkjum er forsenda fyrir brunavörnum skal búnaðurinn sem heldur uppi yfirþrýstingnum vera þannig gerður að reykur berist ekki inn í rýmið. Búnaðurinn skal virka í þann tíma sem brunahólfun rýmisins gerir ráð fyrir.
-
-Rafmagnstenging að blásurum í yfirþrýstum rýmum skal varin gegn bruna og þannig frágengin að blásararnir virki í tilskilinn tíma enda þótt rafmagn fari af mannvirkinu. Yfirþrýstingur í rýmum skal haldast þó tvennar dyr séu opnar samtímis.
-
-Hönnun kerfa í yfirþrýstum rýmum skal gerð eftir ÍST EN 12101-6.
+Ef yfirþrýst rými í mannvirkjum er forsenda fyrir brunavörnum skal búnaðurinn sem heldur uppi yfirþrýstingnum vera þannig gerður að reykur berist ekki inn í rýmið. Búnaðurinn skal virka í þann tíma sem brunahólfun rýmisins gerir ráð fyrir. Rafmagnstenging að blásurum í yfirþrýstum rýmum skal varin gegn bruna og þannig frágengin að blásararnir virki í tilskilinn tíma enda þótt rafmagn fari af mannvirkinu. Yfirþrýstingur í rýmum skal haldast þó tvennar dyr séu opnar samtímis.
 
 9.4.11. gr. Almenn lýsing á flóttaleiðum.
 
-Allar flóttaleiðir í mannvirkjum skulu vera með nægjanlega lýsingu þannig að notkun þeirra sé greið.
+Meginreglur: Allar flóttaleiðir í mannvirkjum skulu vera með nægjanlega almenna lýsingu þannig að notkun þeirra sé greið. Í byggingum þar sem krafist er algildrar hönnunar skal lýsing taka mið af því.
 
-Í húsum sem eru tvær hæðir eða hærri skal lýsing í stigahúsum gerð með þeim hætti að tvö samliggjandi ljós séu tengd á sitt hvora greinina. Raflagnir sem þjóna slíkri lýsingu skulu varðar gegn eldi í minnst 30 mín. Almenn lýsing í flóttaleið skal ekki vera minni en 100 lux. Í húsum þar sem krafist er algildrar hönnunar skal lýsing taka mið af því.
+Viðmiðunarreglur: Í byggingum sem eru tvær hæðir eða hærri skal lýsing í stigahúsum gerð með þeim hætti að tvö samliggjandi ljós séu tengd á sitt hvora greinina. Almenn lýsing í flóttaleið skal ekki vera minni en 100 lux.
 
 9.4.12. gr. Neyðarlýsing.
 
-Neyðarlýsing skal vera nægjanleg þannig að rýming byggingar sé möguleg við straumrof.
+Meginreglur: Eftirfarandi meginreglur gilda um neyðarlýsingu:
 
-Í byggingum í öllum notkunarflokkum, öðrum en flokki 3, skal vera neyðarlýsing. Í öllum stigahúsum yfir fjórar hæðir og í öllum gluggalausum stigahúsum skal vera neyðarlýsing.
+- Neyðarlýsing skal vera nægjanleg þannig að rýming byggingar sé möguleg við straumrof.
 
-Neyðarlýsing í byggingum skal að lágmarki lýsa í 60 mín eftir straumrof.
+- Í byggingum í öllum notkunarflokkum, öðrum en flokki 3, skal vera neyðarlýsing. Í öllum stigahúsum yfir fjórar hæðir í notkunarflokki 3 og í öllum gluggalausum stigahúsum skal vera neyðarlýsing. Við tæknibúnað sem þarf að vinna við þegar straumrof verður skal vera fullnægjandi neyðarlýsing.
 
-Neyðarlýsing skal ekki vera minni en 1 lux í miðlínu flóttaleiðar en minnst 5 lux í tröppum og stigahúsum. Neyðarlýsingin skal ná 50% af ljósstyrknum á 0,5 sek. og fullum styrk á 60 sek.
+- Neyðarlýsing í byggingum skal að lágmarki lýsa í 60 mín eftir straumrof.
 
-Raflagnir í neyðarlýsingu bygginga skulu varðar fyrir eldi í 30 mín. Raflagnir innan hvers EI 90 brunahólfs skulu vera óháðar raflögnum í öðrum EI 90 brunahólfum.
+- Neyðarlýsing skal ekki vera minni en 1 lux í miðlínu flóttaleiðar en minnst 5 lux í tröppum og stigahúsum. Neyðarlýsingin skal ná 50% af ljósstyrknum á 5 sek. og fullum styrk á 60 sek. en fullum ljósstyrk skal náð á 0,5 sek. á sérstaklega hættulegum svæðum.
 
-Setja skal neyðarlýsingu fyrir utan útihurðir í flóttaleið nema þar sem farið er út á jafnsléttu og önnur lýsing gefur fullnægjandi birtu. Við tæknibúnað sem þarf að vinna við þegar straumrof verður skal vera fullnægjandi neyðarlýsing.
+- Í byggingum þar sem krafist er algildrar hönnunar skal neyðarlýsing taka mið af því.
 
-Varastraumgjafar skulu vera vararafstöðvar, rafhlöður eða annar jafntryggur búnaður sem tekur sjálfvirkt við ef aðalstraumgjafi bilar.
+- Varastraumgjafar skulu vera vararafstöðvar, rafhlöður eða annar jafntryggur búnaður sem tekur sjálfvirkt við ef aðalstraumgjafi bilar.
 
-Hönnun neyðarlýsingar skal vera í samræmi við ÍST EN 1838, ÍST EN 50171, ÍST EN 50172, ÍST 150 og ÍST EN 60598-2-22.
+Viðmiðunarreglur: Raflagnir í neyðarlýsingu bygginga skulu varðar fyrir eldi í 30 mín. Raflagnir innan hvers EI 90 brunahólfs skulu vera óháðar raflögnum í öðrum EI 90 brunahólfum. Setja skal neyðarlýsingu fyrir utan útihurðir í flóttaleið nema þar sem farið er út á jafnsléttu og önnur lýsing gefur fullnægjandi birtu. Út- og neyðarlýsing skal vera í flóttaleiðum fjölbýlishúsa. Hönnun neyðarlýsingar skal vera í samræmi við ÍST EN 1838, ÍST EN 50171, ÍST EN 50172, ÍST 150 og ÍST EN 60598-2-22.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -3702,7 +3628,9 @@ Ef starfsemi í mannvirki eða hluta þess er slík að sérstök hætta er tali
 
 Búnaður til þrýstiminnkunar má ekki vera þannig staðsettur í mannvirki að hann stofni vegfarendum eða nálægum byggingum í hættu.
 
-Við hönnun og gerð bygginga eða einstakra rýma þar sem fyrirhuguð starfsemi fellur undir reglugerðir Vinnueftirlits ríkisins, t.d. vegna ketilrýmis fyrir gufukatla, vélarýmis fyrir kæli- og frystivélar o.þ.h., skal tryggja að gerð rýmisins sé þannig að ákvæði reglugerðanna séu uppfylltar.
+Gera skal grein fyrir sprengihættu og aðgerðum til að tryggja öryggi vegna sprenginga í brunahönnun.
+
+Við hönnun og gerð bygginga eða einstakra rýma þar sem fyrirhuguð starfsemi fellur undir reglugerðir Vinnueftirlits ríkisins, t.d. vegna ketilrýmis fyrir gufukatla, vélarýmis fyrir kæli- og frystivélar o.þ.h., skal tryggja að gerð rýmisins sé þannig að ákvæði reglugerðanna séu uppfyllt.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -3718,85 +3646,96 @@ Frá hverju rými byggingar þar sem gera má ráð fyrir að fólk dveljist eð
 
 Flóttaleiðir skulu vera einfaldar, auðrataðar og greiðfærar svo að fólk verði ekki innlyksa í skotum og endum ganga.
 
+Flóttaleiðir í byggingum skulu rúma þann fjölda fólks sem þarf að nota þær. Þær skulu útfærðar sem auðrataðir gangar, stigar og/eða flóttalyftur sem gera fólki örugglega fært að komast á öruggan stað úti undir beru lofti eða á öruggt svæði. Flóttaleiðir geta einnig verið gönguleiðir um opin rými bygginga sem krefjast út- og neyðarlýsingar.
+
+Sameiginlegar flóttaleiðir skal hanna m.t.t. fyrirkomulags rýmingar frá viðkomandi svæðum.
+
+Við útreikninga á rýmingu skal heildarflóttatími vera styttri en sá tími þegar hættuástand fyrir fólk hefur skapast.
+
 Allan þann tíma sem gera má ráð fyrir að flótti úr eldsvoða taki skal tryggja, eftir því sem kostur er, að fólk verði ekki fyrir fallandi byggingarhlutum, t.d. gleri, og að hiti, reykur eða eiturgufur fari ekki yfir hættumörk í flóttaleið eða of léleg birtuskilyrði tefji rýmingu.
 
+Flóttaleiðir má ekki innrétta til annars en umferðar. Þó má innrétta ganga til notkunar sem ekki eykur brunaálag að nokkru marki né rýrir hæfni þeirra sem flóttaleiða.
+
 Við ákvörðun flóttaleiða skal tekið tillit til krafna um algilda hönnun.
+
+Uppdráttur sem sýnir útgönguleiðir í mannvirkjum í notkunarflokki 3 og 4 þar sem seld er gisting skal vera festur á vegg við eða á inngangshurð í öllum gistirýmum ásamt upplýsingum um viðbrögð gesta við eldsvoða.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.3. gr. Aðgengi að flóttaleiðum.
 
-Úr öllum rýmum þar sem fólk dvelur skulu vera a.m.k. tvær flóttaleiðir sem eru óháðar hvor annarri til öruggs staðar undir beru lofti á jörðu niðri, sbr. þó ákvæði 9.5.4. gr. Heimilt er að slíkur öruggur staður sé einnig á sérútbúnum svölum eða þaki byggingar sem er aðgengilegt björgunarliði, enda sé slík aðstaða sérstaklega brunahönnuð til slíkra nota.
+Meginreglur: Eftirfarandi meginreglur gilda um aðgengi að flóttaleiðum:
 
-Flóttaleiðir skulu liggja úr gagnstæðum endum brunahólfs eða sem næst þeim. Úr brunahólfum sem eru á meira en einni hæð skal vera slík flóttaleið frá hverri hæð. Fjarlægð frá hvaða stað sem er í hólfinu að næsta útgangi má ekki vera meiri en fram kemur í töflu 9.04. Flóttaleið úr íbúð eða rekstrareiningu má ekki liggja gegnum aðra íbúð en um ræðir eða rekstrareiningu.
+- Úr öllum íbúðum og notkunareiningum skulu vera a.m.k. tvær flóttaleiðir, sem eru óháðar hvor annarri, til öruggs staðar undir beru lofti á jörðu niðri, sbr. þó 9.5.4. gr. Heimilt er að slíkur öruggur staður sé einnig á sérútbúnum svölum eða þaki byggingar sem er aðgengilegt björgunarliði, enda sé slík aðstaða sérstaklega brunahönnuð til slíkra nota. Með óháðum flóttaleiðum er átt við tvær eða fleiri flóttaleiðir sem eru þannig aðskildar að eldur og reykur geti ekki teppt þær báðar/allar.
+
+- Flóttaleið úr íbúð, notkunareiningu eða gistirými má ekki liggja gegnum aðra íbúð, notkunareiningu eða gistirými.
+
+- Svalir má nota í flóttaleið fyrir takmarkaðan fjölda fólks ef tryggt er að rýming geti átt sér stað innan ásættanlegs tíma. Svalir skulu rúma þann fjölda sem þarf að nota þær og skulu vera varðar gegn geislun.
+
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um aðgengi að flóttaleiðum:
+
+- Flóttaleiðir skulu liggja úr gagnstæðum endum íbúða og notkunareininga eða sem næst þeim. Ef íbúð eða notkunareining er á meira en einni hæð skulu vera slíkar flóttaleiðir frá hverri hæð. Fjarlægð frá hvaða stað sem er að næsta útgangi má ekki vera meiri en fram kemur í töflu 9.04. í 9.5.6. gr.
+
+- Heimilt er að á heimavistum námsmanna sem eru með einstaklingsherbergjum, sbr. 6.10.4. gr., séu einar veggsvalir fyrir hver sex herbergi á sameiginlegu rými sem tengist herbergjunum.
+
+- Svalir skal ekki nota í flóttaleið fyrir fleiri en 20 manns.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.4. gr. Ein flóttaleið frá rými.
 
-Heimilt er að hafa eina flóttaleið auk björgunaropa frá rými bygginga í notkunarflokki 1 og 2 sem er allt að 150 m² og er ætlað fyrir allt að 50 manns. Flóttaleiðin skal liggja beint út á öruggan stað undir beru lofti á jörðu niðri eða að gangi sem er brunahólf EI 60 og liggur í gagnstæðar áttir að tveimur óháðum útgöngum.
-
-Rými með eina flóttaleið skulu uppfylla öll eftirfarandi skilyrði:
-
-- Þar má ekki vera starfsemi sem af stafar mikil eldhætta eða þar sem unnið er með eldfim efni. Brunaálag í rýminu skal vera minna en 400 MJ/m². Rýmið skal teljast til iðnaðar-, verslunar- eða skrifstofurýmis.
-
-- Yfirsýn yfir rýmið skal vera góð.
-
-- Hlutfall lengdar og breiddar rýmisins skal vera minna en 2 (lengd/breidd < 2).
-
-- Lengsta flóttaleið úr rými að útgangi eða björgunaropi skal vera 25 m mælt hornrétt að vegg og með veggjum.
-
-- Í rýminu skulu vera reykskynjarar ef í húsinu er ekki viðvörunarkerfi.
+Ef sérstökum erfiðleikum er háð að uppfylla kröfur 1. tölul. 1. mgr. 9.5.3. gr. um tvær flóttaleiðir frá rými, getur leyfisveitandi í undantekningartilvikum heimilað, að fenginni jákvæðri umsögn slökkviliðs, að ein flóttaleið sé frá rými eða notkunareiningu í notkunarflokki 1 og 2 þegar slíkt hefur ekki í för með sér sérstaka hættu og um er að ræða lítið rými sem ætlað er fyrir takmarkaðan fjölda fólks. Flóttaleiðin skal liggja beint út á öruggan stað undir beru lofti á jörðu niðri eða að gangi sem er sjálfstætt brunahólf og liggur í gagnstæðar áttir að tveimur óháðum útgöngum.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.5. gr. Björgunarop.
 
-Björgunarop í byggingum eru auðopnanlegir gluggar eða hlerar sem nota má við flótta úr eldsvoða til öruggs svæðis og til að gera vart við sig. Gluggar skulu vera hliðarhengdir, rennigluggar eða á láréttum snúningsás og þá skal vera hægt að opna án lykils eða annarra verkfæra. Breidd björgunaropsins skal vera minnst 0,60 m og hæðin minnst 0,60 m og skal samanlögð hæð og breidd gluggans ekki vera minni en 1,50 m.
+Meginreglur: Björgunarop má nota sem aðra flóttaleið fyrir takmarkaðan fjölda fólks í mannvirkjum þar sem ekki er gerð krafa um algilda hönnun ef tryggt er að rýming geti átt sér stað innan ásættanlegs tíma. Björgunarop í byggingum eru auðopnanlegir gluggar eða hlerar sem nota má við flótta úr eldsvoða til öruggs svæðis og til að gera vart við sig. Björgunarop skulu haldast opin við rýmingu og þau skal vera hægt að opna án lykils eða annarra verkfæra. Á björgunaropum skal vera búnaður sem hindrar að lítil börn geti opnað þau meira en 89 mm. Þar sem flóttaleið liggur út á þak skulu gerðar viðunandi öryggisráðstafanir til skrikvarnar.
 
-Hæð frá gólfi að björgunaropi má ekki vera meiri en 1,20 m. Þar sem gert er ráð fyrir rýmingu út á hallandi þak skal staðsetja björgunarop þannig að lárétt fjarlægð frá opi að þakskeggi sé ekki meiri en 1,40 m, nema unnt sé að komast frá opinu á svalir. Þegar þakið hallar 1:4 eða meira skulu gerðar viðunandi öryggisráðstafanir til skrikvarnar á þakinu og skulu þar vera handlistar.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um björgunarop:
 
-Á björgunaropum skal vera búnaður sem hindrar að lítil börn geti opnað þau meira en 100 mm.
+- Heimilt er að nota björgunarop sem aðra flóttaleið fyrir allt að 50 manns, enda sé neðri brún björgunarops í minni hæð en 1,6 m frá jörðu. Reikna skal með einu björgunaropi á hvern byrjaðan tug manna.
+
+- Breidd björgunarops skal vera minnst 0,60 m og hæð minnst 0,60 m og skal samanlögð hæð og breidd gluggans ekki vera minni en 1,50 m. Hæð frá gólfi að björgunaropi má ekki vera meiri en 1,20 m.
+
+- Þar sem gert er ráð fyrir rýmingu út á hallandi þak skal staðsetja björgunarop þannig að lárétt fjarlægð frá opi að þakskeggi sé ekki meiri en 1,40 m, nema unnt sé að komast frá opinu á svalir.
+
+- Björgunarop skulu vera á hverju svefnherbergi í sérbýlishúsum.
+
+- Björgunarop skal vera á hvern tug svefnplássa í svefnskálum og eitt umfram það.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.6. gr. Göngulengd flóttaleiða.
 
-Flóttaleiðir í byggingum skulu gerðar á þann hátt að sem minnstar líkur séu á að fólk lokist inni við eldsvoða. Í byggingum sem hannaðar eru á grundvelli algildrar hönnunar skal hanna flóttaleiðir á sama grundvelli.
+Meginreglur: Flóttaleiðir í byggingum skulu gerðar á þann hátt að sem minnstar líkur séu á að fólk lokist inni við eldsvoða.
 
-Göngulengd innan flóttaleiða skal mæla með veggjum og hornrétt á þá. Sá hluti gönguleiðar sem liggur í eina átt skal reiknast tvöfalt en margfaldaður með 1,5 í bílgeymsluhúsum. Sé stigi í gönguleið skal reiknuð lengd hans samsvara fjórfaldri hæð hans.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um göngulengd flóttaleiða:
 
-Göngulengd innan flóttaleiðar til stigahúss eða útgangs skal ekki vera lengri en fram kemur í töflu 9.04.
+- Göngulengd innan flóttaleiða skal mæla með veggjum og hornrétt á þá. Sá hluti gönguleiðar sem liggur í eina átt skal reiknast tvöfalt en margfaldaður með 1,5 í bílgeymsluhúsum og opnum svæðum í notkunarflokki 1. Sé stigi í gönguleið skal reiknuð lengd hans samsvara fjórfaldri hæð hans.
 
-Tafla 9.04 Hámarksgöngulengd innan flóttaleiðar til stigahúss eða útgangs.
+- Göngulengd innan flóttaleiðar til stigahúss, annars brunahólfs eða útgangs skal ekki vera lengri en fram kemur í töflu 9.04.
+
+Tafla 9.04 Hámarksgöngulengd að stigahúsi, öðru brunahólfi eða útgangi.
 
 Forsendur Dæmi Hámarks- göngulengd
 
 Mannvirki þar sem flóttaleiðir eru greiðfærar og yfirsýn góð, þar sem brunaálag er < 50 MJ/m² og eldhætta lítil. Mannvirki í notkunarflokki 1, s.s. steypueiningaframleiðsla og vélaverkstæði. 60 m
 
-Mannvirki þar sem fáir eru og sem hafa þekkingu á flóttaleiðum. Mannvirki í notkunarflokki 1, t.d. skrifstofur o.þ.h. rými, lager og almennur iðnaður. Bílgeymsluhús í notkunarflokki 1 og notkunarflokki 2 með úðakerfi. 40 m
+Mannvirki þar sem fáir eru og sem hafa þekkingu á flóttaleiðum. Mannvirki í notkunarflokki 1, t.d. skrifstofur o.þ.h. rými, lager og almennur iðnaður. Bílgeymsluhús í notkunarflokki 1 og notkunarflokki 2 með úðakerfi. 45 m
 
-Mannvirki þar sem fleiri en 50 manns eru og þar sem fólk þekkir ekki vel til aðstæðna eða þar sem hætta er á hraðri útbreiðslu elds.
-
-Íbúðir.
-
-Mannvirki í notkunarflokki 1, t.d. tré- og plastiðnaður og lager í iðnaði.
-
-Íbúðir.
-
+Mannvirki þar sem fleiri en 50 manns eru og þar sem fólk þekkir ekki vel til aðstæðna eða þar sem hætta er á hraðri útbreiðslu elds. Mannvirki í notkunarflokki 1, t.d. tré- og plastiðnaður og lager í iðnaði.
 Mannvirki í notkunarflokki 2 s.s. verslanir, bílgeymsluhús án úðakerfis, veitingahús, skólar, sýningahús og hliðstæðar byggingar opnar almenningi.
+Mannvirki í notkunarflokki 4, 5 og 6. 30 m
 
-Mannvirki í notkunarflokki 4, 5 og 6.
+Íbúðir í notkunarflokki 3. Í allt að fjögurra hæða húsum með einu stigahúsi. Fjarlægð frá íbúðardyrum að stigahúsdyrum í svalagangshúsum með opnum svalagangi þar sem hæð upp að efri brún svalahandriðs frá jörðu er mest 10,8 m enda sé hægt að reisa stiga slökkviliðs við enda svalagangsins fjærst stigahúsinu. 25 m
 
-25 m
+Í húsum með einu stigahúsi í fimm til átta hæða húsum. Fjarlægð frá íbúðardyrum að stigahúsdyrum í svalagangshúsum með opnum svalagangi. 15 m
 
 Mannvirki þar sem eldhætta er mikil og þar sem hætta er á að flótti úr mannvirkinu sé erfiðleikum bundinn. Mannvirki þar sem unnið er með eldfim efni.
+Vínveitingahús þar sem hætta er á þvögumyndun. 15 m
 
-Vínveitingahús þar sem hætta er á þvögumyndun.
-
-15 m
-
-Þar sem flóttaleið í mannvirki er einungis í eina átt skal hún ekki vera lengri en fram kemur í töflu 9.05.
+- Þar sem flóttaleið í mannvirki er einungis í eina átt skal hún ekki vera lengri en fram kemur í töflu 9.05.
 
 Tafla 9.05 Hámarksgöngulengd þar sem flóttaleið er í eina átt.
 
@@ -3808,109 +3747,93 @@ Notkunarflokkur Hámarksgöngulengd þar sem flóttaleið er í eina átt
 
 Í göngum og samsvarandi í notkunarflokkum 4, 5 og 6 7 m
 
+- Þar sem göngulengdir flóttaleiða í töflu 9.04 og 9.05 ákvarðast af brunahættu má í brunahönnun auka lengdir þeirra um 30% ef vatnsúðakerfi er til staðar.
+
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.7. gr. Fólksfjöldi.
 
-Hönnun flóttaleiða í byggingum skal miðuð við mesta fjölda fólks sem ætla má að geti verið samtímis í rýminu. Taka skal tillit til þess hvernig dreifing fólks innan rýmis getur verið.
+Meginreglur: Hönnun flóttaleiða í byggingum skal miðuð við mesta fjölda fólks sem ætla má að geti verið samtímis í rýminu. Taka skal tillit til þess hvernig dreifing fólks innan rýmis getur verið. Í anddyri eða forsal samkomusala mannvirkja í notkunarflokki 2 skal vera skilti á áberandi stað þar sem fram kemur hámarksfjöldi gesta og starfsmanna í viðkomandi húsnæði og eftir atvikum í hverjum sal fyrir sig.
 
-Við venjulegar aðstæður skal við hönnun flóttaleiða að lágmarki miða við fólksfjölda í töflu 9.06.
-
-Tafla 9.06 Fólksfjöldi í ýmsum rýmum.
-
-Starfsemi Fólksfjöldi á m² (nettó)
-
-Notkunarflokkur 1
-
-Skrifstofur 0,1 en 0,2 í opnum rýmum
-
-Notkunarflokkur 2
-
-Bókasafn 0,1
-
-Danssalur, dansgólf 2,0
-
-Skólastofur 0,5
-
-Ráðstefnusalir 0,7
-
-Söfn, listasöfn 0,25
-
-Veitingahús Fjöldi sæta eða 1,0
-
-Samkomusalir þar sem setið er en stólar eru ekki fastir 2,0
-
-Samkomusalir með föstum sætum Fjöldi sæta
-
-Verslanir og vöruhús 0,33
-
-Þegar fólksfjöldi er metinn skal miðað við nýtanlegan nettógólfflöt
-
-Reikna skal með að 1% þeirra sem eru í rýminu séu hreyfihamlaðir, þó aldrei færri en einn maður.
+Viðmiðunarreglur: Reikna skal með að 1% þeirra sem eru í rýminu séu hreyfihamlaðir, þó aldrei færri en einn maður.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.5.8. gr. Flóttaleið.
+9.5.8. gr. Gerð flóttaleiða.
 
-Flóttaleiðir í byggingum skulu rúma þann fjölda fólks sem þarf að nota þær. Þær skulu útfærðar sem auðrataðir gangar, stigar og flóttalyftur sem gera fólki örugglega fært að komast á öruggan stað úti undir beru lofti eða á öruggt svæði.
+Meginreglur: Lyftur, rúllustigar og færibönd mega ekki vera flóttaleiðir, nema þar sem um sérstakar flóttalyftur er að ræða. Í rýmum bygginga þar sem búist er við miklum mannfjölda skal hanna flóttaleiðir þannig að sem minnst hætta sé á að þvaga myndist við hindranir, s.s. hurðir.
 
-Flóttaleiðir geta einnig verið gönguleiðir um opin rými bygginga sem krefjast út- og neyðarlýsingar.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um gerð flóttaleiða:
 
-Þær má ekki innrétta til annars en umferðar. Þó má innrétta ganga til notkunar sem ekki eykur brunaálag að nokkru marki né rýrir hæfni þeirra sem flóttaleiða.
+- Samanlögð breidd allra flóttaleiða skal vera minnst 1,0 m fyrir hverja hundrað menn sem henni er ætlað að þjóna.
 
-9.5.9. gr. Gerð flóttaleiða.
+- Til að tryggja sem jafnasta dreifingu flóttaleiða frá rými skal miða við að ein flóttaleið á hverju svæði geti lokast og má þá reikna með að flutningsgeta annarra flóttaleiða sé 200 manns á hvern 1,0 m í breidd flóttaleiðar.
 
-Flóttaleiðir í byggingum skulu þannig gerðar að rýming um þær sé greið og örugg. Ekki skal vera hætta á að fólk teppist í flóttaleið vegna áhrifa bruna.
+- Gangur í flóttaleið skal vera sjálfstætt brunahólf EI 60 og ef hann er lengri en 50 m skal skipta honum með a.m.k. E 30-CSm hurðum. Frá þeim stað þar sem tvær eða fleiri flóttaleiðir sameinast skal flóttaleiðin í framhaldi af því anna öllum fjöldanum. Breidd stiga í flóttaleið, þar sem aðeins þarf að rýma eina hæð í einu og hver hæð er sérstakt brunahólf, skal miðuð við þá hæð þar sem mesti fjöldinn er. Þar sem rýma þarf fleiri en eina hæð samtímis skal stigabreiddin miðast við mesta fjölda sem þá þarf að nota hann. Ekki þarf að reikna með rýmingu á meira en þremur hæðum samtímis. Hringstiga má ekki nota í flóttaleið sem er ætluð fyrir fleiri en 50 manns né fyrir meira en fjórar hæðir og ekki fyrir samkomusali í notkunarflokki 2 né fyrir byggingar í notkunarflokkum 5 og 6. Frá byggingum í notkunarflokki 2 skulu flóttaleiðir liggja í gegnum ganga eða stigahús eða beint út.
 
-Lyftur, rúllustigar og færibönd mega ekki vera flóttaleiðir, nema þar sem um sérstakar flóttalyftur er að ræða.
+- Brunahólf sem reiknað er fyrir fleiri en 600 manns skal hafa minnst þrjá útganga og fjóra ef brunahólfið er reiknað fyrir fleiri en 1.000 manns. Lágmarksbreidd flóttaleiðar (hurðar) frá rými með meira en 300 manns skal vera 1,2 m.
 
-Samanlögð breidd allra flóttaleiða skal vera minnst 1,0 m fyrir hverja hundrað menn sem henni er ætlað að þjóna. Til að tryggja sem jafnasta dreifingu flóttaleiða frá rými skal miða við að ein flóttaleið á hverju svæði lokist og má þá reikna með að flutningsgeta annarra flóttaleiða sé 150 manns á hvern 1,0 m í breidd flóttaleiðar.
+- Stigahús í flóttaleið skal vera með hurð sem opnast beint út undir bert loft eða inn í anddyri sem er brunahólf EI 60 með hurðum minnst E 30-CSm.
 
-Fjarlægð milli dyra og stiga eða skábrautar í flóttaleiðum skal ekki vera minni en 1,5 m. Gangur í flóttaleið skal vera sjálfstætt brunahólf EI 60 og ef hann er lengri en 50 m skal skipta honum með a.m.k. E 30-CSm hurðum. Frá þeim stað þar sem tvær eða fleiri flóttaleiðir sameinast skal flóttaleiðin í framhaldi af því anna öllum fjöldanum. Breidd stiga í flóttaleið, þar sem aðeins þarf að rýma eina hæð í einu og hver hæð er sérstakt brunahólf, skal miðuð við þá hæð þar sem mesti fjöldinn er. Þar sem rýma þarf fleiri en eina hæð samtímis skal stigabreiddin miðast við mesta fjölda sem þá þarf að nota hann. Ekki þarf að reikna með rýmingu á meira en þremur hæðum samtímis. Hringstiga má ekki nota í flóttaleið sem er ætluð fyrir fleiri en 50 manns né fyrir meira en fjórar hæðir og ekki fyrir notkunarflokk 2 (samkomusalir) og notkunarflokk 5. Frá byggingum í notkunarflokki 2 skulu flóttaleiðir liggja í gegnum ganga eða stigahús eða beint út.
-
-Í rýmum bygginga þar sem búist er við miklum mannfjölda skal hanna flóttaleiðir þannig að sem minnst hætta sé á að þvaga myndist við hindranir, s.s. hurðir.
-
-Brunahólf bygginga sem reiknað er fyrir fleiri en 600 manns skal hafa minnst þrjá útganga og fjóra ef brunahólfið er reiknað fyrir fleiri en 1.000 manns. Lágmarksbreidd flóttaleiðar (hurðar) frá rými með meira en 300 manns skal vera 1,2 m.
-
-Stigahús í flóttaleið skal vera með hurð sem opnast beint út undir bert loft eða inn í anddyri sem er brunahólf EI 60 með hurðum minnst E 30-CSm.
+- Í kvikmyndasölum, leikhúsum og fyrirlestrasölum í notkunarflokki 2, og öðrum þeim sölum sem eru notaðir sem slíkir, skulu stólar vera festir við gólf. Fjarlægð milli stólaraða, mæld milli sætisbaka, skal vera minnst 0,80 m séu stólarnir búnir veltisetum, en 1,00 m séu setur fastar. Breidd einstakra sæta skal vera a.m.k. 0,50 m. Stólar skulu þannig festir að rýming sé greiðfær og þeir valdi ekki hættu við rýmingu. Ekki mega vera fleiri en 12 stólar í samfelldri röð að gönguleið og stólaraðir ekki fleiri en 20. Lágmarksbreidd gönguleiðar þvert á raðir skal vera 1,30 m, og einnig meðfram röðum, ef stólar eru festir í gólf, en 2,00 m, ef þeir eru spenntir saman. Í stórum byggingum skal við útreikning breiddar gönguleiðar miða við a.m.k. 0,01 m fyrir hvern mann sem um hana skal fara til að komast að útgöngudyrum salar. Í stúkum með allt að 10 stólum mega stólar vera lausir.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.5.10. gr. Dyr í flóttaleið.
+9.5.9. gr. Dyr í flóttaleið.
 
-Dyr í flóttaleið bygginga skulu vera vel merktar og sýnilegar. Þær skulu opnast í flóttaátt og skal vera auðvelt að opna þær án tafar og án þess að nota lykil eða sérstök verkfæri. Hurðir í flóttaleið skulu vera hliðarhengdar.
+Meginreglur: Eftirfarandi meginreglur gilda um dyr í flóttaleið:
 
-Ávallt skal tryggt að hægt sé að rýma til baka frá flóttaleið og að annarri óháðri, reynist sú fyrri ekki greiðfær.
+- Dyr í flóttaleið bygginga skulu vera vel merktar og sýnilegar. Þær skulu opnast í flóttaátt og skal vera auðvelt að opna þær án tafar og án þess að nota lykil eða sérstök verkfæri.
 
-Í rýmum bygginga þar sem ekki er hætta á þvögumyndun, fjöldi er undir 30 manns og allir eru kunnugir umhverfinu, má nota hurðir sem opnast á móti flóttaátt í flóttaleiðir eða láréttar handvirkar rennihurðir. Þar sem aðgangsstýring eða raflæsing er á dyrum og þar sem opnunarbúnaður er á dyrum fyrir hreyfihamlaða skal sá búnaður einnig vera virkur við eldsvoða og straumleysi. Þess skal gætt að opnar hurðir þrengi ekki flóttaleið og hindri þannig rýmingu.
+- Í rýmum bygginga þar sem ekki er hætta á þvögumyndun, fjöldi er undir 30 manns og allir eru kunnugir umhverfinu, má nota hurðir sem opnast á móti flóttaátt í flóttaleiðir eða láréttar handvirkar rennihurðir. Þar sem aðgangsstýring eða raflæsing er á dyrum og þar sem opnunarbúnaður er á dyrum fyrir hreyfihamlaða skal sá búnaður einnig vera virkur við eldsvoða og straumleysi. Þess skal gætt að opnar hurðir þrengi ekki flóttaleið og hindri þannig rýmingu.
 
-Fyrir rými bygginga með fleiri en 50 manns skal nota opnunarbúnað skv. ÍST EN 179 í flóttaleiðum. Í stórum rýmum sem rúma yfir 150 manns skal opnunarbúnaður vera í samræmi við ÍST EN 1125 í flóttaleiðum. Nota má sneril án hlífar fyrir hurðir sem þjóna allt að 30 manns. Opnunarbúnaður skal vera staðsettur 0,9 - 1,0 m yfir gólfi. Í mannvirkjum sem hönnuð eru á grundvelli algildrar hönnunar skal átak við að opna hurð vera mest 25 N á handfangi og mesti þrýstingur eða tog má ekki fara yfir 40 N.
+- Ekki er heimilt að hafa í flóttaleiðum læstar hurðir sem eingöngu eru opnanlegar með boði frá sjálfvirku brunaviðvörunarkerfi.
 
-Véldrifnar hurðir, rennihurðir, hverfihurðir og álíka hurðir í byggingum má ekki reikna sem flóttaleið í notkunarflokki 2 nema þær séu opnanlegar með handafli í flóttaáttina og uppfylli að öllu leyti kröfur um dyr í flóttaleiðum. Í öðrum notkunarflokkum má heimila notkun á rafdrifnum hurðum eða rennihurðum í flóttaleið ef tryggt er að dyrnar opnist við straumrof og við boð frá reykskynjara. Í mannvirkjum, öðrum en í notkunarflokki 2, má nota rafbúnað til að opna hurðir og skal hann vera virkur við straumrof. Hnappur til opnunar skal vera við hliðina á hurðarhúni og vera vel sýnilegur og merktur. Hnappinn skal staðsetja um 1,0 m yfir gólfi og skal hann vera upplýstur af neyðarlýsingarlampa, minnst 5 lux, og merktur með skilti sem er minnst 0,10 m x 0,15 m með mynd af lykli og með textanum: „Neyðaropnun“.
+- Í byggingum með rafrænum aðgangsstýringum í flóttaleiðum skal gerð grein fyrir þeim á aðaluppdráttum og sýnt fram á að þær hindri ekki flótta frá byggingunni.
 
-Ekki er heimilt að hafa í flóttaleiðum læstar hurðir sem eingöngu eru opnanlegar með boði frá sjálfvirku brunaviðvörunarkerfi þar sem rýma getur þurft mannvirkið við aðrar aðstæður en bruna.
+- Byggingar fyrir dýr og aðrar sambærilegar byggingar skulu þannig gerðar að auðvelt sé að koma dýrum út ef eldur verður laus.
 
-Í mannvirkjum með rafrænum aðgangsstýringum í flóttaleiðum skal gerð grein fyrir þeim á aðaluppdráttum og sýnt fram á að þær hindri ekki flótta frá mannvirkinu.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um dyr í flóttaleið:
 
-Hurðir með aðgangsstýringu í flóttaleið skulu vera með brotrofa við dyrnar, sem rýfur straum að læsingunni þannig að hún opnist og gangsetur jafnframt brunaviðvörunarkerfið. Rofinn skal vera grænn á litinn og rækilega merktur: „Neyðarútgangur – Brjótið glerið“.
+- Hurðir í flóttaleið skulu vera hliðarhengdar.
+
+- Þegar ekki er góð yfirsýn yfir flóttaleið skal tryggt að hægt sé að rýma til baka frá flóttaleið og að annarri óháðri, reynist sú fyrri ekki greiðfær.
+
+- Fyrir notkunareiningu með fleiri en 50 manns skal nota opnunarbúnað skv. ÍST EN 179 í flóttaleiðum en skv. ÍST EN 1125 í einingum sem rúma yfir 150 manns.
+
+- Nota má sneril án hlífar fyrir hurðir sem þjóna allt að 30 manns. Opnunarbúnaður skal vera staðsettur u.þ.b. 1,0 m yfir gólfi.
+
+- Hurðir með aðgangsstýringu í flóttaleið skulu vera með brotrofa við dyrnar, sem rýfur straum að læsingunni þannig að hún opnist. Rofinn skal vera grænn á litinn og rækilega merktur: "Neyðarútgangur - Brjótið glerið".
+
+- Véldrifnar hurðir, rennihurðir, hverfihurðir og álíka hurðir í byggingum má ekki reikna sem flóttaleið fyrir mikinn mannfjölda, nema þær séu opnanlegar með handafli í flóttaáttina og uppfylli að öllu leyti kröfur um dyr í flóttaleiðum. Þar sem ekki er gert ráð fyrir miklum mannfjölda má heimila notkun á rafdrifnum hurðum eða rennihurðum í flóttaleið ef tryggt er að dyrnar opnist við straumrof og við boð frá reykskynjara. Hnappur til opnunar skal vera við hliðina á hurðarhúni og vera vel sýnilegur og merktur. Hnappinn skal staðsetja u.þ.b. 1,0 m yfir gólfi og skal hann vera upplýstur af neyðarlýsingarlampa, minnst 5 lux, og merktur með skilti sem er minnst 0,10 m x 0,15 m með mynd af lykli og með textanum: "Neyðaropnun".
+
+- Hindrunarlaus umferðarbreidd dyra í mannvirkjum fyrir dýr skal vera 0,87 m en 1,2 m fyrir stórgripi og skulu minnst tvennar dyr vera á hverju húsi.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.5.11. gr. Öruggt svæði fyrir hreyfihamlaða.
+9.5.10. gr. Öruggt svæði fyrir hreyfihamlaða.
 
-Mannvirki þar sem gerð er krafa um algilda hönnun skulu hafa tvö óháð örugg svæði. Auðvelt skal vera fyrir hreyfihamlaða að opna hurð að örugga svæðinu, þ.e. opnunarkraftur á handfangi má ekki vera yfir 25 N. Rafmagnsopnunarbúnaður á hurðum skal vera með varaaflgjafa. Öruggu svæðin skulu vera í sérstöku brunahólfi með fullnægjandi flóttaleiðum, t.d. stigahúsi. Við ákvörðun stærðar þeirra skal taka tillit til fjölda fatlaðra í viðkomandi byggingu. Á örugga svæðinu skal vera rými fyrir minnst einn hjólastól sem tekur 1,3 m x 0,7 m pláss.Öruggt svæði skal vera á hverri hæð, nema þar sem flóttaleið er beint út úr byggingunni.
+Meginreglur: Í byggingum sem hannaðar eru á grundvelli algildrar hönnunar skulu allir hafa aðgengi að tveimur óháðum öruggum svæðum. Örugg svæði skulu vera á hverri hæð, nema þar sem hreyfihamlaðir geta komist beint út úr byggingunni án sérstakrar aðstoðar. Auðvelt skal vera fyrir hreyfihamlaða að opna hurð að örugga svæðinu. Rafmagnsopnunarbúnaður á hurðum skal vera með varaaflgjafa. Öruggu svæðin skulu vera í sérstöku brunahólfi með fullnægjandi flóttaleiðum, t.d. stigahúsi eða á svölum. Við ákvörðun stærðar þeirra skal taka tillit til fjölda fatlaðra í viðkomandi byggingu. Öruggt svæði skal aldrei vera minna en sem nemur svæði fyrir minnst einn hjólastól 1,5 m x 0,8 m að stærð að því tilskildu að a.m.k. önnur langhliðin sé opin út í stærra svæði, s.s. stigahús eða svalir. Innan öruggs svæðis bygginga skal vera samskiptabúnaður eða með öðrum hætti tryggt að þeir sem eru á svæðinu geti gert vart við sig. Búnaðurinn skal virka í jafn langan tíma og brunahólfun viðkomandi brunahólfs eða stigahúss.
 
-Innan öruggs svæðis mannvirkja skal vera samskiptabúnaður fyrir gagnkvæm samskipti þannig að þeir sem eru á svæðinu geti gert vart við sig. Búnaðurinn skal virka í jafn langan tíma og brunahólfun viðkomandi brunahólfs eða stigahúss.
+Viðmiðunarreglur: Reikna skal með að 1% gesta í byggingum í notkunarflokki 2 þurfi að nýta öruggt svæði og skulu þau rúma þann fjölda. Opnunarkraftur á handfangi hurðar að öruggu svæði má ekki vera yfir 25 N.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.5.12. gr. Leiðamerkingar á flóttaleiðum.
+9.5.11. gr. Leiðamerkingar á flóttaleiðum.
 
-Með leiðamerkingu flóttaleiða í byggingum er átt við skilti eða aðrar merkingar á flóttaleiðum sem vísa leiðina að útgönguhurðum. Merkin skulu staðsett þannig að þau séu sýnileg frá hvaða stað sem er í sölum eða flóttaleiðum og rata megi með hjálp þeirra einna út undir bert loft á jörð niður eða til öruggs svæðis innanhúss. Merkin skal staðsetja hátt, t.d. hengd niður úr lofti, eða fest á vegg yfir eða við útgöngudyr og glugga sem eru í flóttaleið. Merkin skulu vera rétthyrnd græn að lit með hvítu merki, sbr. reglur Vinnueftirlits ríkisins um öryggis- og heilbrigðismerki á vinnustöðum, og vera stöðugt gegnumlýst eða álýst. Lýsingin skal vera á varastraum sem uppfyllir sömu kröfur og fyrir neyðarlýsingu, sbr. 9.4.12. gr.
+Meginreglur: Eftirfarandi meginreglur gilda um leiðamerkingar á flóttaleiðum:
 
-Heimilt er að nota eftirálýst leiðarmerki skv. ISO 16069 í mannvirki sem búið er neyðarlýsingu skv. 9.4.12. gr. þar sem tryggt er að almenn lýsing á flóttaleiðinni sé með þeim hætti að skiltin séu með fullnægjandi hleðslu á þeim tíma sem mannvirkið er í notkun.
+- Með leiðamerkingu flóttaleiða í byggingum er átt við skilti eða aðrar merkingar á flóttaleiðum sem vísa leiðina að útgönguhurðum. Merkin skulu staðsett þannig að þau séu sýnileg frá meginsvæðum eða flóttaleiðum og rata megi með hjálp þeirra einna út undir bert loft á jörð niður eða til öruggs svæðis innanhúss. Merkin skal staðsetja hátt, t.d. hengd niður úr lofti eða fest á vegg yfir eða við útgöngudyr og glugga sem eru í flóttaleið. Merkin skulu vera rétthyrnd græn að lit með hvítu merki, sbr. reglur Vinnueftirlits ríkisins um öryggis- og heilbrigðismerki á vinnustöðum, og vera stöðugt gegnumlýst eða álýst. Lýsingin skal vera á varastraumi sem uppfyllir sömu kröfur og fyrir neyðarlýsingu.
 
-Setja skal leiðamerkingar flóttaleiða á alla staði þar sem ekki er augljóst hvar útgangar eru og þar sem dagsbirtu nýtur ekki. Stærð og staðsetning skilta og birta þeirra skal vera slík að þau sjáist vel við venjuleg birtuskilyrði í rýminu. Í leikhúsum og kvikmyndahúsum í notkunarflokki 2 má dimma merki á meðan á sýningu stendur, þó þannig að ljómi sé ekki minni en 2 cd/m² á skiltinu þar sem hún er minnst. Stærð merkja miðast við þá fjarlægð sem þau þurfa að sjást í. Taka skal tillit til aðstæðna við ákvörðun á stærð merkinga. Minnsta mál skilta skal þó ekki vera minna en 100 mm en þó 200 mm í stærri rýmum í notkunarflokkum 1 og 2. Fyrir sjónskerta og blinda skal koma fyrir merkingum í handlistum eða í gólfi eða á annan jafntryggan hátt. Í öllum húsum í öðrum notkunarflokkum en flokki 3 skulu vera leiðamerkingar á flóttaleiðum.
+- Setja skal leiðamerkingar flóttaleiða á alla staði þar sem ekki er augljóst hvar útgangar eru og þar sem dagsbirtu nýtur ekki. Stærð og staðsetning skilta og birta þeirra skal vera slík að þau sjáist vel við venjuleg birtuskilyrði í rýminu. Minnsta mál skilta skal ekki vera minna en 100 mm en þó 200 mm í stærri rýmum í notkunarflokkum 1 og 2.
+
+- Fyrir sjónskerta og blinda skal koma fyrir heppilegum leiðamerkingum, t.d. með hljóðmerkjum við útganga, merkingum í handlistum eða í gólfi eða á annan jafntryggan hátt. Í öllum byggingum í öðrum notkunarflokkum en flokki 3 skulu vera leiðamerkingar á flóttaleiðum.
+
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um leiðamerkingar á flóttaleiðum:
+
+- Heimilt er að nota eftirálýsandi leiðarmerki skv. ISO 16069 í byggingu sem búin er neyðarlýsingu þar sem tryggt er að almenn lýsing á flóttaleiðinni sé með þeim hætti að skiltin séu með fullnægjandi hleðslu á þeim tíma sem byggingin er í notkun.
+
+- Í leikhúsum og kvikmyndahúsum í notkunarflokki 2 má dimma merki á meðan á sýningu stendur, þó þannig að ljómi sé ekki minni en 2 cd/m² á skiltinu þar sem hún er minnst. Stærð merkja miðast við þá fjarlægð sem þau þurfa að sjást í. Taka skal tillit til aðstæðna við ákvörðun á stærð merkinga. Stigaþrep skulu eftir aðstæðum búin leiðarlýsingu.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um ákvæði þessarar greinar.
 
@@ -3922,25 +3845,17 @@ Mannvirki, innréttingar þeirra og lagnakerfi skulu þannig hönnuð og byggð 
 
 9.6.2. gr. Ketilkerfi og olíu- og rafhitun.
 
-Hitakerfi í mannvirkjum skal þannig hannað að það valdi ekki hættu á sprengingu eða bruna. Tryggja skal að reykur og gufur vegna hitakerfa valdi ekki hættu og einnig skal tryggja með hitastillibúnaði og öryggisbúnaði að rekstrarhiti og rekstrarþrýstingur ketilkerfis verði ekki það hár að hætta sé á sprengingu eða bruna. Þá skal tryggja fullnægjandi aðkomu að hitakerfum til viðgerða og hreinsunar.
-
-Hitakatlar í mannvirkjum skulu vera í sérstökum kyndiklefa nema þeir séu sérstaklega viðurkenndir af Mannvirkjastofnun til notkunar annars staðar.
-
-Olíukatlar í mannvirkjum skulu þannig gerðir að fullnægjandi brennsla eldsneytis náist við ráðgerð varmaafköst.
+Hitakerfi í mannvirkjum skal þannig hannað að það valdi ekki hættu á sprengingu eða bruna. Tryggja skal að reykur og gufur vegna hitakerfa valdi ekki hættu og einnig skal tryggja með hitastillibúnaði og öryggisbúnaði að rekstrarhiti og rekstrarþrýstingur ketilkerfis verði ekki það hár að hætta sé á sprengingu eða bruna.
 
 9.6.3. gr. Kyndiklefar.
 
-Kyndiklefar í mannvirkjum skulu þannig byggðir og staðsettir að þeir valdi ekki hættu á íkviknun og rýming frá klefanum sé örugg. Tryggja skal næga loftræsingu og að ekki sé eld-, sprengi- eða eitrunarhætta.
+Meginreglur: Kyndiklefar í mannvirkjum skulu þannig byggðir og staðsettir að þeir valdi ekki hættu á íkviknun og rýming frá klefunum sé örugg. Tryggja skal næga loftræsingu og að ekki sé eld-, sprengi- eða eitrunarhætta í kyndiklefum. Tryggja skal fullnægjandi aðkomu til viðgerða og hreinsunar. Við kyndiklefa skal vera handslökkvitæki af viðurkenndri gerð. Kyndiklefi skal aðgengilegur utan frá.
 
-Hitakatlar skulu vera í sérstökum kyndiklefa EI 60 með klæðningum í flokki 1. Almennt skal gengið utan frá inn í kyndiklefa. Í öðrum húsum en sérbýlishúsum þar sem innangengt er í kyndiklefa skulu hurðir vera EI2 60-CSm A2-s1,d0 og opnast inn í klefann. Á klefanum skulu þá einnig vera útidyr sem opnast út. Tryggja skal fullnægjandi aðkomu til viðgerða og hreinsunar.
-
-Kyndiklefar skulu vera við útvegg með opnanlegum glugga og ólokanlegri útiloftrist til þess að tryggja nægilegt ferskt loftstreymi vegna hitamyndunar og bruna í kynditæki. Þar skal vera niðurfall og skolkrani. Við kyndiklefa skal vera handslökkvitæki af viðurkenndri gerð.
-
-Yfirborðshiti brennanlegra byggingarefna má ekki verða hærri en 80°C vegna leiðni eða geislunar frá kynditækjum.
+Viðmiðunarreglur: Hitakatlar skulu vera í sérstökum kyndiklefa minnst EI 60 með klæðningum í flokki 1. Í öðrum húsum en sérbýlishúsum þar sem innangengt er í kyndiklefa skulu hurðir vera EI2 60-CSm A2-s1,d0 og opnast inn í klefann. Á klefanum skulu þá einnig vera útidyr sem opnast út. Kyndiklefar skulu vera við útvegg með opnanlegum glugga og ólokanlegri útiloftrist til þess að tryggja nægilegt ferskt loftstreymi vegna hitamyndunar og bruna í kynditæki. Þar skal vera niðurfall og skolkrani.
 
 9.6.4. gr. Olíugeymar og olíuskiljur.
 
-Olíugeymar skulu vera úr endingargóðum efnum og þannig frágengnir að ekki sé hætta á slysum eða olíumengun. Þeir skulu vera ryðvarðir eftir því sem við á og þannig frágengnir að ekki sé hætta á slysum eða olíumengun. Olíugeyma skal staðsetja utanhúss þannig að ekki sé hætta á að eldur geti borist í þá frá húsum eða vegna starfsemi eða geymslu brennanlegra efna á lóð. Á milli olíugeymis og kynditækis skal vera öryggisloki sem lokar fyrir olíurennsli við eldsvoða eða óheft rennsli. Olíuskiljur skulu staðsettar þannig að eldur geti ekki borist í þær frá húsum eða starfsemi á lóð og að útloftun frá þeim valdi ekki hættu.
+Olíugeymar skulu vera úr endingargóðum efnum og þannig frágengnir að ekki sé hætta á slysum eða olíumengun. Olíugeyma skal staðsetja þannig að ekki sé hætta á að eldur geti borist í þá frá mannvirkjum eða vegna starfsemi eða geymslu brennanlegra efna á lóð. Á milli olíugeymis og kynditækis skal vera öryggisloki sem lokar fyrir olíurennsli við eldsvoða eða óheft rennsli. Olíuskiljur skulu staðsettar þannig að eldur geti ekki borist í þær frá mannvirkjum eða starfsemi á lóð og að útloftun frá þeim valdi ekki hættu.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um frágang og staðsetningu olíugeyma og olíuskilja að höfðu samráði við Umhverfisstofnun.
 
@@ -3952,77 +3867,85 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.6. gr. Reykháfar.
 
-Reykháfar bygginga skulu vera úr óbrennanlegum efnum, vörðum gegn tæringu og skal stærð þeirra miðast við að bruni í eldstæði verði eðlilegur, virkni fullnægjandi og reykhiti verði innan eðlilegra marka. Staðsetning og frágangur skal vera með þeim hætti að ekki sé hætta á að það kvikni í aðliggjandi byggingarhlutum. Óaðgengilegir reykháfar skulu þannig gerðir að yfirborðshiti á úthlið þeirra eða brennanlegra byggingarefna verði ekki hærri en 80°C. Aðgengilega og snertanlega reykháfa skal hitaeinangra til varnar húðbruna þannig að hitastig verði ekki hærra en 60°C. Allir reykháfar skulu búnir stillanlegu súgspjaldi og sótlúgu.
+Meginreglur: Reykháfar bygginga skulu vera úr óbrennanlegum efnum, vörðum gegn tæringu og skal stærð þeirra miðast við að bruni í eldstæði verði eðlilegur, virkni fullnægjandi og reykhiti verði innan eðlilegra marka. Staðsetning og frágangur skal vera með þeim hætti að ekki sé hætta á að það kvikni í aðliggjandi byggingarhlutum. Yfirborð reykháfs skal vera aðgengilegt til eftirlits og viðgerða og skal lengdarþensla vera óhindruð. Þverskurðarflatarmál skal vera óbreytt frá botni til topps. Reykháfar skulu aðgengilegir til hreinsunar. Þéttleika samsettra reykháfa skal staðfesta með þrýstiprófun. Reykháfar skulu ná flokkun G samkvæmt ÍST EN 13501-2.
 
-Yfirborð reykháfs skal vera aðgengilegt til eftirlits og viðgerða og skal lengdarþensla vera óhindruð. Þverskurðarflatarmál skal vera óbreytt frá botni til topps.
-
-Reykháfar skulu gerðir í samræmi við ÍST EN 1443, ÍST-EN 15287-1 eða ÍST EN 15287-2. Þversnið reykops skal ákvarða eftir ÍST EN 13384-1, 13384-2 og 13384-3. Þéttleika samsettra reykháfa skal staðfesta með þrýstiprófun. Reykháfar skulu ná flokkun G samkvæmt ÍST EN 13501-2.
+Viðmiðunarreglur: Óaðgengilegir reykháfar skulu þannig gerðir að yfirborðshiti á úthlið þeirra eða brennanlegra byggingarefna verði ekki hærri en 80°C. Aðgengilega og snertanlega reykháfa skal hitaeinangra til varnar húðbruna þannig að hitastig verði ekki hærra en 60°C. Allir reykháfar skulu búnir stillanlegu súgspjaldi og sótlúgu. Reykháfar skulu gerðir í samræmi við ÍST EN 1443, ÍST EN 15287-1 eða ÍST EN 15287-2. Þversnið reykops skal ákvarða eftir ÍST EN 13384-1, 13384-2 og 13384-3
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um reykháfa og hreinsun þeirra.
 
 9.6.7. gr. Sorpgeymslur.
 
-Sorpgeymslur skulu vera sérstakt brunahólf, minnst EI 60, og skal eingöngu vera gengið í þær utan frá eða úr bílgeymslu með úðakerfi, enda sé sorpgeymslan einnig varin með úðakerfinu.
+Meginreglur: Sorpgeymslur skulu ekki valda aukinni brunahættu í byggingum.
+
+Viðmiðunarreglur: Sorpgeymslur skulu vera sérstakt brunahólf, minnst EI 60.
 
 9.6.8. gr. Veggir, loft og fastar innréttingar.
 
-Kröfur til yfirborðsflokkunar byggingarefna skulu taka mið af þeirri hættu sem þau geta skapað vegna reykmyndunar og útbreiðslu elds.
+Meginreglur: Eftirfarandi meginreglur gilda um byggingarefni í veggi, loft og fastar innréttingar:
 
-Efni í veggjum, loftum og föstum innréttingum mannvirkja skulu hafa þá brunaeiginleika að erfitt sé að kveikja í þeim, þau breiði hægt út eld og myndi takmarkaðan hita og reyk við bruna. Þau skulu ekki formbreytast við takmarkaðan bruna eða falla niður eða á annan hátt auka hættu fyrir fólk.
+- Kröfur til yfirborðsflokkunar byggingarefna skulu taka mið af þeirri hættu sem þau geta skapað vegna reykmyndunar og útbreiðslu elds.
 
-Loft- og veggklæðningar innanhúss skulu vera í flokki 1 nema í notkunarflokki 3 þar sem nota má klæðningu í flokki 2 í allt að tveggja hæða húsum. Veggklæðningar í sal í notkunarflokki 2 sem er minni en 100 m² mega vera í flokki 2.
+- Byggingarefni skulu hafa þá brunaeiginleika að erfitt sé að kveikja í þeim, þau breiði hægt út eld og myndi takmarkaðan hita og reyk við bruna. Þau skulu ekki formbreytast við takmarkaðan bruna, falla niður eða á annan hátt auka hættu fyrir fólk eða dýr.
 
-Niðurhengd loft skulu vera úr efnum sem uppfylla kröfu um B-s1,d0, einnig upphengikerfi. Allir brunahólfandi veggir skulu ná upp í gegnum loftið að yfirliggjandi hæðaskilum eða þaki.
+- Í flóttaleiðum bygginga skulu byggingarefni aðeins hafa mjög takmörkuð áhrif á brunahættu.
 
-Vegg- og loftfletir ofan við niðurhengt loft skulu vera skv. kröfum sem gilda fyrir viðkomandi rými. Loftklæðning er skilgreind sem niðurhengt loft ef milli efra borðs loftklæðningar og yfirliggjandi hæðaskila eða þaks er samhangandi holrými sem er meira en 1 m³ að stærð og mesta hæð þess er meiri en 40 mm.
+- Vegg- og loftfletir ofan við niðurhengd loft skulu vera skv. kröfum sem gilda fyrir viðkomandi rými. Allir brunahólfandi veggir skulu ná upp í gegnum slík loft að yfirliggjandi hæðaskilum eða þaki.
 
-Hljóðeinangrunarbúnaður sem hengdur er neðan á loft skal að öllu leyti vera úr efnum sem uppfylla kröfu um B-s1,d0.
+- Byggingarefni sem ekki nær að uppfylla kröfur til flokks D-s2,d0 má ekki nota óvarið í byggingar og skal það varið með klæðningu í flokki 1.
 
-Sé hætta á að hitastig byggingarefna fari yfir 80°C skal að lágmarki nota efni í flokki A2-s1,d0.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um byggingarefni í veggi, loft og fastar innréttingar:
 
-Óheimilt er að nota byggingarefni sem ekki uppfylla kröfu um D-s2,d0 sem fasta loft- eða veggskreytingu.
+- Loft- og veggklæðningar innanhúss skulu vera í flokki 1, K210 B-s1,d0. Nota má klæðningu í flokki 2 í allt að tveggja hæða húsum í notkunarflokki 3. Veggklæðningar mega jafnframt vera í flokki 2 í mannvirkjum í notkunarflokki 1, minni en 200 m², og í sölum, minni en 100 m², í mannvirkjum í notkunarflokki 2.
 
-Byggingarefni sem ekki nær að uppfylla kröfur til flokks D-s2,d0 má ekki nota óvarið í byggingar og skal það varið með klæðningu í flokki 1.
+- Bílgeymslur við íbúðarhús í notkunarflokki 3 skulu vera með loft- og veggklæðningum í flokki 1.
 
-9.6.9. gr. Klæðningar á loftum og veggjum í flóttaleiðum.
+- Niðurhengd loft og upphengikerfi skulu vera úr efnum sem uppfylla kröfu um B-s1,d0.
 
-Í flóttaleiðum bygginga skulu byggingarefni aðeins hafa mjög takmörkuð áhrif á brunahættu.
+- Hljóðeinangrunarbúnaður sem hengdur er neðan á loft skal vera úr efnum sem uppfylla kröfu um B-s1,d0.
 
-Yfirborð vegg- og loftflata skal minnst vera í flokki 1, K210 B-s1,d0.
+- Sé hætta á að hitastig byggingarefna fari yfir 80°C skal að lágmarki nota efni í flokki A2-s1,d0.
 
-9.6.10. gr. Gólfefni.
+- Óheimilt er að nota sem fasta loft- eða veggskreytingu byggingarefni sem ekki uppfylla kröfu um D-s2,d0.
 
-Gólfefni í byggingum skulu hafa mjög takmörkuð áhrif á brunahættu.
+9.6.9. gr. Gólfefni.
 
-Gólfefni á flóttaleiðum skal vera í flokki Dfl-s1. Gólfefni í stigahúsum 3 skulu vera í flokki A1fl. Gólfefni í stigahúsum 1 og 2 í notkunarflokki 3 skulu vera í flokki Cfl-s1. Gólfefni í rýmum með mikla eldhættu, í kyndiklefum og annarsstaðar þar sem unnið er með eldfim efni skulu vera í flokki A1fl og þannig gerð að ekki sé hætta á neistamyndun t.d. vegna stöðurafmagns.
+Meginreglur: Gólfefni í byggingum skulu hafa mjög takmörkuð áhrif á brunahættu. Gólfefni í stigahúsum 3 skulu vera í flokki A1fl. Gólfefni í rýmum með mikla eldhættu, í kyndiklefum og annars staðar þar sem unnið er með eldfim efni skulu vera í flokki A1fl og þannig gerð að ekki sé hætta á neistamyndun, t.d. vegna stöðurafmagns.
 
-9.6.11. gr. Röraeinangrun.
+Viðmiðunarreglur: Gólfefni skal vera í flokki Dfl-s1. Gólfefni í stigahúsum 1 og 2 í notkunarflokki 3 skulu vera í flokki Cfl-s1.
 
-Röraeinangrun í byggingum skal ekki auka brunahættu umfram aðrar klæðningar í rýminu.
+9.6.10. gr. Brunaeiginleikar einangrunar.
 
-Röraeinangrun skal almennt vera úr óbrennanlegum efnum, A2L-s1,d0. Ef einungis er um að ræða röraeinangrun með litlu yfirborði, sem hefur ekki teljandi áhrif á brunahættu í rýminu, má nota röraeinangrun sem uppfyllir eftirfarandi skilyrði:
+Meginreglur: Röraeinangrun í byggingum skal ekki auka brunahættu umfram aðrar klæðningar í rýminu. Einangrunarefni húsa og tæknibúnaðar skal vera óbrennanlegt nema í eftirtöldum rýmum eða með eftirfarandi undantekningum:
+
+- Undir steyptum gólfplötum á fyllingu.
+
+- Í útveggjum á undirlagi úr steinsteypu eða öðru jafngóðu óbrennanlegu efni þar sem einangrunin er klædd af með klæðningu í flokki 1 sem liggur þétt að einangruninni. Ekkert holrúm má vera í slíkum vegg.
+
+- Nota má stálklæddar húseiningar sem uppfylla ákvæði ÍST EN 14509 með brennanlegri einangrun í þök og veggi einnar hæðar húsa í notkunarflokkum 1 og 2 þar sem rökstutt er að slíkt sé talið hættulítið. Slíkar einingar skulu uppfylla að lágmarki flokk C-s2,d0 og mega ekki vera með einangrun sem bráðnar við hita.
+
+- Nota má brennanlega einangrun ofan á steypta þakplötu utanhúss enda komi þakklæðning í flokki B(roof) (t2) ofan á einangrunina. Brennanlega einangrun má ekki nota í léttbyggð þök eða veggi eða óvarða ofan á steypta loftplötu að þakrými.
+
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunaeiginleika einangrunar:
+
+- Röraeinangrun skal vera úr óbrennanlegum efnum, A2L-s1,d0. Yfir niðurhengdum loftum í byggingum skal nota röraeinangrun í flokki BL-s1,d0.
+
+- Ef einungis er um að ræða röraeinangrun með litlu yfirborði, sem hefur ekki teljandi áhrif á brunahættu í rýminu, má nota röraeinangrun sem uppfyllir eftirfarandi skilyrði:
 
 - BL-s1,d0 þegar yfirborð í næsta nágrenni uppfyllir kröfuna B-s1,d0 (klæðning í flokki 1).
 
-- DL-s2, d0 þegar yfirborð í næsta nágrenni uppfyllir kröfuna D-s2,d0 (klæðning í flokki 2).
+- DL-s2,d0 þegar yfirborð í næsta nágrenni uppfyllir kröfuna D-s2,d0 (klæðning í flokki 2).
 
-Röraeinangrun sem nær ekki flokki DL-s2, d0 má ekki nota óvarða í byggingum og skal hún varin með klæðningu í flokki 1 eða 2 eftir aðstæðum.
+- Röraeinangrun sem nær ekki flokki DL-s2,d0 má ekki nota óvarða í byggingum og skal hún varin með klæðningu í flokki 1 eða 2 eftir aðstæðum.
 
-Yfir niðurhengdum loftum í byggingum skal að jafnaði nota einangrun í flokki BL-s1, d0.
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.6.12. gr. Brunahólfun.
+9.6.11. gr. Brunahólfun.
 
-Byggingum skal skipt í brunahólf þannig að flóttaleiðir séu tryggðar og útbreiðsla elds sé takmörkuð. Þegar lagnir liggja í gegnum brunahólfun skal tryggja að brunamótstaða þéttingar sé að lágmarki jöfn brunamótstöðu hólfunar. Heimilt er að nota brunaöryggiskerfi í staðinn fyrir brunahólfun þar sem brunhönnun sýnir að slíkt sé ásættanlegt.
+Meginreglur: Byggingum skal skipt í brunahólf þannig að flóttaleiðir séu tryggðar og útbreiðsla elds sé takmörkuð. Brunahólf í byggingum skulu uppfylla viðeigandi kröfur um einangrun og heilleika. Þegar lagnir liggja í gegnum brunahólf skal tryggja að brunamótstaða þéttingar sé að lágmarki jöfn brunamótstöðu brunahólfsins. Heimilt er að nota brunaöryggiskerfi í staðinn fyrir brunahólfun þar sem brunhönnun sýnir að slíkt sé ásættanlegt. Gera skal ráðstafanir til að eldur geti ekki borist meðfram brunahólfandi veggjum. Þar sem brunahólfandi veggur gengur að útvegg eða þaki skal brunahólfun ávallt ná út að ystu vegg- og þakklæðningum eða út í gegnum þær. Byggingum skal skipta þannig að rými með mikilli brunaáhættu og/eða miklu brunaálagi myndi aðskilin brunahólf.
 
-Byggingum skal skipta þannig að rými með mikilli brunaáhættu eða miklu brunaálagi myndi aðskilin brunahólf.
+Viðmiðunarreglur: Rými bygginga þar sem unnið er með eld eða eldfimar vörur skulu vera sjálfstæð brunahólf. Sé ekki annað tekið fram skal brunamótstaða brunahólfs eigi vera lakari en 60 mínútur hvað varðar heilleika og einangrun, þ.e. EI 60. Eitt brunahólf má að jafnaði ekki ná til fleiri en tveggja hæða nema í stigahúsum, sérbýlishúsum í notkunarflokki 3 og opnum bílgeymsluhúsum og ekki fleiri en þriggja hæða í verslunum í notkunarflokki 2 nema fyrir liggi brunahönnun. Meginbrunahólfun bygginga skal hafa brunamótstöðu í samræmi við töflu 9.06.
 
-Rými bygginga þar sem unnið er með eld eða eldfimar vörur, skulu vera sjálfstæð brunahólf.
-
-Eitt brunahólf má ekki ná til fleiri en tveggja hæða nema í stigahúsum, sérbýlishúsum í notkunarflokki 3 og opnum bílgeymsluhúsum og ekki fleiri en þriggja hæða í verslunum í notkunarflokki 2 nema fyrir liggi brunahönnun.
-
-Brunahólfandi veggir bygginga skulu hafa brunamótstöðu í samræmi við töflu 9.07. Gera skal ráðstafanir til að eldur geti ekki borist meðfram brunahólfandi veggjum. Hurðir í brunahólfandi veggjum skulu vera í samsvarandi flokki og veggurinn.
-
-Tafla 9.07 Lágmarksbrunamótstaða brunahólfandi veggja.
+Tafla 9.06 Lágmarksmótstaða meginbrunahólfunar.
 
 Hæð bygginga Brunamótstaða eftir brunaálagi (MJ/m²)
 
@@ -4030,87 +3953,21 @@ Hæð bygginga Brunamótstaða eftir brunaálagi (MJ/m²)
 
 Þrjár hæðir eða fleiri EI 90 EI 120 EI 180
 
-Ein til tvær hæðir EI 60 EI 90 EI 120
+Ein til tvær hæðir EI 90 EI 90 EI 120
 
-Í byggingum með sjálfvirku úðakerfi má brunahólfun lækka um einn flokk.
-
-9.6.13. gr. Loftræsikerfi.
-
-Loftræsikerfi skal þannig hannað og frá því gengið að það rýri ekki brunahólfun byggingar né stuðli að eld- og reykútbreiðslu við bruna.
-
-Þegar brunavarnir loftræsikerfa eru ákvarðaðar skv. almennum ákvæðum þessarar reglugerðar er heimilt að beita ákvæðum staðalsins DS 428 eða annarra staðla sem Mannvirkjastofnun samþykkir og samrýmast reglum þessarar greinar. Í loftrásum og einangrun þeirra skal vera óbrennanlegt efni, A2-s1,d0. Sú krafa gildir ekki fyrir loftsíur, reimar, raflagnir o.þ.h. Í einbýlishúsum mega stokkar í útsogum vera í flokki E nema útsog frá eldhúsum sem skal vera EI 30 A2-s1,d0.
-
-Loftrásir, ætlaðar til að flytja eim frá veitingastöðum eða öðrum byggingum með starfsemi þar sem steiking matvæla eða sambærileg matseld fer fram, skulu vera með heilsoðnum samsetningum og ganga órofnar upp fyrir þak eða beint út um útvegg þar sem slíkt þykir henta. Þær skulu vera EI 60 A2-s1,d0 og þannig gerðar að auðvelt sé að hreinsa þær. Þær skulu hafa viðeigandi eldvarnarbúnað og fitugildrur.
-
-Loftstokkur í brunaflokki EI 30 skal bera fyrirhugað álag en að lágmarki 500 N og vera R 30. Loftstokkur í flokki EI 60 skal bera fyrirhugað álag en að lágmarki 1.000 N og vera R 60 undir samsvarandi brunaáraun. Festingar skulu uppfylla ákvæði ÍST EN 12236.
-
-Innan lagnastokks skal loftræsistokkur einangraður EI 30 frá brennanlegum rörum og rafköplum.
-
-Loftræsiherbergi í byggingum skal vera brunahólf EI 60 með EI2 30-Sm hurðum.
-
-Loftblásarar sem eru hluti brunavarna mannvirkja skulu þola þann hita sem þeir verða fyrir á brunatímanum.
-
-Bruna- og reyklokur í loftræsikerfum skulu vera með bilunarviðvörun. Lokur skulu vera í samræmi við ÍST EN 15650 og skulu lokast sjálfvirkt innan þess tíma sem nauðsynlegur er til að þær uppfylli kröfur 1. mgr. Hafa skal gaumlúgu við allar lokur.
-
-Allar brunavarnir loftræsikerfa skulu búnar varaafli sem heldur þeim virkum hvort sem straumrof orsakast af bruna eða öðrum orsökum.
-
-Þegar loftræsikerfi er brunatæknilega hannað, t.d. með blásurum í gangi eða þrýstingsjöfnun, skal sýna fram á með útreikningum að markmið 1. mgr. séu uppfyllt. Taka skal tillit til aukins hita og þrýstings vegna elds.
-
-Fyrir notkunarflokka 3, 4, 5 og 6 sem og flóttaleiðir og örugg svæði skal miða við að reykur sé mest 1% af rúmmáli viðkomandi rýma. Fyrir notkunarflokka 1 og 2 skal miða við að reykur sé mest 5% af rúmmáli viðkomandi rýma.
+Í byggingum með sjálfvirku úðakerfi má í brunahönnun lækka brunahólfun um einn flokk.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.6.14. gr. Brunamótstaða hurða og hlera.
+9.6.12. gr. Brunahólfun stærri bygginga.
 
-Hurðir og hlerar í brunahólfandi skilum bygginga skulu þannig útfærðir að þeir auki ekki líkur á eld- og reykútbreiðslu. Taka skal tillit til öryggis fólks og dýra við ákvörðun á kröfum til brunahólfandi skila.
+Meginreglur: Stærri byggingar skulu hólfaðar niður í brunahólf til að tryggja flóttaleiðir og koma í veg fyrir útbreiðslu elds. Hámarksstærð brunahólfa ræðst af brunaálagi og brunavörnum byggingar og möguleika slökkviliðs til björgunar og slökkvistarfa.
 
-Brunamótstaða brunahólfandi hurða, hlera og glugga í byggingum skal að jafnaði vera sú sama og byggingarhlutans sem þeir eru í. Í húsum með úðakerfi eða þar sem brunaálag er lægra en 200 MJ/m² má nota hurðir og hlera með minni brunamótstöðu og án einangrunar en brunamótstaðan skal þó ekki lækka um meira en 30 mín og aldrei vera minni en E 30-Sm. Ekki er heimilt að beita þessari lækkun í notkunarflokkum 2, 5 og 6.
+Viðmiðunarreglur: Hámarksstærð meginbrunahólfa skal ekki vera meiri en er tilgreint í töflu 9.07. Stærð bygginga í töflunni tekur til samanlagðs flatarmáls allra hæða sem eru í brunahólfinu.
 
-Hurðir að stigahúsum bygginga skulu vera reykþéttar í flokki Sm. Hurðir í og sem liggja að flóttaleiðum skulu vera sjálflokandi nema hurðir sem almennt eru læstar, s.s. að tækjaklefum og vélarrými lyftu. Hurðir að lyftum skulu vera EI 30-CSa.
+Tafla 9.07 Hámarksstærð meginbrunahólfa í byggingum.
 
-Sjálflokandi hurðum bygginga má halda í opinni stöðu með segulgripum ef þau eru tengt sjálfvirku brunaviðvörunarkerfi með reykskynjurum.
-
-9.6.15. gr. Þakrými.
-
-Þakrými skal þannig frágengið að eldur nái ekki að breiðast út um bygginguna um þakrýmið. Þakrými sem er samfellt yfir fleiri en eitt brunahólf skal vera sjálfstætt brunahólf.
-
-Brunamótstaða veggja og lofta næst ónotuðu þakrými bygginga skal minnst vera EI 30. Ónotuðu þakrými skal skipta í brunahólf EI 60, ekki stærra en 500 m² hvert.
-
-9.6.16. gr. Vörn gegn útbreiðslu elds frá lægra liggjandi þaki.
-
-Vörn skal vera gegn eldsútbreiðslu frá lægra liggjandi þaki byggingar, ef krafa er um brunatæknilegan aðskilnað milli brunahólfa.
-
-Þegar mismunandi háar byggingar eru sambyggðar skal þak lægri byggingarinnar vera a.m.k. REI 60 á 6,0 m breiðu bili við þá hærri, mælt lárétt frá henni, nema eldvarnarveggur sé fyrir ofan lægri bygginguna og að lágmarki 6,0 m til hvorrar hliðar.
-
-9.6.17. gr. Kröfur vegna svalaskýla.
-
-Þar sem sett er upp svalaskýli má það ekki rýra gildi svalanna sem flóttaleiðar eða rýra brunahólfun byggingar. Brunahólfandi veggur milli tveggja svalaskýla skal hafa sömu brunamótstöðu og veggurinn sem aðskilur brunahólfin að öðru leyti.
-
-Þegar svölum er lokað með einföldum glerskífum sem unnt er að opna að lágmarki 85% á einfaldan hátt er ekki krafist sérstakra ráðstafana vegna eldvarna enda sé búnaðurinn samþykktur af Mannvirkjastofnun.
-
-Þegar svölum er lokað með föstum byggingarhluta með opnanlegum gluggum gildir eftirfarandi:
-
-- Í fjölbýlishúsi þar sem setja á svalaskýli skulu hurðir íbúða að stigahúsi vera EI2 30- CSm, eða EI2 60-CSm þar sem þess er krafist og að kjallara.
-
-- Milli svalaskýlis og íbúðar skal vera reykþéttur byggingarhluti (útveggur) og er óheimilt að fjarlægja hann eða opna á annan hátt á milli íbúðar og svalaskýlis.
-
-- Í opnanlega glugga á svalaskýli skal nota hert öryggisgler (perlugler).
-
-- Opnanlegir gluggar á svalaskýlum skulu vera rennigluggar eða hliðarhengdir gluggar og skal stærð þeirra vera ákvörðuð þannig að svalaskýlið rýri ekki gildi svalanna sem flóttaleiðar úr bruna. Samanlögð stærð opnanlegu glugganna skal að lágmarki vera 2,0 m² og minnsta kantmál ops 1,0 m. Hæð upp í neðri brún ops skal uppfylla ákvæði um hæð handriða á veggsvölum. Opnunarbúnaður skal vera samþykktur af Mannvirkjastofnun.
-
-- Þegar sett eru svalaskýli getur slökkviliðsstjóri gert auknar kröfur um björgunarsvæði eða aðrar ráðstafanir til björgunar.
-
-- Breytingum sem gera þarf á byggingu vegna brunavarna skal vera lokið áður en hafist er handa við byggingu svalaskýlis.
-
-9.6.18. gr. Brunahólfun stærri bygginga.
-
-Stærri byggingar skulu hólfaðar niður í brunahólf til að tryggja flóttaleiðir og koma í veg fyrir útbreiðslu elds. Hámarksstærð brunahólfa ræðst af brunaálagi og brunavörnum byggingar og möguleika slökkviliðs til björgunar og slökkvistarfa.
-
-Hámarksstærð brunahólfa er tilgreind í töflu 9.08. Stærð bygginga í töflunni tekur til samanlagðs flatarmáls allra hæða sem eru í brunahólfinu.
-
-Tafla 9.08 Hámarksstærð EI 90 brunahólfa í byggingum.
-
-Varnir Hámarksstærð brunahólfa eftir brunaálagi
+Varnir Hámarksstærð eftir brunaálagi
 
 < 800 MJ/m² > 800 MJ/m²
 
@@ -4120,235 +3977,327 @@ Reyklosun, sjálfvirkt brunaviðvörunarkerfi og sjálfvirkt vatnsúðakerfi 10.
 
 Brunahönnun og áhættugreining Ekkert hámark Ekkert hámark
 
-9.6.19. gr. Brunahólfun – varnir í notkunarflokki 1.
+9.6.13. gr. Brunamótstaða hurða, hlera og glugga.
 
-Stærð brunahólfa í skrifstofuhúsnæði í notkunarflokki 1 má ekki vera meiri en 600 m² sé hús meira en ein hæð, en 1.200 m² í einnar hæðar húsi. Sé sett upp sjálfvirkt brunaviðvörunarkerfi má tvöfalda hámarksstærðir rýma.
+Meginreglur: Hurðir og hlerar í brunahólfandi skilum bygginga skulu þannig útfærðir að þeir auki ekki líkur á útbreiðslu elds og reyks. Taka skal tillit til öryggis fólks og dýra við ákvörðun á kröfum til brunahólfandi skila. Sjálflokandi hurðum bygginga má halda í opinni stöðu með segulgripum ef þau eru tengd sjálfvirku eða sjálfstæðu brunaviðvörunarkerfi með reykskynjurum. Lyftur skulu þannig hannaðar og frá þeim gengið að þær rýri hvorki brunahólfun byggingar né stuðli að útbreiðslu elds og reyks við bruna.
 
-Gripahús í notkunarflokki 1 skal vera sérstakt brunahólf EI 60 með EI2 30-CS hurð að öðrum rýmum. Sé gripahús stærra en 200 m² skal það aðskilið frá hlöðu, vélageymslu og verkstæði með eldvarnarvegg REI 120-M. Hurð skal vera EI2 60-C. Í súgþurrkunarklefa má aðeins vera blásari og það sem honum fylgir. Loftstokk frá blásara skal vera hægt að loka með hlera E 60 þannig að hægt sé að fyrirbyggja að eldur í hlöðu fái loft frá honum.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-9.6.20. gr. Brunahólfun – varnir í notkunarflokki 2.
-
-Leiksvið í mannvirki í notkunarflokki 2 sem er stærra en 100 m² skal vera hægt að skilja frá áhorfendasal með stáltjaldi sem renna má niður á stuttum tíma. Tjaldið skal varið með úðakerfi.
-
-Leiksvið skal hafa reykræsibúnað á þaki eða uppi við þak. Opnunarflatarmál skal vera a.m.k. 10% af gólffleti. Reykræsilúgum skal vera hægt að stjórna frá leiksviðsgólfi og frá aðkomu slökkviliðs.
-
-Leiksvið sem er með sjálfvirkt vatnsúðakerfi í lofti þarf ekki að vera sérstakt brunahólf.
-
-Veggklæðningar í minni samkomusölum í notkunarflokki 2 en 100 m² mega vera í flokki 2.
-
-Samkomusalur í notkunarflokki 2 skal vera sjálfstætt brunahólf EI 60 skilið með EI2 30-CSm hurðum frá öðrum rýmum. Þegar leyft er að hafa opið á milli salar og eldhúss skal gera auknar brunavarnir í eldhúsinu, s.s. að setja sjálfvirkt slökkvikerfi í eldunaraðstöðu.
-
-Samkomusalur í notkunarflokki 2 í einnar hæðar húsi má vera stærri en 1.500 m² ef salurinn afmarkast á tvo eða fleiri vegu af útveggjum og er skilinn frá öðrum hlutum hússins með hurðum EI2 30-CSm.
-
-Ef verslunarhús í notkunarflokki 2 er meira en ein hæð þá má hvert EI 90 brunahólf ekki vera stærra en 1.000 m², en 2.000 m² í einnar hæðar húsi. Ekki má vera opið á milli fleiri en þriggja hæða í verslunarhúsi, að kjallara meðtöldum.
-
-Hver skólastofa í notkunarflokki 2 með samliggjandi hópherbergi skal vera sjálfstætt brunahólf, a.m.k. EI 60. Hurðir að gangi og öðrum herbergjum skulu vera a.m.k. EI2 30-CS.
-
-Ekki mega vera dyr á milli skólastofu og stigahúss. Brunahólf EI 90 sem inniheldur skólastofur má ekki vera stærra en 600 m². Í einnar hæðar húsum má það þó vera 1.200 m².
-
-Skólastofur í notkunarflokki 2, þar sem sérstök eldhætta er, skulu hafa tvennar óháðar útgöngudyr.
+Viðmiðunarreglur: Brunamótstaða brunahólfandi hurða, hlera og glugga í byggingum skal vera sú sama og byggingarhlutans sem þeir eru í. Taka má tillit til brunaálags t.d. vegna brunahólfunar að göngum og rýmum með lágu brunaálagi með tækniskiptum eða rökstuðningi í brunahönnun. Í byggingum með úðakerfi eða þar sem brunaálag er lægra en 200 MJ/m² má nota hurðir og hlera með minni brunamótstöðu og án einangrunar en brunamótstaðan skal þó ekki lækka um meira en 30 mínútur og aldrei vera minni en E 30-Sm. Hurðir að stigahúsum bygginga skulu vera reykþéttar í flokki Sm. Hurðir í og sem liggja að flóttaleiðum skulu vera sjálflokandi nema hurðir sem almennt eru læstar, s.s. að tækjaklefum og vélarrými lyftu.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.6.21. gr. Brunahólfun – varnir í notkunarflokki 3.
+9.6.14. gr. Brunavarnir í loftræsikerfum.
 
-Brunahólfun mannvirkja í notkunarflokki 3 skal þannig útfærð að líkur á útbreiðslu elds og reyks séu takmarkaðar og litlar líkur á útbreiðslu elds frá öðrum rýmum að íbúðum.
+Meginreglur: Eftirfarandi meginreglur gilda um brunavarnir í loftræsikerfum:
 
-Dyr á milli íbúðar og bílskúrs í notkunarflokki 3 skal vera EI2 60-C5Sm. Heimilt er að slíkar dyr sé EI2 30-C5Sm ef þær opnast inn í millirými, svo sem geymslu, þvottahús eða anddyri sem hefur hurð að íbúð.
+- Loftræsikerfi skal þannig hannað og frá því gengið að það rýri hvorki brunahólfun byggingar né stuðli að útbreiðslu elds og reyks við bruna.
 
-Brunahólfun milli íbúða og að sameign í notkunarflokki 3 skal vera EI 90. Hæðarskil skulu vera a.m.k. REI 90.
+- Í loftrásum skal vera óbrennanlegt efni, A2-s1,d0. Sú krafa gildir ekki fyrir loftsíur, reimar, raflagnir o.þ.h.
 
-Sambyggðum fjölbýlishúsum í notkunarflokki 3 skal skipta með eldvarnarveggjum REI 120–M þannig að ekki sé stærra botnflatarmál á milli slíkra veggja en 600 m². Þetta gildir óháð annarri brunahólfun.
+- Loftrásir, ætlaðar til að flytja eim frá veitingastöðum eða öðrum byggingum með starfsemi þar sem steiking matvæla eða sambærileg matseld fer fram, skulu vera með heilsoðnum samsetningum og ganga órofnar út. Þær skulu vera EI 30 B-s1,d0 og þannig gerðar að auðvelt sé að hreinsa þær. Þær skulu hafa viðeigandi eldvarnarbúnað og fitugildrur.
 
-Brunahólfun milli íbúðar og bílskúrs í sérbýlishúsum í notkunarflokki 3 skal vera EI 60.
+- Loftblásarar sem eru hluti brunavarna mannvirkja skulu þola þann hita sem þeir verða fyrir á brunatímanum.
 
-Innanhússklæðningar í allt að 200 m² brunahólfum mannvirkja í notkunarflokki 3 mega vera í flokki 2 í allt að tveggja hæða húsum.
+- Bruna- og reyklokur í loftræsikerfum skulu vera með bilunarviðvörun og skulu lokast sjálfvirkt innan þess tíma sem nauðsynlegur er til að þær uppfylli kröfur 1. tölul. Hafa skal gaumlúgu við allar lokur.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+- Allar brunavarnir loftræsikerfa skulu búnar varaafli sem heldur þeim virkum hvort sem straumrof orsakast af bruna eða öðrum orsökum.
 
-9.6.22. gr. Brunahólfun – varnir í notkunarflokki 4.
+- Þegar loftræsikerfi er brunatæknilega hannað, t.d. með blásurum í gangi eða þrýstingsjöfnun, skal sýna fram á með útreikningum að markmið 1. tölul. séu uppfyllt. Taka skal tillit til aukins hita og þrýstings vegna elds.
 
-Brunahólfun milli gistiherbergja í notkunarflokki 4, innbyrðis og að sameiginlegum rýmum, skal vera EI 60 með hurðum EI2 30-CSm nema þar sem 10 manns eða færri gista.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunavarnir í loftræsikerfum:
 
-Hvert gistiherbergi eða gistirými í notkunarflokki 4, með tilheyrandi forstofu og snyrtiherbergi, skal mynda sjálfstætt brunahólf EI 60 með EI2 30-CSm hurð fram á gang. Ef innangengt er úr gistirými í eitt eða fleiri nærliggjandi herbergi, sem hafa dyr út á gang, skulu þau hvert um sig mynda brunahólf. Hurð á milli slíkra herbergja skal vera EI2 30-CSm.
+- Heimilt er að beita þeim ákvæðum staðalsins DS 428 eða annarra staðla sem Mannvirkjastofnun samþykkir og samrýmast meginreglum þessarar greinar. Í einbýlishúsum mega stokkar í útsogum vera í flokki E nema útsog frá eldhúsum sem skal vera EI 30 A2-s1,d0.
 
-Ekki mega vera dyr á milli gistiherbergis eða gistirýmis og stigahúss í mannvirkjum í notkunarflokki 4.
+- Innan lagnastokks skal loftræsistokkur einangraður EI 30 frá brennanlegum rörum og rafköplum.
 
-Eldhús, búr og tilheyrandi geymslur gististaða skulu mynda sjálfstætt brunahólf.
+- Loftræsiherbergi í byggingum skal vera brunahólf EI 60 með EI2 30-Sm hurðum.
 
-Svefndeild í mannvirkjum í notkunarflokki 4 skal vera sjálfstætt brunahólf EI 90. Með svefndeild er átt við eitt eða fleiri gistiherbergi með tilheyrandi göngum eða öðrum rýmum, þar með talin svefnherbergi starfsfólks.
-
-Hvert EI 90 brunahólf skal ekki vera stærra en 1.000 m² í einnar hæðar húsum og 600 m² í hærri húsum í notkunarflokki 4.
+- Fyrir notkunarflokka 3, 4, 5 og 6 sem og flóttaleiðir og örugg svæði skal miða við að reykur sé mest 1% af rúmmáli þess rýmis sem reykurinn breiðist út til. Fyrir notkunarflokka 1 og 2 skal miða við að reykur sé mest 5% af rúmmáli þess rýmis sem reykurinn breiðist út til.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.6.23. gr. Brunahólfun – varnir í notkunarflokki 5.
+9.6.15. gr. Þakrými.
 
-Brunahólfun mannvirkja í notkunarflokki 5 skal vera milli íbúðareininga innbyrðis og milli íbúðareininga og sameiginlegra rýma.
+Meginreglur: Þakrými skal þannig frágengið að eldur nái ekki að breiðast út um bygginguna um þakrýmið. Þakrými sem er samfellt yfir fleiri en eitt brunahólf skal vera sjálfstætt brunahólf.
 
-Í mannvirkjum í notkunarflokki 5 þar sem fólk þarf aðstoð við rýmingu, s.s. á hjúkrunarheimilum, legudeildum og á deildum sem fólk er í einangrun eða lokað inni, skal brunahólfun vera þannig að öryggi fólks í rýmingu sé tryggt. Örugg brunahólfun skal vera á milli deilda.
+Viðmiðunarreglur: Brunamótstaða veggja og lofta næst ónotuðu þakrými bygginga skal minnst vera EI 30. Ónotuðu þakrými skal skipta í brunahólf EI 60, ekki stærra en 500 m² hvert.
 
-Brunahólfun innbyrðis milli íbúðareininga og sameiginlegra rýma mannvirkja í notkunarflokki 5 skal vera EI 90 með hurðum EI2 30-CSm. Brunahólfun einstakra íbúðarherbergja, sjúkrastofa og einstakra deilda leikskóla skal vera EI 60. Hvert brunahólf skal einungis ná til einnar hæðar nema í stigahúsum.
+9.6.16. gr. Vörn gegn útbreiðslu elds frá lægra liggjandi þaki.
 
-Brunahólfun á milli deilda í mannvirkjum í notkunarflokki 5 skal vera með EI 90 veggjum og EI2 60-CSm hurðum.
+Meginreglur: Vörn skal vera gegn útbreiðslu elds frá lægra liggjandi þaki byggingar ef krafa er um brunatæknilegan aðskilnað milli brunahólfa.
 
-Í mannvirkjum í notkunarflokki 5 þar sem fólk þarf aðstoð við rýmingu skal vera sjálfvirkt slökkvikerfi. Slíkt húsnæði skal ávallt brunahanna.
+Viðmiðunarreglur: Þegar mismunandi háar byggingar eru sambyggðar skal þak lægri byggingarinnar vera a.m.k. REI 60 á 6,0 m breiðu bili við þá hærri, mælt lárétt frá henni, nema eldvarnarveggur sé fyrir ofan lægri bygginguna, og að lágmarki 3,0 m til hvorrar hliðar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+9.6.17. gr. Kröfur vegna svalaskýla.
 
-9.6.24. gr. Brunahólfun – varnir í notkunarflokki 6.
+Meginreglur: Eftirfarandi meginreglur gilda um brunavarnir vegna svalaskýla:
 
-Mannvirki í notkunarflokki 6 skal ávallt brunahanna.
+- Þar sem sett er upp svalaskýli má það ekki rýra gildi svalanna sem flóttaleiðar eða rýra brunahólfun byggingar. Brunahólfandi skil milli tveggja svalaskýla skulu vera með þeim hætti að brunahólfun sé ekki skert.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+- Þegar svölum er lokað með einföldum glerskífum sem unnt er að opna að lágmarki 85% á einfaldan hátt er ekki krafist sérstakra ráðstafana vegna eldvarna enda sé búnaðurinn samþykktur af Mannvirkjastofnun.
 
-9.6.25. gr. Starfsemi sem sérstök eldhætta stafar af.
+- Í opnanlega glugga á svalaskýli með föstum byggingarhluta skal nota hert öryggisgler (perlugler).
 
-Starfsemi í byggingum þar sem unnið er með eldfim og önnur hættuleg efni má ekki skapa óeðlilega hættu. Slík starfsemi skal vera í sérstöku brunahólfi, sem tekur mið af viðkomandi hættu. Almennt skal hólfunin vera EI 60 með EI2 60-CSm hurð. Leyfisveitandi getur krafist öflugri hólfunar, slökkvikerfa eða annarra varna sé um að ræða sérstaka hættu eða umtalsvert magn efna.
+- Slökkviliðsstjóri getur gert auknar kröfur um björgunarsvæði eða aðrar ráðstafanir til björgunar vegna uppsetningar svalaskýla.
 
-Í brunahólfum bygginga skv. 1. mgr., sem eru stærri en 600 m², skal vera sjálfvirk reyklosun.
+Viðmiðunarreglur: Þegar svölum er lokað með föstum byggingarhluta með opnanlegum gluggum gilda eftirfarandi viðmiðunarreglur:
 
-Sprautuklefar í byggingum skv. 1. mgr. skulu vera sér brunahólf EI 60 með EI2 60-CSa hurðum og hafa sjálfstætt loftræsikerfi. Klæðningar á veggjum og lofti sprautuklefa skulu vera í flokki 1. Útblástursstokkur skal liggja einn sér út undir bert loft og skal vera auðvelt að hreinsa hann. Fjarlægð útblástursstokks frá brennanlegu efni skal vera a.m.k. 0,3 m. Ef hann liggur um annað herbergi skal hann vera EI 30. Loftþjappa í sprautuklefa skal hafa sjálfstætt inntak fyrir útiloft og skal rafmótor við slíka þjöppu vera neistafrír. Aðeins má nota neistafría lampa í sprautuklefum. Við sprautuklefa skal vera slökkvitæki af viðurkenndri gerð.
+- Í fjölbýlishúsi þar sem setja á svalaskýli skulu hurðir íbúða að stigahúsi vera EI2 30-CSm, eða EI2 60-CSm þar sem þess er krafist og að kjallara.
 
-Yfirborð gólfs í byggingum skv. 1. mgr. skal vera þannig frá gengið að ekki myndist neistar við gólf.
+- Milli svalaskýlis og íbúðar skal vera reykþéttur byggingarhluti (útveggur) og er óheimilt að fjarlægja hann eða opna á annan hátt á milli íbúðar og svalaskýlis.
 
-Ef olíubrennari er notaður til beinnar upphitunar í byggingum skv. 1. mgr. skal hann staðsettur í kyndiklefa sem er EI 60. Loftstokkur milli sprautuklefa og brennara skal vera EI 30 með eldvarnarloku EI 30. Brennarinn skal taka loft að utan um rist í útvegg eða gegnum EI 30 stokk. Á olíulögn skal vera öryggisloki sem hindrar innrennsli olíu komi eldur upp í klefanum.
+- Opnanlegir gluggar á svalaskýlum skulu vera rennigluggar eða hliðarhengdir gluggar og skal stærð þeirra vera ákvörðuð þannig að svalaskýlið rýri ekki gildi svalanna sem flóttaleiðar úr bruna. Samanlögð stærð opnanlegu glugganna skal að lágmarki vera 2,0 m² og minnsta kantmál ops 1,0 m. Hæð upp í neðri brún ops skal uppfylla ákvæði um hæð handriða á veggsvölum. Opnunarbúnaður skal vera samþykktur af Mannvirkjastofnun.
 
-Ekki má vera innangengt á milli rýma í byggingum þar sem unnið er með eld- og sprengifimar gastegundir og rýma þar sem unnið er með opinn eld eða kyndiklefa.
-
-Hleðsla á rafdrifnum lyfturum og sambærilegum tækjum í byggingum, sem skapa hættulegar lofttegundir, skal fara fram í sérstöku herbergi sem skal afmarka með byggingarhlutum EI 60 og EI2 30-CSa hurð. Herbergið skal loftræst á fullnægjandi hátt meðan á hleðslu stendur.
-
-Í rýmum þar sem sérstök hætta er á íkviknun, t.d. í stóreldhúsum, skal gera sérstakar ráðstafanir til að hindra útbreiðslu elds, t.d. með því að setja upp sjálfvirk slökkvikerfi í útsogsháf og yfir eldunartækjum.
-
-Geymsla á gaskútum fyrir brennanlegt gas skal vera utanhúss og skal brunahólfun að byggingu vera EI 60. Geymslan skal loftræst og í henni skal vera gasskynjari og sjálfvirkur loki sem lokar fyrir kútana verði gasleki.
+- Breytingum sem gera þarf á byggingu vegna brunavarna skal vera lokið áður en hafist er handa við byggingu svalaskýlis.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.6.26. gr. Lyftur.
+9.6.18. gr. Sérákvæði um brunavarnir í notkunarflokki 1.
 
-Gengið skal þannig frá lyftuhúsum bygginga að ekki sé hætta á að reykur breiðist út í gegnum þau á milli brunahólfa.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í notkunarflokki 1:
 
-Lyftuhús í byggingum ásamt rými fyrir drifbúnað og vélar skulu vera sjálfstæð brunahólf EI 60 með EI 60 hurðum.
+- Stærð brunahólfa í skrifstofuhúsnæði má ekki vera meiri en 500 m² sé hús meira en ein hæð, en 1.000 m² í einnar hæðar húsi. Sé sett upp sjálfvirkt brunaviðvörunarkerfi má tvöfalda hámarksstærðir rýma.
 
-Sé lyfta hluti af stigahúsi skal lyftuhúsið vera úr óbrennanlegu efni, A2-s1,d0.
+- Kjallara í mannvirkjum í notkunarflokki 1 skal aðskilja frá efri hæðum með REI 60 byggingarhlutum og EI 60-CSm hurðum.
 
-Greiður aðgangur skal vera að lyftuvél hvort sem hún er í þaki, kjallara eða í lyftustokk. Við lyftuvél og annan búnað sem þarf að vinna við í straumleysi skal vera neyðarlýsing.
+- Í mannvirkjum sem eru fjórar hæðir eða lægri í notkunarflokki 1, öðrum en skólum, er heimilt að hafa dyr beint úr stigahúsi 1 inn í skrifstofur. Hurðir skulu vera EI2 30-CSm en EI2 60-CSm að kjallara og þakrými.
 
-Koma má drifbúnaði fyrir í lyftuhúsi ef brunaálag og reykmyndun frá því er lítil og veldur ekki hættu í lyftunni og lyftuhúsið er loftræst með tilliti til þessa.
+- Bílgeymslur skulu vera sjálfstæð brunahólf EI 90. Tengsl milli bílgeymslu og annarra hluta byggingar skal vera um brunastúku. Hurð bílgeymslumegin skal vera EI2 60-CSm, A2-s1,d0 en EI2 30-CSm að öðru brunahólfi.
 
-Gengið skal úr lyftu í kjallara um brunastúku nema um sé að ræða sama brunahólfið.
+- Ganga má í lyftu úr bílgeymslu ef hurð á lyftuhúsi er EI2 60-CSm og EI2 30-CSm á öðrum hæðum. Annars skal aðgengi að lyftu úr bílgeymslunni vera um brunastúku.
 
-Lyftur má ekki nota í eldsvoða nema um sérstaka flóttalyftu sé að ræða. Skal aðvörun um það komið fyrir við lyftudyr.
+- Bílgeymsla með gólf undir yfirborði jarðar, en loft við eða yfir yfirborði jarðar, sem ekki er búin sjálfvirku úðakerfi, sbr. töflu 9.03, skal búin reyklosun samkvæmt öðrum hvorum eftirtalinna stafliða ef gólfflötur er stærri en 600 m² en 2.000 m² sé gólf ofanjarðar, en gólf má telja ofanjarðar ef a.m.k. tvær hliðar eða hálft ummálið (á neðstu hæð) er alveg upp úr jörð:
+
+- Í lofti eða uppi við loft skulu vera op út undir bert loft, samanlagt a.m.k. 5% af gólffleti, til reyklosunar. Opin skulu dreifast jafnt og ekki má vera hægt að loka þeim. Enginn staður í bílgeymslunni má vera fjær opi en 12 m, mælt lárétt frá opi.
+
+- Komið skal fyrir sjálfvirkum reyklosunarbúnaði, vélrænum eða sjálfdragandi. Afköst kerfisins skal reikna út frá viðurkenndum forsendum um stærð og þróun bruna. Vélrænan búnað skal vera hægt að gangsetja handvirkt á aðgengilegum stað fyrir slökkvilið.
+
+- Byggingar fyrir dýr skulu vera sérstakt brunahólf EI 60 með EI2 30-CS hurð að öðrum rýmum. Sé brunahólf stærra en 200 m² skal það aðskilið frá hlöðu, vélageymslu og verkstæði með eldvarnarvegg REI 120-M. Hurð skal vera EI2 60-C. Í súgþurrkunarklefa má aðeins vera blásari og það sem honum fylgir. Loftstokk frá blásara í hlöðu skal vera hægt að loka með hlera E 60 þannig að hægt sé að fyrirbyggja að eldur í hlöðunni fái loft frá honum. Þar sem tækjabúnaði, s.s. sjálfvirkum mjaltatækjum og gjafabúnaði, er komið fyrir í byggingum fyrir dýr án brunahólfunar skal gera sérstaklega grein fyrir brunavörnum vegna þeirra.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.6.27. gr. Háhýsi.
+9.6.19. gr. Sérákvæði um brunavarnir í notkunarflokki 2.
 
-Í háhýsum og öðrum byggingum þar sem tæki slökkviliðs ná ekki til eða búnaður þess nægir ekki til björgunar, skal vera stigahús af gerð 3. Í slíkum húsum skal hver notkunareining hafa aðgang að stigahúsinu um opna eða yfirþrýsta brunastúku. Í háhýsum skal vera sjálfvirkt úðakerfi.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í notkunarflokki 2:
+
+- Leiksvið sem er stærra en 100 m² skal vera hægt að skilja frá áhorfendasal með stáltjaldi sem renna má niður á stuttum tíma. Tjaldið skal varið með úðakerfi.
+
+- Leiksvið skal hafa reyklosunarbúnað á þaki eða uppi við þak. Opnunarflatarmál skal vera a.m.k. 10% af gólffleti. Reykræsilúgum skal vera hægt að stjórna frá leiksviðsgólfi og frá aðkomu slökkviliðs.
+
+- Leiksvið sem er með sjálfvirkt vatnsúðakerfi í lofti þarf ekki að vera sérstakt brunahólf.
+
+- Samkomusalur skal vera sjálfstætt brunahólf EI 60 skilið með EI2 30-CSm hurðum frá öðrum rýmum. Þegar leyft er að hafa opið á milli salar og eldhúss skulu brunavarnir auknar í eldhúsinu, s.s. með því að setja sjálfvirkt slökkvikerfi í eldunaraðstöðu.
+
+- Samkomusalur í einnar hæðar húsi má vera stærri en 1.500 m² ef salurinn afmarkast á tvo eða fleiri vegu af útveggjum og er skilinn frá öðrum hlutum hússins með hurðum EI2 30-CSm.
+
+- Ef verslunarhús er meira en ein hæð þá má hvert EI 90 brunahólf ekki vera stærra en 1.000 m², en 2.000 m² í einnar hæðar húsi. Ekki má vera opið á milli fleiri en þriggja hæða í verslunarhúsi, að kjallara meðtöldum.
+
+- Hver skólastofa með samliggjandi hópherbergi skal vera sjálfstætt brunahólf, a.m.k. EI 60. Hurðir að gangi og öðrum herbergjum skulu vera a.m.k. EI2 30-CS.
+
+- Ekki mega vera dyr á milli skólastofu og stigahúss. Brunahólf EI 90 sem inniheldur skólastofur má ekki vera stærra en 600 m². Í einnar hæðar húsum má brunahólfið þó vera 1.200 m².
+
+- Skólastofur þar sem sérstök eldhætta er skulu hafa tvennar óháðar útgöngudyr.
+
+- Ákvæði 4.-6. tölul. 1. mgr. 9.6.18. gr. gilda einnig um bílgeymslur í notkunarflokki 2.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.6.28. gr. Gluggar í útveggjum.
+9.6.20. gr. Sérákvæði um brunavarnir í notkunarflokki 3.
 
-Gluggar í útveggjum bygginga skulu gerðir þannig að ekki sé hætta á að eldur eða reykur geti breiðst út milli brunahólfa hvorki lóðrétt né lárétt.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í notkunarflokki 3:
 
-Glugga sem eru með eldþolnu gleri vegna brunahólfunar má einungis vera hægt að opna með sérstökum verkfærum og þá má ekki nota til loftræsingar.
+- Hurð á milli íbúðar og bílskúrs skal vera EI2 60-CSm. Heimilt er að slík hurð sé EI2 30-CSm ef dyrnar opnast inn í millirými, svo sem geymslu, þvottahús eða anddyri sem hefur hurð að íbúð.
 
-Tafla 9.09 Fjarlægð milli glugga í útveggjum þar sem brunahólfun er EI 60.
+- Í byggingum sem eru fjórar hæðir er heimilt að hafa dyr beint úr stigahúsi 1 inn í íbúðir. Hurðir skulu vera EI2 30-CSm en EI2 60-CSm að kjallara og þakrými.
+
+- Brunahólfun milli íbúða og að sameign skal vera EI 90 en EI 60 að stigahúsi. Hæðarskil skulu vera a.m.k. REI 90.
+
+- Sambyggðum fjölbýlishúsum skal skipta með eldvarnarveggjum REI 120-M þannig að ekki sé stærra botnflatarmál á milli slíkra veggja en 600 m². Þetta gildir óháð annarri brunahólfun.
+
+- Veggir að og hæðarskil yfir bílskúr eða bílskýli í sérbýlishúsum skulu vera a.m.k. REI 60.
+
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+9.6.21. gr. Sérákvæði um brunavarnir í notkunarflokki 4.
+
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í notkunarflokki 4:
+
+- Brunahólfun milli gistiherbergja, innbyrðis og að sameiginlegum rýmum, skal vera EI 60 með hurðum EI2 30-CSm, nema þar sem 10 manns eða færri gista.
+
+- Hvert gistiherbergi eða gistirými, með tilheyrandi forstofu og snyrtiherbergi, skal mynda sjálfstætt brunahólf EI 60 með EI2 30-CSm hurð fram á gang. Ef innangengt er úr gistirými í eitt eða fleiri nærliggjandi herbergi, sem hafa dyr út á gang, skulu þau hvert um sig mynda brunahólf. Hurð á milli slíkra herbergja skal vera EI2 30-CSm.
+
+- Ekki mega vera dyr á milli gistiherbergis eða gistirýmis og stigahúss í byggingum.
+
+- Eldhús, búr og tilheyrandi geymslur gististaða skulu mynda sjálfstætt brunahólf.
+
+- Svefndeild í byggingum skal vera sjálfstætt brunahólf EI 90. Með svefndeild er átt við eitt eða fleiri gistiherbergi með tilheyrandi göngum eða öðrum rýmum, þar með talin svefnherbergi starfsfólks.
+
+- Hvert EI 90 brunahólf skal ekki vera stærra en 1.000 m² í einnar hæðar byggingum og 600 m² í hærri byggingum.
+
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+9.6.22. gr. Sérákvæði um brunavarnir í notkunarflokki 5.
+
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í notkunarflokki 5:
+
+- Brunahólfun skal vera milli íbúðareininga innbyrðis og milli íbúðareininga og sameiginlegra rýma.
+
+- Í byggingum þar sem fólk þarf aðstoð við rýmingu, s.s. á hjúkrunarheimilum, legudeildum og á deildum sem fólk er í einangrun eða lokað inni, skal brunahólfun vera þannig að öryggi fólks í rýmingu sé tryggt. Örugg brunahólfun skal vera á milli deilda.
+
+- Brunahólfun innbyrðis milli íbúðareininga og sameiginlegra rýma bygginga skal vera EI 60 með hurðum EI2 30-CSm. Brunahólfun einstakra íbúðarherbergja, sjúkrastofa og einstakra deilda leikskóla skal vera EI 60. Hvert brunahólf skal einungis ná til einnar hæðar nema í stigahúsum.
+
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+9.6.23. gr. Starfsemi sem sérstök hætta stafar af.
+
+Meginreglur: Starfsemi í byggingum þar sem unnið er með eldfim og önnur hættuleg efni eða þau geymd má ekki skapa óeðlilega hættu. Slík starfsemi krefst sérstakra varna, s.s. hólfunar, slökkvikerfa eða annarra þátta sem taka mið af viðkomandi hættu. Leyfisveitandi getur krafist öflugri hólfunar, slökkvikerfa eða annarra varna sé um að ræða sérstaka hættu eða umtalsvert magn efna.
+
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda fyrir byggingar þar sem fram fer starfsemi sem sérstök hætta stafar af, sbr. 1. mgr.:
+
+- Almennt skal hólfun vera EI 60 með EI2 60-CSm hurð.
+
+- Í brunahólfum bygginga sem eru stærri en 600 m² skal vera sjálfvirk reyklosun.
+
+- Yfirborð gólfs skal vera þannig frá gengið að ekki myndist neistar við gólf.
+
+- Sprautuklefar skulu vera sér brunahólf EI 60 með EI2 60-CSa hurðum og hafa sjálfstætt loftræsikerfi. Klæðningar á veggjum og lofti sprautuklefa skulu vera í flokki 1. Útblástursstokkur skal liggja einn sér út undir bert loft og skal vera auðvelt að hreinsa hann. Fjarlægð útblástursstokks frá brennanlegu efni skal vera a.m.k. 0,3 m. Ef útblástursstokkur liggur um annað herbergi skal hann vera EI 30. Loftþjappa í sprautuklefa skal hafa sjálfstætt inntak fyrir útiloft og skal rafmótor við slíka þjöppu vera neistafrír. Aðeins má nota neistafría lampa í sprautuklefum. Við sprautuklefa skal vera slökkvitæki af viðurkenndri gerð.
+
+- Ef olíubrennari er notaður til beinnar upphitunar skal hann staðsettur í kyndiklefa sem er EI 60. Loftstokkur milli sprautuklefa og brennara skal vera EI 30 með eldvarnarloku EI 30. Brennarinn skal taka loft að utan um rist í útvegg eða gegnum EI 30 stokk. Á olíulögn skal vera öryggisloki sem hindrar innrennsli olíu komi eldur upp í klefanum.
+
+- Ekki má vera innangengt á milli rýma í byggingum þar sem unnið er með eld- og sprengifimar gastegundir og rýma þar sem unnið er með opinn eld eða kyndiklefa.
+
+- Hleðsla á rafdrifnum lyfturum og sambærilegum tækjum í byggingum, sem skapa hættulegar lofttegundir, skal fara fram í sérstöku herbergi sem skal afmarka með byggingarhlutum EI 60 og EI2 30-CSa hurð. Herbergið skal loftræst á fullnægjandi hátt meðan á hleðslu stendur.
+
+- Vararafstöðvar og slíkur búnaður skal vera í sérstöku brunahólfi EI 60 með EI2 60-CSm hurð. Í slíkum klefa er heimilt að hafa daggeymi með diselolíu. Gera skal ráðstafanir til að olía geti ekki runnið frá klefanum og valdið hættu.
+
+- Í rýmum þar sem sérstök hætta er á íkviknun, t.d. í stóreldhúsum, skal gera sérstakar ráðstafanir til að hindra útbreiðslu elds, t.d. með því að setja upp sjálfvirk slökkvikerfi í útsogsháf og yfir eldunartækjum.
+
+- Geymsla á gaskútum fyrir brennanlegt gas skal vera utanhúss og skal brunahólfun að byggingu vera a.m.k. EI 60. Geymslan skal loftræst og í henni skal vera gasskynjari og sjálfvirkur loki sem lokar fyrir kútana verði gasleki.
+
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+9.6.24. gr. Lyftur.
+
+Meginreglur: Gengið skal þannig frá lyftuhúsum bygginga að ekki sé hætta á að reykur breiðist út í gegnum þau á milli brunahólfa. Lyftur má ekki nota í eldsvoða nema um sérstaka flóttalyftu sé að ræða. Skal aðvörun um það komið fyrir við lyftudyr. Greiður aðgangur skal vera að lyftuvél hvort sem hún er í þaki, kjallara eða í lyftustokk. Við lyftuvél og annan búnað sem þarf að vinna við í straumleysi skal vera neyðarlýsing.
+
+Viðmiðunarreglur: Lyftuhús í byggingum ásamt rými fyrir drifbúnað og vélar skulu vera sjálfstæð brunahólf EI 60 með EI 60 hurðum. Sé lyfta hluti af stigahúsi skal lyftuhúsið vera úr óbrennanlegu efni, A2-s1,d0. Koma má drifbúnaði fyrir í lyftuhúsi ef brunaálag og reykmyndun frá því er lítil og veldur ekki hættu í lyftunni og lyftuhúsið er loftræst með tilliti til þessa. Gengið skal úr lyftu í kjallara um brunastúku nema um sé að ræða sama brunahólfið.
+
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+9.6.25. gr. Háhýsi.
+
+Meginreglur: Brunavarnir háhýsa skulu taka mið af aukinni hættu vegna hæðar m.t.t. öryggis fólks og björgunaraðila.
+
+Viðmiðunarreglur: Í háhýsum skal vera stigahús af gerð 3. Í slíkum húsum skal hver notkunareining hafa aðgang að stigahúsinu um opna eða yfirþrýsta brunastúku. Í háhýsum skal vera sjálfvirkt úðakerfi.
+
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+9.6.26. gr. Gluggar í útveggjum.
+
+Meginreglur: Gluggar í útveggjum bygginga skulu gerðir þannig að ekki sé hætta á að eldur eða reykur geti breiðst út milli brunahólfa hvorki lóðrétt né lárétt. Glugga sem eru með eldþolnu gleri vegna brunahólfunar má einungis vera hægt að opna með sérstökum verkfærum og þá má ekki nota til loftræsingar.
+
+Viðmiðunarreglur: Fyrir EI 60 brunahólfun og þar sem brunaálag er < 780 MJ/m² skal miða við tölugildi í töflu 9.08 en fyrir önnur tilfelli skal sýna með útreikningum að brunahólfun sé ekki skert. Um glugga í innhornum undir minna en 60° horni gilda sömu reglur og fyrir glugga sem eru á samsíða veggjum.
+
+Tafla 9.08 Fjarlægð milli glugga í útveggjum þar sem brunahólfun er EI 60.
 
 Innbyrðis afstaða Bil á milli glugga Brunakrafa
 
 Gluggar í samsíða veggjum > 3,0 m og < 6,0 m
-
-> 6,0
-
-Annar glugginn E 30 eða báðir E 15
-
+> 6,0 Annar glugginn E 30 eða báðir E 15
 Engin krafa
 
 Gluggar í 90° innhornum < 2,0 m
-
-> 2,0 m
-
-Annar glugginn E 30 eða báðir E 15
-
+> 2,0 m Annar glugginn E 30 eða báðir E 15
 Engin krafa
 
 Gluggar hvor fyrir ofan annan í hæð < 1,2 m
-
-> 1,2 m
-
-E 30
-
+> 1,2 m E 30
 Engin krafa
 
 Gluggar í veggjum undir minnst 180°horni < 0,6 m Annar glugginn E 30 eða báðir E 15
 
 Fyrir önnur gildi á innbyrðis afstöðu skal miða við línulega breytingu.
 
-Um glugga í innhornum undir minna en 60° horni gilda sömu reglur og fyrir glugga sem eru á samsíða veggjum. Fyrir EI 60 brunahólfun og þar sem brunaálag er < 400 MJ/m² er heimilt að miða við tölugildi í töflu 9.09 en fyrir önnur tilfelli skal sýna með útreikningum að brunahólfun sé ekki skert.
-
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+9.6.27. gr. Brunastúkur.
+
+Meginreglur: Brunastúka skal minnka líkur á eld- og reykútbreiðslu á milli þeirra brunahólfa sem hún tengir. Brunastúku má ekki nota til annars en umferðar. Brunastúkur í mannvirkjum skulu vera sjálfstæð brunahólf og skulu hurðir á þeim samanlagt hafa minnst sömu brunamótstöðu og skilin milli brunahólfanna.
+
+Viðmiðunarreglur: Brunastúkur í mannvirkjum skulu að jafnaði ekki vera mjórri en 1,3 m og lengd þeirra vera á bilinu frá 2 m til 6 m. Við brunahólfun EI 90 eða meiri skulu hurðir hafa brunamótstöðu minnst EI 60-CSm en að stigahúsi má nota hurð sem er allt að einum flokki lægri, þó ekki lægri en EI 30-CSm. Allar klæðningar á veggjum og í lofti skulu vera í flokki 1 og gólfefni í flokki G.
 
 9.7. KAFLI Varnir gegn útbreiðslu elds milli bygginga.
 
-9.7.1. gr. Markmið.
+9.7.1. gr. Varnir gegn útbreiðslu elds.
 
 Byggingar skulu vera með nægjanlegum vörnum gegn útbreiðslu elds á milli þeirra.
 
-Útveggir bygginga skulu vera þannig að þeir auki ekki líkur á útbreiðslu elds á milli brunahólfa og að útbreiðsla elds inni í veggjum sé hindruð.
-
 Einangrun bygginga má ekki auka líkur á útbreiðslu elds á milli þeirra.
 
-Geislun á milli bygginga skal vera minni en 13 kW/m²
+Geislun á milli bygginga skal vera minni en 13 kW/m² nema sýnt sé fram á að meiri geislun sé ásættanleg með útreikningum í brunahönnun.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.7.2. gr. Útveggir.
 
-Útveggir bygginga skulu vera þannig að þeir rýri ekki brunahólfun þeirra.
+Meginreglur: Útveggir bygginga skulu vera þannig að þeir rýri ekki brunahólfun þeirra. Útveggir bygginga skulu vera þannig að þeir auki ekki líkur á útbreiðslu elds á milli brunahólfa og að útbreiðsla elds inni í veggjum sé hindruð. Útveggir skulu gerðir þannig að hætta fyrir fólk og slökkvilið vegna fallandi byggingarhluta við bruna sé sem minnst.
 
-Léttir útveggir, þ.e. ekki berandi útveggir, skulu minnst vera EI 60, nema í mannvirkjum í notkunarflokki 3 þar sem þeir skulu minnst vera EI 30, sjá þó c-lið 9.3.9. gr.
-
-Útveggir skulu gerðir þannig að hætta fyrir fólk og slökkvilið vegna fallandi byggingarhluta við bruna sé sem minnst.
+Viðmiðunarreglur: Léttir útveggir, þ.e. ekki berandi útveggir, skulu minnst vera EI 60, nema í sérbýlishúsum í notkunarflokki 3 þar sem þeir skulu minnst vera EI 30, sbr. þó c-lið 1. mgr. 9.6.10. gr.
 
 9.7.3. gr. Yfirborðsfletir útveggja.
 
-Yfirborðsfletir útveggja í einnar hæðar byggingum skulu að lágmarki vera klæðningar í flokki 2.
+Meginreglur: Yfirborðsfletir útveggja skulu vera þannig að þeir valdi ekki sérstakri hættu á útbreiðslu elds milli brunahólfa eða auki verulega hættu á útbreiðslu elds milli bygginga.
 
-Yfirborðsfletir útveggja í byggingum sem eru meira en ein hæð skulu að lágmarki vera í flokki 1. Utan á vegginn má setja regnhlíf og skulu öll efni tengd henni vera A2-s1,d0. Undir regnhlífinni (í loftræsta bilinu ef það er) skal vera samsvarandi brunavörn og er í þeirri brunahólfun hússins sem nær að útveggnum.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um yfirborðsfleti útveggja:
 
-Í allt að átta hæða byggingum mega allt að 20% hvers veggflatar utanhúss vera afmarkaðir smáfletir með klæðningu í flokki 2. Mesta hæð hvers slíks flatar skal vera innan við 50% af salarhæð viðkomandi hæðar. Þá má ekki staðsetja þannig að þeir auki hættu á útbreiðslu elds milli hæða eða vera í flóttaleið.
+- Yfirborðsfletir útveggja í einnar hæðar byggingum skulu að lágmarki vera klæðningar í flokki 2.
+
+- Yfirborðsfletir útveggja í byggingum sem eru meira en ein hæð skulu að lágmarki vera klæðningar í flokki 1. Utan á vegginn má setja regnhlíf og skulu öll efni tengd henni vera A2-s1,d0. Undir regnhlífinni (í loftræsta bilinu ef það er) skal vera samsvarandi brunavörn og er í þeirri brunahólfun hússins sem nær að útveggnum.
+
+- Í allt að átta hæða byggingum mega allt að 20% hvers veggflatar utanhúss vera afmarkaðir smáfletir með klæðningu í flokki 2. Mesta hæð hvers slíks flatar skal vera innan við 50% af salarhæð viðkomandi hæðar. Þá má ekki staðsetja þannig að þeir auki hættu á útbreiðslu elds milli hæða eða vera í flóttaleið.
 
 9.7.4. gr. Eldvarnarveggir.
 
-Ef bygging stendur nær annarri byggingu eða lóðarmörkum en tilgreint er í 9.7.5. gr. skal hún hafa eldvarnarvegg á þeirri hlið sem snýr að lóðarmörkum, enda sé þar gert ráð fyrir byggingum í skipulagi. Sambyggðar byggingar mega hafa sameiginlegan eldvarnarvegg á lóðarmörkum. Þegar tvær sambyggðar byggingar standa á sitt hvorri lóðinni er leyfisveitanda heimilt að samþykkja tímabundna opnun á eldvarnarvegg á lóðarmörkum enda séu brunavarnir tryggðar með fullnægjandi hætti, sbr. 9.2.5. gr.
+Meginreglur: Eftirfarandi meginreglur gilda um eldvarnarveggi:
+
+- Eldvarnarveggir í byggingum skulu varna því að eldur breiðist út frá þeim stað sem er að brenna, án inngrips frá slökkviliði. Veggurinn skal halda stöðugleika sínum þótt sú bygging sem áföst er við hann brenni til grunna.
+
+- Eldvarnarveggur skal gerður með þeim hætti, eða merktur sérstaklega utan á húsi, að slökkvilið sjái hvar hann er staðsettur.
+
+- Reykháfar, lagnir og raufar fyrir tæknibúnað og þess háttar mega ekki skerða brunamótstöðu eldvarnarveggjar.
+
+- Frágangur þar sem eldvarnarveggur kemur að þaki skal vera með þeim hætti að brunamótstaða hans skerðist ekki.
+
+- Eldvarnarveggur skal vera minnst REI 120-M, A2-s1,d0 á sjálfstæðri undirstöðu. Ef bygging er með brunaálag yfir 800 MJ/m² skal þó ávallt ákveða aukna brunamótstöðu og frágang veggjar með brunahönnun.
+
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um eldvarnarveggi:
+
+- Sambyggðar byggingar mega hafa sameiginlegan eldvarnarvegg á lóðarmörkum. Þegar tvær sambyggðar byggingar standa á sitt hvorri lóðinni er leyfisveitanda heimilt að samþykkja tímabundna opnun á eldvarnarvegg á lóðarmörkum enda séu brunavarnir tryggðar með fullnægjandi hætti, sbr. 9.2.5. gr.
+
+- Þak skal hafa brunamótstöðu EI 60 á a.m.k. 1,2 m svæði beggja vegna eldvarnarveggjarins. Þegar eldvarnarveggurinn er útveggur skal brunamótstaða þaksins vera REI 60 á a.m.k. 1,2 m svæði inn á þakið. Einnig er heimilt að eldvarnarveggurinn nái minnst 300 mm upp fyrir frágengið yfirborð þaks, mælt hornrétt á þakflötinn og út úr útvegg og rjúfi þakkant.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.7.5. gr. Bil á milli bygginga.
 
-Bil milli bygginga skal vera nægjanlega mikið til að ekki sé hætta á að eldur nái að breiðast út á milli þeirra.
+Meginreglur: Bil milli bygginga skal vera nægjanlega mikið til að ekki sé hætta á að eldur nái að breiðast út á milli þeirra.
 
-Sé ekki sýnt fram á að annað sé nægjanlegt til að uppfylla 1. mgr. skulu fjarlægðir í töflu 9.10 notaðar fyrir byggingar með brunaálagi undir 500 MJ/m² gólfs og með utanhússklæðningu í flokki 1. Séu klæðningar í flokki 2 og enginn eldvarnarveggur á milli bygginga skulu fjarlægðir auknar um 1 m fyrir hvora byggingu með klæðningu í flokki 2. Sé flatarmál glugga yfir 50% af veggfleti skal lágmarksfjarlægð sýnd með útreikningum.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um bil á milli bygginga:
 
-Tafla 9.10 Lágmarksfjarlægðir á milli bygginga.
+- Sé ekki sýnt fram á að annað sé nægjanlegt til að uppfylla 1. mgr. skulu fjarlægðir í töflu 9.09 notaðar fyrir byggingar með brunaálagi undir 780 MJ/m² gólfs og með utanhússklæðningu í flokki 1. Séu klæðningar í flokki 2 og enginn eldvarnarveggur á milli bygginga skulu fjarlægðir auknar um 1 m fyrir hvora byggingu með klæðningu í flokki 2. Sé flatarmál glugga í EI 30 og EI 60 veggjum yfir 25% af veggfleti skal lágmarksfjarlægð sýnd með útreikningum.
 
-Brunamótstaða REI 30 REI 60 REI 120-M
+Tafla 9.09 Lágmarksfjarlægðir á milli bygginga.
 
-REI 30 8 m 7 m 0 m
+Brunamótstaða EI 30 EI 60 Eldvarnarveggur
 
-REI 60 7 m 6 m 0 m
+EI 30 8 m 7 m 0 m
 
-REI 120-M 0 m 0 m 0 m
+EI 60 7 m 6 m 0 m
 
-Minnka má lágmarksfjarlægð milli bygginga vegna þakskeggs eða annarra útskagandi byggingarhluta, þó aldrei meira en 0,5 m fyrir hvora byggingu.
+Eldvarnarveggur 0 m 0 m 0 m
 
-Fjarlægðir frá mjög stórum byggingum, þar sem brunaálag er yfir 500 MJ/m² og frá eldhættulegum byggingum skal ákvarða sérstaklega í hönnun byggingar.
+- Minnka má lágmarksfjarlægð milli bygginga vegna þakskeggs eða annarra útskagandi byggingarhluta, þó aldrei meira en 0,5 m fyrir hvora byggingu.
 
-Ef bílgeymsla minni en 100 m² er nær lóðarmörkum en 3,0 m skal veggur sá er snýr að lóðarmörkum vera REI 90 en REI 120-M ef fjarlægðin er undir 1,0 m. Veggurinn skal vera án opa og ná upp að ystu þakklæðningu.
+- Fjarlægðir frá mjög stórum byggingum, þar sem brunaálag er yfir 780 MJ/m² eða þar sem fram fer starfsemi sem sérstök eldhætta stafar af, skal ákvarða sérstaklega í hönnun byggingar.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -4358,213 +4307,119 @@ Eingöngu er heimilt að setja smáhýsi á lóðir ef slíkt veldur ekki hættu
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.7.7. gr. Eldhindrandi þakklæðning T.
+9.7.7. gr. Þakklæðning.
 
-Þakklæðning skal ekki auka hættu á útbreiðslu elds milli bygginga.
+Meginreglur: Þakklæðning skal ekki auka hættu á útbreiðslu elds milli bygginga eða um byggingu.
 
-9.8. KAFLI Sérstakar kröfur vegna notkunarflokka.
+Viðmiðunarreglur: Þakklæðing skal almennt vera í flokki T.
 
-9.8.1. gr. Sérstakar kröfur vegna mannvirkja í notkunarflokki 1.
+9.8. KAFLI Aðstaða og búnaður vegna aðkomu slökkviliðs.
 
-Gripahús og aðrar sambærilegar byggingar í notkunarflokki 1 skulu þannig gerðar að auðvelt sé að koma dýrum út ef eldur verður laus. Hindrunarlaus umferðarbreidd dyra skal vera 0,87 m en 1,2 m fyrir stórgripi og skulu minnst tvennar dyr vera á hverju húsi.
+9.8.1. gr. Markmið.
 
-Þar sem tækjabúnaði, s.s. sjálfvirkum mjaltatækjum og gjafabúnaði, er komið fyrir í byggingum skv. 1. mgr., án brunahólfunar, skal gera sérstaklega grein fyrir brunavörnum vegna þeirra.
+Meginreglur: Byggingar skal hanna þannig að öryggi slökkviliðs við slökkvistarf o.fl. sé nægjanlega tryggt og skal aðkoma þess vera möguleg að hverri hæð byggingar. Slökkvilið skal geta komist inn í byggingu á öruggan hátt og skal búnaður til slökkvistarfa vera nægjanlegur og í samræmi við þá hættu sem getur orðið innan og við bygginguna. Innan mannvirkja skal þess gætt að fjarskiptasamband slökkviliðs vegna slökkvistarfs sé fullnægjandi.
 
-Eldfim efni og önnur hættuleg efni sem geymd eru í mannvirkjum í notkunarflokki 1 skal geyma í sér brunahólfi EI 60 með EI2 60-S hurð. Leyfisveitandi getur krafist öflugri hólfunar sé um að ræða umtalsvert magn efna.
+Viðmiðunarreglur: Fjarlægð frá stigahúsi eða öðru öruggu aðkomusvæði slökkviliðs að hvaða stað sem er í byggingum skal almennt vera mest 40 m.
 
-Kjallara í mannvirkjum í notkunarflokki 1 skal aðskilja frá efri hæðum með REI 60 byggingarhlutum og EI 60-CSm hurðum.
+9.8.2. gr. Björgunarsvæði og aðkoma.
 
-Mannvirkjastofnun skal gefa út leiðbeiningablað um framkvæmd þessarar greinar.
+Meginreglur: Eftirfarandi meginreglur gilda um björgunarsvæði og aðkomu sjúkra- og slökkviliðs:
 
-9.8.2. gr. Sérstakar kröfur vegna mannvirkja í notkunarflokki 2.
+- Á lóðum skal vera greið aðkoma fyrir sjúkra- og slökkvibifreiðar.
 
-Í anddyri eða forsal samkomusala mannvirkja í notkunarflokki 2 skal vera skilti á áberandi stað þar sem fram kemur hámarksfjöldi gesta og starfsmanna í viðkomandi húsnæði og eftir atvikum í hverjum sal fyrir sig.
+- Fjöldi og gerð útganga úr inngarði sem er umlukinn byggingum, hvort sem hann er yfirbyggður eða ekki, skal ákveðin með brunahönnun.
 
-Hurðir frá samkomusölum fyrir fleiri en 150 manns skulu búnir opnunarbúnaði samkvæmt ÍST EN 1125 en í minni sölum opnunarbúnaði samkvæmt ÍST EN 179.
+- Slökkvilið skal hafa aðgang að öllum mannvirkjum vegna slökkvi- og björgunarstarfs. Þegar um er að ræða lokuð svæði, lóðir eða mannvirki skal eigandi gera ráðstafanir til að tryggja greiðan aðgang slökkviliðs í samráði við slökkviliðsstjóra.
 
-Stigaþrep í samkomusölum í notkunarflokki 2 skulu búin neyðarlýsingu.
+- Hafa skal samráð við slökkviliðsstjóra varðandi staðsetningu stjórnbúnaðar þeirra öryggiskerfa sem slökkviliði er ætlað að nota við slökkvi- og björgunarstörf.
 
-Reikna skal með að 1% gesta í mannvirkjum í notkunarflokki 2 þurfi að nýta öruggt svæði og skulu þau rúma þann fjölda.
+- Í byggingum þar sem tæki slökkviliðs ná ekki til vegna hæðar þeirra eða búnaður þess nægir ekki til björgunar, skal vera stigahús 3.
 
-Í gluggalausum samkomusölum, sem eru stærri en 200 m², skal setja reykræsibúnað á þak eða upp fyrir þak. Samanlagt opnunarflatarmál skal vera a.m.k. 0,5% af gólffleti. Búnaðurinn skal vera sjálfvirkur og stjórnað af reykskynjara.
+- Veggsvalir bygginga sem ætlaðar eru sem flóttaleið skulu staðsettar þannig að stigar eða annar búnaður slökkviliðs nái til þeirra.
 
-Í kvikmyndasölum, leikhúsum og fyrirlestrasölum í notkunarflokki 2, og öðrum þeim sölum sem að jafnaði eru notaðir sem slíkir, skulu stólar vera festir við gólf. Fjarlægð milli stólaraða, mæld milli sætisbaka, skal vera minnst 0,80 m séu stólarnir búnir veltisetum, en 1,00 m séu setur fastar. Breidd einstakra sæta skal vera a.m.k. 0,50 m. Stólar skulu þannig festir að rýming sé greiðfær og þeir valdi ekki hættu við rýmingu.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um björgunarsvæði og aðkomu sjúkra- og slökkviliðs:
 
-Ekki mega vera fleiri en 12 stólar í samfelldri röð að gönguleið og stólaraðir ekki fleiri en 20. Lágmarksbreidd gönguleiðar þvert á raðir skal vera 1,30 m, og einnig meðfram röðum, ef stólar eru festir í gólf, en 2,00 m, ef þeir eru spenntir saman. Í stórum byggingum ræðst breiddin af því að gangur skal vera a.m.k. 0,01 m fyrir hvern mann sem um hann skal fara til að komast að útgöngudyrum salar.
+- Meðfram byggingum, sem eru hærri en fjórar hæðir eða með efstu gólfplötu 11 m yfir hæð björgunarsvæðis skulu vera merkt björgunarsvæði nema því aðeins að aðgangur að stigahúsi 3 sé úr öllum brunahólfum hússins.
 
-Í stúkum með allt að 10 stólum mega stólar vera lausir.
+- Björgunarsvæði skulu vera a.m.k. 6,0 m breið og þannig staðsett og löguð að auðvelt sé að koma við tækjum, stigum og öðrum björgunarbúnaði slökkviliðs. Halli á björgunarsvæði má ekki vera meiri en 1:20. Aðkoma að björgunarsvæðum skal vera eftir a.m.k. 3,0 m breiðum og auðrötuðum vegum. Björgunarsvæðin og aðkoma að þeim skal vera þannig gerð að þau þoli álag vegna björgunartækja.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+- Aðkomuleiðir slökkviliðs að byggingu sem ekki þarf björgunarsvæði skulu vera a.m.k. 3,0 m breiðar og skulu þær lagðar fyrir og samþykktar af slökkviliðsstjóra viðkomandi sveitarfélags.
 
-9.8.3. gr. Sérstakar kröfur vegna mannvirkja í notkunarflokki 3.
+9.8.3. gr. Aðkoma að þakrými og kjallara.
 
-Á öllum íbúðum og á öllum hæðum byggingar í notkunarflokki 3, þ.e. 2. hæð og upp úr, skulu vera veggsvalir, a.m.k. 4 m² að stærð og ekki mjórri en 1,60 m. Útgangur á svalir skal að jafnaði vera frá stofu. Veggsvalir skulu snúa að björgunarsvæðum slökkviliðs.
+Meginreglur: Aðkoma að þakrými og kjallara bygginga skal vera þannig að slökkvistörf séu trygg.
 
-Heimilt er að á heimavistum námsmanna sem eru með einstaklingsherbergjum, sbr. 6.10.4. gr., séu einar veggsvalir fyrir hver sex herbergi á sameiginlegu rými sem tengist herbergjunum.
+Viðmiðunarreglur: Jafnan skal komið fyrir manngengum loftlúgum frá stigahúsi bygginga, eða utanfrá inn í þakrými, vegna aðkomu slökkviliðs. Frágangur loftlúgu skal vera á þann veg að tilætluð brunamótstaða byggingarhluta rýrist ekki. Aðkoma að kjöllurum sem eru tvær hæðir eða dýpri skal vera um stigahús með opna brunastúku.
 
-Berandi byggingarhlutar mannvirkja í notkunarflokki 3, svo sem útveggir, milliveggir, súlur, bitar og hæðarskil, skulu vera a.m.k. REI 30.
+9.8.4. gr. Reyklosun.
 
-Léttir útveggir (ekki berandi) bygginga í notkunarflokki 3 skulu vera a.m.k. EI 30.
+Meginreglur: Eftirfarandi meginreglur gilda um reyklosun:
 
-Veggir að og hæðarskil yfir bílskúr eða bílskýli skulu vera a.m.k. REI 60.
+- Reyklosun skal þannig hönnuð og gerð að hún geti virkað á réttan hátt í þann tíma sem nauðsynlegur er vegna öryggis þeirra er dvelja í mannvirki og björgunarliðs svo og öryggis mannvirkis.
 
-Stakar bílgeymslur við íbúðarhús í notkunarflokki 3 skulu vera með loft- og veggklæðningum í flokki 1. Í hverri bílgeymslu skal vera handslökkvitæki af viðurkenndri gerð.
+- Í stærri kjöllurum og öðrum niðurgröfnum rýmum bygginga, skal koma fyrir reyklosun. Staðsetning reyklosunaropa skal vera þannig að ekki sé hætta á að eldur eða reykur geti breiðst út um þau til annarra hluta byggingarinnar.
 
-Björgunarop skulu vera á hverju svefnherbergi í einbýlis-, par- og raðhúsum.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um reyklosun:
 
-Tvær óháðar útgönguleiðir skulu vera úr hverri íbúð í fjölbýlishúsi. Önnur skal vera um stigahús en hin má vera um dyr út á veggsvalir sem stigar eða annar björgunarbúnaður slökkviliðs nær til. Ef íbúð er hærra yfir jörð en svo að stigar slökkviliðs nái til svala hennar, þá skal hún eiga aðgang um milligang að stigahúsi 3. Í húsum með einu stigahúsi má fjarlægð að stiga ekki vera meiri en 25 m í fjögurra hæða húsum eða lægri og ekki meiri en 15 m í fimm til átta hæða húsum.
+- Í stigahúsum 1 og 2 sem eru án glugga á útvegg skal vera reyklúga. Reyklúgan skal staðsett efst í stigahúsinu og vera með minnst 1 m² opnun eða samsvarandi vélræna reykloftun. Lúguna skal vera hægt að opna frá jarðhæð (aðalinngangshæð) með þar til gerðum búnaði sem komið er fyrir á áberandi stað og skal hann greinilega merktur: "Reyklúga". Sama gildir um staðsetningu og merkingu stjórnbúnaðar fyrir vélræna loftun.
 
-Út- og neyðarlýsing skal vera í flóttaleiðum fjölbýlishúsa, sbr. 9.4.12. gr.
+- Flatarmál reyklosunaropa í kjöllurum og öðrum niðurgröfnum rýmum skal vera a.m.k. 0,5% af gólffleti þar sem brunaálag er minna en 800 MJ/m², en þó aldrei minna en 0,25 m². Annars skal flatarmál reyklosunar vera 1,0% og aldrei minna en 0,25 m². Sé um að ræða annars konar notkun rýmisins skal flatarmál ops ákveðið við brunahönnun. Í kjallararýmum sem eru búin sjálfvirku vatnsúðakerfi er 0,1% opnun nægjanleg.
 
-Í svalagangshúsum í notkunarflokki 3 skal hámarksfjarlægð frá íbúðardyrum að stigahúsdyrum vera 15 m. Auka má þessa fjarlægð upp í 25 m á húsum með opnum svalagangi þar sem hæð upp að efri brún svalahandriðs frá jörðu er mest 10,8 m enda sé hægt að reisa stiga slökkviliðs við enda svalagangsins fjærst stigahúsinu. Á svalagangshúsum skulu einnig vera svalir á öllum íbúðum á þeim hliðum hússins sem ekki hafa svalagang.
-
-Veggklæðningar innanhúss í mannvirkjum í notkunarflokki 3 mega vera í flokki 2 í allt að tveggja hæða húsum en annarsstaðar skulu þær vera í flokki 1.
-
-Í hverri íbúð í notkunarflokki 3 skal vera a.m.k. einn reykskynjari og handslökkvitæki skv. ákvæðum þessa hluta reglugerðarinnar.
+- Ætíð skulu vera fyrir hendi op í bílgeymslu í notkunarflokki 1 eða 2 til reyklosunar með tækjum slökkviliðs, staðsett á heppilegum stöðum. Opin skulu vera a.m.k. 0,5% af gólffleti en a.m.k. 0,1% ef bílgeymslan er varin með sjálfvirku vatnsúðakerfi. Ekkert opanna skal vera minna en 1 m² að stærð. Nýta má aðkomudyr, glugga og reyklosunarop í þessu skyni eftir því sem aðstæður leyfa.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.8.4. gr. Sérstakar kröfur vegna mannvirkja í notkunarflokki 4.
+9.8.5. gr. Stigleiðsla.
 
-Stakar íbúðir og stök herbergi til skammtímaleigu í notkunarflokki 4 og húsnæði til heimagistingar í sama notkunarflokki skulu uppfylla ákvæði þessarar reglugerðar um eldvarnir í íbúðarhúsum, þ.e. í notkunarflokki 3. Sama gildir um eldvarnir sameignar ef húsnæðið er í fjöleignarhúsi. Í húsnæði til heimagistingar skulu vera reykskynjarar í hverju herbergi. Ef gestafjöldi er yfir 10 manns telst húsnæðið í notkunarflokki 4 og skal uppfylla ákvæði reglugerðar þessarar fyrir þann notkunarflokk.
+Meginreglur: Eftirfarandi meginreglur gilda um stigleiðslu:
 
-Frístundahús til skammtímaleigu í notkunarflokki 4 skulu uppfylla ákvæði þessarar reglugerðar um eldvarnir íbúða í notkunarflokki 3. Auðkenni um staðsetningu hússins sem gefa má upp til neyðarlínu skal vera utandyra á útvegg. Ef gestafjöldi er yfir 10 manns telst húsnæðið í notkunarflokki 4 og skal uppfylla ákvæði reglugerðar þessarar fyrir þann notkunarflokk.
+- Stigleiðslu skal setja í mannvirki þar sem slökkvistarf er erfiðleikum bundið svo sem þegar hæð þess, aðkoma eða byggingarmáti er með þeim hætti að erfiðleikum er bundið að koma vatni að brunastað. Stigleiðslu skal einnig setja í byggingu sem er hærri en 18 m eða með fleiri hæðir en sex, svo og í kjallara þar sem botnplata er 10 m eða meira undir jarðvegsyfirborði eða þar sem fyrirsjáanlegt er að slökkvilið þurfi að leggja slöngur langa leið við slökkvistarf. Ávallt skal vera stigleiðsla í stigahúsum 2 og 3 og í stigahúsum þar sem breidd ljósops stiga er minna en 0,20 m.
 
-Fjallaskálar, skíðaskálar, veiðihús og önnur áþekk hús í notkunarflokki 4, þar sem seld er gisting, skulu uppfylla ákvæði þessarar greinar eftir því sem tök eru á. Þar sem erfitt er að hafa t.d. klæðningar í flokki 1 vegna raka, fullgilt brunaviðvörunarkerfi, neyðarlýsingu eða aðra rafknúna öryggisþætti sem kveðið er á um, skal bæta það upp með auknum útgöngum og samtengingu reykskynjara. Sé slíkt húsnæði með svefnrými á 2. hæð skal af hæðinni vera neyðarútgangur með stiga til jarðar. Ekki er heimilt að svefnrými í slíku húsnæði sé ofan annarrar hæðar. Auðkenni um staðsetningu hússins sem gefa má upp til neyðarlínu skal vera utandyra á útvegg.
+- Á hverri hæð byggingar og á hverjum tengipunkti slökkviliðs skal vera grein með loka og tengingu fyrir slöngur slökkviliðs. Staðsetja skal búnaðinn þannig að hættu á því að eldur eða reykur geti borist á milli brunahólfa við slökkvistarf sé haldið í lágmarki.
 
-Sé gististaður í notkunarflokki 4 byggður á þann hátt að gistirými myndi sjálfstæðar íbúðir er heimilt að hafa eldvarnir hússins eins og kveðið er á um fyrir notkunarflokk 3 ef heildargestafjöldi er að hámarki 10 manns. Sé um fleiri gesti að ræða gilda önnur ákvæði þessarar greinar um gististaði.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um stigleiðslu:
 
-Eftirfarandi kröfur skulu uppfylltar varðandi byggingar í notkunarflokki 4:
+- Stigleiðsla skal vera minnst 80 mm að innanmáli og nægjanlega afkastamikil til að anna slökkvivatnsþörf á hverri hæð byggingar.
 
-- Uppdráttur sem sýnir útgönguleiðir skal vera festur á vegg við eða á hurðina sjálfa í öllum gistirýmum ásamt upplýsingum um viðbrögð gesta við eldsvoða.
+- Úttakstengi slökkviliðs skulu að jafnaði vera 75 mm og þannig staðsett að ekki komi brot í slöngur sem lagðar eru frá tengingunni. Úttakstengi stigleiðslu skulu vera við stigahús og staðsett þannig að slökkvilið þurfi ekki að nota lengri slöngu en 40 m við slökkvistarf innanhúss.
 
-- Um hólfanir svefnskála og flóttaleiðir frá þeim gilda sömu reglur og um önnur gistirými. Að auki skal vera björgunarop á hvern tug svefnplássa og eitt umfram það.
-
-- Í hverju gistiherbergi skal vera opnanlegur gluggi á útvegg sem gerir gestum fært að láta vita af sér.
-
-- Ekki er heimilt að hafa flóttaleið gegnum gistirými.
-
-- Gerð og fyrirkomulag flóttaleiða og öryggiskerfa gististaða í notkunarflokki 4 skal ákvarða á grundvelli samanlagðs fólksfjölda sem nýtir flóttaleiðir.
-
-Húsnæði í notkunarflokki 4 með stærri samanlagðan gólfflöt en 2.000 m² skal brunahanna.
+- Á jarðhæð byggingar skal vera búnaður til að tengja stigleiðslu við tæki slökkviliðs. Hann skal greinilega merktur: "Stigleiðsla". Mesta heimila fjarlægð tengistaðar frá aðkomu slökkviliðs er 20 m. Tæming skal vera á neðsta punkti leiðslunnar.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.8.5. gr. Sérstakar kröfur vegna mannvirkja í notkunarflokki 5.
+9.8.6. gr. Brunavarnar- og flóttalyftur.
 
-Á meðferðar- og legudeildum sjúkrahúsa í notkunarflokki 5 skal vera almenn neyðarlýsing.
+Meginreglur: Brunavarnalyftur og flóttalyftur skal nota þar sem slíkt er nauðsynlegt vegna slökkvi- og björgunarstarfa eða öryggis fólks. Í byggingum sem eru átta hæðir og hærri skal vera brunavarnarlyfta í lyftustokk sem er sjálfstætt brunahólf. Framan við lyftuna á hverri hæð skal vera brunastúka. Slík lyfta skal ætíð hafa minnst tvo óháða straumgjafa.
 
-9.8.6. gr. Sérstakar kröfur vegna bílgeymslna í notkunarflokkum 1 og 2.
-
-Ekki má nota sameiginlega bílgeymslu til annars en geymslu á farartækjum og því sem þeim fylgir.
-
-Í bílgeymslum í notkunarflokki 1 eða 2 skal vera sjálfstætt loftræsikerfi sem skal geta fjarlægt sprengifimar og hættulegar lofttegundir úr geymslunni. Loftræsikerfið skal vera sjálfvirkt, tryggja fullnægjandi loftgæði og að ekki skapist sprengihætta eða hætta fyrir fólk. Kerfið skal hanna í samræmi við kröfur og staðla sem gilda um slík kerfi.
-
-Sé bílgeymsla í notkunarflokki 1 eða 2 minni en 600 m², með gólf yfir jörð, þarf ekki vélknúna loftræsingu ef á gagnstæðum hliðum eru loftræsiop við gólf, samanlagt a.m.k. 0,25% af gólffleti bílgeymslunnar. Sé bílgeymslan stærri má sleppa vélknúinni loftræsingu ef hún hefur að auki reykræsingu.
-
-Gasdrifnir bílar, sem ganga fyrir vetni, metani o.þ.h., mega ekki vera í lokaðri bílgeymslu í notkunarflokki 1 eða 2 nema hún sé brunahönnuð og sérstaklega útbúin til slíks. Brunahanna skal sérstaklega bílgeymslur þar sem gert er ráð fyrir að geyma megi gasdrifna bíla. Sé bílgeymsla ekki hönnuð þannig skal koma fyrir merkingum um að bannað sé að leggja gasknúnum bílum í bílgeymslunni.
-
-Bílgeymslur í notkunarflokki 1 eða 2 skulu vera sjálfstæð brunahólf EI 90. Tengsl milli bílgeymslu og annarra hluta húss skal vera um brunastúku. Hurð bílgeymslumegin skal vera EI2 60-CSm, A2-s1,d0 en EI2 30-CSm að öðru brunahólfi. Brunastúkuna má aðeins nota til umferðar. Bil á milli hurða skal vera minnst 2 m og mest 6 m.
-
-Ganga má í lyftu úr bílgeymslu í notkunarflokki 1 eða 2 ef hurð á lyftuhúsi er EI2 60-CSm og EI2 30-CSm á öðrum hæðum. Annars skal aðgengi að lyftu úr bílgeymslunni vera um brunastúku.
-
-Bílgeymsla í notkunarflokki 1 eða 2 með gólf undir yfirborði jarðar, en loft við eða yfir yfirborði jarðar, skal búin brunavörnum samkvæmt einhverjum eftirtalinna liða ef gólfflötur er stærri en 600 m² eða 2.000 m² sé gólf ofanjarðar, en gólf má telja ofanjarðar ef a.m.k. tvær hliðar eða hálft ummálið (á neðstu hæð) er alveg upp úr jörð:
-
-- Bílgeymslan skal varin með sjálfvirku vatnsúðakerfi.
-
-- Í lofti eða uppi við loft skulu op út undir bert loft vera samanlagt a.m.k. 5% af gólffleti. Opin skulu dreifast jafnt og ekki má vera hægt að loka þeim. Enginn staður í bílgeymslunni má vera fjær opi en 12 m, mælt lárétt frá opi.
-
-- Komið skal fyrir sjálfvirkum reykræsibúnaði, vélrænum eða sjálfdragandi. Afköst kerfisins skal reikna út frá viðurkenndum forsendum um stærð og þróun bruna. Vélrænan búnað skal vera hægt að gangsetja handvirkt á aðgengilegum stað fyrir slökkvilið.
-
-Ætíð skulu vera fyrir hendi op í bílgeymslu í notkunarflokki 1 eða 2 til reyklosunar með tækjum slökkviliðs, staðsett á heppilegum stöðum. Opin skulu vera a.m.k. 0,5% af gólffleti en a.m.k. 0,1% ef bílgeymslan er varin með sjálfvirku vatnsúðakerfi. Ekkert opanna skal vera minna en 1 m² að stærð. Nýta má aðkomudyr, glugga og reykræsiop í þessu skyni eftir því sem aðstæður leyfa.
-
-9.9. KAFLI Aðstaða og búnaður vegna aðkomu slökkviliðs.
-
-9.9.1. gr. Markmið.
-
-Byggingar skal hanna þannig að öryggi slökkviliðs við slökkvistarf o.fl. sé nægjanlega tryggt og skal aðkoma þess vera möguleg að hverri hæð byggingar.
-
-Slökkvilið skal geta komist inn í byggingu á öruggan hátt og skal búnaður til slökkvistarfa vera nægjanlegur og í samræmi við þá hættu sem getur orðið innan og við bygginguna.
-
-Fjarlægð frá stigahúsi eða öðru öruggu aðkomusvæði slökkviliðs að hvaða stað sem er í byggingum skal almennt vera mest 40 m.
-
-9.9.2. gr. Björgunarsvæði og aðkoma.
-
-Á lóðum skal vera greið aðkoma fyrir sjúkra- og slökkvibifreiðar.
-
-Meðfram byggingum, sem eru hærri en fjórar hæðir eða með efstu gólfplötu 11 m yfir hæð björgunarsvæðis skulu vera merkt björgunarsvæði nema því aðeins að aðgangur að stigahúsi 3 sé úr öllum brunahólfum hússins.
-
-Björgunarsvæði skulu vera a.m.k. 6,0 m breið og þannig staðsett og löguð að auðvelt sé að koma við tækjum, stigum og öðrum björgunarbúnaði slökkviliðs. Halli á björgunarsvæði má ekki vera meiri en 1:20. Aðkoma að björgunarsvæðum skal vera eftir a.m.k. 3,0 m breiðum og auðrötuðum vegum. Björgunarsvæðin og aðkoma að þeim skal vera þannig gerð að þau þoli álag vegna björgunartækja.
-
-Aðkomuleiðir slökkviliðs að byggingu sem ekki þarf björgunarsvæði skulu vera a.m.k. 3,0 m breiðar og skulu þær lagðar fyrir og samþykktar af slökkviliðsstjóra viðkomandi sveitarfélags.
-
-Veggsvalir byggingar skulu snúa að björgunarsvæði. Þegar svalir eru báðum megin byggingar og ætlaðar sem flóttaleið skal björgunarsvæði vera beggja vegna hússins.
-
-Fjöldi og gerð útganga úr inngarði sem er umlukinn byggingum, hvort sem hann er yfirbyggður eða ekki, skal ákveðin með brunahönnun.
-
-Slökkvilið skal hafa aðgang að öllum mannvirkjum vegna slökkvi- og björgunarstarfs. Þegar um er ræða lokuð svæði, lóðir eða mannvirki skal eigandi gera ráðstafanir til að tryggja greiðan aðgang slökkviliðs í samráði við slökkviliðsstjóra.
-
-Staðsetning stjórnbúnaðar þeirra öryggiskerfa sem slökkviliði er ætlað að nota við slökkvi- og björgunarstörf skal staðsettur í byggingum að höfðu samráði við slökkviliðsstjóra.
-
-9.9.3. gr. Aðkoma að þakrými og kjallara.
-
-Jafnan skal komið fyrir manngengum loftlúgum frá stigahúsi bygginga, eða utanfrá inn í þakrými, vegna aðkomu slökkviliðs. Frágangur loftlúgu skal vera á þann veg að tilætluð brunamótstaða byggingarhluta rýrist ekki.
-
-Aðkoma að kjöllurum sem eru tvær hæðir eða dýpri skal vera um stigahús með opna brunastúku.
-
-9.9.4. gr. Reyklosun.
-
-Reyklosun skal þannig hönnuð og gerð að hún geti virkað á réttan hátt í þann tíma sem nauðsynlegur er vegna öryggis þeirra er dvelja í mannvirki og björgunarliðs svo og öryggis mannvirkis.
-
-Bygging sem er allt að 1.000 m² að flatarmáli skal hafa viðurkenndan reyklosunarbúnað sem miðast við að meðalhitastig í reyklagi við bruna í brunahólfi verði minna en 450°C. Að öðrum kosti skal burðarvirki byggingarinnar vera minnst R 60.
-
-Í stigahúsum 1 og 2 sem eru án glugga á útvegg skal vera reyklúga. Reyklúgan skal staðsett efst í stigahúsinu og vera með minnst 1 m² opnun eða samsvarandi vélræna reykloftun. Lúguna skal vera hægt að opna frá jarðhæð (aðalinngang) með þar til gerðum búnaði sem komið er fyrir á áberandi stað og skal hann greinilega merktur: „Reyklúga“. Sama gildir um staðsetningu og merkingu stjórnbúnaðar fyrir vélræna loftun.
-
-Í kjöllurum og öðrum niðurgröfnum rýmum bygginga sem eingöngu eru notuð til geymslu, skal koma fyrir reyklosun. Flatarmál reyklosunaropa skal vera a.m.k. 0,5% af gólffleti þar sem brunaálag er minna en 800 MJ/m², en þó aldrei minna en 0,25 m². Annars skal flatarmál reyklosunar vera 1,0% og aldrei minna en 0,25 m². Sé um að ræða annars konar notkun rýmisins skal flatarmál ops ákveðið við brunahönnun. Í kjallararýmum sem eru búin sjálfvirku vatnsúðakerfi er 0,1% opnun nægjanleg. Staðsetning reyklosunaropa skal vera þannig að ekki sé hætta á að eldur eða reykur geti breiðst út um þau til annarra hluta hússins.
+Viðmiðunarreglur: Í byggingum sem tilgreindar eru í 1. mgr. og eru með grunnflöt stærri en 900 m² eða hærri en fimmtán hæðir skulu að jafnaði vera a.m.k. tvær brunavarnarlyftur. Brunavarnarlyfta skal rúma sjúkrabörur og skal ekki nota hana sem almenna flóttalyftu. Séu lyftur þannig frágengnar að nota megi þær sem flóttaleið skulu þær vera sérstaklega merktar. Brunavarnarlyfta sem slökkvilið getur nýtt við björgun úr byggingum skal uppfylla ákvæði ÍST EN 81-72 um brunavarnarlyftur.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.9.5. gr. Stigleiðsla.
-
-Stigleiðslu skal setja í byggingu þegar hæð hennar er meiri en svo að tæki slökkviliðs nái til efstu hæða hennar með góðu móti. Stigleiðslu skal einnig setja í byggingu sem er hærri en 18 m eða með fleiri hæðir en sex, svo og í kjallara þar sem botnplata er 10 m eða meira undir jarðvegsyfirborði eða þar sem fyrirsjáanlegt er að slökkvilið þurfi að leggja slöngur langa leið við slökkvistarf. Ávallt skal vera stigleiðsla í stigahúsum 2 og 3 og í stigahúsum þar sem breidd ljósops stiga er minna en 0,20 m.
-
-Stigleiðsla skal vera minnst 80 mm að innanmáli og nægjanlega afkastamikil til að anna slökkvivatnsþörf á hverri hæð byggingar.
-
-Á hverri hæð byggingar og á hverjum tengipunkti slökkviliðs skal vera grein með loka og tengingu fyrir slöngur slökkviliðs. Staðsetja skal búnaðinn þannig að hættu á því að eldur eða reykur geti borist á milli brunahólfa við slökkvistarf sé haldið í lágmarki. Úttakstengi slökkviliðs skulu að jafnaði vera 75 mm og þannig staðsett að ekki komi brot í slöngur sem lagðar eru frá tengingunni. Úttakstengi stigleiðslu skulu vera við stigahús og staðsett þannig að slökkvilið þurfi ekki að nota lengri slöngu en 40 m við slökkvistarf innanhúss.
-
-Á jarðhæð byggingar skal vera búnaður til að tengja stigleiðslu við tæki slökkviliðs. Hann skal greinilega merktur: „Stigleiðsla“. Mesta heimila fjarlægð tengistaðar frá aðkomu slökkviliðs er 20 m. Tæming skal vera á neðsta punkti leiðslunnar.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessar greinar.
-
-9.9.6. gr. Brunavarnar- og flóttalyftur.
-
-Brunavarnarlyfta sem slökkvilið getur nýtt við björgun úr byggingum skal uppfylla ákvæði ÍST EN 81-72 um brunavarnarlyftur. Slík lyfta skal ætíð hafa minnst tvo óháða straumgjafa.
-
-Í húsum sem eru átta hæðir og hærri skal vera brunavarnarlyfta í lyftustokk sem er sjálfstætt brunahólf. Framan við lyftuna á hverri hæð skal vera brunastúka. Í slíkum húsum með grunnflöt stærri en 900 m² eða hærri en fimmtán hæðir skulu vera a.m.k. tvær brunavarnarlyftur. Brunavarnarlyfta skal rúma sjúkrabörur og er óheimilt að nota hana sem flóttalyftu.
-
-Séu lyftur þannig frágengnar að nota megi þær sem flóttaleið skulu þær vera sérstaklega merktar.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-9.9.7. gr. Merkingar.
+9.8.7. gr. Merkingar.
 
 Þar sem brunavarnir bygginga gera ráð fyrir sérstökum aðgerðum slökkviliðs skulu þær vera merktar og þeim fylgja leiðbeiningar sem komið er fyrir við viðkomandi stjórnbúnað. Staðsetning slíks stjórnbúnaðar og gerð hans skal ákveðin við brunahönnun.
 
+Í mannvirkjum þar sem krafist er brunahönnunar og/eða áhættumats skulu upplýsingar um brunavarnir fyrir björgunaraðila vera aðgengilegar.
+
 Brunavarnabúnað bygginga, þ.m.t. brunahólfandi hurðir og öryggisbúnað, skal merkja þannig að hann sé vel sýnilegur björgunaraðilum og öðrum sem eru í mannvirkinu. Merkja skal t.d. inndælingu vatnsúðakerfis og stigleiðslu, reyklúgur, aðkomuleiðir og sérstakar aðgerðir fyrir slökkvilið. Á búnað sem ætlaður er fyrir tengingu við dælur slökkviliðs skal gefa upp þann þrýsting sem nauðsynlegur er til að búnaðurinn vinni skv. hönnun og þann hámarksþrýsting sem búnaðurinn þolir.
 
-Fyrir byggingar þar sem krafist er brunahönnunar og/eða áhættumats, sbr. 9.2.4. gr., skulu upplýsingar um brunavarnir fyrir björgunaraðila vera aðgengilegar.
+Auðkenni um staðsetningu frístundahúsa, fjallaskála, skíðaskála, veiðihúsa og annarra slíkra bygginga sem gefa má upp til neyðarlínu skal vera utandyra á útvegg.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.10. KAFLI Burðarvirki við bruna.
+9.9. KAFLI Burðarvirki við bruna.
 
-9.10.1. gr. Almennt.
+9.9.1. gr. Almennt.
 
-Um hönnun á brunamótstöðu burðarvirkja gilda íslenskir þolhönnunarstaðlar, sbr. ákvæði í 8.2.1. gr.
+Um hönnun á brunamótstöðu burðarvirkja gilda íslenskir þolhönnunarstaðlar, sbr. 8.2.1. gr.
 
-9.10.2. gr. Burðarvirkjaflokkar.
+Burðarvirki skal hanna þannig að þau hafi fullnægjandi brunamótstöðu að teknu tilliti til öryggis fólks, dýra, eigna og björgunaraðila.
 
-Krafa til brunamótstöðu burðarvirkja ræðst af áhrifum af hruni mannvirkisins á öryggi fólks skv. töflu 9.11.
+Brunamótstöðu burðarvirkja má ákvarða með stöðluðu brunaferli, sbr. 9.10.3. gr., eða með útreikningum eftir náttúrulegu brunaferli, sbr. 9.10.5. gr.
+
+9.9.2. gr. Burðarvirkjaflokkar.
+
+Krafa til brunamótstöðu burðarvirkja ræðst af áhrifum af hruni mannvirkisins á öryggi fólks og dýra skv. töflu 9.10.
 
 Við mat á flokkun burðarvirkja m.t.t. brunamótstöðu skal taka tillit til:
 
@@ -4578,37 +4433,33 @@ Við mat á flokkun burðarvirkja m.t.t. brunamótstöðu skal taka tillit til:
 
 Kröfur á burðarvirki sem hafa áhrif á brunahólfun geta ekki verið lægri en krafa viðkomandi skila.
 
-Tafla 9.11 Flokkun burðarvirkja m.t.t. áhættu.
+Tafla 9.10 Flokkun burðarvirkja m.t.t. áhættu.
 
-Áhætta vegna öryggis fólks Notkun og stærð byggingar
+Áhætta vegna öryggis fólks og dýra Notkun og stærð mannvirkis
 
-Mjög takmörkuð Skyggni á jarðhæð, þakásar, mannvirki undir 200 m² í notkunarflokki 1.
+Mjög takmörkuð Skyggni á jarðhæð, þakásar, mannvirki undir 200 m² á einni hæð.
+Stigar innanhúss í notkunarflokki 3, mest 2 hæðir.
 
-Lítil Mannvirki minni en 200 m² í notkunarflokki 3 á 1. hæð.
+Lítil Sérbýlishús í notkunarflokki 3 mest 2 hæðir. Stigar mest 7 hæðir. Mannvirki undir 600 m² í notkunarflokki 1.
 
-Meðal Meginburðarvirki bygginga mest 2 hæðir eða mest 11,0 m að hæð mælt frá neðsta gólfi.
-
+Meðal Meginburðarvirki bygginga mest 4 hæðir eða mest 12,0 m að hæð mælt frá neðsta gólfi.
 Meginburðarvirki kjallara mest 1 hæð.
-
 Súlur undir milligólfum.
+Stigar yfir sjö hæðir.
 
-Stigar og svalir.
+Mikil Meginburðarvirki bygginga í notkunarflokki 3, annarra en sérbýlishúsa. Byggingar mest 7 hæðir og mest 23,0 m að hæð mælt frá neðsta gólfi.
 
-Mikil Meginburðarvirki bygginga í notkunarflokki 3.
+Mjög mikil Byggingar meira en 7 hæðir og hærri en 23,0 m að hæð mælt frá neðsta gólfi. Kjallarar 2 hæðir eða meira.
 
-Byggingar mest 7 hæðir og mest 23,0 m að hæð mælt frá neðsta gólfi.
+Krafa á brunamótstöðu burðarvirkja getur ekki verið lægri en sem leiðir af kröfum á brunahólfun viðkomandi rýmis.
 
-2ja hæða byggingar í notkunarflokkum 2 og 3.
+Burðarvirki á efstu hæð byggingar allt að 600 m² má lækka um einn flokk, þó ekki minna en R30 ef sýnt er fram á að öryggi annarra þátta, sbr. a-d-lið 2. mgr., er ekki skert.
 
-Mjög mikil Byggingar meira en 7 hæðir og hærri en 23,0 m að hæð mælt frá neðsta gólfi. Kjallarar meira en 2 hæðir.
+9.9.3. gr. Brunamótstaða burðarvirkja - staðlað brunaferli.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Hrun viðkomandi burðarvirkja skal ekki eiga sér stað innan skilgreindra tímamarka skv. töflu 9.11 miðað við staðlað brunaferli.
 
-9.10.3. gr. Lágmarksbrunamótstaða burðarvirkja.
-
-Hrun viðkomandi burðarvirkja skal ekki eiga sér stað innan skilgreindra tímamarka miðað við staðlað brunaferli skv. töflu 9.12.
-
-Tafla 9.12 Brunamótstaða burðarvirkja eftir brunaálagi.
+Tafla 9.11 Brunamótstaða burðarvirkja eftir brunaálagi.
 
 Áhætta vegna öryggis fólks Brunaálag qf,k
 
@@ -4624,47 +4475,65 @@ Mikil R 90 (*R60) R 120 (*R 90) R 180 (*R 120)
 
 Mjög mikil R 120 (*R 90) R 180 (*R 120) R 240 (*R 180)
 
-* með sjálfvirku vatnsúðakerfi skv. 9.4.6. gr. má lækka kröfuna um eitt þrep (30 mín).
+* með sjálfvirku vatnsúðakerfi skv. 9.4.6. gr. má lækka kröfuna um eitt þrep.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.10.4. gr. Brunamótstaða svala.
+9.9.4. gr. Brunamótstaða svala.
 
-Svalir á íbúðum á 2. hæð í notkunarflokki 3 skulu hafa brunamótstöðu R 60 og vera úr efni A2-s1,d0 en í tveggja hæða húsum mega þær vera úr efni D-s2,d0. Klæðning neðan á svalagólfið skal vera í flokki 1.
+Meginreglur: Svalir í flóttaleið skulu geta þjónað hlutverki sínu í þann tíma sem það er nauðsynlegt til að tryggja öryggi fólks og björgunaraðila. Taka skal tillit til bruna innan og utan byggingar, sem getur haft áhrif á brunamótstöðu svalanna.
 
-Í öllum öðrum tilvikum en greinir í 1. mgr. skulu svalir bygginga hafa sömu brunamótstöðu og hæðarskil þeirrar hæðar sem svalirnar þjóna.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunamótstöðu svala:
 
-9.10.5. gr. Hönnun með náttúrulegu brunaferli.
+- Svalir sem þjóna aðeins einu brunahólfi í allt að fjögurra hæða byggingum mega hafa burðarvirki sem ekki er R60, ef eftirfarandi skilyrði eru uppfyllt:
 
-Við hönnun burðarvirkja með náttúrulegu brunaferli skal reikna með brunaferli í samræmi við töflu 9.13.
+- Svalirnar eru festar við R60 burðarhluta úr A2-s1,d0 efni.
 
-Tafla 9.13 Brunaferli.
+- Burðarhlutar svala eru úr A2-s1,d0 efni og burðargeta hverra einstakra svala, óháð öðrum svölum.
+
+- Handrið og gólf er léttbyggt. Klæðning neðan á gólfið skal vera í B-s1,d0.
+
+- Svalir á íbúðum á 2. hæð í notkunarflokki 3 mega vera úr efni D-s2,d0. Klæðning neðan á svalagólfið skal að jafnaði vera K220 B-s1,d0.
+
+- Í öllum öðrum tilvikum en greinir í 1.-2. tölul. skulu svalir bygginga hafa sömu brunamótstöðu og hæðarskil þeirrar hæðar sem svalirnar þjóna.
+
+9.9.5. gr. Hönnun með náttúrulegu brunaferli.
+
+Við hönnun burðarvirkja með náttúrulegu brunaferli skal taka tillit til allra aðstæðna í viðkomandi rými.
+
+Reikna skal með brunaferli og brunaálagi í samræmi við töflu 9.12.
+
+Tafla 9.12 Brunaferli.
 
 Áhætta vegna öryggis fólks Brunaferli
 
 Mjög takmörkuð 0
 
-Lítil 30 mínútur.
+Lítil 30 mínútur
 
-Meðal Fullt brunaferli (með kólnun). Brunaálag skv. 80% hlutfallsmark.
+Meðal Fullt brunaferli (með kólnun). Brunaálag skv. 80% hlutfallsmark
 
-Mikil Fullt brunaferli (með kólnun). Brunaálag skv. 90% hlutfallsmark.
+Mikil Fullt brunaferli (með kólnun). Brunaálag skv. 90% hlutfallsmark
 
-Mjög mikil Fullt brunaferli (með kólnun). Brunaálag skv. 95% hlutfallsmark.
+Mjög mikil Fullt brunaferli (með kólnun). Brunaálag skv. 95% hlutfallsmark
 
 Ef hægt er að sýna fram á að bruni nái ekki yfirtendrun má hanna samkvæmt forsendum staðbundins bruna.
 
+Heimilt er að lækka álagsforsendur vegna brunaálags um 40% ef sjálfvirkt slökkvikerfi er í rýminu sbr. 9.4.6. gr.
+
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.10.6. gr. Yfirtendraður bruni.
+9.9.6. gr. Yfirtendraður bruni.
 
-Yfirtendraður bruni er þegar allt í brunahólfi byggingar sem getur brunnið brennur. Reikna skal með viðurkenndum aðferðum, sem taka tillit til hita og massaflæðisjafna, sbr. ÍST EN 1991-1-2. Taka skal tillit til óvissu og breytileika í opnunarflötum og ekki skal reikna með lægri opnunarstuðli en 0,02 (m½).
+Reikna skal yfirtendraðan bruna með viðurkenndum aðferðum sem taka tillit til hita og massaflæðisjafna, sbr. ÍST EN 1991-1-2.
 
-9.10.7. gr. Staðbundinn bruni.
+Taka skal tillit til óvissu og breytileika í opnunarflötum og ekki skal reikna með lægri opnunarstuðli en 0,02 (m½).
 
-Við útreikninga á staðbundnum bruna í byggingu skal taka tillit til óvissu eða breytileika í notkun.
+9.9.7. gr. Staðbundinn bruni.
 
-Staðbundinn bruni skal byggja á ÍST EN 1991-1-2 viðauka C.
+Meginreglur: Við útreikninga á staðbundnum bruna í byggingu skal taka tillit til óvissu eða breytileika í notkun.
+
+Viðmiðunarreglur: Staðbundinn bruni skal byggja á ÍST EN 1991-1-2 viðauka C.
 
 10. HLUTI HOLLUSTA, HEILSA OG UMHVERFI
 
@@ -4679,6 +4548,10 @@ Nota skal endurnýtanleg eða endurunnin byggingarefni eins og kostur er, þanni
 10.1.2. gr. Breytt notkun þegar byggðra mannvirkja.
 
 Við breytta notkun þegar byggðra mannvirkja skal hönnuður staðfesta að uppfyllt séu öll viðeigandi ákvæði þessa hluta reglugerðarinnar.
+
+10.1.3. gr. Framsetning krafna.
+
+Um þau ákvæði þessa hluta reglugerðarinnar sem skipast í meginreglur og viðmiðunarreglur gildir að meginreglur eru ávallt ófrávíkjanlegar en viðmiðunarreglur eru frávíkjanlegar ef sýnt er fram á að hollusta, rakavörn og öryggi sé tryggt með jafngildum hætti og meginregla viðkomandi ákvæðis uppfyllt. Í slíkum tilvikum skal hönnuður skila með hönnunargögnum greinargerð þar sem gerð er grein fyrir því og rökstutt með hvaða hætti meginregla ákvæðisins er uppfyllt. Önnur ákvæði þessa hluta reglugerðarinnar eru ófrávíkjanleg nema annað sé sérstaklega tekið fram í viðkomandi ákvæði.
 
 10.2. KAFLI Loftgæði og loftræsing.
 
@@ -4741,6 +4614,8 @@ Tryggja ber að eftirfarandi loftskipti í íbúðarhúsum séu möguleg að lá
 - Stigahús: 17 l/s.
 
 - Sorpgeymslur: 0,6 l/s á m², þó að lágmarki 20 l/s.
+
+Meta skal þörf fyrir loftræsingu í öðrum rýmum, s.s. öðrum votrýmum, en tilgreind eru í 2. mgr.
 
 Miða skal við að íbúðir aldraðra og sérhæfðar íbúðir fatlaðra séu í notkun allan sólarhringinn.
 
@@ -4816,25 +4691,27 @@ Til að tryggja vatnsþéttleika glerjaðra glugga í byggingu skulu þeir stand
 
 10.5.4. gr. Regnvörn þaka og lágmarkshalli.
 
-Lágmarksþakhalli bygginga skal vera eftirfarandi og miðast við tilgreinda aðalregnvörn:
+Meginreglur: Tryggja skal fullnægandi vatnsþéttleika þaka og að ekki verði uppsöfnun vatns. Efnisval aðalregnvarna skal henta þakhalla þannig að tryggður sé fullnægjandi þéttleiki að teknu tilliti til aðstæðna. Á viðsnúnum þökum skal tryggja nægar þerrileiðir og halla þannig að vatn geti ekki safnast upp undir og/eða í einangruninni.
 
-a. Bárujárn á pappaklætt undirþak klætt með borðaklæðningu eða rakaþolnum plötum (14°) 1:4.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um regnvörn þaka og lágmarkshalla:
 
-b. Læstar málmklæðningar – einfaldur fals (11°) 1:5.
+- Þakhalli bygginga skal vera eftirfarandi og miðast við tilgreinda aðalregnvörn:
 
-c. Læstar málmklæðningar – tvöfaldur fals (4°) 1:15.
+a. Bárujárn á pappaklætt undirþak klætt með borðaklæðningu eða rakaþolnum plötum (14°) 1:4
 
-d. Pappaþak (minnst 2 lög) 1:40.
+b. Læstar málmklæðningar - einfaldur fals (11°) 1:5
 
-e. Þakdúkur 1:40.
+c. Læstar málmklæðningar - tvöfaldur fals (4°) 1:15
 
-f. Viðsnúin þök 1:40.
+d. Pappaþak (minnst 2 lög) 1:40
 
-Ef um aðra efnisnotkun er að ræða en tilgreind er í 1. mgr. skal leyfishafi afhenda leyfisveitanda prófun sem seljandi efnisins útvegar frá faggiltri rannsóknarstofu um fullnægjandi vatnsþéttleika efnisins við fyrirhugaðar aðstæður eða frá rannsóknarstofu sem Mannvirkjastofnun samþykkir.
+e. Þakdúkur 1:40
 
-Á viðsnúnum þökum skal tryggja nægar þerrileiðir og halla þannig að vatn geti ekki safnast upp undir og/eða í einangruninni. Tilgreindur þakhalli í 1. mgr. er lágmarkshalli efna þegar þau eru nýtt sem aðalregnvörn. Notkun efna við minni þakhalla er þó heimil að því tilskildu að aðalregnvörn þaks liggi innar og skal hún vera úr til þess gerðu efni sem heimilt er að nota miðað við þann þakhalla.
+f. Viðsnúin þök 1:40
 
-Kröfur þessarar greinar eiga ekki við um einföld skýli, s.s. einfaldar óeinangraðar landbúnaðarbyggingar, opin bílskýli eða opnar bílgeymslur þar sem ekki er gerð krafa um fulla regnvörn þaks og ekki er hætta á skemmdum byggingarhluta vegna raka og leka.
+- Ef um aðra efnisnotkun er að ræða en tilgreind er í 1. tölul. skal leyfishafi afhenda leyfisveitanda prófun sem seljandi efnisins útvegar frá faggiltri rannsóknarstofu um fullnægjandi vatnsþéttleika efnisins við fyrirhugaðar aðstæður eða frá rannsóknarstofu sem Mannvirkjastofnun samþykkir.
+
+Ákvæði þessarar greinar eiga ekki við um einföld skýli, s.s. einfaldar óeinangraðar landbúnaðarbyggingar, opin bílskýli eða opnar bílgeymslur þar sem ekki er gerð krafa um fulla regnvörn þaks og ekki er hætta á skemmdum byggingarhluta vegna raka og leka.
 
 10.5.5. gr. Varnir gegn rakaþéttingu.
 
@@ -4994,7 +4871,7 @@ Stigar, tröppur, þrep og skábrautir í og við byggingar skulu þannig hanna�
 
 Ávallt skal vera hægt að fara upp á þak bygginga, t.d. til viðgerða. Heimilt er að gera ráð fyrir lausum búnaði til þessara nota, sé áhættan samfara notkun slíks tækis talin ásættanleg. Við ákvörðun á vali búnaðar til þessara nota skal taka tillit til flutninga á fólki og flutninga á byggingarefni vegna viðhalds og viðgerða.
 
-Snjógrindur til varnar því að snjór og ís falli af þaki skulu settar á öll þök sem hafa meiri þakhalla en 14°.
+Snjógrindur til varnar því að snjór og ís falli af þaki skulu settar á öll þök sem hafa meiri þakhalla en 14° og eru yfir umferðarleiðum eða öðrum svæðum þar sem vænta má umferðar gangandi vegfarenda.
 
 Tryggja skal að ekki sé hætta á að farg á þökum, t.d. möl, geti fokið og valdið slysum eða skemmdum.
 
@@ -5060,7 +4937,7 @@ Byggingar, lagnir innan þeirra sem utan, svo og allur annar búnaður skal þan
 
 Lampar og hitatæki, s.s. ofnar, svo og allur annar búnaður í byggingum sem valdið getur brunaskaða við snertingu skal varinn með hlífðarbúnaði til varnar slysum:
 
-- Í skólum, frístundaheimilum og öllum byggingum og svæðum sem almenningur hefur aðgang að innandyra sem utan, skal allur búnaður varinn gegn snertingu ef hitastig á yfirborði hans getur orðið 60°C eða heitara.
+- Í leikskólum og dagvistun aldraðra og fatlaðra skal allur búnaður varinn gegn snertingu ef hitastig á yfirborði hans getur orðið 60°C eða heitara.
 
 - Slíkur búnaður skal ávallt varinn gegn snertingu ef hitastig á ytra byrði hans getur orðið allt að 90°C heitt eða heitara.
 
@@ -5628,8 +5505,6 @@ Búnað til að auka rakainnihald innblásins lofts í byggingum skal aðeins se
 Útsog náttúrulegrar loftræsingar í byggingum skal ávallt ná upp fyrir efstu klæðningu þaks. Virkni útsogs skal vera fullnægjandi og frágangur þannig að útsog valdi ekki óþægindum eða skaða í umhverfinu.
 
 Útsog frá eldhúsi, baðherbergjum og salernum skal almennt ná upp fyrir efstu klæðningu þaks.
-
-Loftrásir frá eldhúsháfum á veitingastöðum og öðrum slíkum stöðum þar sem steiking með fitu fer fram, skulu ganga órofnar upp fyrir þak. Þær skulu vera úr heilsoðnum stálstokkum og þannig gerðar að auðvelt sé að hreinsa þær. Eldhúsháfarnir skulu hafa viðeigandi eldvarnarbúnað og auðþrífanlegar fitusíur.
 
 14.9.2. gr. Orkunotkun.
 
