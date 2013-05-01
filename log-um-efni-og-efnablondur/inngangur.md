@@ -2,6 +2,8 @@
 
 # Lög um efni og efnablöndur, nr. 45/2008
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141b, Íslensk lög 1. maí 2013)
+
 2008 nr. 45 3. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
