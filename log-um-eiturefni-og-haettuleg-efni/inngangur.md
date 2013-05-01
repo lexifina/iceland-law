@@ -2,6 +2,8 @@
 
 # Lög um eiturefni og hættuleg efni, nr. 52/1988
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 141b, Íslensk lög 1. maí 2013)
+
 1988 nr. 52 18. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
