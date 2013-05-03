@@ -1,6 +1,6 @@
-# Reglugerð um greiðslur öldrunarstofnana fyrir heilbrigðisþjónustu, nr. 427/2013
+# REGLUGERÐ um greiðslur öldrunarstofnana fyrir heilbrigðisþjónustu.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/0427-2013/d/2022-04-29>
-- Date: 2022-04-29 (date of the change in the Reglugerðasafn timeline for nr. 427/2013 (amend by reglugerð nr. 478/2022: Reglugerð um (2.) breytingu á reglugerð nr. 427/2013, um greiðslur öldrunarstofnana fyrir heilbrigðisþjónustu.))
-- Text layer: html
-- Units: 4
+Stjórnartíðindi, B deild, nr. 427/2013, útgefið 2013-05-03. Í gildi frá 2013-05-03.
+
+Heimild: https://island.is/stjornartidindi/nr/acc62374-f859-490a-980c-b446f85c5599
+PDF: https://adverts.stjornartidindi.is/B_nr_427_2013.pdf
