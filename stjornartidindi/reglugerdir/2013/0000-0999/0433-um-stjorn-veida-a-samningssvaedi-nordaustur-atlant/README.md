@@ -1,6 +1,6 @@
-# Reglugerð um stjórn veiða á samningssvæði Norðaustur-Atlantshafsfiskveiðinefndarinnar (NEAFC) utan lögsögu ríkja, nr. 433/2013
+# REGLUGERÐ um stjórn veiða á samningssvæði Norðaustur-Atlantshafsfiskveiðinefndarinnar (NEAFC) utan lögsögu ríkja.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0433-2013/d/2014-06-28>
-- Date: 2014-06-28 (date of the change in the Reglugerðasafn timeline for nr. 433/2013 (amend by reglugerð nr. 611/2014: Reglugerð um (2.) breytingu á reglugerð nr. 433/2013, um stjórn veiða á samningssvæði Norðaustur-Atlantshafsfiskveiðinefndarinnar (NEAFC) utan lögsögu ríkja.))
-- Text layer: html
-- Units: 12
+Stjórnartíðindi, B deild, nr. 433/2013, útgefið 2013-05-07. Í gildi frá 2013-05-07.
+
+Heimild: https://island.is/stjornartidindi/nr/216ea1e0-71de-4f4e-be4d-a65416731405
+PDF: https://adverts.stjornartidindi.is/B_nr_433_2013.pdf
