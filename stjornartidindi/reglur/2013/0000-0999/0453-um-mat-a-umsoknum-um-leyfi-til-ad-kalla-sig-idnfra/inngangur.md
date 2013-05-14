@@ -1,0 +1,1 @@
+Atvinnuvega- og nýsköpunarráðuneytið og Iðnfræðingafélag Íslands hafa komið sér saman um að miða við eftirfarandi reglur við mat á umsóknum um leyfi til að kalla sig iðnfræðing, sbr. 1.-3. gr. laga nr. 8/1996, um löggildingu nokkurra starfsheita sérfræðinga í tækni- og hönnunargreinum, með síðari breytingum.
