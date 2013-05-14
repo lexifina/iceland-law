@@ -1,6 +1,6 @@
-# Reglugerð um þátttöku sjúkratrygginga í kostnaði sjúkratryggðra við tannlækningar, nr. 451/2013
+# REGLUGERÐ um þátttöku sjúkratrygginga í kostnaði sjúkratryggðra við tannlækningar.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0451-2013/d/2024-02-01>
-- Date: 2024-02-01 (date of the change in the Reglugerðasafn timeline for nr. 451/2013 (amend by reglugerð nr. 98/2024: Reglugerð um (15.) breytingu á reglugerð nr. 451/2013 um þátttöku sjúkratrygginga í kostnaði sjúkratryggðra við tannlækningar.))
-- Text layer: html
-- Units: 25
+Stjórnartíðindi, B deild, nr. 451/2013, útgefið 2013-05-14. Í gildi frá 2013-05-14.
+
+Heimild: https://island.is/stjornartidindi/nr/b649752b-003b-4707-89e8-036114c2a062
+PDF: https://adverts.stjornartidindi.is/B_nr_451_2013.pdf
