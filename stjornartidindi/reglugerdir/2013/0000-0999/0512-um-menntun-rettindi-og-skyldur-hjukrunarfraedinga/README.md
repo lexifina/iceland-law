@@ -1,6 +1,6 @@
-# Reglugerð um menntun, réttindi og skyldur hjúkrunarfræðinga og skilyrði til að hljóta starfsleyfi og sérfræðileyfi, nr. 512/2013
+# REGLUGERÐ um menntun, réttindi og skyldur hjúkrunarfræðinga og skilyrði til að hljóta starfsleyfi og sérfræðileyfi.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0512-2013/d/2020-05-01>
-- Date: 2020-05-01 (date of the change in the Reglugerðasafn timeline for nr. 512/2013 (amend by reglugerð nr. 401/2020: Reglugerð um breytingu á ýmsum reglugerðum vegna útgáfu starfsleyfa og sérfræðileyfa heilbrigðisstétta.))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 512/2013, útgefið 2013-06-03. Í gildi frá 2013-06-03.
+
+Heimild: https://island.is/stjornartidindi/nr/c692d6da-73de-42ce-a08e-4473c938f82a
+PDF: https://adverts.stjornartidindi.is/B_nr_512_2013.pdf
