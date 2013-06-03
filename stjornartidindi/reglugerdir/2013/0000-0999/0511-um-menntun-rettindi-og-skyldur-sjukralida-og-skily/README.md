@@ -1,6 +1,6 @@
-# Reglugerð um menntun, réttindi og skyldur sjúkraliða og skilyrði til að hljóta starfsleyfi, nr. 511/2013
+# REGLUGERÐ um menntun, réttindi og skyldur sjúkraliða og skilyrði til að hljóta starfsleyfi.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0511-2013/d/2025-01-28>
-- Date: 2025-01-28 (date of the change in the Reglugerðasafn timeline for nr. 511/2013 (amend by reglugerð nr. 73/2025: Reglugerð um breytingu á ýmsum reglugerðum vegna veitingar starfsleyfa og sérfræðileyfa heilbrigðisstétta.))
-- Text layer: html
-- Units: 13
+Stjórnartíðindi, B deild, nr. 511/2013, útgefið 2013-06-03. Í gildi frá 2013-06-03.
+
+Heimild: https://island.is/stjornartidindi/nr/0e6d7dc6-3c41-4e3c-8389-f1abade599d4
+PDF: https://adverts.stjornartidindi.is/B_nr_511_2013.pdf
