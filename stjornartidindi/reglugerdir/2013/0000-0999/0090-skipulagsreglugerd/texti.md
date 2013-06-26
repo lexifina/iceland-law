@@ -1,6 +1,6 @@
 # Skipulagsreglugerð
 
-Stjórnartíðindi B, nr. 90/2013, útgefið 2013-01-16.
+Stjórnartíðindi B, nr. 90/2013. Texti í gildi frá 2013-06-26 (breytt með reglugerð nr. 578/2013).
 
 1. KAFLI Almenn ákvæði.
 
@@ -1554,8 +1554,6 @@ Reglugerð þessi, sem sett er samkvæmt 45. gr. skipulagslaga nr. 123/2010, ö�
 
 - Ákvæði reglugerðar þessarar gilda ekki um þær tillögur að breytingum á deiliskipulagi sem sveitarstjórn hefur samþykkt að séu óverulegar, samkvæmt 2. mgr. 43. gr. skipulagslaga, og sem samþykkt hefur verið að grenndarkynna, samkvæmt. 1. mgr. 44. gr. skipulagslaga, fyrir gildistöku reglugerðar þessarar. Um meðferð slíkra tillagna gilda viðeigandi ákvæði eldri skipulagsreglugerðar, nr. 400/1998, eftir því sem samræmist ákvæðum skipulagslaga nr. 123/2010.
 
-Umhverfis- og auðlindaráðuneytinu, 16. janúar 2013.
+Ákvæði til bráðabirgða.
 
-Svandís Svavarsdóttir.
-
-Magnús Jóhannesson.
+Heimilt er við breytingu á aðalskipulagi, sbr. 1. mgr. og 2. mgr. 36. gr. skipulagslaga, að fylgja ákvæðum eldri skipulagsreglugerðar nr. 400/1998 hvað varðar kröfur um framsetningu skipulagsuppdráttar um tákn, línur og liti ef kröfur reglugerðarinnar eru ekki í samræmi við þau tákn, línur og liti sem fyrir eru í gildandi aðalskipulagi.

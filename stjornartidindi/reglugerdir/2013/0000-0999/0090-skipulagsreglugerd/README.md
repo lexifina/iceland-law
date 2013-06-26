@@ -1,6 +1,6 @@
-# Skipulagsreglugerð
+# Skipulagsreglugerð, nr. 90/2013
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0090-2013/original>
-- Date: 2013-01-17 (effectiveDate 2013-01-17 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2013-01-16))
+- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0090-2013/d/2013-06-26>
+- Date: 2013-06-26 (date of the change in the Reglugerðasafn timeline for nr. 90/2013 (amend by reglugerð nr. 578/2013: Reglugerð um breytingu á skipulagsreglugerð nr. 90/2013.))
 - Text layer: html
 - Units: full text (no article headings found)
