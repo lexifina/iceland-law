@@ -1,0 +1,1 @@
+Markmið og stefna.
