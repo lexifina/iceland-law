@@ -2,6 +2,8 @@
 
 # Lög um Flugmálastjórn Íslands, nr. 100/2006
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 142, Íslensk lög 1. október 2013)
+
 2006 nr. 100 13. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
