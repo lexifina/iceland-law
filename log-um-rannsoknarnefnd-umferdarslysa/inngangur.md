@@ -2,6 +2,8 @@
 
 # Lög um rannsóknarnefnd umferðarslysa, nr. 24/2005
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 142, Íslensk lög 1. október 2013)
+
 2005 nr. 24 21. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
