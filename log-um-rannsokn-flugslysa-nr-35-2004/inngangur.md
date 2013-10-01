@@ -2,6 +2,8 @@
 
 # Lög um rannsókn flugslysa, nr. 35/2004
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 142, Íslensk lög 1. október 2013)
+
 2004 nr. 35 7. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
