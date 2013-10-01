@@ -6,7 +6,27 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 2005. Breytt með l. 70/2005 (tóku gildi 1. júlí 2005), l. 126/2005 (tóku gildi 30. des. 2005), l. 136/2005 (tóku gildi 30. des. 2005), l. 81/2006 (tóku gildi 30. júní 2006), l. 169/2006 (tóku gildi 30. des. 2006), l. 162/2007 (tóku gildi 1. jan. 2008), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 137/2008 (tóku gildi 12. des. 2008), l. 60/2009 (tóku gildi 30. maí 2009), l. 70/2009 (tóku gildi 30. júní 2009 nema 1.–3. gr., 12.–26. gr. og brbákv. V og VI sem tóku gildi 1. júlí 2009, 4. gr. sem tók gildi 1. sept. 2009 og brbákv. IV sem tók gildi 16. júní 2009; komu til framkvæmda skv. fyrirmælum í 29. gr., sbr. og l. 97/2009 (tóku gildi 3. sept. 2009)), l. 130/2009 (tóku gildi 30. des. 2009 nema 7.–9. gr. og 13.–42. gr. sem tóku gildi 1. jan. 2010), l. 136/2009 (tóku gildi 1. jan. 2010), l. 63/2010 (tóku gildi 1. okt. 2010 nema 2. gr. sem tók gildi 24. júní 2010), l. 156/2010 (tóku gildi 1. jan. 2011), l. 162/2010 (tóku gildi 1. jan. 2011), l. 164/2010 (tóku gildi 1. jan. 2011 nema 2., 6., 22. og 26. gr. sem tóku gildi 31. des. 2010; komu til framkvæmda skv. fyrirmælum í 29. gr.), l. 126/2011 (tóku gildi 30. sept. 2011), l. 164/2011 (tóku gildi 30. des. 2011 nema 1.–2., 4.–5., 7., 15.–21., 24.–27., 29.–30. og 34.–39. gr. sem tóku gildi 1. jan. 2012; komu til framkvæmda skv. fyrirmælum í 40. gr.) og l. 146/2012 (tóku gildi 1. jan. 2013 nema a- og d-liður 2. gr. sem taka gildi 1. sept. 2013 og c-liður 2. gr. og 34. gr. sem taka gildi 1. júlí 2013; komu til framkvæmda skv. fyrirmælum í 35. gr.).
+Tóku gildi 1. júlí 2005. Breytt með
+l. 70/2005 (tóku gildi 1. júlí 2005),
+l. 126/2005 (tóku gildi 30. des. 2005),
+l. 136/2005 (tóku gildi 30. des. 2005),
+l. 81/2006 (tóku gildi 30. júní 2006),
+l. 169/2006 (tóku gildi 30. des. 2006),
+l. 162/2007 (tóku gildi 1. jan. 2008),
+l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008),
+l. 137/2008 (tóku gildi 12. des. 2008),
+l. 60/2009 (tóku gildi 30. maí 2009),
+l. 70/2009 (tóku gildi 30. júní 2009 nema 1.–3. gr., 12.–26. gr. og brbákv. V og VI sem tóku gildi 1. júlí 2009, 4. gr. sem tók gildi 1. sept. 2009 og brbákv. IV sem tók gildi 16. júní 2009; komu til framkvæmda skv. fyrirmælum í 29. gr., sbr. og l. 97/2009 (tóku gildi 3. sept. 2009)),
+l. 130/2009 (tóku gildi 30. des. 2009 nema 7.–9. gr. og 13.–42. gr. sem tóku gildi 1. jan. 2010),
+l. 136/2009 (tóku gildi 1. jan. 2010),
+l. 63/2010 (tóku gildi 1. okt. 2010 nema 2. gr. sem tók gildi 24. júní 2010),
+l. 156/2010 (tóku gildi 1. jan. 2011),
+l. 162/2010 (tóku gildi 1. jan. 2011),
+l. 164/2010 (tóku gildi 1. jan. 2011 nema 2., 6., 22. og 26. gr. sem tóku gildi 31. des. 2010; komu til framkvæmda skv. fyrirmælum í 29. gr.),
+l. 126/2011 (tóku gildi 30. sept. 2011),
+l. 164/2011 (tóku gildi 30. des. 2011 nema 1.–2., 4.–5., 7., 15.–21., 24.–27., 29.–30. og 34.–39. gr. sem tóku gildi 1. jan. 2012; komu til framkvæmda skv. fyrirmælum í 40. gr.),
+l. 146/2012 (tóku gildi 1. jan. 2013 nema a- og d-liður 2. gr. sem tóku ekki gildi, sbr. l. 79/2013, 1. gr., og c-liður 2. gr. og 34. gr. sem tóku gildi 1. júlí 2013; komu til framkvæmda skv. fyrirmælum í 35. gr.) og
+l. 59/2013 (tóku gildi 1. júlí 2013).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
