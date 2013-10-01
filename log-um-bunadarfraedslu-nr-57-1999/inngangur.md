@@ -2,6 +2,8 @@
 
 # Lög um búnaðarfræðslu, nr. 57/1999
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 142, Íslensk lög 1. október 2013)
+
 1999 nr. 57 19. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
