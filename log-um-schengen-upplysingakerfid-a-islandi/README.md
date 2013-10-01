@@ -1,6 +1,6 @@
 # Lög um Schengen-upplýsingakerfið á Íslandi, nr. 16/2000
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029045008 of http://www.althingi.is/lagasafn/zip/141a/allt.zip (the Lagasafn edition 141a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/141a/2000016.html>
-- Date: 2013-01-14 (Lagasafn útgáfa 141a, 'Íslensk lög 14. janúar 2013' (14 January 2013): the edition's own currency date; the act itself took effect 28. apríl 2000)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316215213 of http://althingi.is/lagasafn/zip/142/allt.zip (the Lagasafn edition 142 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/142/2000016.html>
+- Date: 2013-10-01 (Lagasafn útgáfa 142, 'Íslensk lög 1. október 2013' (1 October 2013): the edition's own currency date; the act itself took effect 28. apríl 2000)
 - Text layer: html
 - Units: 20
