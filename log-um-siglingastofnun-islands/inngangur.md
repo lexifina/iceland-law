@@ -2,6 +2,8 @@
 
 # Lög um Siglingastofnun Íslands, nr. 6/1996
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 142, Íslensk lög 1. október 2013)
+
 1996 nr. 6 19. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
