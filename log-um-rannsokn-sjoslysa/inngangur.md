@@ -2,6 +2,8 @@
 
 # Lög um rannsókn sjóslysa, nr. 68/2000
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 142, Íslensk lög 1. október 2013)
+
 2000 nr. 68 20. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
