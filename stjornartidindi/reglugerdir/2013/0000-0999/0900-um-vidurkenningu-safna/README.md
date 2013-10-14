@@ -1,6 +1,6 @@
-# Reglugerð um viðurkenningu safna, nr. 900/2013
+# REGLUGERÐ um viðurkenningu safna.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0900-2013/d/2026-10-06>
-- Date: 2026-10-06 (date of the change in the Reglugerðasafn timeline for nr. 900/2013 (amend by reglugerð nr. 1056/2026: Reglugerð um (1.) breytingu á reglugerð um viðurkenningu safna nr. 900/2013.))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 900/2013, útgefið 2013-10-14. Í gildi frá 2013-10-14.
+
+Heimild: https://island.is/stjornartidindi/nr/18d2f783-2b34-47e9-ae24-ce5ded362988
+PDF: https://adverts.stjornartidindi.is/B_nr_900_2013.pdf
