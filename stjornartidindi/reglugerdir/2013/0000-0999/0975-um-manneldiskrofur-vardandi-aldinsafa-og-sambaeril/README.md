@@ -1,6 +1,6 @@
-# Reglugerð um manneldiskröfur varðandi aldinsafa og sambærilegar vörur, nr. 975/2013
+# REGLUGERÐ um manneldiskröfur varðandi aldinsafa og sambærilegar vörur.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0975-2013/d/2016-12-08>
-- Date: 2016-12-08 (date of the change in the Reglugerðasafn timeline for nr. 975/2013 (amend by reglugerð nr. 1074/2016: Reglugerð um (1.) breytingu á reglugerð nr. 975/2013 um manneldiskröfur varðandi aldinsafa og sambærilegar vörur.))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 975/2013, útgefið 2013-10-31. Í gildi frá 2013-10-31.
+
+Heimild: https://island.is/stjornartidindi/nr/c01e0881-a809-4c79-9020-a347c85a7ff8
+PDF: https://adverts.stjornartidindi.is/B_nr_975_2013.pdf
