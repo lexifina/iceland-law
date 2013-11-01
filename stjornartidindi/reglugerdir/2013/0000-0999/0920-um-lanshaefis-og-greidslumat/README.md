@@ -1,6 +1,6 @@
-# Reglugerð um lánshæfis- og greiðslumat, nr. 920/2013
+# REGLUGERÐ um lánshæfis- og greiðslumat.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0920-2013/d/2017-04-01>
-- Date: 2017-04-01 (date of the change in the Reglugerðasafn timeline for nr. 920/2013 (amend by reglugerð nr. 274/2017: Reglugerð um breytingu á reglugerð um lánshæfis- og greiðslumat, nr. 920/2013.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 920/2013, útgefið 2013-10-18. Í gildi frá 2013-11-01.
+
+Heimild: https://island.is/stjornartidindi/nr/12f99f8e-ef8e-46fc-9107-e28811c4ee88
+PDF: https://adverts.stjornartidindi.is/B_nr_920_2013.pdf
