@@ -1,6 +1,6 @@
-# Reglugerð um rekstrarsamhæfi rafræns gjaldtökukerfis innan Evrópska efnahagssvæðisins, nr. 979/2013
+# REGLUGERÐ um rekstrarsamhæfi rafræns gjaldtökukerfis innan Evrópska efnahagssvæðisins.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0979-2013/d/2026-05-30>
-- Date: 2026-05-30 (date of the change in the Reglugerðasafn timeline for nr. 979/2013 (repeal by reglugerð nr. 604/2026: Reglugerð um rekstrarsamhæfi rafrænna gjaldtökukerfa og um að greiða fyrir upplýsingaskiptum yfir landamæri í tengslum við vanefndir á greiðslu veggjalda innan ))
-- Text layer: html
-- Units: 7
+Stjórnartíðindi, B deild, nr. 979/2013, útgefið 2013-11-05. Í gildi frá 2013-11-05.
+
+Heimild: https://island.is/stjornartidindi/nr/5bb25ed0-e247-4e53-a7e0-eb895df1ce1f
+PDF: https://adverts.stjornartidindi.is/B_nr_979_2013.pdf
