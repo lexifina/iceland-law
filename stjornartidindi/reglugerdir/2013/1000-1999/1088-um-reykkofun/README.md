@@ -1,6 +1,6 @@
-# Reglugerð um reykköfun, nr. 1088/2013
+# REGLUGERÐ um reykköfun.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1088-2013/d/2023-03-31>
-- Date: 2023-03-31 (date of the change in the Reglugerðasafn timeline for nr. 1088/2013 (amend by reglugerð nr. 320/2023: Reglugerð um breytingu á reglugerð nr. 1088/2013 um reykköfun.))
-- Text layer: html
-- Units: 22
+Stjórnartíðindi, B deild, nr. 1088/2013, útgefið 2013-12-05. Í gildi frá 2013-12-05.
+
+Heimild: https://island.is/stjornartidindi/nr/dd74b519-2d43-4cb6-9008-0e391f71b6c8
+PDF: https://adverts.stjornartidindi.is/B_nr_1088_2013.pdf
