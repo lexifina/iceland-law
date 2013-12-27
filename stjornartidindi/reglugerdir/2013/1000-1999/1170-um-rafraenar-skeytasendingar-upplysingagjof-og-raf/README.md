@@ -1,6 +1,6 @@
-# Reglugerð um rafrænar skeytasendingar, upplýsingagjöf og rafræn afladagbókaskil erlendra fiskiskipa í efnahagslögsögu Íslands, nr. 1170/2013
+# REGLUGERÐ um rafrænar skeytasendingar, upplýsingagjöf og rafræn afladagbókaskil erlendra fiskiskipa í efnahagslögsögu Íslands.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/1170-2013/d/2017-11-30>
-- Date: 2017-11-30 (date of the change in the Reglugerðasafn timeline for nr. 1170/2013 (amend by reglugerð nr. 1032/2017: Reglugerð um (1.) breytingu á reglugerð nr. 1170/2013, um rafrænar skeytasendingar, upplýsingagjöf og rafræn afladagbókaskil erlendra fiskiskipa í efnahagslögsö))
-- Text layer: html
-- Units: 15
+Stjórnartíðindi, B deild, nr. 1170/2013, útgefið 2013-12-27. Í gildi frá 2013-12-27.
+
+Heimild: https://island.is/stjornartidindi/nr/d4d449c2-1e53-407b-8b60-92a3b592a01e
+PDF: https://adverts.stjornartidindi.is/B_nr_1170_2013.pdf
