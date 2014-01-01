@@ -6,7 +6,18 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. júlí 1992. Breytt með l. 90/1996 (tóku gildi 1. júlí 1997), l. 69/2008 (tóku gildi 1. júní 2008, birt í Stjtíð. 13. júní 2008), l. 23/2009 (tóku gildi 31. mars 2009), l. 108/2009 (tóku gildi 7. nóv. 2009), l. 11/2010 (tóku gildi 27. febr. 2010), l. 60/2010 (tóku gildi 19. júní 2010), l. 129/2010 (tóku gildi 1. nóv. 2010), l. 162/2010 (tóku gildi 1. jan. 2011), l. 126/2011 (tóku gildi 30. sept. 2011) og l. 72/2012 (tóku gildi 4. júlí 2012 nema 7. gr. sem tók gildi 15. júlí 2012).
+Tóku gildi 1. júlí 1992. Breytt með
+l. 90/1996 (tóku gildi 1. júlí 1997),
+l. 69/2008 (tóku gildi 1. júní 2008, birt í Stjtíð. 13. júní 2008),
+l. 23/2009 (tóku gildi 31. mars 2009),
+l. 108/2009 (tóku gildi 7. nóv. 2009),
+l. 11/2010 (tóku gildi 27. febr. 2010),
+l. 60/2010 (tóku gildi 19. júní 2010),
+l. 129/2010 (tóku gildi 1. nóv. 2010),
+l. 162/2010 (tóku gildi 1. jan. 2011),
+l. 126/2011 (tóku gildi 30. sept. 2011),
+l. 72/2012 (tóku gildi 4. júlí 2012 nema 7. gr. sem tók gildi 15. júlí 2012) og
+l. 130/2013 (tóku gildi 31. des. 2013).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
