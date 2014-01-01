@@ -6,7 +6,25 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 2003. EES-samningurinn: II. viðauki tilskipun 94/62/EB, XX. viðauki tilskipun 1999/31/EB og 2000/53/EB. Breytt með l. 8/2003 (tóku gildi 12. mars 2003), l. 144/2003 (tóku gildi 1. jan. 2004), l. 128/2004 (tóku gildi 1. jan. 2005), l. 37/2005 (tóku gildi 25. maí 2005, ákvæði 1. gr. kom þó til framkvæmda 1. jan. 2005), l. 114/2005 (tóku gildi 1. jan. 2006), l. 106/2006 (tóku gildi 30. júní 2006 nema 3. og 4. mgr. f-liðar 3. gr. sem tóku gildi 1. ágúst 2006), l. 15/2007 (tóku gildi 1. mars 2007), l. 46/2007 (tóku gildi 31. mars 2007), l. 153/2007 (tóku gildi 1. jan. 2008), l. 73/2008 (tóku gildi 14. júní 2008; EES-samningurinn: XX. viðauki tilskipun 2002/96/EB), l. 135/2009 (tóku gildi 1. jan. 2010), l. 136/2009 (tóku gildi 1. jan. 2010), l. 69/2010 (tóku gildi 1. júlí 2010), l. 157/2010 (tóku gildi 1. jan. 2011), l. 158/2010 (tóku gildi 1. jan. 2011), l. 58/2011 (tóku gildi 7. júní 2011 nema 2. mgr. d-liðar 10. gr. sem tók gildi 1. jan. 2012; EES-samningurinn: XX. viðauki tilskipun 2006/21/EB, II. viðauki tilskipun 2006/66/EB) og l. 126/2011 (tóku gildi 30. sept. 2011).
+Tóku gildi 1. janúar 2003. EES-samningurinn: II. viðauki tilskipun 94/62/EB, XX. viðauki tilskipun 1999/31/EB og 2000/53/EB. Breytt með
+l. 8/2003 (tóku gildi 12. mars 2003),
+l. 144/2003 (tóku gildi 1. jan. 2004),
+l. 128/2004 (tóku gildi 1. jan. 2005),
+l. 37/2005 (tóku gildi 25. maí 2005, ákvæði 1. gr. kom þó til framkvæmda 1. jan. 2005),
+l. 114/2005 (tóku gildi 1. jan. 2006),
+l. 106/2006 (tóku gildi 30. júní 2006 nema 3. og 4. mgr. f-liðar 3. gr. sem tóku gildi 1. ágúst 2006),
+l. 15/2007 (tóku gildi 1. mars 2007),
+l. 46/2007 (tóku gildi 31. mars 2007),
+l. 153/2007 (tóku gildi 1. jan. 2008),
+l. 73/2008 (tóku gildi 14. júní 2008; EES-samningurinn: XX. viðauki tilskipun 2002/96/EB),
+l. 135/2009 (tóku gildi 1. jan. 2010),
+l. 136/2009 (tóku gildi 1. jan. 2010),
+l. 69/2010 (tóku gildi 1. júlí 2010),
+l. 157/2010 (tóku gildi 1. jan. 2011),
+l. 158/2010 (tóku gildi 1. jan. 2011),
+l. 58/2011 (tóku gildi 7. júní 2011 nema 2. mgr. d-liðar 10. gr. sem tók gildi 1. jan. 2012; EES-samningurinn: XX. viðauki tilskipun 2006/21/EB, II. viðauki tilskipun 2006/66/EB),
+l. 126/2011 (tóku gildi 30. sept. 2011) og
+l. 140/2013 (tóku gildi 31. des. 2013 nema 1.–2., 4.–12., 16.–18., 23.–29., 31.–32., 34.–38. og 40.–48. gr. sem tóku gildi 1. jan. 2014 og 21. gr. sem tekur gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 49. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
