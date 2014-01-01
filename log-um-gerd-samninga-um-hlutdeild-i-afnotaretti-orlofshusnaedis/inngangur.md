@@ -2,6 +2,8 @@
 
 # Lög um gerð samninga um hlutdeild í afnotarétti orlofshúsnæðis, nr. 23/1997
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 143a, Íslensk lög 1. janúar 2014)
+
 1997 nr. 23 29. apríl
 
 Ferill málsins á Alþingi. Frumvarp til laga.
