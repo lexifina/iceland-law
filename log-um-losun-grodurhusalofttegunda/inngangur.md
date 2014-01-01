@@ -2,6 +2,8 @@
 
 # Lög um losun gróðurhúsalofttegunda, nr. 65/2007
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 143a, Íslensk lög 1. janúar 2014)
+
 2007 nr. 65 28. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
