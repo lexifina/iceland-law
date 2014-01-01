@@ -2,6 +2,8 @@
 
 # Lög um neytendalán, nr. 121/1994
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 143a, Íslensk lög 1. janúar 2014)
+
 1994 nr. 121 21. september
 
 Upphaflega l. 30/1993. Tóku gildi 1. október 1993. Endurútgefin, sbr. 15. gr. l. 101/1994, sem l. 121/1994. Tóku gildi 18. október 1994. Breytt með
