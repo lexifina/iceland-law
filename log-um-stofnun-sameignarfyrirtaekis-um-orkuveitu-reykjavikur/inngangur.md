@@ -2,6 +2,8 @@
 
 # Lög um stofnun sameignarfyrirtækis um Orkuveitu Reykjavíkur, nr. 139/2001
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 143a, Íslensk lög 1. janúar 2014)
+
 2001 nr. 139 21. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
