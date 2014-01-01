@@ -2,6 +2,8 @@
 
 # Lög um greiðslu vátryggingariðgjalda fiskiskipa, nr. 17/1976
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 143a, Íslensk lög 1. janúar 2014)
+
 1976 nr. 17 19. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
