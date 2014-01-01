@@ -2,6 +2,8 @@
 
 # Lög um búfjárhald o.fl, nr. 103/2002
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 143a, Íslensk lög 1. janúar 2014)
+
 2002 nr. 103 15. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
