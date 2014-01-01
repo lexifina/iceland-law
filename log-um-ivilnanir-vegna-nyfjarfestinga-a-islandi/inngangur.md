@@ -2,6 +2,8 @@
 
 # Lög um ívilnanir vegna nýfjárfestinga á Íslandi, nr. 99/2010
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 143a, Íslensk lög 1. janúar 2014)
+
 2010 nr. 99 29. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
