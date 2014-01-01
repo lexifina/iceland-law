@@ -6,6 +6,25 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 31. maí 1988. Breytt með l. 6/1990 (tóku gildi 28. febr. 1990), l. 11/1990 (tóku gildi 1. júlí 1990), l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 122/1993 (tóku gildi 1. jan. 1994), l. 138/1995 (tóku gildi 29. des. 1995), l. 56/1997 (tóku gildi 29. maí 1997), l. 83/1998 (tóku gildi 1. júlí 1998 nema III. kafli sem tók gildi 24. júní 1998 og II. kafli sem tók gildi 11. okt. 1998), l. 151/1998 (tóku gildi 1. jan. 1999 nema 3. og 5. gr. sem tóku gildi 11. febr. 1999; komu til framkvæmda skv. fyrirmælum í 13. gr.), l. 37/2000 (tóku gildi 1. júlí 2000), l. 148/2001 (tóku gildi 1. jan. 2002), l. 131/2004 (tóku gildi 1. jan. 2005), l. 137/2008 (tóku gildi 12. des. 2008), l. 60/2009 (tóku gildi 30. maí 2009), l. 130/2009 (tóku gildi 30. des. 2009 nema 7.–9. gr. og 13.–42. gr. sem tóku gildi 1. jan. 2010), l. 136/2009 (tóku gildi 1. jan. 2010), l. 156/2010 (tóku gildi 1. jan. 2011), l. 126/2011 (tóku gildi 30. sept. 2011) og l. 164/2011 (tóku gildi 30. des. 2011 nema 1.–2., 4.–5., 7., 15.–21., 24.–27., 29.–30. og 34.–39. gr. sem tóku gildi 1. jan. 2012; komu til framkvæmda skv. fyrirmælum í 40. gr.).
+Tóku gildi 31. maí 1988. Breytt með
+l. 6/1990 (tóku gildi 28. febr. 1990),
+l. 11/1990 (tóku gildi 1. júlí 1990),
+l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992),
+l. 122/1993 (tóku gildi 1. jan. 1994),
+l. 138/1995 (tóku gildi 29. des. 1995),
+l. 56/1997 (tóku gildi 29. maí 1997),
+l. 83/1998 (tóku gildi 1. júlí 1998 nema III. kafli sem tók gildi 24. júní 1998 og II. kafli sem tók gildi 11. okt. 1998),
+l. 151/1998 (tóku gildi 1. jan. 1999 nema 3. og 5. gr. sem tóku gildi 11. febr. 1999; komu til framkvæmda skv. fyrirmælum í 13. gr.),
+l. 37/2000 (tóku gildi 1. júlí 2000),
+l. 148/2001 (tóku gildi 1. jan. 2002),
+l. 131/2004 (tóku gildi 1. jan. 2005),
+l. 137/2008 (tóku gildi 12. des. 2008),
+l. 60/2009 (tóku gildi 30. maí 2009),
+l. 130/2009 (tóku gildi 30. des. 2009 nema 7.–9. gr. og 13.–42. gr. sem tóku gildi 1. jan. 2010),
+l. 136/2009 (tóku gildi 1. jan. 2010),
+l. 156/2010 (tóku gildi 1. jan. 2011),
+l. 126/2011 (tóku gildi 30. sept. 2011),
+l. 164/2011 (tóku gildi 30. des. 2011 nema 1.–2., 4.–5., 7., 15.–21., 24.–27., 29.–30. og 34.–39. gr. sem tóku gildi 1. jan. 2012; komu til framkvæmda skv. fyrirmælum í 40. gr.) og
+l. 140/2013 (tóku gildi 31. des. 2013 nema 1.–2., 4.–12., 16.–18., 23.–29., 31.–32., 34.–38. og 40.–48. gr. sem tóku gildi 1. jan. 2014 og 21. gr. sem tekur gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 49. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
