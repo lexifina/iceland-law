@@ -2,6 +2,8 @@
 
 # Lög um dýravernd, nr. 15/1994
 
+**Felld úr gildi skv. 55/2013, 47. gr. Síðustu útgáfu laganna í lagasafni má finna** (Lagasafn útgáfa 143a, Íslensk lög 1. janúar 2014)
+
 1994 nr. 15 16. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
