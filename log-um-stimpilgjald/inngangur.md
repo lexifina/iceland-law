@@ -2,6 +2,8 @@
 
 # Lög um stimpilgjald, nr. 36/1978
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 143a, Íslensk lög 1. janúar 2014)
+
 1978 nr. 36 10. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
