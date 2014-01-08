@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um innleiðingu reglugerða framkvæmdastjórnar ESB varðandi hafnarríkiseftirlit.
+# Reglugerð um innleiðingu reglugerða framkvæmdastjórnar ESB varðandi hafnarríkiseftirlit
 
-Stjórnartíðindi B, nr. 314/2012, útgefið 2012-04-02.
+Stjórnartíðindi B, nr. 314/2012. Texti í gildi frá 2014-01-08 (breytt með reglugerð nr. 1252/2013).
