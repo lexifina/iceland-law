@@ -1,0 +1,1 @@
+Tilkynningarskyldir sjúkdómar.
