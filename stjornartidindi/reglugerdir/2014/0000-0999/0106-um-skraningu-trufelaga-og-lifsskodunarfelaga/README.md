@@ -1,6 +1,6 @@
-# Reglugerð um skráningu trúfélaga og lífsskoðunarfélaga, nr. 106/2014
+# REGLUGERÐ um skráningu trúfélaga og lífsskoðunarfélaga.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0106-2014/d/2015-01-01>
-- Date: 2015-01-01 (date of the change in the Reglugerðasafn timeline for nr. 106/2014 (amend by reglugerð nr. 1152/2014: Reglugerð um breytingar á reglugerðum er varða sérstök verkefni sýslumanna.) (1 January))
-- Text layer: html
-- Units: 3
+Stjórnartíðindi, B deild, nr. 106/2014, útgefið 2014-01-31. Í gildi frá 2014-02-01.
+
+Heimild: https://island.is/stjornartidindi/nr/541f0808-4f0f-4f6c-8e55-ff5726ccd0ff
+PDF: https://adverts.stjornartidindi.is/B_nr_106_2014.pdf
