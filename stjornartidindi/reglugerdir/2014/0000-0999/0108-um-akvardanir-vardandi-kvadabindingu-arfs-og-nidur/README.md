@@ -1,6 +1,6 @@
-# Reglugerð um ákvarðanir varðandi kvaðabindingu arfs og niðurfellingu kvaðar, nr. 108/2014
+# REGLUGERÐ um ákvarðanir varðandi kvaðabindingu arfs og niðurfellingu kvaðar.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0108-2014/d/2015-01-01>
-- Date: 2015-01-01 (date of the change in the Reglugerðasafn timeline for nr. 108/2014 (amend by reglugerð nr. 1152/2014: Reglugerð um breytingar á reglugerðum er varða sérstök verkefni sýslumanna.) (1 January))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 108/2014, útgefið 2014-01-31. Í gildi frá 2014-02-01.
+
+Heimild: https://island.is/stjornartidindi/nr/7352e934-179c-486d-94ff-02477adbc349
+PDF: https://adverts.stjornartidindi.is/B_nr_108_2014.pdf
