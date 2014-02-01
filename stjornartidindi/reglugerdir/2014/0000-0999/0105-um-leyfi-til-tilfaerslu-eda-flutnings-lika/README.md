@@ -1,6 +1,6 @@
-# Reglugerð um leyfi til tilfærslu eða flutnings líka, nr. 105/2014
+# REGLUGERÐ um leyfi til tilfærslu eða flutnings líka.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0105-2014/d/2015-01-01>
-- Date: 2015-01-01 (date of the change in the Reglugerðasafn timeline for nr. 105/2014 (amend by reglugerð nr. 1152/2014: Reglugerð um breytingar á reglugerðum er varða sérstök verkefni sýslumanna.) (1 January))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 105/2014, útgefið 2014-01-31. Í gildi frá 2014-02-01.
+
+Heimild: https://island.is/stjornartidindi/nr/e9c2a5e6-ac9c-4a31-9326-2ca76d262cc1
+PDF: https://adverts.stjornartidindi.is/B_nr_105_2014.pdf
