@@ -1,6 +1,6 @@
-# Reglugerð um meðferð mála skv. lögum um lögmenn, nr. 90/2014
+# REGLUGERÐ um meðferð mála skv. lögum um lögmenn.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0090-2014/d/2015-01-01>
-- Date: 2015-01-01 (date of the change in the Reglugerðasafn timeline for nr. 90/2014 (amend by reglugerð nr. 1152/2014: Reglugerð um breytingar á reglugerðum er varða sérstök verkefni sýslumanna.) (1 January))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 90/2014, útgefið 2014-01-30. Í gildi frá 2014-02-01.
+
+Heimild: https://island.is/stjornartidindi/nr/44366181-0309-4a25-b864-0fdb22049ba4
+PDF: https://adverts.stjornartidindi.is/B_nr_90_2014.pdf
