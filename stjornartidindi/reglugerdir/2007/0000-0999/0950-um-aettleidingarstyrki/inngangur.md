@@ -2,4 +2,4 @@
 
 # Reglugerð um ættleiðingarstyrki
 
-Stjórnartíðindi B, nr. 950/2007. Texti í gildi frá 2012-12-31 (breytt með reglugerð nr. 1208/2012).
+Stjórnartíðindi B, nr. 950/2007. Texti í gildi frá 2014-02-03 (breytt með reglugerð nr. 114/2014).
