@@ -1,0 +1,1 @@
+Almennar reglur heilbrigðisvísindasviðs.
