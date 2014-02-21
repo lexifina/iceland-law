@@ -1,6 +1,6 @@
-# Reglugerð um gerð og útbúnað meðaflaskilju við veiðar á uppsjávarfiski, nr. 188/2014
+# REGLUGERÐ um gerð og útbúnað meðaflaskilju við veiðar á uppsjávarfiski.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0188-2014/d/2021-10-13>
-- Date: 2021-10-13 (date of the change in the Reglugerðasafn timeline for nr. 188/2014 (amend by reglugerð nr. 1153/2021: Reglugerð um breytingu á ýmsum reglugerðum er varða sjávarútveg (viðurlagaákvæði).))
-- Text layer: html
-- Units: 5
+Stjórnartíðindi, B deild, nr. 188/2014, útgefið 2014-02-21. Í gildi frá 2014-02-21.
+
+Heimild: https://island.is/stjornartidindi/nr/0114750a-76e4-43a6-aaf8-cb53fd50f546
+PDF: https://adverts.stjornartidindi.is/B_nr_188_2014.pdf
