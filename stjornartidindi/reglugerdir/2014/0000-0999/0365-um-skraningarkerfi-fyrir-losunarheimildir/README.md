@@ -1,6 +1,6 @@
-# Reglugerð um skráningarkerfi fyrir losunarheimildir, nr. 365/2014
+# REGLUGERÐ um skráningarkerfi fyrir losunarheimildir.
 
-- Source: Stjórnarráð Íslands, <https://island.is/reglugerdir/nr/0365-2014/d/2021-05-29>
-- Date: 2021-05-29 (date of the change in the Reglugerðasafn timeline for nr. 365/2014 (repeal by reglugerð nr. 605/2021: Reglugerð um skráningarkerfi með losunarheimildir.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 365/2014, útgefið 2014-04-16. Í gildi frá 2014-04-16.
+
+Heimild: https://island.is/stjornartidindi/nr/6e7065a7-b36e-4c5e-ae64-465e1a137a9c
+PDF: https://adverts.stjornartidindi.is/B_nr_365_2014.pdf
