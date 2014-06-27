@@ -1,6 +1,6 @@
-# Reglugerð um útnefningu skipaafdrepa á Íslandi, nr. 614/2014
+# REGLUGERÐ um útnefningu skipaafdrepa á Íslandi.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0614-2014/d/2024-05-03>
-- Date: 2024-05-03 (date of the change in the Reglugerðasafn timeline for nr. 614/2014 (amend by reglugerð nr. 527/2024: Reglugerð um breytingu á reglugerð nr. 614/2014 um útnefningu skipaafdrepa á Íslandi.))
-- Text layer: html
-- Units: 3
+Stjórnartíðindi, B deild, nr. 614/2014, útgefið 2014-06-27. Í gildi frá 2014-06-27.
+
+Heimild: https://island.is/stjornartidindi/nr/3cdbdf7d-87eb-462b-a1b0-85fe0969d803
+PDF: https://adverts.stjornartidindi.is/B_nr_614_2014.pdf
