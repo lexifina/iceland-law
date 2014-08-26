@@ -1,0 +1,1 @@
+Samkvæmt tillögu forsætisráðherra og með skírskotun til 15. gr. stjórnarskrárinnar, laga um Stjórnarráð Íslands og forsetaúrskurðar um skiptingu Stjórnarráðs Íslands í ráðuneyti, er hér með gerð eftirfarandi breyting á forsetaúrskurði, nr. 72/2013, um skiptingu starfa ráðherra:
