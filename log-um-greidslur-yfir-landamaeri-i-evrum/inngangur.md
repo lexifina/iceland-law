@@ -2,6 +2,8 @@
 
 # Lög um greiðslur yfir landamæri í evrum, nr. 146/2004
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 143b, Íslensk lög 1. september 2014)
+
 2004 nr. 146 22. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
