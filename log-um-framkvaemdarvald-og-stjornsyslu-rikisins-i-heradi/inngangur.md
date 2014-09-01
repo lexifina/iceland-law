@@ -1,0 +1,10 @@
+# Inngangur
+
+# Lög um framkvæmdarvald og stjórnsýslu ríkisins í héraði, nr. 50/2014
+
+2014 nr. 50 22. maí
+
+Ferill málsins á Alþingi. Frumvarp til laga.
+
+Taka gildi 1. janúar 2015 nema 8. gr. og brbákv. I–IV sem tóku gildi 31. maí 2014.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
