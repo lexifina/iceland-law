@@ -6,7 +6,11 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. maí 2009.
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við velferðarráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Tóku gildi 1. maí 2009. Breytt með
+l. 6/2014 (tóku gildi 28. jan. 2014),
+l. 44/2014 (taka gildi 1. jan. 2015 nema brbákv. I sem tók gildi 29. maí 2014) og
+l. 77/2014 (tóku gildi 12. júní 2014).
+
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Inngangur.
