@@ -6,6 +6,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. janúar 1992.
+Tóku gildi 1. janúar 1992. Breytt með
+l. 3/2014 (tóku gildi 23. jan. 2014).
 
 Gildissvið.
