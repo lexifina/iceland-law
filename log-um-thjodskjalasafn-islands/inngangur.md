@@ -2,6 +2,8 @@
 
 # Lög um Þjóðskjalasafn Íslands, nr. 66/1985
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 143b, Íslensk lög 1. september 2014)
+
 1985 nr. 66 27. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
