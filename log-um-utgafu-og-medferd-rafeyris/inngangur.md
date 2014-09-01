@@ -6,6 +6,7 @@
 
 Ferill málsins á Alþingi. Frumvarp til laga.
 
-Tóku gildi 1. apríl 2013.
+Tóku gildi 1. apríl 2013. Breytt með
+l. 78/2014 (tóku gildi 12. júní 2014).
 
 ## I. kafli. Almenn ákvæði.
