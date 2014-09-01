@@ -1,6 +1,6 @@
 # Lög um stjórn fiskveiða, nr. 116/2006
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316215213 of http://althingi.is/lagasafn/zip/142/allt.zip (the Lagasafn edition 142 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/142/2006116.html>
-- Date: 2013-10-01 (Lagasafn útgáfa 142, 'Íslensk lög 1. október 2013' (1 October 2013): the edition's own currency date; the act itself took effect 18. maí 1990; komu til framkvæmda skv. fyrirmælum í 23. gr)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316233547 of http://althingi.is/lagasafn/zip/143b/allt.zip (the Lagasafn edition 143b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/143b/2006116.html>
+- Date: 2014-09-01 (Lagasafn útgáfa 143b, 'Íslensk lög 1. september 2014' (1 September 2014): the edition's own currency date; the act itself took effect 18. maí 1990; komu til framkvæmda skv. fyrirmælum í 23. gr)
 - Text layer: html
 - Units: 24
