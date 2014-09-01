@@ -1,6 +1,6 @@
-# Reglugerð um skipulagskröfur rekstrarfélaga verðbréfasjóða (þ.m.t. um hagsmunaárekstra, viðskiptahætti og áhættustýringu), nr. 471/2014
+# REGLUGERÐ um skipulagskröfur rekstrarfélaga verðbréfasjóða (þ.m.t. um hagsmunaárekstra, viðskiptahætti, áhættustýringu og inntak samkomulags milli vörslufyrirtækis og rekstrarfélags).
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0471-2014/d/2023-06-16>
-- Date: 2023-06-16 (date of the change in the Reglugerðasafn timeline for nr. 471/2014 (amend by reglugerð nr. 592/2023: Reglugerð um breytingu á reglugerð nr. 471/2014 um skipulagskröfur rekstrarfélaga verðbréfasjóða (þ.m.t. um hagsmunaárekstra, viðskiptahætti og áhættustýringu).))
-- Text layer: html
-- Units: 38
+Stjórnartíðindi, B deild, nr. 471/2014, útgefið 2014-05-19. Í gildi frá 2014-09-01.
+
+Heimild: https://island.is/stjornartidindi/nr/79876e84-b5f5-496d-9110-c1c1877a08e3
+PDF: https://adverts.stjornartidindi.is/B_nr_471_2014.pdf
