@@ -76,8 +76,9 @@ l. 146/2012 (tóku gildi 1. jan. 2013 nema a- og d-liður 2. gr. sem tóku ekki 
 l. 21/2013 (tóku gildi 16. mars 2013),
 l. 24/2013 (tóku gildi 22. mars 2013),
 l. 42/2013 (tóku gildi 10. apríl 2013),
-l. 139/2013 (tóku gildi 31. des. 2013 nema 1.–2., 9., 13.–14., 16.–17., 22. og 27.–29. gr. sem tóku gildi 1. jan. 2014; komu til framkvæmda skv. fyrirmælum í 30. gr.) og
-l. 141/2013 (tóku gildi 1. jan. 2014).
+l. 139/2013 (tóku gildi 31. des. 2013 nema 1.–2., 9., 13.–14., 16.–17., 22. og 27.–29. gr. sem tóku gildi 1. jan. 2014; komu til framkvæmda skv. fyrirmælum í 30. gr.),
+l. 141/2013 (tóku gildi 1. jan. 2014) og
+l. 68/2014 (tóku gildi 6. júní 2014; falla úr gildi að liðnum fimm árum frá gildistöku).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
