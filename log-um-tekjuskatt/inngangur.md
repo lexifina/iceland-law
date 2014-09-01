@@ -139,8 +139,11 @@ l. 39/2013 (tóku gildi 10. apríl 2013),
 l. 43/2013 (tóku gildi 10. apríl 2013),
 l. 45/2013 (tóku gildi 11. apríl 2013),
 l. 139/2013 (tóku gildi 31. des. 2013 nema 1.–2., 9., 13.–14., 16.–17., 22. og 27.–29. gr. sem tóku gildi 1. jan. 2014; komu til framkvæmda skv. fyrirmælum í 30. gr.),
-l. 142/2013 (tóku gildi 1. jan. 2014 nema 2. og 8. gr. sem tóku gildi 31. des. 2103 og komu til framkvæmda skv. fyrirmælum í 14. gr.) og
-l. 146/2013 (tóku gildi 31. des. 2013 nema 1. gr. sem tók gildi 1. jan. 2014; komu til framkvæmda skv. fyrirmælum í 3. gr.).
+l. 142/2013 (tóku gildi 1. jan. 2014 nema 2. og 8. gr. sem tóku gildi 31. des. 2103 og komu til framkvæmda skv. fyrirmælum í 14. gr.),
+l. 146/2013 (tóku gildi 31. des. 2013 nema 1. gr. sem tók gildi 1. jan. 2014; komu til framkvæmda skv. fyrirmælum í 3. gr.),
+l. 9/2014 (tóku gildi 1. febr. 2014),
+l. 40/2014 (tóku gildi 27. maí 2014) og
+l. 53/2014 (tóku gildi 31. maí 2014).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
