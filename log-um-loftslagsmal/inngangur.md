@@ -8,8 +8,10 @@ Ferill málsins á Alþingi. Frumvarp til laga.
 
 Tóku gildi 3. júlí 2012. EES-samningurinn: XX. viðauki tilskipun 2003/87/EB, 2004/101/EB, 2008/101/EB og 2009/29/EB. Breytt með
 l. 141/2012 (tóku gildi 1. jan. 2013; EES-samningurinn: reglugerð 1193/2011),
-l. 157/2012 (tóku gildi 3. jan. 2013) og
-l. 59/2013 (tóku gildi 1. júlí 2013).
+l. 157/2012 (tóku gildi 3. jan. 2013),
+l. 59/2013 (tóku gildi 1. júlí 2013),
+l. 25/2014 (tóku gildi 5. apríl 2014) og
+l. 52/2014 (tóku gildi 31. maí 2014).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
