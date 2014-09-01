@@ -39,8 +39,9 @@ l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 146/2011 (tóku gildi 26. okt. 2011),
 l. 72/2012 (tóku gildi 4. júlí 2012 nema 7. gr. sem tók gildi 15. júlí 2012),
 l. 77/2012 (tóku gildi 5. júlí 2012),
-l. 17/2013 (tóku gildi 1. apríl 2013; EES-samningurinn: IX. viðauki tilskipun 2009/110/EB) og
-l. 47/2013 (tóku gildi 11. apríl 2013).
+l. 17/2013 (tóku gildi 1. apríl 2013; EES-samningurinn: IX. viðauki tilskipun 2009/110/EB),
+l. 47/2013 (tóku gildi 11. apríl 2013) og
+l. 29/2014 (tóku gildi 8. apríl 2014).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
