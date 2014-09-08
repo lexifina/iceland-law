@@ -1,6 +1,6 @@
-# Reglugerð um gildistöku reglugerðar Evrópuþingsins og ráðsins nr. 1025/2012 frá 25. október 2012, um evrópska stöðlun, nr. 798/2014
+# REGLUGERÐ um gildistöku reglugerðar Evrópuþingsins og ráðsins nr. 1025/2012 frá 25. október 2012, um evrópska stöðlun.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0798-2014/d/2026-03-06>
-- Date: 2026-03-06 (date of the change in the Reglugerðasafn timeline for nr. 798/2014 (amend by reglugerð nr. 223/2026: Reglugerð um breytingu á reglugerð nr. 798/2014, um gildistöku reglugerðar Evrópuþingsins og ráðsins nr. 1052/2012 frá 25. október 2012, um evrópska stöðlun.))
-- Text layer: html
-- Units: 3
+Stjórnartíðindi, B deild, nr. 798/2014, útgefið 2014-09-08. Í gildi frá 2014-09-08.
+
+Heimild: https://island.is/stjornartidindi/nr/24f8f246-4bc0-4565-aa32-c4bef8a5a97e
+PDF: https://adverts.stjornartidindi.is/B_nr_798_2014.pdf
