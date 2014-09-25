@@ -1,0 +1,1 @@
+Tilgangur, gildissvið og skilgreiningar.
