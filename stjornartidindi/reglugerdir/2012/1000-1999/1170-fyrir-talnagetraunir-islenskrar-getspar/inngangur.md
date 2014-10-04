@@ -1,7 +1,7 @@
 # Inngangur
 
-# Reglugerð fyrir talnagetraunir Íslenskrar getspár.
+# Reglugerð fyrir talnagetraunir Íslenskrar getspár
 
-Stjórnartíðindi B, nr. 1170/2012, útgefið 2012-12-21.
+Stjórnartíðindi B, nr. 1170/2012. Texti í gildi frá 2014-10-04 (breytt með reglugerð nr. 750/2014).
 
 I. KAFLI Leyfishafi.

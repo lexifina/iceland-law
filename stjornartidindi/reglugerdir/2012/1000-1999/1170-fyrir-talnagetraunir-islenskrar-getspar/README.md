@@ -1,6 +1,6 @@
-# Reglugerð fyrir talnagetraunir Íslenskrar getspár.
+# Reglugerð fyrir talnagetraunir Íslenskrar getspár, nr. 1170/2012
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/1170-2012/original>
-- Date: 2013-01-26 (effectiveDate 2013-01-26 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2012-12-21))
+- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/1170-2012/d/2014-10-04>
+- Date: 2014-10-04 (date of the change in the Reglugerðasafn timeline for nr. 1170/2012 (amend by reglugerð nr. 750/2014: Reglugerð um breytingu á reglugerð fyrir talnagetraunir Íslenskrar getspár nr. 1170/2012.))
 - Text layer: html
 - Units: 17
