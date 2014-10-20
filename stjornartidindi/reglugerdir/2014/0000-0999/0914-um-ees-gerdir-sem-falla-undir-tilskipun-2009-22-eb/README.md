@@ -1,6 +1,6 @@
-# Reglugerð um EES-gerðir sem falla undir tilskipun 2009/22/EB og vernda hagsmuni neytenda, nr. 914/2014
+# REGLUGERÐ um EES-gerðir sem falla undir tilskipun 2009/22/EB og vernda hagsmuni neytenda.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0914-2014/d/2020-06-03>
-- Date: 2020-06-03 (date of the change in the Reglugerðasafn timeline for nr. 914/2014 (amend by reglugerð nr. 536/2020: Reglugerð um breytingu á reglugerð nr. 914/2014 um EES-gerðir sem falla undir tilskipun 2009/22/EB og vernda hagsmuni neytenda.))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 914/2014, útgefið 2014-10-20. Í gildi frá 2014-10-20.
+
+Heimild: https://island.is/stjornartidindi/nr/73f1f266-cc1b-4029-a92f-9322c75a8df1
+PDF: https://adverts.stjornartidindi.is/B_nr_914_2014.pdf
