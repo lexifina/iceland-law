@@ -1,6 +1,6 @@
-# Reglugerð um velferð nautgripa, nr. 1065/2014
+# REGLUGERÐ um velferð nautgripa.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/1065-2014/d/2022-04-20>
-- Date: 2022-04-20 (date of the change in the Reglugerðasafn timeline for nr. 1065/2014 (amend by reglugerð nr. 379/2022: Reglugerð um (1.) breytingu á reglugerð nr. 1065/2014, um velferð nautagripa.))
-- Text layer: html
-- Units: 20
+Stjórnartíðindi, B deild, nr. 1065/2014, útgefið 2014-12-11. Í gildi frá 2014-12-11.
+
+Heimild: https://island.is/stjornartidindi/nr/51388b54-8c55-410c-8025-3aca75f23c81
+PDF: https://adverts.stjornartidindi.is/B_nr_1065_2014.pdf

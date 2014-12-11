@@ -1,7 +1,5 @@
-# Inngangur
+Markmið, gildissvið og skilgreiningar.
 
-# Reglugerð um velferð nautgripa
+1. gr. Markmið og gildissvið.
 
-Stjórnartíðindi B, nr. 1065/2014. Texti í gildi frá 2022-04-20 (breytt með reglugerð nr. 379/2022).
-
-I. KAFLI Markmið, gildissvið og skilgreiningar.
+Tilgangur reglugerðarinnar er að tryggja velferð og heilbrigði allra nautgripa með góðri meðferð, umsjá og aðbúnaði. Leitast skal við að nautgripir geti lifað í samræmi við sitt eðlilega atferli eins og framast er kostur. Í reglugerðinni koma fram lágmarkskröfur um einstök atriði.
