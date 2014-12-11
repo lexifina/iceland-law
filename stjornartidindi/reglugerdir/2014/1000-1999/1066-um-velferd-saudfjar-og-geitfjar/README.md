@@ -1,6 +1,6 @@
-# Reglugerð um velferð sauðfjár og geitfjár, nr. 1066/2014
+# REGLUGERÐ um velferð sauðfjár og geitfjár.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/1066-2014/d/2021-07-16>
-- Date: 2021-07-16 (date of the change in the Reglugerðasafn timeline for nr. 1066/2014 (amend by reglugerð nr. 836/2021: Reglugerð um (1.) breytingu á reglugerð nr. 1066/2014, um velferð sauðfjár og geitfjár.))
-- Text layer: html
-- Units: 20
+Stjórnartíðindi, B deild, nr. 1066/2014, útgefið 2014-12-11. Í gildi frá 2014-12-11.
+
+Heimild: https://island.is/stjornartidindi/nr/7500d8ab-3ffc-4360-8842-bc3343251252
+PDF: https://adverts.stjornartidindi.is/B_nr_1066_2014.pdf

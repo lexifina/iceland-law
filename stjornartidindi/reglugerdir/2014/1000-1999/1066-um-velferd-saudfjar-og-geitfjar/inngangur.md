@@ -1,7 +1,5 @@
-# Inngangur
+Markmið, gildissvið og skilgreiningar.
 
-# Reglugerð um velferð sauðfjár og geitfjár
+1. gr. Tilgangur og gildissvið.
 
-Stjórnartíðindi B, nr. 1066/2014. Texti í gildi frá 2021-07-16 (breytt með reglugerð nr. 836/2021).
-
-I. KAFLI Markmið, gildissvið og skilgreiningar.
+Tilgangur reglugerðarinnar er að tryggja velferð og heilbrigði alls sauðfjár og geitfjár með góðri meðferð, umsjá og aðbúnaði. Leitast skal við að sauðfé og geitur geti lifað í samræmi við eðlilegt atferli sitt eins og framast er kostur. Í reglugerðinni koma fram lágmarkskröfur um einstök atriði.
