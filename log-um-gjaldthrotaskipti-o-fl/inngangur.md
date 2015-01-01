@@ -4,9 +4,23 @@
 
 1991 nr. 21 26. mars
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
-Tóku gildi 1. júlí 1992. Breytt með l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992), l. 26/1998 (tóku gildi 29. apríl 1998), l. 32/2000 (tóku gildi 26. maí 2000), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 23/2009 (tóku gildi 31. mars 2009), l. 24/2009 (tóku gildi 1. apríl 2009), l. 31/2010 (tóku gildi 27. apríl 2010), l. 60/2010 (tóku gildi 19. júní 2010), l. 95/2010 (tóku gildi 3. júlí 2010), l. 101/2010 (tóku gildi 1. ágúst 2010), l. 135/2010 (tóku gildi 2. des. 2010), l. 142/2010 (tóku gildi 29. des. 2010), l. 162/2010 (tóku gildi 1. jan. 2011), l. 82/2011 (tóku gildi 1. sept. 2011 nema brbákv. sem tók gildi 30. júní 2011), l. 126/2011 (tóku gildi 30. sept. 2011) og l. 72/2012 (tóku gildi 4. júlí 2012 nema 7. gr. sem tók gildi 15. júlí 2012).
+Tóku gildi 1. júlí 1992. Breytt með
+l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992),
+l. 26/1998 (tóku gildi 29. apríl 1998),
+l. 32/2000 (tóku gildi 26. maí 2000),
+l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008),
+l. 23/2009 (tóku gildi 31. mars 2009),
+l. 24/2009 (tóku gildi 1. apríl 2009),
+l. 31/2010 (tóku gildi 27. apríl 2010),
+l. 60/2010 (tóku gildi 19. júní 2010),
+l. 95/2010 (tóku gildi 3. júlí 2010),
+l. 101/2010 (tóku gildi 1. ágúst 2010),
+l. 135/2010 (tóku gildi 2. des. 2010),
+l. 142/2010 (tóku gildi 29. des. 2010),
+l. 162/2010 (tóku gildi 1. jan. 2011),
+l. 82/2011 (tóku gildi 1. sept. 2011 nema brbákv. sem tók gildi 30. júní 2011),
+l. 126/2011 (tóku gildi 30. sept. 2011) og
+l. 72/2012 (tóku gildi 4. júlí 2012 nema 7. gr. sem tók gildi 15. júlí 2012).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
