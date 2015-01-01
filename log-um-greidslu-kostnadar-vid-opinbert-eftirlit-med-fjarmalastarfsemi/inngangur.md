@@ -4,8 +4,6 @@
 
 1999 nr. 99 27. desember
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 30. desember 1999. Breytt með
 l. 158/2000 (tóku gildi 1. jan. 2001),
 l. 34/2001 (tóku gildi 16. maí 2001),
@@ -25,7 +23,8 @@ l. 150/2010 (tóku gildi 1. jan. 2011),
 l. 120/2011 (tóku gildi 1. des. 2011; EES-samningurinn: IX. viðauki tilskipun 2007/64/EB),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 182/2011 (tóku gildi 1. jan. 2012),
-l. 132/2012 (tóku gildi 1. jan. 2013) og
-l. 140/2013 (tóku gildi 31. des. 2013 nema 1.–2., 4.–12., 16.–18., 23.–29., 31.–32., 34.–38. og 40.–48. gr. sem tóku gildi 1. jan. 2014 og 21. gr. sem tekur gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 49. gr.).
+l. 132/2012 (tóku gildi 1. jan. 2013),
+l. 140/2013 (tóku gildi 31. des. 2013 nema 1.–2., 4.–12., 16.–18., 23.–29., 31.–32., 34.–38. og 40.–48. gr. sem tóku gildi 1. jan. 2014 og 21. gr. sem tekur gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 49. gr.) og
+l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
