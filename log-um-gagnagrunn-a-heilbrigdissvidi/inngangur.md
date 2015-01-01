@@ -2,6 +2,8 @@
 
 # Lög um gagnagrunn á heilbrigðissviði, nr. 139/1998
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 144a, Íslensk lög 1. janúar 2015)
+
 1998 nr. 139 22. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
