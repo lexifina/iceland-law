@@ -1,5 +1,7 @@
 # [Lög um framkvæmdarvald ríkisins í héraði], nr. 92/1989
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 144a, Íslensk lög 1. janúar 2015)
+
 1989 nr. 92 1. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
