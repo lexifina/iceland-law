@@ -4,8 +4,6 @@
 
 1993 nr. 50 19. maí
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. júlí 1993. Breytt með
 l. 42/1996 (tóku gildi 1. júlí 1996),
 l. 149/1997 (tóku gildi 14. jan. 1998),
