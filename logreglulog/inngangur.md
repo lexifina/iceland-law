@@ -4,8 +4,6 @@
 
 1996 nr. 90 13. júní
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. júlí 1997. Breytt með
 l. 83/1997 (tóku gildi 6. júní 1997),
 l. 29/1998 (tóku gildi 29. apríl 1998),
@@ -28,7 +26,7 @@ l. 16/2011 (tóku gildi 4. mars 2011),
 l. 82/2011 (tóku gildi 1. sept. 2011 nema brbákv. sem tók gildi 30. júní 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 50/2012 (tóku gildi 26. júní 2012) og
-l. 51/2014 (tóku gildi 31. maí 2014 nema 3. og 4. gr. sem taka gildi 1. jan. 2015).
+l. 51/2014 (tóku gildi 31. maí 2014 nema 3. og 4. gr. sem tóku gildi 1. jan. 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
