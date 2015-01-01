@@ -4,8 +4,6 @@
 
 2008 nr. 112 16. september
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. október 2008 nema 12. tölul. 59. gr. sem tók gildi 25. september 2008; komu til framkvæmda skv. fyrirmælum í 2. mgr. 56. gr. Breytt með
 l. 173/2008 (tóku gildi 1. jan. 2009; komu til framkvæmda skv. fyrirmælum í 20. gr.),
 l. 55/2009 (tóku gildi 1. maí 2009),
@@ -17,8 +15,9 @@ l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 155/2011 (tóku gildi 30. des. 2011),
 l. 45/2012 (tóku gildi 4. maí 2013 nema 1. gr., a- og b-liður 2. gr. og 4. gr. sem tóku gildi 1. okt. 2012),
 l. 105/2012 (tóku gildi 29. sept. 2012),
-l. 130/2012 (tóku gildi 1. jan. 2013) og
-l. 131/2012 (tóku gildi 1. jan. 2013).
+l. 130/2012 (tóku gildi 1. jan. 2013),
+l. 131/2012 (tóku gildi 1. jan. 2013) og
+l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
