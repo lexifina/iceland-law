@@ -4,8 +4,6 @@
 
 2000 nr. 95 22. maí
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 6. júní 2000. EES-samningurinn: XVIII. viðauki tilskipun 92/85/EBE og 96/36/EB. Breytt með
 l. 72/2003 (tóku gildi 10. apríl 2003),
 l. 90/2004 (tóku gildi 1. jan. 2005, sjá enn fremur 14. gr. laganna),
