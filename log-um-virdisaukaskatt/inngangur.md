@@ -4,8 +4,6 @@
 
 1988 nr. 50 24. maí
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 8. júní 1988; komu til framkvæmda skv. fyrirmælum í 48. gr. Breytt með
 l. 110/1988 (tóku gildi 30. des. 1988),
 l. 78/1989 (tóku gildi 14. júní 1989),
@@ -77,8 +75,11 @@ l. 21/2013 (tóku gildi 16. mars 2013),
 l. 24/2013 (tóku gildi 22. mars 2013),
 l. 42/2013 (tóku gildi 10. apríl 2013),
 l. 139/2013 (tóku gildi 31. des. 2013 nema 1.–2., 9., 13.–14., 16.–17., 22. og 27.–29. gr. sem tóku gildi 1. jan. 2014; komu til framkvæmda skv. fyrirmælum í 30. gr.),
-l. 141/2013 (tóku gildi 1. jan. 2014) og
-l. 68/2014 (tóku gildi 6. júní 2014; falla úr gildi að liðnum fimm árum frá gildistöku).
+l. 141/2013 (tóku gildi 1. jan. 2014),
+l. 68/2014 (tóku gildi 6. júní 2014; falla úr gildi að liðnum fimm árum frá gildistöku),
+l. 123/2014 (tóku gildi 1. jan. 2015),
+l. 124/2014 (tóku gildi 1. jan. 2015 nema 3. gr. sem tók gildi 31. des. 2014 og a–d-, f–h- og j–l-liðir 1. gr. sem taka gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 11. gr.) og
+l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
