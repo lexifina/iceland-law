@@ -2,6 +2,8 @@
 
 # Lög um frjálsan atvinnu- og búseturétt launafólks innan Evrópska efnahagssvæðisins, nr. 47/1993
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 144a, Íslensk lög 1. janúar 2015)
+
 1993 nr. 47 18. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
