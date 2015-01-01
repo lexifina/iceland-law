@@ -1,6 +1,6 @@
-# Reglugerð um skjölun og milliverðlagningu í viðskiptum tengdra lögaðila, nr. 1180/2014
+# REGLUGERÐ um skjölun og milliverðlagningu í viðskiptum tengdra lögaðila.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/1180-2014/d/2017-12-28>
-- Date: 2017-12-28 (date of the change in the Reglugerðasafn timeline for nr. 1180/2014 (amend by reglugerð nr. 1156/2017: Reglugerð um breytingu á reglugerð nr. 1180/2014, um skjölun og milliverðlagningu í viðskiptum tengdra lögaðila.))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 1180/2014, útgefið 2014-12-23. Í gildi frá 2015-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/889b3233-9a34-4d15-a7e2-a9e43973a637
+PDF: https://adverts.stjornartidindi.is/B_nr_1180_2014.pdf
