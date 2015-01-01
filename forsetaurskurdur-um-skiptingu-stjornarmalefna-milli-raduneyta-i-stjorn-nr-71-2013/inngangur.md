@@ -5,7 +5,8 @@
 2013 nr. 71 24. maí
 
 Tók gildi 25. maí 2013. Breytt með
-forsetaúrsk. 148/2013 (tók gildi 3. jan. 2014) og
-forsetaúrsk. 19/2014 (tók gildi 18. mars 2014).
+forsúrsk. 148/2013 (tók gildi 3. jan. 2014),
+forsúrsk. 19/2014 (tók gildi 18. mars 2014) og
+forsúrsk. 141/2014 (tók gildi 1. jan. 2015).
 
 Samkvæmt tillögu forsætisráðherra og með skírskotun til 15. gr. stjórnarskrárinnar og laga um Stjórnarráð Íslands, ber stjórnarmálefni undir ráðuneyti í Stjórnarráði Íslands sem hér segir:
