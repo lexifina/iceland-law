@@ -1,0 +1,10 @@
+# Inngangur
+
+# Lög um byggingarvörur, nr. 114/2014
+
+2014 nr. 114 26. nóvember
+
+Tóku gildi 4. desember 2014 nema 2. mgr. 6. gr. sem tekur gildi 1. janúar 2016. EES-samningurinn: II. viðauki reglugerð 305/2011.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+
+## I. kafli. Almenn ákvæði.
