@@ -4,8 +4,6 @@
 
 2009 nr. 151 29. desember
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. janúar 2010.
 
 ## I. kafli. Lagagildi viðaukasamnings milli ríkisstjórnar Íslands og Alcan Holdings Switzerland Ltd. um álbræðslu við Straumsvík.
