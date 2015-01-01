@@ -4,8 +4,6 @@
 
 1998 nr. 15 25. mars
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. júlí 1998, sjá þó 35. gr. Breytt með
 l. 47/2006 (tóku gildi 1. júlí 2006),
 l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008),
@@ -17,8 +15,9 @@ l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 51/2012 (tóku gildi 26. júní 2012),
 l. 138/2012 (tóku gildi 1. jan. 2013),
 l. 15/2013 (tóku gildi 9. mars 2013),
-l. 115/2013 (tóku gildi 15. nóv. 2013) og
-l. 129/2013 (tóku gildi 31. des. 2013).
+l. 115/2013 (tóku gildi 15. nóv. 2013),
+l. 129/2013 (tóku gildi 31. des. 2013) og
+l. 133/2014 (tóku gildi 31. des. 2014).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
