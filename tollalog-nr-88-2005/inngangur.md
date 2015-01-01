@@ -4,8 +4,6 @@
 
 2005 nr. 88 18. maí
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. janúar 2006. Breytt með
 l. 80/2006 (tóku gildi 1. jan. 2007 nema 1.–4. gr. og 7.–12. gr. sem tóku gildi 30. júní 2006),
 l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006),
@@ -40,8 +38,10 @@ l. 16/2013 (tóku gildi 11. mars 2013),
 l. 21/2013 (tóku gildi 16. mars 2013),
 l. 22/2013 (tóku gildi 16. mars 2013; komu til framkvæmda skv. fyrirmælum í 9. gr.),
 l. 141/2013 (tóku gildi 1. jan. 2014),
-l. 5/2014 (tóku gildi 28. jan. 2014) og
-l. 76/2014 (tóku gildi 1. jan. 2014, birt í Stjtíð. 6. júní 2014).
+l. 5/2014 (tóku gildi 28. jan. 2014),
+l. 76/2014 (tóku gildi 1. jan. 2014, birt í Stjtíð. 6. júní 2014),
+l. 123/2014 (tóku gildi 1. jan. 2015) og
+l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
