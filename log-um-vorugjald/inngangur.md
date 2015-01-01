@@ -2,6 +2,8 @@
 
 # Lög um vörugjald, nr. 97/1987
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 144a, Íslensk lög 1. janúar 2015)
+
 1987 nr. 97 31. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
