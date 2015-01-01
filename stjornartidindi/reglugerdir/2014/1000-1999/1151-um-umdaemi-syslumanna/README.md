@@ -1,6 +1,6 @@
-# Reglugerð um umdæmi sýslumanna, nr. 1151/2014
+# REGLUGERÐ um umdæmi sýslumanna.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/1151-2014/d/2024-09-05>
-- Date: 2024-09-05 (date of the change in the Reglugerðasafn timeline for nr. 1151/2014 (amend by reglugerð nr. 1000/2024: Reglugerð um breytingu á reglugerð nr. 1151/2014 um umdæmi sýslumanna.))
-- Text layer: html
-- Units: 4
+Stjórnartíðindi, B deild, nr. 1151/2014, útgefið 2014-12-22. Í gildi frá 2015-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/a49aaa1f-8d07-4cc2-8552-d69006491735
+PDF: https://adverts.stjornartidindi.is/B_nr_1151_2014.pdf
