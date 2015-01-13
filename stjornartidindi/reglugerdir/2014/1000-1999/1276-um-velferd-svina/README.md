@@ -1,6 +1,6 @@
-# Reglugerð um velferð svína, nr. 1276/2014
+# REGLUGERÐ um velferð svína.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/1276-2014/d/2019-04-18>
-- Date: 2019-04-18 (date of the change in the Reglugerðasafn timeline for nr. 1276/2014 (amend by reglugerð nr. 358/2019: Reglugerð um (2.) breytingu á reglugerð nr. 1276/2014 um velferð svína.))
-- Text layer: html
-- Units: 21
+Stjórnartíðindi, B deild, nr. 1276/2014, útgefið 2015-01-13. Í gildi frá 2015-01-13.
+
+Heimild: https://island.is/stjornartidindi/nr/da321cbb-38de-4e82-902a-c06d7fce4efe
+PDF: https://adverts.stjornartidindi.is/B_nr_1276_2014.pdf
