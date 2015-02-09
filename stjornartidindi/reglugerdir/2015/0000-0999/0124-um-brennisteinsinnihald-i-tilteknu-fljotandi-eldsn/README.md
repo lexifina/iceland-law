@@ -1,6 +1,6 @@
-# Reglugerð um brennisteinsinnihald í tilteknu fljótandi eldsneyti, nr. 124/2015
+# REGLUGERÐ um brennisteinsinnihald í tilteknu fljótandi eldsneyti.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0124-2015/d/2023-12-15>
-- Date: 2023-12-15 (date of the change in the Reglugerðasafn timeline for nr. 124/2015 (amend by reglugerð nr. 1370/2023: Reglugerð um (4.) breytingu á reglugerð nr. 124/2015 um brennisteinsinnihald í tilteknu fljótandi eldsneyti.))
-- Text layer: html
-- Units: 17
+Stjórnartíðindi, B deild, nr. 124/2015, útgefið 2015-02-09. Í gildi frá 2015-02-09.
+
+Heimild: https://island.is/stjornartidindi/nr/aad744af-cd1d-4c39-be68-dec5b8f3b790
+PDF: https://adverts.stjornartidindi.is/B_nr_124_2015.pdf
