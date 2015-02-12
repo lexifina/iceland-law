@@ -1,0 +1,1 @@
+Orðskýringar og yfirstjórn.
