@@ -2,6 +2,6 @@
 
 # Reglugerð um stjórn hreindýraveiða
 
-Stjórnartíðindi B, nr. 486/2003. Texti í gildi frá 2013-01-25 (breytt með reglugerð nr. 51/2013).
+Stjórnartíðindi B, nr. 486/2003. Texti í gildi frá 2015-04-07 (breytt með reglugerð nr. 134/2015).
 
 I. Yfirstjórn hreindýramála.
