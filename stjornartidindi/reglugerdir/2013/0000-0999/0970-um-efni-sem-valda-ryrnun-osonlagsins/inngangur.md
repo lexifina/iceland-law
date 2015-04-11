@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um efni sem valda rýrnun ósonlagsins.
+# Reglugerð um efni sem valda rýrnun ósonlagsins
 
-Stjórnartíðindi B, nr. 970/2013, útgefið 2013-10-31.
+Stjórnartíðindi B, nr. 970/2013. Texti í gildi frá 2015-04-11 (breytt með reglugerð nr. 331/2015).

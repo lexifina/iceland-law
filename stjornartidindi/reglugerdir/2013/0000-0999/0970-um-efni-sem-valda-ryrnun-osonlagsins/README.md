@@ -1,6 +1,6 @@
-# Reglugerð um efni sem valda rýrnun ósonlagsins.
+# Reglugerð um efni sem valda rýrnun ósonlagsins, nr. 970/2013
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0970-2013/original>
-- Date: 2013-11-01 (effectiveDate 2013-11-01 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2013-10-31))
+- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0970-2013/d/2015-04-11>
+- Date: 2015-04-11 (date of the change in the Reglugerðasafn timeline for nr. 970/2013 (amend by reglugerð nr. 331/2015: Reglugerð um (1.) breytingu á reglugerð nr. 970/2013 um efni sem valda rýrnun ósonlagsins.))
 - Text layer: html
 - Units: 15
