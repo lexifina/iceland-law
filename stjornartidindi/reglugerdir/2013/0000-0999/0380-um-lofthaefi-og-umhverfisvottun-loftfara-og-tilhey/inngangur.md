@@ -2,4 +2,4 @@
 
 # Reglugerð um lofthæfi- og umhverfisvottun loftfara og tilheyrandi framleiðsluvara, hluta og búnaðar og vottun hönnunar- og framleiðslufyrirtækja
 
-Stjórnartíðindi B, nr. 380/2013. Texti í gildi frá 2013-10-31 (breytt með reglugerð nr. 967/2013).
+Stjórnartíðindi B, nr. 380/2013. Texti í gildi frá 2015-04-16 (breytt með reglugerð nr. 347/2015).
