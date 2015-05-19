@@ -1,6 +1,6 @@
-# Reglugerð um baðstaði í náttúrunni, nr. 460/2015
+# REGLUGERÐ um baðstaði í náttúrunni.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0460-2015/d/2019-09-06>
-- Date: 2019-09-06 (date of the change in the Reglugerðasafn timeline for nr. 460/2015 (amend by reglugerð nr. 768/2019: Reglugerð um (2.) breytingu á reglugerð nr. 460/2015, um baðstaði í náttúrunni.))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 460/2015, útgefið 2015-05-19. Í gildi frá 2015-05-19.
+
+Heimild: https://island.is/stjornartidindi/nr/becd285b-101b-4be2-8306-b6d8963d8f73
+PDF: https://adverts.stjornartidindi.is/B_nr_460_2015.pdf
