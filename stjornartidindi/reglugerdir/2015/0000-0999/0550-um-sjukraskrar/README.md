@@ -1,6 +1,6 @@
-# Reglugerð um sjúkraskrár, nr. 550/2015
+# REGLUGERÐ um sjúkraskrár.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0550-2015/d/2026-10-08>
-- Date: 2026-10-08 (date of the change in the Reglugerðasafn timeline for nr. 550/2015 (amend by reglugerð nr. 1063/2026: Reglugerð um breytingu á reglugerð nr. 550/2015 um sjúkraskrár.))
-- Text layer: html
-- Units: 22
+Stjórnartíðindi, B deild, nr. 550/2015, útgefið 2015-06-24. Í gildi frá 2015-06-24.
+
+Heimild: https://island.is/stjornartidindi/nr/bf2d9e47-6b5f-4b1a-8ff2-e17d0387c7de
+PDF: https://adverts.stjornartidindi.is/B_nr_550_2015.pdf
