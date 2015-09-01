@@ -1,6 +1,6 @@
-# Reglugerð um kröfur varðandi gæði og öryggi líffæra úr mönnum sem eru ætluð til ígræðslu, nr. 312/2015
+# REGLUGERÐ um kröfur varðandi gæði og öryggi líffæra úr mönnum sem eru ætluð til ígræðslu.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0312-2015/d/2021-11-03>
-- Date: 2021-11-03 (date of the change in the Reglugerðasafn timeline for nr. 312/2015 (amend by reglugerð nr. 1228/2021: Reglugerð um breytingu á reglugerð nr. 312/2015 um kröfur varðandi gæði og öryggi líffæra úr mönnum sem eru ætluð til ígræðslu.))
-- Text layer: html
-- Units: 20
+Stjórnartíðindi, B deild, nr. 312/2015, útgefið 2015-04-01. Í gildi frá 2015-09-01.
+
+Heimild: https://island.is/stjornartidindi/nr/f58bb730-3723-44ff-8127-f4023a483d69
+PDF: https://adverts.stjornartidindi.is/B_nr_312_2015.pdf
