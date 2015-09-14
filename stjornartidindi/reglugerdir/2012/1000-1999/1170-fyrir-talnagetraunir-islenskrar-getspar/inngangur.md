@@ -2,6 +2,6 @@
 
 # Reglugerð fyrir talnagetraunir Íslenskrar getspár
 
-Stjórnartíðindi B, nr. 1170/2012. Texti í gildi frá 2014-11-04 (breytt með reglugerð nr. 972/2014).
+Stjórnartíðindi B, nr. 1170/2012. Texti í gildi frá 2015-09-14 (breytt með reglugerð nr. 759/2015).
 
 I. KAFLI Leyfishafi.
