@@ -144,8 +144,12 @@ l. 146/2013 (tóku gildi 31. des. 2013 nema 1. gr. sem tók gildi 1. jan. 2014; 
 l. 9/2014 (tóku gildi 1. febr. 2014),
 l. 40/2014 (tóku gildi 27. maí 2014),
 l. 53/2014 (tóku gildi 31. maí 2014),
-l. 124/2014 (tóku gildi 1. jan. 2015 nema 3. gr. sem tók gildi 31. des. 2014 og a–d-, f–h- og j–l-liðir 1. gr. sem taka gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 11. gr.) og
-l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.).
+l. 124/2014 (tóku gildi 1. jan. 2015 nema 3. gr. sem tók gildi 31. des. 2014 og a–d-, f–h- og j–l-liðir 1. gr. sem taka gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 11. gr.),
+l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.),
+l. 33/2015 (tóku gildi 1. júlí 2015; komu til framkvæmda skv. fyrirmælum í 22. gr.),
+l. 47/2015 (taka gildi 1. jan. 2016 nema brbákv. og 22. og 23. gr. sem tóku gildi 15. júlí 2015),
+l. 59/2015 (tóku gildi 17. júlí 2015) og
+l. 88/2015 (taka gildi 1. jan. 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
