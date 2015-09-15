@@ -4,8 +4,6 @@
 
 1985 nr. 34 19. júní
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. júlí 1985. Breytt með
 l. 21/1986 (tóku gildi 12. maí 1986),
 l. 19/1991 (tóku gildi 1. júlí 1992 nema 1. og 3. mgr. 29. gr. sem tóku gildi 17. apríl 1991),
@@ -27,8 +25,10 @@ l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní
 l. 162/2010 (tóku gildi 1. jan. 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 46/2012 (tóku gildi 1. okt. 2012; EES-samningurinn: XIII. viðauki tilskipun 2009/20/EB),
-l. 32/2013 (tóku gildi 1. júní 2013) og
-l. 59/2013 (tóku gildi 1. júlí 2013).
+l. 32/2013 (tóku gildi 1. júní 2013),
+l. 59/2013 (tóku gildi 1. júlí 2013),
+l. 49/2015 (tóku gildi 15. júlí 2015; koma til framkvæmda skv. fyrirmælum í 4. gr. EES-samningurinn: XIII. viðauki reglugerð 392/2009) og
+l. 88/2015 (taka gildi 1. jan. 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
