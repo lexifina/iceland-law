@@ -9,8 +9,9 @@ l. 141/2012 (tóku gildi 1. jan. 2013; EES-samningurinn: reglugerð 1193/2011),
 l. 157/2012 (tóku gildi 3. jan. 2013),
 l. 59/2013 (tóku gildi 1. júlí 2013),
 l. 25/2014 (tóku gildi 5. apríl 2014),
-l. 52/2014 (tóku gildi 31. maí 2014) og
-l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.).
+l. 52/2014 (tóku gildi 31. maí 2014),
+l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.) og
+l. 62/2015 (tóku gildi 18. júlí 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
