@@ -2,6 +2,8 @@
 
 # Lög um sölu fasteigna, fyrirtækja og skipa, nr. 99/2004
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 144b, Íslensk lög 15. september 2015)
+
 2004 nr. 99 9. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
