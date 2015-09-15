@@ -4,8 +4,6 @@
 
 1980 nr. 46 28. maí
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. janúar 1981. Breytt með
 l. 15/1986 (tóku gildi 12. maí 1986),
 l. 61/1990 (tóku gildi 31. maí 1990),
@@ -18,8 +16,10 @@ l. 90/2004 (tóku gildi 1. jan. 2005),
 l. 138/2005 (tóku gildi 30. des. 2005; EES-samningurinn: XVIII. viðauki tilskipun 2003/88/EB),
 l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008),
 l. 162/2010 (tóku gildi 1. jan. 2011),
-l. 126/2011 (tóku gildi 30. sept. 2011) og
-l. 59/2013 (tóku gildi 1. júlí 2013).
+l. 126/2011 (tóku gildi 30. sept. 2011),
+l. 59/2013 (tóku gildi 1. júlí 2013),
+l. 45/2015 (taka gildi 1. jan. 2016) og
+l. 80/2015 (tóku gildi 23. júlí 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
