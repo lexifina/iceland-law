@@ -2,6 +2,8 @@
 
 # Lög um bílaleigur, nr. 64/2000
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 144b, Íslensk lög 15. september 2015)
+
 2000 nr. 64 20. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
