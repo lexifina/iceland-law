@@ -1,6 +1,6 @@
 # Umferðarlög, nr. 50/1987
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316215213 of http://althingi.is/lagasafn/zip/142/allt.zip (the Lagasafn edition 142 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/142/1987050.html>
-- Date: 2013-10-01 (Lagasafn útgáfa 142, 'Íslensk lög 1. október 2013' (1 October 2013): the edition's own currency date; the act itself took effect 1. mars 1988)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20160404174021 of http://www.althingi.is/lagasafn/zip/144b/allt.zip (the Lagasafn edition 144b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/144b/1987050.html>
+- Date: 2015-09-15 (Lagasafn útgáfa 144b, 'Íslensk lög 15. september 2015' (15 September 2015): the edition's own currency date; the act itself took effect 1. mars 1988)
 - Text layer: html
-- Units: 113
+- Units: 112
