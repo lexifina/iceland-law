@@ -4,8 +4,6 @@
 
 1992 nr. 87 17. nóvember
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 23. nóvember 1992. EES-samningurinn: XII. viðauki tilskipun 88/361/EBE. Breytt með
 l. 82/1998 (tóku gildi 1. okt. 1998),
 l. 128/1999 (tóku gildi 1. febr. 2000; EES-samningurinn: IX. viðauki tilskipun 97/5/EB),
@@ -21,7 +19,10 @@ l. 127/2011 (tóku gildi 30. sept. 2011),
 l. 17/2012 (tóku gildi 13. mars 2012),
 l. 21/2012 (tóku gildi 16. mars 2012),
 l. 16/2013 (tóku gildi 11. mars 2013),
-l. 35/2013 (tóku gildi 5. apríl 2013) og
-l. 67/2014 (tóku gildi 6. júní 2014).
+l. 35/2013 (tóku gildi 5. apríl 2013),
+l. 67/2014 (tóku gildi 6. júní 2014),
+l. 27/2015 (tóku gildi 8. júní 2015),
+l. 58/2015 (tóku gildi 17. júlí 2015) og
+l. 60/2015 (tóku gildi 17. júlí 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
