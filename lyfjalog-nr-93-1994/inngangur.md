@@ -4,9 +4,7 @@
 
 1994 nr. 93 20. maí
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
-Tóku gildi 1. júlí 1994. Breytt með
+Tóku gildi 1. júlí 1994. EES-samningurinn: II. viðauki tilskipun 2010/84/ESB, reglugerð 1235/2010. Breytt með
 l. 122/1994 (tóku gildi 1. júlí 1994),
 l. 131/1994 (tóku gildi 23. des. 1994),
 l. 55/1995 (tóku gildi 9. mars 1995; EES-samningurinn: II. viðauki tilskipun 92/109/EBE),
@@ -44,8 +42,10 @@ l. 34/2012 (tóku gildi 1. jan. 2013),
 l. 45/2012 (tóku gildi 4. maí 2013 nema 1. gr., a- og b-liður 2. gr. og 4. gr. sem tóku gildi 1. okt. 2012),
 l. 105/2012 (tóku gildi 29. sept. 2012),
 l. 130/2012 (tóku gildi 1. jan. 2013),
-l. 20/2013 (tóku gildi 14. mars 2013) og
-l. 42/2014 (tóku gildi 29. maí 2014).
+l. 20/2013 (tóku gildi 14. mars 2013),
+l. 42/2014 (tóku gildi 29. maí 2014),
+l. 52/2015 (tóku gildi 16. júlí 2015) og
+l. 53/2015 (taka gildi 1. nóv. 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
