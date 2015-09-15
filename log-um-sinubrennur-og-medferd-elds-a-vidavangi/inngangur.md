@@ -2,6 +2,8 @@
 
 # Lög um sinubrennur og meðferð elds á víðavangi, nr. 61/1992
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 144b, Íslensk lög 15. september 2015)
+
 1992 nr. 61 1. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
