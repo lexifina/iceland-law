@@ -4,8 +4,6 @@
 
 1998 nr. 60 10. júní
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 18. júní 1998. EES-samningurinn: II. viðauki tilskipun 80/51/EBE, 80/1266/EBE og 89/629/EBE og XIII. viðauki reglugerð 2407/92 (EBE), 2408/92 (EBE) og 2027/97 (EB), tilskipun 91/670/EBE. Breytt með
 l. 74/2000 (tóku gildi 2. júní 2000),
 l. 148/2001 (tóku gildi 1. jan. 2002),
@@ -28,8 +26,10 @@ l. 87/2010 (tóku gildi 2. júlí 2010 nema 8. gr. sem tók gildi 1. jan. 2011),
 l. 162/2010 (tóku gildi 1. jan. 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 50/2012 (tóku gildi 26. júní 2012),
-l. 32/2013 (tóku gildi 1. júní 2013) og
-l. 59/2013 (tóku gildi 1. júlí 2013).
+l. 32/2013 (tóku gildi 1. júní 2013),
+l. 59/2013 (tóku gildi 1. júlí 2013),
+l. 76/2015 (tóku gildi 22. júlí 2015) og
+l. 81/2015 (tóku gildi 23. júlí 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
