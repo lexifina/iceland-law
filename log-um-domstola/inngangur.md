@@ -16,8 +16,10 @@ l. 51/2012 (tóku gildi 26. júní 2012),
 l. 138/2012 (tóku gildi 1. jan. 2013),
 l. 15/2013 (tóku gildi 9. mars 2013),
 l. 115/2013 (tóku gildi 15. nóv. 2013),
-l. 129/2013 (tóku gildi 31. des. 2013) og
-l. 133/2014 (tóku gildi 31. des. 2014).
+l. 129/2013 (tóku gildi 31. des. 2013),
+l. 133/2014 (tóku gildi 31. des. 2014),
+l. 37/2015 (tóku gildi 10. júlí 2015) og
+l. 78/2015 (tóku gildi 1. ágúst 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
