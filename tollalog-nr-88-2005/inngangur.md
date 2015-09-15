@@ -40,8 +40,10 @@ l. 22/2013 (tóku gildi 16. mars 2013; komu til framkvæmda skv. fyrirmælum í 
 l. 141/2013 (tóku gildi 1. jan. 2014),
 l. 5/2014 (tóku gildi 28. jan. 2014),
 l. 76/2014 (tóku gildi 1. jan. 2014, birt í Stjtíð. 6. júní 2014),
-l. 123/2014 (tóku gildi 1. jan. 2015) og
-l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.).
+l. 123/2014 (tóku gildi 1. jan. 2015),
+l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.),
+l. 33/2015 (tóku gildi 1. júlí 2015; komu til framkvæmda skv. fyrirmælum í 22. gr.) og
+l. 46/2015 (tóku gildi 11. júlí 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
