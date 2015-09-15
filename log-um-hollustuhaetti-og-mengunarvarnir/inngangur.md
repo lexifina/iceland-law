@@ -4,8 +4,6 @@
 
 1998 nr. 7 12. mars
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 24. mars 1998. Breytt með
 l. 59/1999 (tóku gildi 30. mars 1999),
 l. 87/2001 (tóku gildi 15. júní 2001),
@@ -25,7 +23,7 @@ l. 131/2011 (tóku gildi 1. jan. 2012),
 l. 157/2012 (tóku gildi 3. jan. 2013),
 l. 61/2013 (tóku gildi 17. apríl 2013 nema 62.–64. gr. sem tóku gildi 1. jan. 2014; EES-samningurinn: II. viðauki tilskipun 98/8/EB, reglugerð 648/2004, II. og XX. viðauki reglugerð 842/2006, II. viðauki reglugerð 1907/2006, 1272/2008, XX. viðauki reglugerð 1005/2009, II. viðauki reglugerð 1107/2009, XX. viðauki tilskipun 2009/128/EB, II. viðauki reglugerð 1223/2009, tilskipun 2011/65/ESB),
 l. 144/2013 (tóku gildi 31. des. 2013; EES-samningurinn: III. viðauki tilskipun 2001/81/EB, 2008/50/EB, reglugerð 66/2010) og
-l. 49/2014 (tóku gildi 29. maí 2014 nema 3. gr., 5. gr., 2. mgr. 7. gr., 3. og 5. mgr. c-liðar 8. gr., a-liður 11. gr., 12. gr., 16. gr., 21. gr. og 22. gr. sem taka gildi 1. jan. 2015).
+l. 49/2014 (tóku gildi 29. maí 2014 nema 3. gr., 5. gr., 2. mgr. 7. gr., 3. og 5. mgr. c-liðar 8. gr., a-liður 11. gr., 12. gr., 16. gr., 21. gr. og 22. gr. sem tóku gildi 1. jan. 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
