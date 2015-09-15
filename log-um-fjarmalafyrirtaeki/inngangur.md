@@ -4,8 +4,6 @@
 
 2002 nr. 161 20. desember
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. janúar 2003. EES-samningurinn: IX. viðauki tilskipun 85/611/EBE, 86/635/EBE, 93/22/EBE, 95/26/EB, 2000/12/EB og 2000/43/EB. Breytt með
 l. 4/2004 (tóku gildi 6. febr. 2004),
 l. 129/2004 (tóku gildi 31. des. 2005),
@@ -40,8 +38,11 @@ l. 146/2011 (tóku gildi 26. okt. 2011),
 l. 72/2012 (tóku gildi 4. júlí 2012 nema 7. gr. sem tók gildi 15. júlí 2012),
 l. 77/2012 (tóku gildi 5. júlí 2012),
 l. 17/2013 (tóku gildi 1. apríl 2013; EES-samningurinn: IX. viðauki tilskipun 2009/110/EB),
-l. 47/2013 (tóku gildi 11. apríl 2013) og
-l. 29/2014 (tóku gildi 8. apríl 2014).
+l. 47/2013 (tóku gildi 11. apríl 2013),
+l. 29/2014 (tóku gildi 8. apríl 2014),
+l. 57/2015 (tóku gildi 17. júlí 2015; komu til framkvæmda skv. fyrirmælum í 44. gr.),
+l. 58/2015 (tóku gildi 17. júlí 2015) og
+l. 59/2015 (tóku gildi 17. júlí 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
