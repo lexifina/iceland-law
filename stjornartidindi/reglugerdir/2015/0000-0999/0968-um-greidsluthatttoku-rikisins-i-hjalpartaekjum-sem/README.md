@@ -1,6 +1,6 @@
-# Reglugerð um greiðsluþátttöku ríkisins í hjálpartækjum sem Heyrnar- og talmeinastöð útvegar, nr. 968/2015
+# REGLUGERÐ um greiðsluþátttöku ríkisins í hjálpartækjum sem Heyrnar- og talmeinastöð útvegar.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0968-2015/d/2022-06-01>
-- Date: 2022-06-01 (date of the change in the Reglugerðasafn timeline for nr. 968/2015 (amend by reglugerð nr. 614/2022: Reglugerð um (1.) breytingu á reglugerð nr. 968/2015, um greiðsluþátttöku ríkisins í hjálpartækjum sem Heyrnar- og talmeinastöð útvegar.))
-- Text layer: html
-- Units: 4
+Stjórnartíðindi, B deild, nr. 968/2015, útgefið 2015-10-29. Í gildi frá 2015-10-29.
+
+Heimild: https://island.is/stjornartidindi/nr/77c3353f-959b-492f-8337-a9c69a49c5b2
+PDF: https://adverts.stjornartidindi.is/B_nr_968_2015.pdf
