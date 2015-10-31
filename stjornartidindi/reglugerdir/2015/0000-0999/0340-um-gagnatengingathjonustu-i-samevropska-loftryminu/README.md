@@ -1,6 +1,6 @@
-# Reglugerð um gagnatengingaþjónustu í samevrópska loftrýminu.
+# Reglugerð um gagnatengingaþjónustu í samevrópska loftrýminu, nr. 340/2015
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0340-2015/original>
-- Date: 2015-04-15 (effectiveDate 2015-04-15 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2015-04-14))
+- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0340-2015/d/2015-10-31>
+- Date: 2015-10-31 (date of the change in the Reglugerðasafn timeline for nr. 340/2015 (amend by reglugerð nr. 976/2015: Reglugerð um breytingu á reglugerð nr. 340/2015 um gagnatengingaþjónustu í samevrópska loftrýminu.))
 - Text layer: html
 - Units: 4
