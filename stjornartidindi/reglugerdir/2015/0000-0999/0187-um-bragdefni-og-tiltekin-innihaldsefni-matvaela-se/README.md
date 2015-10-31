@@ -1,6 +1,6 @@
-# Reglugerð um bragðefni og tiltekin innihaldsefni matvæla sem hafa bragðgefandi eiginleika til notkunar í og á matvæli.
+# Reglugerð um bragðefni og tiltekin innihaldsefni matvæla sem hafa bragðgefandi eiginleika til notkunar í og á matvæli, nr. 187/2015
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0187-2015/original>
-- Date: 2015-04-07 (effectiveDate 2015-04-07 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2015-02-24))
+- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0187-2015/d/2015-10-31>
+- Date: 2015-10-31 (date of the change in the Reglugerðasafn timeline for nr. 187/2015 (amend by reglugerð nr. 985/2015: Reglugerð um (1.) breytingu á reglugerð nr. 187/2015 um bragðefni og tiltekin innihaldsefni matvæla sem hafa bragðgefandi eiginleika til notkunar í og á matvæli))
 - Text layer: html
 - Units: 5
