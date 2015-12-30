@@ -1,6 +1,6 @@
-# Reglugerð um framkvæmd áreiðanleikakannana vegna upplýsingaöflunar á sviði skattamála, nr. 1240/2015
+# REGLUGERÐ um framkvæmd áreiðanleikakannana vegna upplýsingaöflunar á sviði skattamála.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/1240-2015/d/2024-03-20>
-- Date: 2024-03-20 (date of the change in the Reglugerðasafn timeline for nr. 1240/2015 (amend by reglugerð nr. 336/2024: Reglugerð um breytingu á reglugerð nr. 1240/2015 um framkvæmd áreiðanleikakannana vegna upplýsingaöflunar á sviði skattamála.))
-- Text layer: html
-- Units: 14
+Stjórnartíðindi, B deild, nr. 1240/2015, útgefið 2015-12-30. Í gildi frá 2015-12-30.
+
+Heimild: https://island.is/stjornartidindi/nr/f42a4c27-6a42-4d07-9f18-dc6fd82273dd
+PDF: https://adverts.stjornartidindi.is/B_nr_1240_2015.pdf
