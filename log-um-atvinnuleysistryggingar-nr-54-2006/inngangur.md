@@ -16,8 +16,10 @@ l. 162/2010 (tóku gildi 1. jan. 2011),
 l. 103/2011 (tóku gildi 4. sept. 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 178/2011 (tóku gildi 1. jan. 2012),
-l. 142/2012 (tóku gildi 1. jan. 2013) og
-l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.).
+l. 142/2012 (tóku gildi 1. jan. 2013),
+l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.),
+l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015) og
+l. 88/2015 (tóku gildi 1. jan. 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
