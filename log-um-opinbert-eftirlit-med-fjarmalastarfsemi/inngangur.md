@@ -4,10 +4,27 @@
 
 1998 nr. 87 16. júní
 
-Ferill málsins á Alþingi. Frumvarp til laga.
+Tóku gildi 1. janúar 1999. Breytt með
+l. 99/1999 (tóku gildi 30. des. 1999),
+l. 11/2000 (tóku gildi 28. apríl 2000),
+l. 37/2002 (tóku gildi 7. maí 2002),
+l. 50/2003 (tóku gildi 7. apríl 2003),
+l. 67/2006 (tóku gildi 24. júní 2006),
+l. 55/2007 (tóku gildi 3. apríl 2007),
+l. 57/2007 (tóku gildi 3. apríl 2007),
+l. 111/2007 (tóku gildi 1. nóv. 2007; EES-samningurinn: IX. viðauki tilskipun 2004/39/EB),
+l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008),
+l. 125/2008 (tóku gildi 7. okt. 2008),
+l. 5/2009 (tóku gildi 27. febr. 2009),
+l. 20/2009 (tóku gildi 27. mars 2009),
+l. 87/2009 (tóku gildi 20. ágúst 2009),
+l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010),
+l. 82/2011 (tóku gildi 1. sept. 2011 nema brbákv. sem tók gildi 30. júní 2011),
+l. 126/2011 (tóku gildi 30. sept. 2011),
+l. 17/2013 (tóku gildi 1. apríl 2013; EES-samningurinn: IX. viðauki tilskipun 2009/110/EB),
+l. 47/2013 (tóku gildi 11. apríl 2013) og
+l. 47/2015 (tóku gildi 1. jan. 2016 nema brbákv. og 22. og 23. gr. sem tóku gildi 15. júlí 2015).
 
-Tóku gildi 1. janúar 1999. Breytt með l. 99/1999 (tóku gildi 30. des. 1999), l. 11/2000 (tóku gildi 28. apríl 2000), l. 37/2002 (tóku gildi 7. maí 2002), l. 50/2003 (tóku gildi 7. apríl 2003), l. 67/2006 (tóku gildi 24. júní 2006), l. 55/2007 (tóku gildi 3. apríl 2007), l. 57/2007 (tóku gildi 3. apríl 2007), l. 111/2007 (tóku gildi 1. nóv. 2007; EES-samningurinn: IX. viðauki tilskipun 2004/39/EB), l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008), l. 125/2008 (tóku gildi 7. okt. 2008), l. 5/2009 (tóku gildi 27. febr. 2009), l. 20/2009 (tóku gildi 27. mars 2009), l. 87/2009 (tóku gildi 20. ágúst 2009), l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010), l. 82/2011 (tóku gildi 1. sept. 2011 nema brbákv. sem tók gildi 30. júní 2011), l. 126/2011 (tóku gildi 30. sept. 2011), l. 17/2013 (tóku gildi 1. apríl 2013; EES-samningurinn: IX. viðauki tilskipun 2009/110/EB) og l. 47/2013 (tóku gildi 11. apríl 2013).
-
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við atvinnuvega- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Markmið og gildissvið.
