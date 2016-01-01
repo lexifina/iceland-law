@@ -4,9 +4,9 @@
 
 2012 nr. 60 25. júní
 
-Ferill málsins á Alþingi. Frumvarp til laga.
+Tóku gildi 1. október 2012. Breytt með
+l. 124/2015 (tóku gildi 1. jan. 2016 nema 12. og 34. gr. sem tóku gildi 31. des. 2015; komu til framkvæmda skv. fyrirmælum í 35. gr.).
 
-Tóku gildi 1. október 2012.
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við velferðarráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Gildissvið, markmið, skýringar og skyldutrygging.
