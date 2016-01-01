@@ -2,6 +2,8 @@
 
 # Lög um embætti sérstaks saksóknara, nr. 135/2008
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145a, Íslensk lög 1. janúar 2016)
+
 2008 nr. 135 11. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
