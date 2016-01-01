@@ -1,6 +1,6 @@
-# Reglugerð um bókhald, fjárhagsáætlanir og ársreikninga sveitarfélaga, nr. 1212/2015
+# REGLUGERÐ um bókhald, fjárhagsáætlanir og ársreikninga sveitarfélaga.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1212-2015/d/2023-02-04>
-- Date: 2023-02-04 (date of the change in the Reglugerðasafn timeline for nr. 1212/2015 (amend by reglugerð nr. 95/2023: Reglugerð um breytingu á reglugerð nr. 1212/2015 um bókhald, fjárhagsáætlanir og ársreikninga sveitarfélaga.))
-- Text layer: html
-- Units: 25
+Stjórnartíðindi, B deild, nr. 1212/2015, útgefið 2015-12-29. Í gildi frá 2016-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/51208876-641e-40b4-8ce8-484913534232
+PDF: https://adverts.stjornartidindi.is/B_nr_1212_2015.pdf
