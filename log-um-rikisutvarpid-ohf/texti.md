@@ -1,5 +1,7 @@
 # Lög um Ríkisútvarpið ohf, nr. 6/2007
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145a, Íslensk lög 1. janúar 2016)
+
 2007 nr. 6 1. febrúar
 
 Ferill málsins á Alþingi. Frumvarp til laga.
