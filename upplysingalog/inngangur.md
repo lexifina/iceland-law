@@ -2,6 +2,8 @@
 
 # Upplýsingalög, nr. 50/1996
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145a, Íslensk lög 1. janúar 2016)
+
 1996 nr. 50 24. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
