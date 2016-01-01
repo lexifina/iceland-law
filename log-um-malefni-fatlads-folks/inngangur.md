@@ -25,7 +25,7 @@ l. 178/2011 (tóku gildi 1. jan. 2012),
 l. 134/2012 (tóku gildi 1. jan. 2013),
 l. 19/2013 (tóku gildi 13. mars 2013),
 l. 80/2015 (tóku gildi 23. júlí 2015) og
-l. 85/2015 (taka gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015).
+l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
