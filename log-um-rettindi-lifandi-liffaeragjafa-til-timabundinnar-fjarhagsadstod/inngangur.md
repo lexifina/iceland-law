@@ -4,10 +4,11 @@
 
 2009 nr. 40 6. apríl
 
-Ferill málsins á Alþingi. Frumvarp til laga.
+Tóku gildi 1. janúar 2010. Breytt með
+l. 162/2010 (tóku gildi 1. jan. 2011),
+l. 126/2011 (tóku gildi 30. sept. 2011) og
+l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015).
 
-Tóku gildi 1. janúar 2010. Breytt með l. 162/2010 (tóku gildi 1. jan. 2011) og l. 126/2011 (tóku gildi 30. sept. 2011).
-
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við velferðarráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Gildissvið, markmið og orðskýringar.
