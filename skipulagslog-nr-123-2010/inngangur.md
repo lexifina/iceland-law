@@ -11,10 +11,12 @@ l. 131/2011 (tóku gildi 1. jan. 2012),
 l. 27/2012 (tóku gildi 3. apríl 2012),
 l. 80/2012 (tóku gildi 1. jan. 2013),
 l. 135/2012 (tóku gildi 1. jan. 2013),
-l. 60/2013 (taka gildi 15. nóv. 2015),
+l. 60/2013 (tóku gildi 15. nóv. 2015),
 l. 59/2014 (tóku gildi 4. júní 2014 nema 2. málsl. efnismálsgreinar a-liðar og b-liður 21. gr. sem taka gildi 1. jan. 2020 hvað varðar svæðisskipulag og aðalskipulag og 1. jan. 2025 hvað varðar deiliskipulag),
-l. 22/2015 (tóku gildi 17. mars 2015) og
-l. 87/2015 (tóku gildi 24. júlí 2015).
+l. 22/2015 (tóku gildi 17. mars 2015),
+l. 87/2015 (tóku gildi 24. júlí 2015),
+l. 109/2015 (tóku gildi 14. nóv. 2015) og
+l. 115/2015 (tóku gildi 16. des. 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
