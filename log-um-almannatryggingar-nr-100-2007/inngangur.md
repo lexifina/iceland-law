@@ -69,11 +69,127 @@ l. 28/2012 (tóku gildi 1. júní 2012),
 l. 134/2012 (tóku gildi 1. jan. 2013),
 l. 86/2013 (tóku gildi 16. júlí 2013; komu til framkvæmda frá 1. júlí 2013),
 l. 107/2013 (tóku gildi 28. sept. 2013; komu til framkvæmda frá 1. júlí 2013),
-l. 140/2013 (tóku gildi 31. des. 2013 nema 1.–2., 4.–12., 16.–18., 23.–29., 31.–32., 34.–38. og 40.–48. gr. sem tóku gildi 1. jan. 2014 og 21. gr. sem tekur gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 49. gr.),
+l. 140/2013 (tóku gildi 31. des. 2013 nema 1.–2., 4.–12., 16.–18., 23.–29., 31.–32., 34.–38. og 40.–48. gr. sem tóku gildi 1. jan. 2014 og 21. gr. sem tók gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 49. gr.),
 l. 8/2014 (tóku gildi 1. febr. 2014),
-l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.) og
-l. 137/2014 (tóku gildi 31. des. 2014).
+l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.),
+l. 137/2014 (tóku gildi 31. des. 2014),
+l. 88/2015 (tóku gildi 1. jan. 2016),
+l. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem taka gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.) og
+l. 130/2015 (tóku gildi 1. jan. 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
-## I. kafli. Skipulag og stjórn.
+[I. kafli. Markmið, skilgreiningar og gildissvið.]
+
+[1. gr. Markmið.
+
+Markmið laga þessara er að tryggja þeim sem lögin taka til og þess þurfa bætur og aðrar greiðslur vegna elli, örorku og framfærslu barna, eftir því sem nánar er kveðið á um í lögum þessum.
+
+Með bótum og greiðslum skv. 1. mgr., ásamt þjónustu og aðstoð sem kveðið er á um í öðrum lögum, skal stuðlað að því að þeir sem lögin taka til geti framfleytt sér og lifað sjálfstæðu lífi.]
+
+[2. gr. Orðskýringar.
+
+Í lögum þessum hafa eftirfarandi orð svofellda merkingu:
+
+1. Lífeyrisþegi: Einstaklingur sem fær greiddan lífeyri sem hann hefur sjálfur áunnið sér samkvæmt lögum þessum.
+2. Greiðsluþegi: Einstaklingur sem fær greiðslur samkvæmt lögum þessum.
+3. Bætur: Bætur greiddar í peningum og aðstoð sem veitt er á annan hátt.
+4. Tekjutengdar bætur: Bætur þar sem tekjur hafa áhrif á fjárhæð greiðslna.
+5. Búseta: Lögheimili í skilningi laga um lögheimili nema sérstakar ástæður leiði til annars.
+6. Hjón: Einstaklingar í hjúskap samkvæmt hjúskaparlögum.
+7. Óvígð sambúð: Sambúð tveggja einstaklinga, sem skráð er í þjóðskrá, enda eigi þeir barn saman, eigi von á barni saman eða hafi verið í sambúð samfleytt lengur en eitt ár.
+8. Tekjur: Tekjur skv. II. kafla laga um tekjuskatt, að teknu tilliti til ákvæða 28. gr. sömu laga um hvað telst ekki til tekna og frádráttarliða skv. 1., 3., 4. og 5. tölul. A-liðar 1. mgr. 30. gr. og 31. gr. sömu laga eða undantekninga og takmarkana samkvæmt öðrum sérlögum; einnig sams konar tekjur sem aflað er erlendis og ekki eru taldar fram hér á landi.
+9. Atvinnutekjur: Endurgjald fyrir hvers konar vinnu, starf eða þjónustu skv. 1. tölul. A-liðar og B-lið 7. gr. laga um tekjuskatt sem og greiðslur sem koma í stað slíks endurgjalds.
+10. Lífeyrissjóðstekjur: Greiðslur úr skyldubundnum atvinnutengdum lífeyrissjóðum.
+11. Fjármagnstekjur: Tekjur skv. C-lið 7. gr. laga um tekjuskatt.]
+
+[3. gr. Gildissvið.
+
+Lög þessi gilda um lífeyristryggingar almannatrygginga, ráðstöfunarfé … og fyrirframgreiðslu meðlaga og annarra framfærsluframlaga.]
+
+[4. gr. Tryggðir samkvæmt lögunum.
+
+Sá sem búsettur er hér á landi, sbr. 5. tölul. 2. gr., telst tryggður að uppfylltum öðrum skilyrðum laga þessara nema annað leiði af milliríkjasamningum.
+
+Tryggingavernd fellur niður þegar búseta er flutt frá Íslandi nema annað leiði af milliríkjasamningum eða ákvæðum þessa kafla.
+
+Tryggingastofnun ákvarðar hvort einstaklingur telst tryggður hér á landi samkvæmt lögum þessum.]
+
+[5. gr. Sérákvæði um tryggingavernd.
+
+Sá sem er tryggður samkvæmt lögum þessum telst áfram tryggður í allt að fimm ár þótt hann uppfylli ekki skilyrði 4. gr. meðan hann stundar viðurkennt nám erlendis, enda njóti hann ekki tryggingaverndar í almannatryggingum námslandsins. Sama gildir um maka námsmanns sem var tryggður hér á landi við upphaf námsins og börn undir 18 ára aldri sem með honum dveljast.
+
+Heimilt er að ákveða samkvæmt umsókn að einstaklingur sem er tryggður samkvæmt lögum þessum sé áfram tryggður í allt að eitt ár frá brottför af landinu þótt hann uppfylli ekki skilyrði 4. gr., enda leiði milliríkjasamningar ekki til annars. Skilyrði þessa er að viðkomandi hafi haft samfellda fasta búsetu hér á landi eigi skemur en fimm ár fyrir brottför og að tilgangur farar sé ekki að leita læknismeðferðar.
+
+Heimilt er að ákveða samkvæmt umsókn að einstaklingur sem er tryggður samkvæmt lögum þessum sé áfram tryggður í allt að fimm ár þótt hann uppfylli ekki skilyrði 4. gr., enda starfi viðkomandi erlendis fyrir aðila sem hefur aðsetur og starfsemi á Íslandi og tryggingagjald, sbr. lög um tryggingagjald, sé greitt hér á landi af launum hans. Sama gildir um maka hans og börn undir 18 ára aldri sem voru tryggð hér á landi og fara með honum til dvalar erlendis.]
+
+[6. gr. Dánarbú.
+
+Ákvæði þessara laga gilda um dánarbú eftir því sem við á.]
+
+[7. gr. Reglugerðir.
+
+Ráðherra er heimilt að setja reglugerðir um einstök ákvæði þessa kafla, m.a. um skráningu tryggingaréttinda, tryggingavernd, hvað teljast skuli viðurkennt nám og um tímabundna dvöl erlendis.]
+
+[II. kafli. Stjórnsýsla.]
+
+[8. gr. Yfirstjórn.
+
+Ráðherra fer með yfirstjórn lífeyristrygginga og annarra málefna sem kveðið er á um í lögum þessum og markar stefnu innan ramma laganna. Ráðherra fer jafnframt með yfirstjórn Tryggingastofnunar.]
+
+[9. gr. Hlutverk Tryggingastofnunar.
+
+Tryggingastofnun annast framkvæmd lífeyristrygginga almannatrygginga og annarra málefna sem kveðið er á um í lögum þessum. Þá skal stofnunin sinna þeim verkefnum sem henni eru falin með öðrum lögum, stjórnvaldsfyrirmælum eða ákvörðun ráðherra.
+
+Tryggingastofnun skal einnig annast aðra stjórnsýslu lífeyristrygginga, m.a. að:
+
+a. vera ráðherra og öðrum stjórnvöldum til ráðgjafar og upplýsingar um mál sem heyra undir stofnunina,
+b. veita almenningi þjónustu og ráðgjöf um réttindi og skyldur samkvæmt þeim lögum sem stofnunin starfar eftir,
+c. kynna almenningi réttindi sín með upplýsingastarfsemi,
+d. birta upplýsingar um starfsemina með reglubundnum hætti,
+e. gera árlega starfs- og fjárhagsáætlun,
+f. gera árlega áætlun um bótagreiðslur hvers árs.]
+
+[10. gr. Rekstur Tryggingastofnunar.
+
+Kostnaður af rekstri Tryggingastofnunar greiðist úr ríkissjóði samkvæmt fjárlögum hverju sinni.
+
+Reikningar Tryggingastofnunar fyrir síðastliðið ár skulu jafnan fullgerðir eigi síðar en 1. júlí ár hvert. Skulu þeir endurskoðaðir á sama hátt og reikningar annarra ríkisstofnana.]
+
+[11. gr. Stjórn.
+
+Ráðherra skipar fimm menn í stjórn Tryggingastofnunar og skal einn skipaður formaður stjórnar og annar varaformaður. Skipaðir skulu jafnmargir menn til vara.
+
+Stjórn Tryggingastofnunar staðfestir skipulag stofnunarinnar, árlega starfsáætlun og fjárhagsáætlun og markar stofnuninni langtímastefnu. Skal stjórnin hafa eftirlit með starfsemi Tryggingastofnunar og að rekstur hennar sé í samræmi við stefnuna og innan ramma fjárlaga á hverjum tíma.
+
+Formaður stjórnar skal reglulega gera ráðherra grein fyrir starfsemi stofnunarinnar, sbr. 2. mgr. Þá skal formaður stjórnar einnig gera ráðherra viðvart ef starfsemi, þjónusta eða rekstur stofnunarinnar er ekki í samræmi við lög eða stjórnvaldsfyrirmæli.
+
+Formaður stjórnar boðar til stjórnarfunda og stýrir þeim. Forstjóri situr fundi stjórnarinnar með málfrelsi og tillögurétt.
+
+Ráðherra setur stjórninni starfsreglur og ákveður þóknun til stjórnarmanna sem skal greidd af rekstrarfé stofnunarinnar.]
+
+[12. gr. Forstjóri.
+
+Ráðherra skipar forstjóra Tryggingastofnunar til fimm ára í senn að fenginni tillögu stjórnar. Forstjóri skal hafa lokið námi á háskólastigi og búa yfir reynslu af rekstri og stjórnun sem nýtist í starfi ásamt því að hafa þekkingu á sviði velferðarmála.
+
+Ráðherra setur forstjóra erindisbréf þar sem tilgreind skulu helstu markmið í rekstri stofnunarinnar og verkefni hennar bæði til lengri og skemmri tíma litið. Í erindisbréfi skal enn fremur kveðið á um samskipti forstjóra og stjórnar stofnunarinnar.
+
+Forstjóri ræður starfsmenn stofnunarinnar og annast daglegan rekstur hennar. Forstjóri ber ábyrgð á starfsemi stofnunarinnar og að hún starfi í samræmi við lög, stjórnvaldsfyrirmæli og erindisbréf skv. 2. mgr. Forstjóri skal sjá til þess að rekstrarútgjöld og rekstrarafkoma séu í samræmi við fjárlög og að fjármunir séu nýttir á árangursríkan hátt.]
+
+[13. gr. Stjórnsýslukærur.
+
+Rísi ágreiningur um grundvöll, skilyrði eða fjárhæð bóta eða greiðslna samkvæmt lögum þessum kveður úrskurðarnefnd velferðarmála, sbr. lög um úrskurðarnefnd velferðarmála, upp úrskurð í málinu. Sama gildir um ágreining um endurkröfurétt, ofgreiðslur og innheimtu þeirra, sbr. 55. gr.
+
+Kæra til úrskurðarnefndar velferðarmála skal vera skrifleg og skal hún borin fram innan þriggja mánaða frá því að aðila máls var tilkynnt um ákvörðun. Hjá Tryggingastofnun og þjónustustöðvum hennar skulu liggja frammi eyðublöð í þessu skyni og skulu starfsmenn stofnunarinnar veita nauðsynlega aðstoð við útfyllingu þeirra.
+
+Stjórnsýslukæra frestar ekki réttaráhrifum ákvörðunar en stjórnsýslukæra frestar þó aðför á grundvelli ákvörðunar Tryggingastofnunar um endurkröfu ofgreiddra bóta, sbr. 55. gr.
+
+Úrskurðir úrskurðarnefndar velferðarmála um endurkröfur ofgreiðslna skv. 1. mgr. eru aðfararhæfir.
+
+Að kröfu málsaðila getur nefndin ákveðið að fresta réttaráhrifum úrskurðar telji hún ástæðu til þess. Krafa þess efnis skal gerð eigi síðar en tíu dögum frá birtingu úrskurðar. Skal frestun á réttaráhrifum úrskurðar vera bundin því skilyrði að málsaðili beri málið undir dómstóla innan 30 daga frá frestunarúrskurði og óski þá eftir að það hljóti flýtimeðferð. Frestun réttaráhrifa úrskurðar fellur úr gildi ef mál er ekki höfðað innan 30 daga. Sé mál höfðað vegna úrskurðar nefndarinnar er henni heimilt að fresta afgreiðslu sambærilegra mála, sem eru til meðferðar hjá henni, þar til dómur gengur í málinu.
+
+Tryggingastofnun getur höfðað dómsmál til að fá hnekkt úrskurði úrskurðarnefndar velferðarmála.]
+
+[14. gr. Reglugerðir.
+
+Ráðherra er heimilt að setja reglugerðir um einstök ákvæði þessa kafla, m.a. um framkvæmd almannatrygginga, starfsemi Tryggingastofnunar og hlutverk hennar.]
