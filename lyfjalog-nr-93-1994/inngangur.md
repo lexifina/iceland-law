@@ -45,7 +45,7 @@ l. 130/2012 (tóku gildi 1. jan. 2013),
 l. 20/2013 (tóku gildi 14. mars 2013),
 l. 42/2014 (tóku gildi 29. maí 2014),
 l. 52/2015 (tóku gildi 16. júlí 2015) og
-l. 53/2015 (taka gildi 1. nóv. 2015).
+l. 53/2015 (tóku gildi 1. nóv. 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
