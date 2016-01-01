@@ -2,6 +2,8 @@
 
 # Lög um fjárreiður ríkisins, nr. 88/1997
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145a, Íslensk lög 1. janúar 2016)
+
 1997 nr. 88 27. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
