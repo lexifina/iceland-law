@@ -4,8 +4,6 @@
 
 1986 nr. 24 7. maí
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 12. maí 1986. Breytt með
 l. 93/1986 (tóku gildi 1. jan. 1987),
 l. 21/1987 (tóku gildi 14. apríl 1987 nema 2. gr. sem tók gildi 1. júní 1987; komu til framkvæmda skv. fyrirmælum í 4. gr.),
