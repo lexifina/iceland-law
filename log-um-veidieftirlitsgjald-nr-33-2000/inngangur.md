@@ -2,6 +2,8 @@
 
 # Lög um veiðieftirlitsgjald, nr. 33/2000
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145a, Íslensk lög 1. janúar 2016)
+
 2000 nr. 33 5. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
