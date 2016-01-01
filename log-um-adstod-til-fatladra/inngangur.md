@@ -2,6 +2,8 @@
 
 # Lög um aðstoð til fatlaðra, nr. 25/1962
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145a, Íslensk lög 1. janúar 2016)
+
 1962 nr. 25 16. apríl
 
 Ferill málsins á Alþingi. Frumvarp til laga.
