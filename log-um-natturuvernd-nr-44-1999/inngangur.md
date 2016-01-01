@@ -2,6 +2,8 @@
 
 # Lög um náttúruvernd, nr. 44/1999
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145a, Íslensk lög 1. janúar 2016)
+
 1999 nr. 44 22. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
