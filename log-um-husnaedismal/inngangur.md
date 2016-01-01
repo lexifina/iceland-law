@@ -4,8 +4,6 @@
 
 1998 nr. 44 3. júní
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. janúar 1999, sjá þó 52. gr. Breytt með
 l. 84/1998 (tóku gildi 1. jan. 1999),
 l. 157/1998 (tóku gildi 1. jan. 1999),
@@ -31,8 +29,10 @@ l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 134/2011 (tóku gildi 1. okt. 2011),
 l. 180/2011 (tóku gildi 30. des. 2011),
 l. 84/2012 (tóku gildi 5. júlí 2012 nema ákvæði 3. gr., um hæfisskilyrði stjórnarmanna Íbúðalánasjóðs, sem taka gildi skv. 19. gr. s.l.),
-l. 40/2014 (tóku gildi 27. maí 2014) og
-l. 56/2014 (tóku gildi 4. júní 2014).
+l. 40/2014 (tóku gildi 27. maí 2014),
+l. 56/2014 (tóku gildi 4. júní 2014),
+l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015) og
+l. 115/2015 (tóku gildi 16. des. 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
