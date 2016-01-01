@@ -28,7 +28,7 @@ l. 46/2012 (tóku gildi 1. okt. 2012; EES-samningurinn: XIII. viðauki tilskipun
 l. 32/2013 (tóku gildi 1. júní 2013),
 l. 59/2013 (tóku gildi 1. júlí 2013),
 l. 49/2015 (tóku gildi 15. júlí 2015; koma til framkvæmda skv. fyrirmælum í 4. gr. EES-samningurinn: XIII. viðauki reglugerð 392/2009) og
-l. 88/2015 (taka gildi 1. jan. 2016).
+l. 88/2015 (tóku gildi 1. jan. 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
