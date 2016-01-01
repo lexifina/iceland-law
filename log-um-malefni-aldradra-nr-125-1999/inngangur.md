@@ -42,9 +42,13 @@ l. 134/2012 (tóku gildi 1. jan. 2013),
 l. 146/2012 (tóku gildi 1. jan. 2013 nema a- og d-liður 2. gr. sem tóku ekki gildi, sbr. l. 79/2013, 1. gr., og c-liður 2. gr. og 34. gr. sem tóku gildi 1. júlí 2013; komu til framkvæmda skv. fyrirmælum í 35. gr.),
 l. 86/2013 (tóku gildi 16. júlí 2013; komu til framkvæmda frá 1. júlí 2013),
 l. 135/2013 (tóku gildi 31. des. 2013),
-l. 140/2013 (tóku gildi 31. des. 2013 nema 1.–2., 4.–12., 16.–18., 23.–29., 31.–32., 34.–38. og 40.–48. gr. sem tóku gildi 1. jan. 2014 og 21. gr. sem tekur gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 49. gr.),
-l. 8/2014 (tóku gildi 1. febr. 2014) og
-l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.).
+l. 140/2013 (tóku gildi 31. des. 2013 nema 1.–2., 4.–12., 16.–18., 23.–29., 31.–32., 34.–38. og 40.–48. gr. sem tóku gildi 1. jan. 2014 og 21. gr. sem tók gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 49. gr.),
+l. 8/2014 (tóku gildi 1. febr. 2014),
+l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.),
+l. 88/2015 (tóku gildi 1. jan. 2016),
+l. 124/2015 (tóku gildi 1. jan. 2016 nema 12. og 34. gr. sem tóku gildi 31. des. 2015; komu til framkvæmda skv. fyrirmælum í 35. gr.),
+l. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem taka gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.) og
+l. 130/2015 (tóku gildi 1. jan. 2016).
 
 Ef í lögum þessum er getið um ráðherra án þess að málefnasvið sé tilgreint sérstaklega er átt við félags- og húsnæðismálaráðherra. Ef getið er um ráðherra í ákvæðum sem varða hjúkrunarheimili, dvalarheimili, dagdvöl aldraðra og Framkvæmdasjóð aldraðra er þó átt við heilbrigðisráðherra. Ef í lögum þessum er getið um ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
