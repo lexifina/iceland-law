@@ -45,8 +45,9 @@ l. 112/2008 (tóku gildi 1. okt. 2008 nema 12. tölul. 59. gr. sem tók gildi 25
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 119/2012 (tóku gildi 5. des. 2012; komu til framkvæmda 1. júlí 2013),
 l. 152/2012 (tóku gildi 19. jan. 2013),
-l. 59/2013 (tóku gildi 1. júlí 2013) og
-l. 13/2015 (tóku gildi 28. febr. 2015 nema ákvæði 1. og 2. gr. hvað varðar létt bifhjól í flokki I sem tóku gildi 1. apríl 2015; EES-samningurinn: II. viðauki tilskipun 2002/24/EB, XIII. viðauki tilskipun 2003/59/EB, 2006/126/EB, 91/671/EBE og 2000/30/EB).
+l. 59/2013 (tóku gildi 1. júlí 2013),
+l. 13/2015 (tóku gildi 28. febr. 2015 nema ákvæði 1. og 2. gr. hvað varðar létt bifhjól í flokki I sem tóku gildi 1. apríl 2015; EES-samningurinn: II. viðauki tilskipun 2002/24/EB, XIII. viðauki tilskipun 2003/59/EB, 2006/126/EB, 91/671/EBE og 2000/30/EB) og
+l. 115/2015 (tóku gildi 16. des. 2015).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
