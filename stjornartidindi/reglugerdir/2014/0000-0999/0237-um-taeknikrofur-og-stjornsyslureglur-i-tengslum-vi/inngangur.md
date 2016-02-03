@@ -2,4 +2,4 @@
 
 # Reglugerð um tæknikröfur og stjórnsýslureglur í tengslum við starfrækslu loftfara
 
-Stjórnartíðindi B, nr. 237/2014. Texti í gildi frá 2015-10-31 (breytt með reglugerð nr. 978/2015).
+Stjórnartíðindi B, nr. 237/2014. Texti í gildi frá 2016-02-03 (breytt með reglugerð nr. 74/2016).
