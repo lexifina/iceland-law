@@ -1,6 +1,6 @@
-# Reglugerð um hönnun og framleiðslu skemmtibáta og einmenningsfara, nr. 130/2016
+# REGLUGERÐ um hönnun og framleiðslu skemmtibáta og einmenningsfara.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0130-2016/d/2017-10-25>
-- Date: 2017-10-25 (date of the change in the Reglugerðasafn timeline for nr. 130/2016 (amend by reglugerð nr. 897/2017: Reglugerð um breytingu á reglugerð nr. 130/2016, um hönnun og framleiðslu skemmtibáta og einmenningsfara.))
-- Text layer: html
-- Units: 32
+Stjórnartíðindi, B deild, nr. 130/2016, útgefið 2016-02-16. Í gildi frá 2016-02-16.
+
+Heimild: https://island.is/stjornartidindi/nr/8b89f15a-4171-4f9a-b7be-0a94fc9cd328
+PDF: https://adverts.stjornartidindi.is/B_nr_130_2016.pdf
