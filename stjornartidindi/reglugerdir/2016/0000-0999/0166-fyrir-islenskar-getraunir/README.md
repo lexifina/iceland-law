@@ -1,6 +1,6 @@
-# Reglugerð fyrir Íslenskar getraunir, nr. 166/2016
+# REGLUGERÐ fyrir Íslenskar getraunir.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0166-2016/d/2024-08-10>
-- Date: 2024-08-10 (date of the change in the Reglugerðasafn timeline for nr. 166/2016 (amend by reglugerð nr. 928/2024: Reglugerð um breytingu á reglugerð fyrir Íslenskar getraunir nr. 166/2016 með síðari breytingum.))
-- Text layer: html
-- Units: 46
+Stjórnartíðindi, B deild, nr. 166/2016, útgefið 2016-02-24. Í gildi frá 2016-02-24.
+
+Heimild: https://island.is/stjornartidindi/nr/178d81c7-c35c-47c4-be0d-13fd9a5f78ce
+PDF: https://adverts.stjornartidindi.is/B_nr_166_2016.pdf
