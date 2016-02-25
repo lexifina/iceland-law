@@ -1,6 +1,6 @@
-# Reglugerð um framlög úr Jöfnunarsjóði sveitarfélaga til vatnsveitna á lögbýlum, nr. 180/2016
+# REGLUGERÐ um framlög úr Jöfnunarsjóði sveitarfélaga til vatnsveitna á lögbýlum.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0180-2016/d/2026-01-01>
-- Date: 2026-01-01 (date of the change in the Reglugerðasafn timeline for nr. 180/2016 (repeal by reglugerð nr. 1538/2025: Reglugerð um framlög úr jöfnunarsjóði sveitarfélaga til vatnsveitna á lögbýlum.) (1 January))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 180/2016, útgefið 2016-02-25. Í gildi frá 2016-02-25.
+
+Heimild: https://island.is/stjornartidindi/nr/c83d3c97-aefa-46b0-a5b4-79fbddf1a6fe
+PDF: https://adverts.stjornartidindi.is/B_nr_180_2016.pdf
