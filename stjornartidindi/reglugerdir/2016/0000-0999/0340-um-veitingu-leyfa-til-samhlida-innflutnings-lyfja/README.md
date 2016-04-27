@@ -1,6 +1,6 @@
-# Reglugerð um veitingu leyfa til samhliða innflutnings lyfja, nr. 340/2016
+# REGLUGERÐ um veitingu leyfa til samhliða innflutnings lyfja.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0340-2016/d/2018-05-29>
-- Date: 2018-05-29 (date of the change in the Reglugerðasafn timeline for nr. 340/2016 (amend by reglugerð nr. 526/2018: Reglugerð um (1.) breytingu á reglugerð nr. 340/2016 um veitingu leyfa til samhliða innflutnings lyfja.))
-- Text layer: html
-- Units: 22
+Stjórnartíðindi, B deild, nr. 340/2016, útgefið 2016-04-27. Í gildi frá 2016-04-27.
+
+Heimild: https://island.is/stjornartidindi/nr/ea165008-9672-491a-9484-3000ff0f285a
+PDF: https://adverts.stjornartidindi.is/B_nr_340_2016.pdf
