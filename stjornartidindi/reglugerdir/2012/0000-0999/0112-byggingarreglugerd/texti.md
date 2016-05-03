@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2014-03-21 (breytt með reglugerð nr. 280/2014).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2016-05-03 (breytt með reglugerð nr. 360/2016).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -186,7 +186,7 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Sorpskýli: Skýli á lóð ætlað fyrir sorpílát.
 
-- Smáhýsi: Skýli sem almennt er ætlað til geymslu garðáhalda o.þ.h. og er ekki ætlað til íveru. Smáhýsi er ekki upphitað og í því eru hvorki raflagnir né vatnslagnir. Hámarksstærð þess er 10 m².
+- Smáhýsi: Skýli sem almennt er ætlað til geymslu garðáhalda o.þ.h. og er ekki ætlað til íveru. Smáhýsi er ekki upphitað og í því eru hvorki raflagnir né vatnslagnir. Hámarksstærð þess er 15 m².
 
 - Starfsmannabúðir: Færanlegt húsnæði sem ætlað er til svefns, matar, daglegrar dvalar, vinnu eða samkomuhalds starfsfólks til skamms tíma í senn vegna atvinnustarfsemi.
 
@@ -324,15 +324,15 @@ Eftirfarandi framkvæmdir og breytingar eru undanþegnar byggingarleyfi enda sé
 
 - Framkvæmdir innanhúss í íbúðarhúsnæði.
 
-Allt viðhald innanhúss í íbúðarhúsum, s.s. endurnýjun innréttinga, viðhald lagnabúnaðar innan íbúðar o.þ.h. Einnig breytingar eða endurnýjun á léttum innveggjum íbúðar, að undanskildum burðarveggjum og eldvarnarveggjum. Ekki má þó flytja til votrými eða eldhús innan íbúðar, né breyta burðarvirki, nema að fengnu byggingarleyfi.
+Allt viðhald innanhúss í íbúðarhúsnæði, s.s. endurnýjun innréttinga, breytingar eða endurnýjun á léttum innveggjum, viðhald lagnabúnaðar innan íbúðar o.þ.h. Minniháttar breytingar á burðarveggjum, eldvarnarveggjum, votrými eða eldhúsi innan íbúðar eru heimilar án byggingarleyfis enda sé leyfisveitanda tilkynnt um framkvæmdir áður en þær hefjast.
 
 - Framkvæmdir innanhúss í atvinnuhúsnæði.
 
-Allt minniháttar viðhald innanhúss í atvinnuhúsnæði, s.s. endurnýjun innréttinga, viðhald lagnabúnaðar innanhúss o.þ.h. Einnig endurnýjun léttra innveggja, þó ekki burðarveggja og eldvarnarveggja, enda sé leyfisveitanda tilkynnt um framkvæmdir áður en þær hefjast með því að leggja fram breyttar teikningar. Ekki má flytja til votrými eða eldhús, né breyta burðarvirki, nema að fengnu byggingarleyfi.
+Allt minniháttar viðhald innanhúss í atvinnuhúsnæði, s.s. endurnýjun innréttinga, viðhald lagnabúnaðar innanhúss o.þ.h. Einnig endurnýjun léttra innveggja, þó ekki burðarveggja og eldvarnarveggja, enda sé leyfisveitanda tilkynnt um framkvæmdir áður en þær hefjast. Ekki má flytja til votrými eða eldhús, né breyta burðarvirki, nema að fengnu byggingarleyfi.
 
 - Framkvæmdir utanhúss.
 
-Viðhald bygginga að utan, s.s. endurnýjun þakklæðningar, þakkanta, veggklæðninga og glugga þegar notað er eins eða sambærilegt efni og frágangur er þannig að útlit byggingar sé ekki breytt. Einnig klæðning þegar byggðra bygginga í dreifbýli, enda sé leyfisveitanda tilkynnt um framkvæmdir áður en þær hefjast með því að leggja fram viðeigandi gögn. Sækja ber um byggingarleyfi fyrir breytingu á útliti byggingar eða þegar endurbyggja þarf burðarvirki að hluta eða öllu leyti.
+Viðhald bygginga að utan, s.s. endurnýjun þakklæðningar, þakkanta, veggklæðninga og glugga þegar notað er eins eða sambærilegt efni og frágangur er þannig að útlit byggingar sé ekki breytt eða breyting óveruleg. Einnig nýklæðning þegar byggðra bygginga og minniháttar breytingar á burðarvirki, enda sé leyfisveitanda tilkynnt um framkvæmdir áður en þær hefjast.
 
 - Móttökuloftnet.
 
@@ -348,21 +348,73 @@ Skjólveggir og girðingar sem eru allt að 1,8 m að hæð og eru ekki nær ló
 
 - Smáhýsi á lóð.
 
-Smáhýsi til geymslu garðáhalda o.þ.h. á lóð utan byggingarreits þegar eftirfarandi kröfur eru uppfylltar, enda sé slík bygging ekki óheimil samkvæmt gildandi deiliskipulagi:
+Smáhýsi úr léttum byggingarefnum til geymslu garðáhalda o.þ.h. á lóð utan byggingarreits þegar eftirfarandi kröfur eru uppfylltar, enda sé slík bygging ekki óheimil samkvæmt gildandi deiliskipulagi:
 
 - Flatarmál smáhýsis er að hámarki 15 m².
 
-- Fjarlægð milli smáhýsa innbyrðis og frá glugga eða hurð húss, svo og frá útvegg timburhúss er a.m.k. 3,0 m.
+- Fjarlægð milli smáhýsa innbyrðis, frá glugga eða hurð húss og frá útvegg timburhúss er a.m.k. 3,0 m eða sýnt er fram á að brunamótstaða veggja smáhýsis og aðliggjandi húss sé þannig að fullnægjandi brunahólfun náist á milli húsanna.
 
 - Veggur smáhýsis sem snýr að lóðarmörkum og er nær lóðarmörkum en 3,0 m er glugga- og hurðalaus.
 
-- Mesta hæð útveggja eða þaks á smáhýsi er 2,5 m mælt frá yfirborði jarðvegs.
-
-- Smáhýsi er án allra vatnslagna, raflagna og hitunar.
+- Mesta hæð þaks á smáhýsi er 2,5 m mælt frá yfirborði jarðvegs.
 
 - Ef smáhýsi er nær lóðarmörkum en 3,0 m skal liggja fyrir skriflegt samþykki lóðarhafa þeirrar nágrannalóðar og skal það lagt fram hjá byggingarfulltrúa.
 
-2.3.6. gr. Skyldur eiganda mannvirkis vegna framkvæmda sem undanþegnar eru byggingarleyfi.
+- Viðbyggingar.
+
+Ein viðbygging við mannvirki þar sem eftirfarandi kröfur eru uppfylltar:
+
+- Viðbyggingin er innan byggingarreits.
+
+- Flatarmál viðbyggingar er að hámarki 40 m².
+
+- Viðbyggingin er á einni hæð.
+
+Tilkynna skal fyrirhugaða framkvæmd til leyfisveitanda.
+
+- Lítil hús á lóð.
+
+Eitt lítið hús, s.s. gestahús, bílskúr (viðbygging eða stakstæður), vinnustofa o.þ.h., á lóð þar sem þegar er til staðar íbúðar- eða frístundahús, enda sé um að ræða hús sem er hluti þeirrar eignar sem fyrir er á lóðinni og eftirfarandi kröfur eru uppfylltar:
+
+- Húsið er innan byggingarreits.
+
+- Flatarmál húss er að hámarki 40 m².
+
+- Brunamótstaða veggja er slík að fullnægjandi brunahólfun náist á milli húsa.
+
+- Mesta hæð þaks húss er 3,5 m mælt frá yfirborði jarðvegs.
+
+Tilkynna skal fyrirhugaða framkvæmd til leyfisveitanda.
+
+- Smáhýsi veitna.
+
+Smádreifistöðvar fyrir raforkudreifingu, dæluhús hita-, vatns- og fráveitu og önnur lítil hús veitukerfa ef eftirfarandi kröfur eru uppfylltar:
+
+- Flatarmál húss er að hámarki 15 m².
+
+- Mesta hæð þaks er 2,5 m mælt frá yfirborði jarðvegs.
+
+Tilkynna skal fyrirhugaða framkvæmd til leyfisveitanda.
+
+2.3.6. gr. Málsmeðferð vegna tilkynntra framkvæmda.
+
+Tilkynningum til leyfisveitanda smkvæmt ákvæðum 2.3.5. gr. skulu fylgja eftirfarandi gögn:
+
+- Greinargerð hönnuðar um að breytingin sé innan þeirra marka sem tilgreind eru í 2.3.5. gr. og rökstuðningur fyrir því að breytingin uppfylli kröfur reglugerðar þessarar og samræmist skipulagsáætlunum.
+
+- Viðeigandi hönnunargögn þar sem gerð er grein fyrir breytingunni.
+
+Greinargerðir og hönnunargögn skv. 1. mgr. skulu gerð af löggiltum hönnuðum á þeim sérsviðum sem breytingin nær til og gilda allar viðeigandi kröfur 4.2. - 4.5. kafla um hönnunargögnin. Hönnuður sem áritar slíka uppdrætti og greinargerð ber ábyrgð á því gagnvart eiganda að framkvæmdin sé hönnuð á faglega fullnægjandi hátt í samræmi við viðurkenndar venjur, staðla og ákvæði laga og reglugerða um mannvirki og mannvirkjagerð.
+
+Yfirferð leyfisveitanda vegna framkvæmda sem tilkynntar eru skv. 2.3.5. gr. takmarkast við það að fara yfir hvort framkvæmdin samræmist skipulagsáætlunum og hún sé innan þeirra marka sem tilgreind eru í ákvæðinu. Ef ekki fylgja tilkynningu gögn, sbr. 1. mgr., eða þau eru ekki undirrituð af löggiltum hönnuði getur leyfisveitandi krafist þess að sótt verði um byggingarleyfi fyrir framkvæmdinni.
+
+Leyfisveitandi skal staðfesta móttöku tilkynningar eins fljótt og unnt er og tilkynnir hann viðkomandi innan 20 virkra daga um það hvort framkvæmdin samræmist skipulagsáætlunum og sé innan þeirra marka sem tilgreind eru í 2.3.5. gr. Eiganda er heimilt að hefja framkvæmd eða breytingu sem tilkynnt hefur verið leyfisveitanda þegar honum hefur borist tilkynning hans um að hún sé í samræmi við skipulagsáætlanir og innan þeirra marka sem tilgreind eru í 2.3.5. gr. Leyfisveitandi getur með skriflegum hætti áskilið sér lengri frest, allt að 20 virkum dögum, og skal hann þá tilgreina ástæður tafanna og hvenær tilkynningar sé að vænta. Tilkynning veitir aldrei heimild til að hefja framkvæmdir ef um byggingarleyfisskylda framkvæmd er að ræða.
+
+Þegar um er að ræða minniháttar breytingar á burðarveggjum og eldvarnarveggjum skv. a-lið 2.3.5. gr. og framkvæmdir og breytingar samkvæmt h-, i- og j-liðum sömu greinar skal eigandi senda leyfisveitanda stutta lýsingu með upplýsingum um lok framkvæmdarinnar sem skal árituð af þeim aðila sem sá um framkvæmdina eða breytinguna.
+
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+2.3.7. gr. Skyldur eiganda mannvirkis vegna framkvæmda sem undanþegnar eru byggingarleyfi.
 
 Eigandi sem ræðst í framkvæmdir sem falla undir 2.3.5. gr. ber ábyrgð á að ekki skapist hætta fyrir fólk og eignir vegna mannvirkisins og að virt séu öll viðeigandi ákvæði þessarar reglugerðar. Hann skal einnig gæta þess að fyrirhugaðar framkvæmdir séu í samræmi við gildandi skipulagsáætlanir.
 
@@ -1372,7 +1424,7 @@ Byggingarstjóri skal hafa gæðastjórnunarkerfi. Byggingarstjóri skal í upph
 
 - skrá yfir leiðbeiningar og samskipti við byggingaryfirvöld og aðra eftirlitsaðila,
 
-- skrá yfir iðnmeistara og athugasemdir við störf þeirra,
+- skrá yfir iðnmeistara, þá verkþætti sem þeir bera ábyrgð á og athugasemdir við störf þeirra.
 
 - skrá yfir áfangaúttektir og niðurstöður ásamt öryggisúttekt,
 
@@ -1430,131 +1482,7 @@ Iðnmeistarar skulu hafa gæðastjórnunarkerfi sem felur a.m.k. í sér:
 
 Iðnmeistari skal tilkynna Mannvirkjastofnun um gæðastjórnunarkerfi sitt til skráningar í gagnasafn stofnunarinnar. Sé gæðastjórnunarkefi iðnmeistara ekki vottað af faggiltri vottunarstofu skal Mannvirkjastofnun gera úttekt á gerð þess og virkni.
 
-4.10.3. gr. Ábyrgðarsvið húsasmíðameistara.
-
-Húsasmíðameistari, sem staðfest hefur ábyrgð sína á verki, ber m.a. ábyrgð á að öll trésmíðavinna sé framkvæmd í samræmi við hönnunargögn og góða starfshætti, þar með talið:
-
-- Steypumót og allir stokkar og göt sem í þau koma, m.a. vegna lagna,
-
-- uppsetning og frágangur eininga úr timbri, uppsetning, afrétting og uppsláttur vegna eininga úr steinsteypu svo og samsvarandi frágangur eininga úr öðrum efnum sem geta talist sambærilegar,
-
-- veggklæðningar með raka-, hljóð- og eldvörn ásamt einangrun og loftun eftir því sem við á ásamt tilheyrandi hurðum og dyrabúnaði,
-
-- frágangur og ísetning glugga, sem og gerð glugga þegar hann annast hana,
-
-- þak-, loft- og gólfklæðningar með raka-, hljóð- og eldvörn ásamt einangrun og loftun eftir því sem við á,
-
-- að lóð sé jöfnuð í rétta hæð og
-
-- frágangur einangrunar hvort sem hún er lögð laus á plötu, í grind eða sett í steypumót.
-
-- frágangur annarra eldvarna er varða þætti sem hann ber ábyrgð á.
-
-Húsasmíðameistara er heimilt að annast og bera ábyrgð á grunngreftri, sprengingum og fyllingu í og við grunn og þjöppun.
-
-4.10.4. gr. Ábyrgðarsvið múrarameistara.
-
-Múrarameistari, sem staðfest hefur ábyrgð sína á verki, ber m.a. ábyrgð á að allt múrverk og steypuvinna sé framkvæmd í samræmi við hönnunargögn og góða starfshætti, þar með talið er:
-
-- Grunngröftur og sprengingar,
-
-- niðurlögn steinsteypu og eftirmeðhöndlun hennar,
-
-- öll hleðsla,
-
-- múrhúðun, ílagnir og vélslípun,
-
-- öll flísalögn,
-
-- öll járnalögn,
-
-- fylling í og við grunn og þjöppun hennar,
-
-- frágangur á einangrun undir múrvinnu og
-
-- frágangur eldvarna er varða þá þætti sem hann ber ábyrgð á.
-
-4.10.5. gr. Ábyrgðarsvið pípulagningarmeistara.
-
-Pípulagningameistari, sem staðfest hefur ábyrgð sína á verki, ber ábyrgð á að pípulagnir séu framkvæmdar í samræmi við hönnunargögn og góða starfshætti, þar með talið er:
-
-- Allar frárennslis- og jarðvatnslagnir og efsta fylling að og undir slíkar lagnir ásamt útloftun þeirra og hæðarsetningu niðurfalla,
-
-- lagnir varðandi vatnsúðakerfi og slöngukefli,
-
-- lagnir varðandi hitakerfi, heitt og kalt vatn og einangrun slíkra lagna,
-
-- gaslagnir og tilheyrandi öryggisbúnaður,
-
-- uppsetning hreinlætistækja og tenging þeirra,
-
-- tenging þak- og svalaniðurfalla við frárennslislögn,
-
-- að rotþrær séu gerðar samkvæmt uppdráttum,
-
-- uppsetning stýritækja að því er varðar starfssvið hans og
-
-- frágangur eldvarna er varða þá þætti sem hann ber ábyrgð á.
-
-4.10.6. gr. Ábyrgðarsvið rafvirkjameistara.
-
-Rafvirkjameistari, sem staðfest hefur ábyrgð sína á verki, ber m.a. ábyrgð á að allar raflagnir séu framkvæmdar í samræmi við hönnunargögn og góða starfshætti, þar með talið er:
-
-- Pípur fyrir heimtaugar og sökkulskaut,
-
-- allar pípur fyrir raflagnir í steinsteypu og létta veggi,
-
-- staðsetning allra dósa og taflna í veggi, loft og gólf,
-
-- allar tengingar og endafrágangur raflagna,
-
-- uppsetning kynditækja að því er varðar starfssvið hans,
-
-- uppsetning eldvarnarbúnaðar og annars öryggisbúnaðar að því er varðar starfssvið hans,
-
-- uppsetning og tenging stýritækja að því er varðar starfssvið hans,
-
-- uppsetning og tenging á rafbúnaði og
-
-- frágangur eldvarna er varða þá þætti sem hann ber ábyrgð á.
-
-4.10.7. gr. Ábyrgðarsvið blikksmíðameistara.
-
-Blikksmíðameistari, sem staðfest hefur ábyrgð sína á verki, ber ábyrgð á að öll blikksmíðavinna sé framkvæmd í samræmi við hönnunargögn og góða starfshætti þar með talið er:
-
-- Þakrennur og niðurföll bæði frá þökum og svölum,
-
-- læstar eða lóðaðar þunnplötuklæðningar,
-
-- allar stokkalagnir fyrir loftræsikerfi,
-
-- allar stokkalagnir fyrir lofthita- eða loftkælikerfi,
-
-- einangrun og allur búnaður stokkalagna,
-
-- uppsetning stýritækja að því er varðar starfssvið hans og
-
-- frágangur eldvarna er varða þá þætti sem hann ber ábyrgð á.
-
-4.10.8. gr. Ábyrgðarsvið málarameistara.
-
-Málarameistari, sem staðfest hefur ábyrgð sína á verki, ber ábyrgð á að öll málningarvinna við mannvirkið, utan sem innan og öll undirbúningsvinna fyrir málun sé framkvæmd í samræmi við verklýsingar, önnur hönnunargögn og góða starfshætti. Ábyrgð hans tekur þó ekki til fullmálaðra, aðkeyptra byggingarhluta.
-
-4.10.9. gr. Ábyrgðarsvið veggfóðrarameistara.
-
-Veggfóðrarameistari, sem staðfest hefur ábyrgð sína á verki, ber m.a. ábyrgð á að öll vinna við veggfóðrun sé framkvæmd í samræmi við verklýsingar, önnur hönnunargögn og góða starfshætti þar með talið er:
-
-- Frágangur gólfefna og undirbúningsvinna eftir því sem við á,
-
-- frágangur gólflista eftir því sem við á og
-
-- lagning veggfóðurs, strigaefna og dúka á loft og veggi.
-
-4.10.10. gr. Ábyrgðarsvið stálvirkjameistara.
-
-Stálvirkjameistari, sem staðfest hefur ábyrgð sína á verki, ber ábyrgð á að öll vinna við stálvirki, s.s. uppsetning stálmannvirkja svo og öll vinna við samsuðu á stállögnum fyrir gas, gufu, loft, olíu og aðrar þrýstilagnir, sé framkvæmd í samræmi við verklýsingar, önnur hönnunargögn og góða starfshætti.
-
-4.10.11. gr. Iðnmeistaraskipti.
+4.10.3. gr. Iðnmeistaraskipti.
 
 Hætti iðnmeistari umsjón með verki áður en hans þætti við mannvirki er lokið skal byggingarstjóri sjá um og bera ábyrgð á að nýr iðnmeistari taki við störfum án tafar og tilkynna það leyfisveitanda.
 
@@ -1774,28 +1702,28 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.2.4. gr. Bílastæði hreyfihamlaðra.
 
-Bílastæði hreyfihamlaðra skulu vera sérstaklega merkt á yfirborði og einnig með lóðréttu skilti. Þau skulu vera sem næst aðalinngangi bygginga, ekki fjær en u.þ.b. 25 m. Þar sem því verður við komið skal stæðum fyrir hreyfihamlaða komið fyrir á svæðum sem eru upphækkuð í gangstéttarhæð og tengd gangstéttum.
+Bílastæði hreyfihamlaðra skulu vera sérstaklega merkt á yfirborði og einnig með lóðréttu skilti. Þar sem því verður við komið skal stæðum fyrir hreyfihamlaða komið fyrir á svæðum sem eru upphækkuð í gangstéttarhæð og tengd gangstéttum.
 
 Hindrunarlaus leið skal vera frá bílastæðum hreyfihamlaðra að aðalinngangi byggingar.
 
 Bílastæði hreyfihamlaðra og umferðarleiðir frá þeim að aðalinngangi byggingar skulu vera upphituð þar sem því verður við komið.
 
-Bílastæði hreyfihamlaðra skulu vera 3,8 m x 5,0 m að stærð með tryggu aðgengi að gönguleiðum. Eitt af hverjum fimm bílastæðum fyrir hreyfihamlaða, þó aldrei færri en eitt, skal vera 4,5 m x 5,0 m að stærð og við enda þeirra athafnasvæði, um 3 m að lengd. Bílastæði hreyfihamlaðra sem eru samsíða akbraut skulu vera 2,5 m x 8,0 m að stærð og þess gætt að hindrunarlaust svæði sé samsíða stæðunum gangstéttarmegin 2,0 m x 8,0 m að stærð.
+Bílastæði hreyfihamlaðra skulu vera 3,80 m x 5,00 m að stærð eða 2,80 m x 5,00 m með hindrunarlausu 1,00 m breiðu umferðarsvæði samsíða. Bílastæði heyfihamlaðra skulu vera með tryggu aðgengi að gönguleiðum. Eitt af hverjum fimm bílastæðum fyrir hreyfihamlaða, þó aldrei færri en eitt, skal vera 4,5 m x 5,0 m að stærð og við enda þeirra athafnasvæði, um 3 m að lengd. Bílastæði hreyfihamlaðra sem eru samsíða akbraut skulu vera 2,5 m x 8,0 m að stærð og þess gætt að hindrunarlaust svæði sé samsíða stæðunum gangstéttarmegin 2,0 m x 8,0 m að stærð.
 
-Fjöldi bílastæða fyrir hreyfihamlaða á lóð íbúðarhúsa, annarra en sérbýlishúsa, skal að lágmarki vera skv. töflu 6.01. Þegar um fleiri íbúðir er að ræða bætist við eitt stæði fyrir hverjar byrjaðar 20 íbúðir.
+Fjöldi bílastæða fyrir hreyfihamlaða við íbúðarhús, önnur en sérbýlishús, skal að lágmarki vera samkvæmt töflu 6.01. Þegar um fleiri íbúðir er að ræða bætist við eitt stæði fyrir hverjar byrjaðar 25 íbúðir.
 
 Tafla 6.01 Lágmarksfjöldi bílastæða fyrir hreyfihamlaða
 við íbúðarhús, önnur en sérbýlishús.
 
-Fjöldi íbúða: Bílastæði fyrir hreyfihamlaða:
+Fjöldi íbúða Bílastæði fyrir hreyfihamlaða
 
 1-10 1
 
 11-20 2
 
-21-30 3
+21-40 3
 
-31-40 4
+41-65 4
 
 Við samkomuhús, s.s. kvikmyndahús, skemmtistaði, veitingastaði, leikhús, félagsheimili, íþróttamannvirki, ráðstefnusali, tónlistarsali eða aðrar slíkar byggingar skal lágmarksfjöldi bílastæða fyrir hreyfihamlaða vera skv. töflu 6.02. Þegar sætafjöldi samkomuhúss er meiri bætist við eitt bílastæði fyrir hver byrjuð 300 sæti.
 
@@ -1905,7 +1833,7 @@ Umferðarleiðir bygginga skulu vel skipulagðar og auðrataðar með merkingum 
 
 Breidd og hæð inngangsdyra/útidyra, þ.m.t. svala- og garðdyra, skal vera þannig að fullnægt sé þörf vegna þeirrar umferðar sem gert er ráð fyrir í byggingu svo og þörf vegna rýmingar, sbr. 9. hluta þessarar reglugerðar.
 
-Breidd hurðarblaða allra inngangsdyra/útidyra bygginga skal minnst vera 0,90 m og samsvarandi hæð minnst 2,10 m, enda sé þess gætt að hindrunarlaus umferðarbreidd sé ekki minni en 0,83 m.
+Hindrunarlaus umferðarbreidd allra inngangsdyra bygginga skal minnst vera 0,83 m og samsvarandi hindrunarlaus hæð minnst 2,07 m.
 
 Hindrunarlaus umferðarbreidd allra svala- og garðdyra skal minnst vera 0,80 m og samsvarandi hæð minnst 2,00 m.
 
@@ -1947,21 +1875,19 @@ Meginreglur: Eftirfarandi meginreglur gilda um anddyri og ganga:
 
 - Um byggingar sem hannaðar eru á grundvelli algildrar hönnunar gildir eftirfarandi:
 
-- Hindrunarlaus breidd ganga og svalaganga skal að lágmarki vera 1,30 m þar sem umferð telst fremur lítil, s.s. í minni og meðalstórum íbúðarbyggingum og atvinnuhúsnæði þar sem umferð er takmörkuð, sbr. þó b- og c-lið.
+- Hindrunarlaus breidd ganga og svalaganga skal að lágmarki vera 1,30 m þar sem umferð telst lítil.
 
-- Utan við hurðir, á gangi eða svalagangi, skal vera hindrunarlaus flötur, minnst 1,50 m x 1,50 m eða minnst 1,80 m x 1,80 m þar sem umferð er mikil. Heimilt er að víkja frá þessu við geymslur í sameign.
-
-- Á göngum sem eru mjórri en 1,50 m skal vera mætingarsvæði hjólastóla, 1,50 m x 1,50 m að stærð með hæfilegu millibili miðað við þá umferð sem vænta má um ganginn. Þar sem umferð er mikil skal mætingarsvæði vera 1,80 m x 1,80 m.
+- Utan við hurðir, á gangi eða svalagangi, skal vera hindrunarlaus flötur, minnst 1,50 m x 1,50 m, en þó 1,80 m x 1,80 m þar sem umferð er mikil. Heimilt er að víkja frá þessu fyrir framan íbúðir minni en 55 m². Heimilt er að víkja frá þessu við geymslur í sameign.
 
 - Innan íbúða skal tryggt fullnægjandi athafnasvæði fyrir hjólastól, minnst 1,50 m x 1,50 m framan við hurðir en a.m.k. 1,30 m x 1,30 m í íbúðum minni en 55 m².
 
 - Anddyri innan íbúða skulu vera með hindrunarlausu svæði sem er a.m.k. 1,50 m x 1,50 m að stærð en a.m.k. 1,30 m x 1,30 m í íbúðum minni en 55 m².
 
-Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um anddyri og ganga:
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um anddyri og ganga bygginga sem hannaðar eru á grundvelli algildrar hönnunar:
 
-- Innan byggingar, sem hönnuð er á grundvelli algildrar hönnunar, þar sem umferð telst mikil eða þar sem umferðarleið innan byggingar er löng og án sérstakra útskota til mætingar hjólastóla, skal hindrunarlaus breidd umferðarleiða ekki vera minni en 1,80 m.
+- Þar sem umferð telst mikil eða þar sem umferðarleið innan byggingar er löng og án sérstakra útskota til mætingar hjólastóla, skal hindrunarlaus breidd umferðarleiða ekki vera minni en 1,80 m.
 
-- Á göngum og svalagöngum sem eru mjórri en 1,50 m skal vera mætingarsvæði hjólastóla með mest 10 m millibili, sbr. c. lið 4. tölul. 1. mgr.
+- Á göngum sem eru mjórri en 1,50 m skal vera mætingarsvæði hjólastóla, 1,50 m x 1,50 m að stærð með hæfilegu millibili miðað við þá umferð sem vænta má um ganginn. Þar sem umferð er mikil skal mætingarsvæði vera 1,80 m x 1,80 m.
 
 - Í stórum opnum rýmum skal gera ráð fyrir leiðarlistum fyrir blinda og sjónskerta.
 
@@ -2009,7 +1935,7 @@ Tröppur og stigar bygginga skulu vera það breiðir að þeir anni fyrirhugað
 
 Breidd stiga í byggingu skal mæla frá fullfrágengnum vegg að handriði. Sé handrið báðum megin, skal mæla breidd milli handriða.
 
-Stigar bygginga skulu almennt vera jafn breiðir þeim gangi sem liggur að þeim. Stigar fyrir almenna umferð innan íbúðar skulu vera minnst 0,90 m breiðir. Stigar sem þjóna fleiri en einni íbúð, fleiri en einu fyrirtæki o.þ.h. skulu vera minnst 1,20 m að breidd. Breidd stiga skal þó vera þannig að kröfur um flóttaleiðir séu uppfylltar, sbr. 9. hluta.
+Stigar bygginga skulu almennt vera jafn breiðir þeim gangi sem liggur að þeim. Stigar fyrir almenna umferð innan íbúðar skulu vera minnst 0,90 m breiðir. Stigar sem þjóna fleiri en einni íbúð skulu vera minnst 1,00 m að breidd ef í viðkomandi húsi er til staðar lyfta sem tekur sjúkrabörur, þ.e. lyfta með innanmál a.m.k. 1,10 m x 2,10 m, annars skal breidd stiga vera minnst 1,20 m. Stigar sem þjóna fleiri en einu fyrirtæki o.þ.h. skulu vera minnst 1,20 m að breidd. Breidd stiga skal þó vera þannig að kröfur um flóttaleiðir séu uppfylltar, sbr. 9. hluta.
 
 Hindrunarlaus ganghæð í stigum bygginga skal vera minnst 2,10m.
 
@@ -2199,33 +2125,71 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.7. KAFLI Íbúðir og íbúðarhús.
 
-6.7.1. gr. Almennt um íbúðir og íbúðarhús.
+6.7.1. gr. Almennar kröfur til íbúða.
 
-Þess skal gætt að íbúðarhús hafi eðlileg tengsl við útivistarsvæði á lóð og staðsetning vistarvera taki mið af dagsbirtu og útsýni.
+Hver einstök íbúð skal sérstaklega afmörkuð með gólfi, lofti og veggjum ásamt hurðum og gluggum, sem hver um sig uppfyllir ákvæði reglugerðar þessarar um hljóðvist, loftræsingu, eldvarnir og varmaeinangrun.
 
-Allar íbúðir ofan jarðhæðar skulu hafa svalir. Svalir skulu snúa að björgunarsvæðum slökkviliðs. Úr öllum íbúðum á jarðhæð skal auk aðalinngangs vera útgangur að lóð.
+Íbúð skal hafa að lágmarki eitt íbúðarherbergi, eldunaraðstöðu og baðherbergi. Öll slík rými innan íbúðar skulu tengd innbyrðis og ekki skal þurfa að fara um sameign á milli rýmanna. Íbúð skal tilheyra geymslurými og þvottaaðstaða í séreign eða sameign. Íbúð í fjölbýlishúsi skal fylgja geymsla fyrir barnavagna og hjól, sameiginleg eða í séreign.
 
-Í nýbyggingum og við endurbyggingu skal gert ráð fyrir aðstöðu, frágangi og búnaði vegna móttöku rafrænna upplýsinga, s.s. vegna tengimöguleika við ljósleiðara og loftnet, t.d. loftnetsdiska.
+Öll rými íbúða, sbr. 2. mgr., skulu vera nægjanlega stór þannig að þar rúmist innréttingar af þeim gerðum sem henta stærð íbúða. Hönnuður skal rökstyðja skriflega að rýmið sé fullnægjandi að stærð miðað við áætlaðan fjölda íbúa.
 
-Ef vegghæð íbúðarhúss er ekki ákveðin í deiliskipulagi skal leyfisveitandi vísa byggingarleyfisumsókn til skipulagsnefndar til ákvörðunar um vegghæð.
+Í baðherbergjum skulu vera salerni, baðaðstaða og handlaug. Hreinlætistækjum má koma fyrir í fleiri en einu herbergi og skal þá handlaug vera í þeim herbergjum þar sem eru salerni. Aðkoma að snyrtingu eða baðherbergi íbúðar skal ekki vera frá svefnherbergi, nema annað baðherbergi eða snyrting sé í íbúðinni. Aðkoma að öðrum rýmum íbúðar skal ekki vera um baðherbergi eða snyrtingu, nema aðkoma að þvottaherbergi/-aðstöðu.
 
-6.7.2. gr. Algild hönnun.
+Anddyri skal vera í íbúðum. Heimilt er að sleppa anddyri ef hönnuður sýnir fram á að kröfur um hljóðvist, loftræsingu og eldvarnir séu uppfylltar og að öryggi vegna vindálags sé tryggt.
 
-Allar íbúðir innan byggingar þar sem krafist er lyftu samkvæmt ákvæðum þessarar reglugerðar, og íbúðir með meginrými á jarðhæð ber að hanna á grundvelli algildrar hönnunar þannig að innrétta megi þær samkvæmt þörfum hreyfihamlaðra og sjónskertra.
+Í hverju íbúðarherbergi skal vera opnanlegur gluggi. Svefnherbergi íbúðar skulu ekki vera hvert inn af öðru og er óheimilt að hafa einu aðkomuna að öðrum íbúðarherbergjum í gegnum svefnherbergi.
 
-Ef íbúð uppfyllir ekki forsendur algildrar hönnunar á aðaluppdráttum sem lagðir eru inn til samþykkis skal gerð grein fyrir því í byggingarlýsingu og greinargerð hönnuðar hvernig breyta megi íbúðinni síðar, á hagkvæman hátt, þannig að hún uppfylli skilyrði 1. mgr.
+Sérgeymslur skulu ekki vera sameiginlegar þvottaherbergjum/-aðstöðu íbúða. Sameiginleg geymsla má vera í tvennu lagi og aðgengi um sameign allra eða utan frá. Aðgengi að geymslu fyrir barnavagna um sameiginlega bílgeymslu er óheimilt. Aðgengi að reiðhjólageymslu um sameiginlega bílgeymslu er heimilt ef umferðarleið að reiðhjólageymslu er aðskilin umferðarleiðum ökutækja.
 
-6.7.3. gr. Almennar kröfur til íbúða.
+Óheimilt er að hafa sjálfstæða íbúð í þakrými þar sem eingöngu eru þakgluggar.
 
-Íbúð skal hafa að lágmarki eitt íbúðarherbergi sem er a.m.k. 18 m² að stærð, eldhús og baðherbergi. Öll slík rými innan íbúðar skulu tengd innbyrðis og ekki skal þurfa að fara um sameign á milli rýmanna. Íbúð skal tilheyra geymslurými, þvottaherbergi í séreign eða sameign, ásamt geymslu fyrir barnavagna og hjól.
-
-Hver einstök íbúð skal sérstaklega afmörkuð með gólfi, lofti og veggjum ásamt hurðum og gluggum, sem hver um sig uppfyllir ákvæði reglugerðar þessarar um hljóðvist, eldvarnir og varmaeinangrun. Íbúðir skulu loftræstar skv. ákvæðum reglugerðar þessarar.
-
-Anddyri skal vera í íbúðum. Heimilt er að sleppa andyri ef hönnuður sýnir fram á að unnt sé að koma því fyrir síðar, að kröfur um hljóðvist og eldvarnir séu uppfylltar og að öryggi vegna vindálags sé tryggt.
+Í nýbyggingum og við endurbyggingu skal gert ráð fyrir aðstöðu, frágangi og búnaði vegna móttöku rafrænna upplýsinga.
 
 Í hverri íbúð skulu vera reykskynjari og slökkvitæki.
 
-Íbúðum skal fylgja aðstaða til flokkunar og geymslu á sorpi. Hindrunarlaust aðgengi skal vera að sorpgeymslu og flokkunaraðstöðu sorps.
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+6.7.2. gr. Lofthæð og birtuskilyrði.
+
+Þess skal gætt að íbúðarhús hafi eðlileg tengsl við útivistarsvæði á lóð og staðsetning vistarvera taki mið af dagsbirtu og útsýni.
+
+Lofthæð í íbúðarherbergjum og eldhúsi skal vera a.m.k. 2,50 m að innanmáli mælt frá fullfrágengnu gólfi að fullfrágengnu lofti. Heimilt er að víkja frá þessu ef meðalhæð herbergis er minnst 2,20 m og lofthæð minnst 2,50 m í að minnsta kosti 2/3 hluta þess. Í þakherbergjum og kvistherbergjum íbúða má meðalhæð minnst vera 2,20 m, enda sé lofthæðin minnst 2,50 m í að minnsta kosti þriðjungi herbergis.
+
+Samanlagt ljósop glugga hvers íbúðarherbergis skal ekki vera minna en sem svarar til 1/10 af gólffleti þess, þó aldrei minna en 1 m².
+
+Íbúðir skulu njóta fullnægjandi birtuskilyrða og loftskipta.
+
+Í breiðum (djúpum) byggingum ber að huga sérstaklega að aukinni lofthæð og því að dagsbirtu gæti innan íbúðar.
+
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+6.7.3. gr. Íbúðir hannaðar á grundvelli algildrar hönnunar.
+
+Íbúðir sem eru hannaðar á grundvelli algildrar hönnunar skulu uppfylla eftirfarandi kröfur:
+
+- Í a.m.k. einu svefnherbergi skal vera hindrunarlaust athafnarými ekki minna en 1,50 m að þvermáli við rúm og skáp, en ekki minna en 1,30 m í íbúðum minni en 55 m².
+
+- Í stofu skal vera hindrunarlaust athafnarými sem er ekki minna en 1,50 m að þvermáli, en ekki minna en 1,30 m í íbúðum minni en 55 m².
+
+- Hindrunarlaus umferðarleið skal vera að opnanlegum glugga í íbúðarherbergjum skv. a‑ og b‑lið.
+
+- Athafnarými framan við eldhúsinnréttingu skal ekki vera minna en 1,50 m að þvermáli, en ekki minna en 1,30 í íbúðum minni en 55 m², eða sýnt fram á að unnt sé að breyta innréttingunni á þann veg.
+
+- Stærð þvottaherbergis/-aðstöðu skal vera nægjanleg og grunnflötur þannig skipulagður að hægt sé að koma við hindrunarlausu snúningssvæði, a.m.k. 1,50 m að þvermáli en a.m.k. 1,30 m í íbúðum minni en 55 m².
+
+- Tryggja skal aðgengi hreyfihamlaðra að geymslum.
+
+A.m.k. eitt baðherbergi í íbúðum sem hannaðar eru á grundvelli algildrar hönnunar skal hannað þannig að það uppfylli eftirfarandi kröfur og skal hönnuður sýna fram á með greinargerð og/eða teikningu að það sé innréttanlegt á auðveldan hátt þannig að þær séu uppfylltar:
+
+- Stærð baðherbergis skal vera nægjanleg og grunnflötur þannig skipulagður að hægt sé að koma við hindrunarlausu snúningssvæði, a.m.k. 1,50 m að þvermáli, en a.m.k. 1,30 m í íbúðum minni en 55 m². Jafnframt skal vera unnt að koma við hindrunarlausu svæði, a.m.k. 0,90 m breiðu, öðrum megin salernis og a.m.k. 0,20 m að breidd hinum megin.
+
+- Mögulegt skal vera að koma fyrir þreplausu sturtusvæði.
+
+- Gerð og frágangur veggja við sturtu- og salernissvæði skal vera þannig að hægt sé að koma fyrir nauðsynlegum stuðningsbúnaði.
+
+- Hurð skal opnast út eða vera rennihurð.
+
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.7.4. gr. Íbúðir í kjallara og á jarðhæð.
 
@@ -2247,9 +2211,11 @@ Hönnuði ber að gera sérstaka grein fyrir því að ekki sé rakaþrýstingur
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-6.7.5. gr. Íbúð í risi.
+6.7.5. gr. Svalir og svalaskýli.
 
-Óheimilt er að hafa sjálfstæða íbúð í þakrými þar sem eingöngu eru þakgluggar.
+Svalir skulu vera öruggar og henta til fyrirhugaðra nota.
+
+Við hönnun svalaskýla skal gera grein fyrir því hvernig fullnægjandi loftræsing er tryggð í þeim rýmum sem lokast af vegna svalaskýlisins. Jafnframt skal hönnuður gera grein fyrir opnunarbúnaði glugga svalaskýlisins.
 
 6.7.6. gr. Lofthæð og birtuskilyrði.
 
@@ -2266,126 +2232,6 @@ Samanlagt ljósop glugga hvers íbúðarherbergis skal ekki vera minna en sem sv
 Í breiðum (djúpum) byggingum ber að huga sérstaklega að aukinni lofthæð og því að dagsbirtu gæti innan íbúðar.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-6.7.7. gr. Eldhús.
-
-Eldhús íbúða skulu vera nægjanlega stór þannig að þar rúmist innréttingar af þeim gerðum sem henta stærð íbúða. Í þeim skal vera vaskur, eldavél, rými fyrir kæliskáp, viðeigandi vinnu- og geymslurými og aðstaða til að matast sé ekki gert ráð fyrir henni annars staðar í íbúðinni. Hönnuður skal rökstyðja skriflega að rýmið sé fullnægjandi að stærð miðað við áætlaðan fjölda íbúa.
-
-Eldhús íbúðar skal loftræst í samræmi við ákvæði 10.2. kafla.
-
-Í íbúðum sem hannaðar eru á grundvelli algildrar hönnunar skal athafnarými framan við eldhúsinnréttingu ekki vera minna en 1,50 m að þvermáli eða sýnt fram á að unnt sé að breyta innréttingunni á þann veg.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-6.7.8. gr. Íbúðarherbergi.
-
-Stærð íbúðarherbergja skal vera í samræmi við stærð íbúðar og fyrirhugaða notkun hennar. Við ákvörðun um stærð íbúðarherbergja skal taka mið af þeim innréttingum og húsgögnum sem gert er ráð fyrir að verði í viðkomandi herbergi.
-
-Svefnherbergi íbúðar skulu ekki vera hvert inn af öðru og er óheimilt að hafa einu aðkomuna að öðrum íbúðarherbergjum í gegnum svefnherbergi.
-
-Á hverju íbúðarherbergi skal vera opnanlegur gluggi.
-
-Íbúðarherbergi skal ekki vera mjórra en 2,40 m.
-
-Íbúðir sem eru hannaðar á grundvelli algildrar hönnunar skulu uppfylla eftirfarandi kröfur:
-
-- Í a.m.k. einu svefnherbergi skal vera hindrunarlaust athafnarými ekki minna en 1,50 m að þvermáli við rúm og skáp, en ekki minna en 1,30 m í íbúðum minni en 55 m².
-
-- Í stofu skal vera hindrunarlaust athafnarými sem er ekki minna en 1,50 m að þvermáli, en ekki minna en 1,30 m í íbúðum minni en 55 m².
-
-- Hindrunarlaus umferðarleið skal vera að opnanlegum glugga í íbúðarherbergjum skv. a og b lið.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-6.7.9. gr. Votrými.
-
-Gólf í votrými skal vera vatnshelt með niðurfalli og halla að niðurfalli. Ekki er heimilt að hafa niðurfall í gólfi votrýmis aflokað, t.d. inni í sökkli innréttingar. Gólf skal þannig frágengið að ekki sé hætta á hálku í bleytu.
-
-Loft og veggir í votrýmum skulu þannig gerðir að þeir þoli gufu og þann raka sem vænta má að myndist í votrýminu.
-
-6.7.10. gr. Baðherbergi og snyrtingar.
-
-Í hverri íbúð skal vera baðherbergi þar sem eru hreinlætistæki, hreinlætisaðstaða, salerni, baðaðstaða og handlaug. Hreinlætistækjum má koma fyrir í fleiri en einu herbergi og skal þá handlaug vera í þeim herbergjum þar sem eru salerni.
-
-Aðkoma að snyrtingu eða baðherbergi íbúðar skal ekki vera frá svefnherbergi, nema annað baðherbergi eða snyrting sé í íbúðinni.
-
-Aðkoma að öðrum rýmum íbúðar skal ekki vera um baðherbergi eða snyrtingu, nema aðkoma að þvottaherbergi.
-
-A.m.k. eitt baðherbergi í íbúðum sem hannaðar eru á grundvelli algildrar hönnunar skal hannað þannig að það uppfylli eftirfarandi kröfur og skal hönnuður sýna fram á með greinargerð og/eða teikningu að það sé innréttanlegt á auðveldan hátt þannig að þær séu uppfylltar:
-
-- Stærð herbergis skal vera nægjanleg og grunnflötur þannig skipulagður að hægt sé að koma við hindrunarlausu snúningssvæði, a.m.k. 1,50 m að þvermáli en a.m.k. 1,30 m að þvermáli í íbúðum minni en 55 m². Jafnframt skal vera unnt að koma við hindrunarlausu svæði, a.m.k. 0,90 m breiðu, öðrum megin salernis og a.m.k. 0,20 m að breidd hinum megin.
-
-- Mögulegt skal vera að koma fyrir þreplausu sturtusvæði.
-
-- Gerð og frágangur veggja við sturtu- og salernissvæði skal vera þannig að hægt sé að koma fyrir nauðsynlegum stuðningsbúnaði.
-
-- Hurð skal opnast út eða vera rennihurð.
-
-Baðherbergi og snyrtingar íbúða skulu uppfylla kröfur til votrýma og skulu þau loftræst skv. ákvæðum 10.2. kafla.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-6.7.11. gr. Þvottaherbergi íbúða.
-
-Þvottaherbergi skal fylgja hverri íbúð, ýmist sem sjálfstætt herbergi innan íbúðar, hluti baðherbergis, sjálfstætt herbergi utan íbúðar eða sem eignarhluti í sameiginlegu þvottahúsi innan fjölbýlishúss.
-
-Í þvottaherbergi íbúðar skal vera hægt að koma fyrir þvottavél, þurrkara, ræstivaski og aðstöðu til að þurrka þvott. Heimilt er þó að víkja frá kröfu um ræstivask þegar þvottaherbergi er hluti af baðherbergi. Í íbúðum sem hannaðar eru á grundvelli algildrar hönnunar skal stærð þvottaherbergis vera nægjanleg og grunnflötur þannig skipulagður að hægt sé að koma við hindrunarlausu snúningssvæði, a.m.k. 1,50 m að þvermáli en a.m.k. 1,30 m að þvermáli í íbúðum minni en 55 m².
-
-Þvottaherbergi íbúðar skal uppfylla kröfur til votrýma og skal loftræst skv. ákvæðum 10.2. kafla. Ef bað- og þvottaherbergi eru sameinuð skal uppfylla heildarloftræsikröfu beggja rýma.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-6.7.12. gr. Sameiginleg þvottaherbergi.
-
-Stærð sameiginlegra þvottaherbergja skal vera í samræmi við stærð og fjölda íbúða. Á aðaluppdráttum skal koma fram hvort hver íbúð sé með eigin þvottavél og þurrkara eða hvort gert sé ráð fyrir sameiginlegum vélakosti. Jafnframt skal gera ráð fyrir sameiginlegu þurrkrými fyrir þvott þar sem þvottaherbergi er sameiginlegt. Í sameiginlegum þvottaherbergjum skal koma fyrir skolvaski. Sameiginleg þvottaherbergi skal hanna á grundvelli algildrar hönnunar. Stærð herbergis skal vera nægjanleg og grunnflötur þannig skipulagður að hægt sé að koma við hindrunarlausu snúningssvæði, a.m.k. 1,50 m að þvermáli.
-
-Þvottaherbergi og þurrkrými skulu uppfylla kröfur til votrýma og skulu loftræst skv. ákvæðum 10.2. kafla.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-6.7.13. gr. Geymslur.
-
-Hverri íbúð skal fylgja sérgeymsla sem er loftræst í samræmi við ákvæði 10.2. kafla.
-
-Minnsta leyfileg stærð geymslu er skv. töflu 6.05.
-
-Tafla 6.05 Lágmarksstærð geymslu.
-
-Stærð íbúðar
-(m²) Lágmarksstærð geymslu
-(m²)
-
-75 og stærri 6,0
-
-65 - 74 5,0
-
-55 - 64 4,0
-
-45 - 54 3,0
-
-Minni en 45 2,0
-
-Í íbúðum þar sem gerð er krafa um algilda hönnun skal tryggja aðgengi hreyfihamlaðra að geymslum.
-
-Sérgeymslur skulu ekki vera sameiginlegar þvottaherbergjum íbúða.
-
-Í íbúðum sem hannaðar eru á grundvelli algildrar hönnunar skulu geymslur vera með hurð sem opnast út eða rennihurð.
-
-Hverri íbúð í fjölbýlishúsi skal fylgja geymsla fyrir barnavagna, reiðhjól og þess háttar. Stærð geymslunnar skal vera a.m.k. 2,0 m² á hverja íbúð þegar um sameiginlega geymslu er að ræða eða jafnstór viðbót við sérgeymslu, sbr. 1. mgr. Sameiginleg geymsla má vera í tvennu lagi og aðgengi um sameign allra eða utan frá. Aðgengi að geymslu fyrir barnavagna um sameiginlega bílgeymslu er óheimilt. Aðgengi að reiðhjólageymslu um sameiginlega bílgeymslu er heimilt ef umferðarleið að reiðhjólageymslu er aðskilin umferðarleiðum ökutækja.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-6.7.14. gr. Veggsvalir.
-
-Á öllum íbúðum og á öllum hæðum íbúðarbygginga, þ.e. 2. hæð og upp úr, skulu vera veggsvalir a.m.k. 4,0 m² að stærð og ekki mjórri en 1,60 m. Útgangur á svalir skal að jafnaði vera frá stofu.
-
-Gólf í veggsvölum skal vera vatnsþétt. Skal gólfið halla frá húsi og skal vatni af því veitt um niðurfall í frárennsliskerfi.
-
-Í byggingum sem hannaðar eru á grundvelli algildrar hönnunar skal þannig gengið frá aðkomu að svölum að þröskuldur eða kantur sé eigi hærri en 25 mm.
-
-6.7.15. gr. Svalaskýli.
-
-Við hönnun svalaskýla skal gera grein fyrir því hvernig fullnægjandi loftræsing er tryggð í þeim rýmum sem lokast af vegna svalaskýlisins. Jafnframt skal hönnuður gera grein fyrir opnunarbúnaði glugga svalaskýlisins.
 
 6.8. KAFLI Byggingar til annarra nota en íbúðar.
 
@@ -2695,19 +2541,15 @@ Frágangur ræstiklefa í byggingum skal uppfylla kröfur til votrýma í þessa
 
 Í eða við allar byggingar skal vera aðstaða til flokkunar og geymslu sorps.
 
-Sorpgeymslur geta ýmist verið innbyggðar í byggingu eða í tengslum við hana eða sem sorpgerði/sorpskýli á lóð.
+Sorpgeymslur geta ýmist verið innbyggðar í byggingu, í tengslum við hana, neðanjarðar eða sem sorpgerði/-skýli. Sorplausnir utan lóða eru háðar samþykki leyfisveitanda.
 
-Sorpgeymslum skal þannig komið fyrir að auðvelt sé að komast að þeim með þau tæki, sem notuð eru við sorphirðu.
+Fjöldi og gerð sorpíláta við íbúðarhúsnæði fer eftir kröfum viðkomandi sveitarfélags.
 
-Hverri íbúð og hverjum eignarhluta í öðrum byggingum skal fylgja aðgangur að sorpgeymslu og fullnægjandi fjöldi og gerð sorpíláta. Að lágmarki skal þó miðað við að sorpgeymsla fyrir sérbýlishús rúmi þrjú sorpílát.
-
-Hindrunarlaus hæð fyrir sorpílát skal vera minnst 1,40 m og miða skal við að grunnflötur hvers sorpíláts sé u.þ.b. 0,8 m x 0,8 m, nema viðkomandi sveitarfélag geri aðrar kröfur um stærð íláta.
+Hindrunarlaus hæð fyrir sorpílát skal vera minnst 1,40 m.
 
 Fyrir aðrar byggingar en íbúðarhús skal meta stærð og fjölda sorpíláta og sorpgeymslna út frá starfsemi og kröfum viðkomandi sveitarfélags.
 
-Þar sem talin er þörf á sérstökum sorpgámum, skal staðsetning, stærð og frágangur þeirra sýndur sérstaklega á aðaluppdráttum.
-
-Gerð sorpíláta er háð samþykki heilbrigðisnefndar.
+Þar sem talin er þörf á sorpgámum, skal staðsetning, stærð og frágangur þeirra sýndur á aðaluppdráttum.
 
 Ekki er heimilt að hafa sorprennur í byggingum.
 
@@ -2725,13 +2567,9 @@ Sorpgeymslur skulu þannig frágengnar að auðvelt sé að þrífa þær. Í in
 
 Sorpgeymslur skal loftræsa með ólokanlegri loftrist að útilofti. Loftristin skal vera staðsett á vegg eða hurð og vera músa- og rottuheld. Á lokuðum sorpgeymslum skal einnig vera loftræsirör upp úr þaki eða hún loftræst á annan fullnægjandi hátt.
 
-6.12.8. gr. Sorpgerði/sorpskýli á lóð.
+6.12.8. gr. Sorpgerði/sorpskýli.
 
-Sorpgerði/sorpskýli á lóð skal þannig hannað og byggt að það henti til geymslu á flokkuðu sorpi og falli vel að umhverfinu og þeim byggingum sem það þjónar.
-
-Sorpgerði/sorpskýli skal þannig frágengið að ekki sé hætta á að rusl geti fokið úr því.
-
-Sorpgerði/sorpskýli skal almennt ekki vera fjær inngangi byggingar en sem svarar 25 m og þannig staðsett að aðkoma vegna sorphreinsunar sé óhindruð.
+Sorpgerði/sorpskýli skal ekki vera fjær inngangi byggingar en sem svarar 25 m.
 
 Gólf í sorpgerði/sorpskýli skal vera úr efni sem auðvelt er að þrífa og með niðurfalli sé það 6 m² eða stærra.
 
@@ -3229,7 +3067,7 @@ Við ákvörðun á þykkt glers í byggingum skal hafa hliðsjón af staðlinum
 
 Festingar glers skulu vandlega útfærðar svo ekki sé hætta á að glerið falli úr festingum sínum við svignun undan álagi, að glerið komist í beina snertingu við málm eða annað gler eða lengdarbreytingar vegna ólíkra hitaþanstuðla glers, málms og/eða steypu geti skaðað glerið.
 
-Klemmifestingar með gúmmífóðringum eða sambærilegu má aðeins nota með hertu öryggisgleri og tryggja skal að glerið geti ekki runnið til og losnað úr festingum sínum við að þrýstingur milli fóðringa og glers minnkar með tímanum, t.d. með boltum. Séu festingar af þessum toga notaðar þar sem er fallhætta má aðeins nota hert samlímt öryggisgler.
+Klemmifestingar með gúmmífóðringum eða sambærilegu má aðeins nota með hertu öryggisgleri og tryggja skal að glerið geti ekki runnið til og losnað úr festingum sínum við að þrýstingur milli fóðringa og glers minnkar með tímanum, t.d. með boltum. Séu festingar af þessum toga notaðar þar sem er fallhætta má aðeins nota hert samlímt gler.
 
 9. HLUTI VARNIR GEGN ELDSVOÐA
 
@@ -3638,7 +3476,7 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 Meginreglur: Eftirfarandi meginreglur gilda um aðgengi að flóttaleiðum:
 
-- Úr öllum íbúðum og notkunareiningum skulu vera a.m.k. tvær flóttaleiðir, sem eru óháðar hvor annarri, til öruggs staðar undir beru lofti á jörðu niðri, sbr. þó 9.5.4. gr. Heimilt er að slíkur öruggur staður sé einnig á sérútbúnum svölum eða þaki byggingar sem er aðgengilegt björgunarliði, enda sé slík aðstaða sérstaklega brunahönnuð til slíkra nota. Með óháðum flóttaleiðum er átt við tvær eða fleiri flóttaleiðir sem eru þannig aðskildar að eldur og reykur geti ekki teppt þær báðar/allar.
+- Úr öllum íbúðum og notkunareiningum skulu vera a.m.k. tvær flóttaleiðir, sem eru óháðar hvor annarri, til öruggs staðar undir beru lofti á jörðu niðri, sbr. þó 9.5.4. gr. Heimilt er að slíkur öruggur staður sé einnig á sérútbúnum svölum eða þaki byggingar sem er aðgengilegt björgunarliði, enda sé slík aðstaða sérstaklega brunahönnuð til slíkra nota. Með óháðum flóttaleiðum er átt við tvær eða fleiri flóttaleiðir sem eru þannig aðskildar að eldur og reykur geti ekki teppt þær báðar/allar þ.e. svalir og sjálfstætt stigahús eða tvö sjálfstæð stigahús sem gengið er í beint úr hverri íbúð.
 
 - Flóttaleið úr íbúð, notkunareiningu eða gistirými má ekki liggja gegnum aðra íbúð, notkunareiningu eða gistirými.
 
@@ -3651,6 +3489,8 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um aðgengi að flótt
 - Heimilt er að á heimavistum námsmanna sem eru með einstaklingsherbergjum, sbr. 6.10.4. gr., séu einar veggsvalir fyrir hver sex herbergi á sameiginlegu rými sem tengist herbergjunum.
 
 - Svalir skal ekki nota í flóttaleið fyrir fleiri en 20 manns.
+
+- Svalir í flóttaleið á íbúðarhúsum í notkunarflokki 3 skulu vera a.m.k. 4,0 m² að stærð og ekki mjórri en 1,60 m.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -4523,7 +4363,7 @@ Við breytta notkun þegar byggðra mannvirkja skal hönnuður staðfesta að up
 
 10.1.3. gr. Framsetning krafna.
 
-Um þau ákvæði þessa hluta reglugerðarinnar sem skipast í meginreglur og viðmiðunarreglur gildir að meginreglur eru ávallt ófrávíkjanlegar en viðmiðunarreglur eru frávíkjanlegar ef sýnt er fram á að hollusta, rakavörn og öryggi sé tryggt með jafngildum hætti og meginregla viðkomandi ákvæðis uppfyllt. Í slíkum tilvikum skal hönnuður skila með hönnunargögnum greinargerð þar sem gerð er grein fyrir því og rökstutt með hvaða hætti meginregla ákvæðisins er uppfyllt. Önnur ákvæði þessa hluta reglugerðarinnar eru ófrávíkjanleg nema annað sé sérstaklega tekið fram í viðkomandi ákvæði.
+Um þau ákvæði þessa hluta reglugerðarinnar sem skipast í meginreglur og viðmiðunarreglur gildir að meginreglur eru ávallt ófrávíkjanlegar en viðmiðunarreglur eru frávíkjanlegar ef sýnt er fram á að hollusta, loftgæði og loftræsing, rakavörn og öryggi sé tryggt með jafngildum hætti og meginregla viðkomandi ákvæðis uppfyllt. Í slíkum tilvikum skal hönnuður skila með hönnunargögnum greinargerð þar sem gerð er grein fyrir því og rökstutt með hvaða hætti meginregla ákvæðisins er uppfyllt. Önnur ákvæði þessa hluta reglugerðarinnar eru ófrávíkjanleg nema annað sé sérstaklega tekið fram í viðkomandi ákvæði.
 
 10.2. KAFLI Loftgæði og loftræsing.
 
@@ -4563,13 +4403,17 @@ Opnun upp úr þaki í lyftum skal vera a.m.k. 1% af flatarmáli lyftuganga.
 
 10.2.5. gr. Loftræsing íbúða og tengdra rýma.
 
-Íbúðarhús má loftræsa með náttúrulegri loftræsingu, vélrænni loftræsingu eða blöndu af hvoru tveggja.
+Meginreglur: Eftirfarandi meginreglur gilda um loftræsingu íbúða og tengdra rýma:
 
-Tryggja ber að eftirfarandi loftskipti í íbúðarhúsum séu möguleg að lágmarki, óháð gerð loftræsingar:
+- Öll rými íbúða og íbúðarhúsa skulu loftræst. Heimilt er að beita náttúrulegri loftræsingu, vélrænni loftræsingu eða blöndu af hvoru tveggja. Loftræsing skal henta viðkomandi rými þannig að magn fersklofts sé fullnægjandi til að komið sé í veg fyrir lyktarmengun og rakamettun innilofts. Útsog skal vera úr eldhúsi, baðherbergi íbúðar, minni snyrtingum, þvottaherbergjum, stökum geymslum og kjallaraherbergjum. Útsog frá eldhúsi, salernum og þvottahúsi má ekki draga gegnum önnur rými hússins.
 
-- Öll íverurými skulu loftræst þannig að magn fersklofts sem berst til rýmis sé minnst 0,3 l/s á m² gólfflatar á meðan rýmið er í notkun og minnst 0,2 l/s á m² gólfflatar meðan rýmið er ekki í notkun. Jafnframt skal tryggt að magn fersklofts sem berst til svefnherbergis sé aldrei minna en svo að það samsvari 7 l/s á hvern einstakling meðan herbergið er í notkun.
+- Íverurými eru loftræst þannig að magn fersklofts sem berst til rýmis sé minnst 0,3 l/s á m² gólfflatar á meðan rýmið er í notkun og minnst 0,2 l/s á m² gólfflatar meðan rýmið er ekki í notkun. Miða skal við að íbúðir aldraðra og sérhæfðar íbúðir fatlaðra séu í notkun allan sólarhringinn.
 
-- Herbergi þar sem ekki er gert ráð fyrir stöðugri viðveru er þó heimilt að loftræsa þannig að magn fersklofts sé minnst 0,2 l/s á m² gólfflatar.
+- Magn fersklofts sem berst til svefnherbergis skal aldrei vera minna en 7 l/s á hvern einstakling meðan herbergið er í notkun. Önnur rými þar sem ekki er gert ráð fyrir stöðugri viðveru er heimilt að loftræsa þannig að magn fersklofts sé minnst 0,2 l/s á m² gólfflatar. Meta skal þörf fyrir loftræsingu í öðrum rýmum, s.s. sameiginlegum göngum, gufuböðum o.þ.h.
+
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um ákvörðun loftmagns í íbúðum og tengdum rýmum:
+
+- Tryggja skal að eftirfarandi loftskipti í íbúðarhúsum séu möguleg að lágmarki, óháð gerð loftræsingar:
 
 - Útsog úr eldhúsi íbúðar: 30 l/s.
 
@@ -4577,7 +4421,7 @@ Tryggja ber að eftirfarandi loftskipti í íbúðarhúsum séu möguleg að lá
 
 - Útsog úr minni snyrtingum: 10 l/s.
 
-- Útsog úr stökum geymslu- eða kjallaraherbergjum þar sem ekki er stöðug viðvera: 0,2 l/s á m² gólfflatar.
+- Útsog úr stökum geymslu- eða kjallaraherbergjum þar sem ekki er stöðug viðvera: 0,2 l/s á m² gólfflatar. Þegar geymslurými er innan íbúðar er heimilt að rýmið sé loftræst á sama hátt og íverurými íbúðarinnar.
 
 - Útsog frá þvottaherbergi einnar íbúðar: 20 l/s.
 
@@ -4587,11 +4431,7 @@ Tryggja ber að eftirfarandi loftskipti í íbúðarhúsum séu möguleg að lá
 
 - Sorpgeymslur: 0,6 l/s á m², þó að lágmarki 20 l/s.
 
-Meta skal þörf fyrir loftræsingu í öðrum rýmum, s.s. öðrum votrýmum, en tilgreind eru í 2. mgr.
-
-Miða skal við að íbúðir aldraðra og sérhæfðar íbúðir fatlaðra séu í notkun allan sólarhringinn.
-
-Aðstreymi lofts að eldhúsi, baðherbergi, salerni eða þvottahúsi skal koma um op sem er að flatarmáli minnst 100 sm² fyrir hvert rými. Þegar þessi rými liggja ekki að útvegg má loft til þeirra koma frá aðliggjandi rýmum með minna mengunar- eða rakaálagi. Þegar þau liggja að útvegg skal ferskloft koma að utan, um glugga eða sérstök loftræsiop.
+- Aðstreymi lofts að eldhúsi, baðherbergi, salerni eða þvottahúsi má koma frá aðliggjandi rýmum með minna mengunar- eða rakaálagi.
 
 10.2.6. gr. Loftræsing í skólum og sambærilegum byggingum.
 
