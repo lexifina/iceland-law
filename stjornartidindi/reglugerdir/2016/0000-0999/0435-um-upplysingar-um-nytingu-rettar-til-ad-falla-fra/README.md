@@ -1,6 +1,6 @@
-# Reglugerð um upplýsingar um nýtingu réttar til að falla frá samningi, nr. 435/2016
+# REGLUGERÐ um upplýsingar um nýtingu réttar til að falla frá samningi.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0435-2016/d/2021-04-21>
-- Date: 2021-04-21 (date of the change in the Reglugerðasafn timeline for nr. 435/2016 (amend by reglugerð nr. 423/2021: Reglugerð um breytingu á reglugerð um upplýsingar um nýtingu réttar til að falla frá samningi, nr. 435/2016.))
-- Text layer: html
-- Units: 5
+Stjórnartíðindi, B deild, nr. 435/2016, útgefið 2016-05-27. Í gildi frá 2016-05-27.
+
+Heimild: https://island.is/stjornartidindi/nr/1c0c8628-b65e-4d55-b99e-9cb4cc221d7b
+PDF: https://adverts.stjornartidindi.is/B_nr_435_2016.pdf
