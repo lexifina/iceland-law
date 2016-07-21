@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2016-05-03 (breytt með reglugerð nr. 360/2016).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2016-07-21 (breytt með reglugerð nr. 666/2016).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -1522,37 +1522,17 @@ Skylt er að koma upp aðstöðu fyrir starfsmenn á byggingarvinnustöðum, sam
 
 5.1. KAFLI Sannprófun eiginleika byggingarvöru.
 
-5.1.1. gr. Byggingarvörur á markaði.
+5.1.1. gr. Notkun byggingarvöru og ábyrgð eiganda mannvirkis.
 
-Byggingarvörur á markaði skulu vera CE-merktar sbr. þó 2. mgr. Mannvirkjastofnun skal birta á heimasíðu sinni yfirlit yfir þá staðla sem gera kröfur til þessara vara.
-
-Á meðan ekki eru til samhæfðir evrópskir staðlar eða evrópskt tæknisamþykki fyrir byggingarvöru er markaðssetning hennar heimil, þrátt fyrir ákvæði 1. mgr. ef henni fylgir umsögn um að hún uppfylli kröfur þessarar reglugerðar og laga um mannvirki, standist staðla og falli að verklagi og séríslenskum aðstæðum, sbr. einnig 3. mgr. Við ákvörðun um það hvaða byggingarvörur falla undir þessa málsgrein og hvaða aðferð skal beitt við staðfestingu á samræmi skal höfð hliðsjón af kröfum sem settar eru fram í ákvörðunum framkvæmdastjórnar Evrópusambandsins um hlutverk framleiðanda og tilnefnds aðila við staðfestingu á samræmi við kröfur. Ef ekki liggja fyrir samþykktir frá framkvæmdastjórn Evrópusambandsins um einstaka vöruflokka skal höfð hliðsjón af ákvörðunum um hliðstæðar vörur.
-
-Nýsköpunarmiðstöð Íslands, Mannvirkjastofnun eða aðrir þar til bærir aðilar sem umhverfisráðuneytið viðurkennir skulu gegna samsvarandi hlutverki og tilnefndur aðili vegna ákvæðis 2. mgr. Þessir aðilar annast staðfestingu á samræmi byggingarvöru og gefa út umsögn þar að lútandi.
-
-Tengist vara grunnkröfu, sbr. viðauka laga um mannvirki, þannig að umsagnar sé þörf ber umsagnaraðila skv. 3. mgr. jafnframt að meta eftir hvaða kerfi beri að staðfesta eða lýsa eiginleikum vöru, þ.e. hvert hlutverk umsagnaraðilans er og hlutverk framleiðanda vörunnar.
-
-Þegar um er að ræða stykkjaframleiðslu vöru (ekki raðframleiðslu) nægir yfirlýsing umsagnaraðilans skv. 3. mgr. um samræmi með prófun sýna eða öðru mati sem hann telur fullnægjandi.
-
-Mannvirkjastofnun sker úr um vafaatriði varðandi framkvæmd þessarar greinar, þar með talið hvort viðkomandi byggingarvara falli undir kröfu um umsögn. Almennar leiðbeiningar um túlkun þessa ákvæðis skulu birtir á heimasíðu Mannvirkjastofnunar.
-
-5.1.2. gr. Byggingarhlutar og byggingar á markaði.
-
-Einingar, byggingarhlutar, húshlutar eða efni til heilla mannvirkja á markaði skulu almennt vera CE-merkt og henta til fyrirhugaðra nota sbr. ákvæði VIII. kafla laga um mannvirki og reglugerðar um viðskipti með byggingarvörur. Ef ekki eru til samhæfðir evrópskir staðlar eða evrópskt tæknisamþykki fyrir viðkomandi vöru skal afla umsagnar frá Nýsköpunarmiðstöð Íslands og eftir atvikum frá Mannvirkjastofnun vegna eldvarna í samræmi við 2.-4. mgr. 5.1.1. gr. og 25. gr. laga um brunavarnir.
-
-Hönnuður, byggingarstjóri og iðnmeistari sem notar byggingareiningar, byggingarhluta eða efni til mannvirkis í heild skal sannprófa að umsögn vegna þeirra sé í samræmi við kröfur laga um mannvirki, þessarar reglugerðar og reglugerðar um viðskipti með byggingarvörur.
-
-5.1.3. gr. Undanþága frá umsögn.
-
-Umsagnar um vöru samkvæmt 2. málsl. 1. mgr. 5.1.2. gr. er ekki þörf í þeim tilvikum sem iðnmeistari sem ber ábyrgð á einstökum verkþætti mannvirkjagerðar, sbr. 4.10. kafla, vinnur á eigin verkstæði til notkunar í eigin verki einingar eða byggingarhluta, enda sé verkið unnið samkvæmt samþykktum uppdrætti löggilts hönnuðar. Í slíkum tilvikum ber byggingarstjóra að sinna eftirlitshlutverki sínu gagnvart viðkomandi iðnmeistara í samræmi við ákvæði þessarar reglugerðar. Sé um að ræða verk sem háð er eftirliti og áfangaúttektum leyfisveitanda skal hann upplýstur um vinnu við viðkomandi einingar eða byggingarhluta áður en hún hefst og skal hann kallaður til áfangaúttekta samkvæmt nánari ákvæðum þessarar reglugerðar um áfangaúttektir. Geri staðlar um viðkomandi byggingarvöru kröfu um ákveðnar prófanir skal byggingarstjóri sjá til þess að varan sé prófuð á viðeigandi hátt af viðurkenndum aðila.
-
-Ef verkstæði iðnmeistara er staðsett í öðru sveitarfélagi en viðkomandi mannvirkjagerð, sbr. 1. mgr., er leyfisveitanda heimilt að fela byggingarfulltrúa þess sveitarfélags þar sem verkstæðið er eða faggiltri skoðunarstofu úttektir vegna viðkomandi eininga, byggingarhluta eða mannvirkisins á kostnað eiganda. Að öðrum kosti gilda ákvæði 5.1.2. gr.
-
-5.1.4. gr. Notkun byggingarvöru og ábyrgð eiganda mannvirkis.
-
-Byggingarvörur til notkunar í eða við mannvirkjagerð skulu uppfylla skilyrði 39. gr. laga um mannvirki, reglugerðar þessarar og reglugerðar um viðskipti með byggingarvörur.
+Byggingarvörur til notkunar í eða við mannvirkjagerð skulu uppfylla skilyrði laga nr. 114/2014 um byggingarvörur og reglugerðar þessarar.
 
 Eigandi mannvirkis ber ábyrgð á að við byggingu þess og rekstur sé einungis notuð byggingarvara sem uppfyllir þau ákvæði sem greinir í 1. mgr.
+
+5.1.2. gr. Frístundahús til flutnings.
+
+Frístundahúsi eða sambærilegu húsi sem byggt er utan lóðar og sérframleitt í einstökum tilvikum eða sérsniðið að tilteknum þörfum eftir pöntun á grundvelli hönnunargagna skal við umsókn um byggingarleyfi fylgja vottorð frá faggiltri skoðunarstofu eða byggingarfulltrúa um yfirferð uppdrátta og framkvæmd úttekta á burðargrind, festingum, einangrun og rakavarnarlagi. Hús þannig byggt skal einkenna með brennimarki eða á annan hátt sem byggingarfulltrúi viðurkennir.
+
+Ákvæði þessarar greinar gilda ekki ef viðkomandi mannvirki er CE-merkt eða það fellur undir III. kafla laga um byggingarvörur. Í slíkum tilvikum skal yfirlýsing um nothæfi fylgja með byggingarleyfisumsókn í stað vottorðs skv. 1. mgr.
 
 6. HLUTI AÐKOMA, UMFERÐARLEIÐIR OG INNRI RÝMI MANNVIRKJA
 
@@ -2915,13 +2895,13 @@ Glerjaðir gluggar skulu slagregnsprófaðir samkvæmt ÍST EN 1027. Gluggi skal
 
 8.3.1. gr. Almennt.
 
-Sement, steinsteypa og steinsteypuvirki skulu uppfylla ákvæði íslenskra þolhönnunarstaðla, sbr. 8.2.1. gr. og staðlanna ÍST EN 197-1, ÍST EN 12620 og ÍST EN 206-1 auk ákvæða um niðurlögn steypu í staðlinum ÍST EN 13670.
+Sement, steinsteypa og steinsteypuvirki skulu uppfylla ákvæði laga um byggingarvörur íslenskra þolhönnunarstaðla, sbr. 8.2.1. gr. og staðlanna ÍST EN 197-1, ÍST EN 12620 og ÍST EN 206-1 auk ákvæða um niðurlögn steypu í staðlinum ÍST EN 13670.
 
 8.3.2. gr. Gæðamat.
 
 Sement, steinefni, íblendiefni, íaukar og önnur hlutefni í steinsteypu skulu uppfylla viðeigandi tækniákvæði, sbr. 8.3.1. gr. Steinefni á markaði til steypugerðar skal jafnframt uppfylla aðrar kröfur sem fram koma í þessum kafla. Steinefni framleitt til eigin nota til steypugerðar skal uppfylla sömu efniskröfur, þó ekki sé þar gerð krafa um CE-merkingu.
 
-Gæðamat steinsteypu skv. 8.3. kafla skal unnið af faggiltri rannsóknastofu á viðkomandi sviði eða óháðri rannsóknastofu með sérþekkingu á viðkomandi sviði sem hefur hlotið viðurkenningu Mannvirkjastofnunar.
+Gæðamat steinsteypu skv. 8.3. kafla skal unnið af faggiltri rannsóknastofu á viðkomandi sviði eða óháðri rannsóknastofu með sérþekkingu á viðkomandi sviði sem hefur hlotið viðurkenningu umhverfis- og auðlindaráðherra skv. ákvæðum 2. mgr. 12. gr. laga um byggingarvörur.
 
 8.3.3. gr. Virkni steinefna.
 
@@ -2977,13 +2957,13 @@ Við útreikning á vatnssementstölu (v/s) er ekki heimilt að beita hvatastuð
 
 8.3.10. gr. Heimild steypustöðvar til framleiðslu.
 
-Heimild steypustöðvar til að framleiða steinsteypu til notkunar í mannvirkjum skv. reglugerð þessari er háð því að viðkomandi rekstraraðili hafi jákvæða umsögn óháðrar rannsóknarstofu, sem Mannvirkjastofnun viðurkennir, um að starfsemi og framleiðsla stöðvarinnar uppfylli ákvæði reglugerðar þessarar og viðeigandi staðla. Leyfisveitandi skal gæta þess að jákvæð umsögn um steypustöð liggi fyrir vegna mannvirkjagerðar í hans umdæmi.
+Heimild steypustöðvar til að framleiða steinsteypu til notkunar í mannvirkjum skv. reglugerð þessari er háð því að viðkomandi rekstraraðili hafi gefið út yfirlýsingu um nothæfi steinsteypunnar samkvæmt ákvæðum III. kafla laga um um byggingarvörur á grundvelli jákvæðrar umsagnar óháðrar rannsóknarstofu sem umhverfis- og auðlindaráðherra viðurkennir í samræmi við ákvæði 2. mgr. 12. gr. laga um byggingarvörur. Leyfisveitandi skal gæta þess að yfirlýsing um nothæfi og jákvæð umsögn um steypustöð liggi fyrir vegna mannvirkjagerðar í hans umdæmi.
 
 Ef steinsteypa uppfyllir ekki kröfur gæðamats sbr. 8.3.1. til 8.3.9. gr. skal leyfisveitandi banna notkun hennar uns úr hefur verið bætt og tilkynna það til Mannvirkjastofnunar.
 
 8.3.11. gr. Framleiðsla steinsteypu þar sem ekki er steypustöð.
 
-Byggingarfulltrúi getur í þeim tilvikum þar sem ekki er fyrir steypustöð sem uppfyllir ákvæði 8.3.10. gr. heimilað öðrum framleiðslu á steinsteypu vegna mannvirkjagerðar, að því tilskildu að öllum eftirfarandi skilyrðum sé fullnægt:
+Byggingarfulltrúi getur í þeim tilvikum þar sem ekki er fyrir steypustöð sem uppfyllir ákvæði 8.3.10. gr. heimilað öðrum framleiðslu á steinsteypu vegna einstaks tiltekins mannvirkis, sbr. 1. og 2. tölul. 2. mgr. 9. gr. laga um byggingarvörur, að því tilskildu að öllum eftirfarandi skilyrðum sé fullnægt:
 
 - Viðkomandi mannvirkjagerð er ekki umfangsmikil.
 
@@ -2999,7 +2979,7 @@ Byggingarfulltrúi getur í þeim tilvikum þar sem ekki er fyrir steypustöð s
 
 Ef steypu sem gerð er skv. þessari grein er dælt á byggingarstað skal mæla loftinnihald eftir dælingu. Að öðrum kosti skal loftinnihald vera 2% hærra, þ.e. a.m.k. 7%.
 
-Heimild til steypugerðar skv. þessari grein skal vera skrifleg og bundin við einstaka tilgreinda framkvæmd. Þá skal heimildin einnig bundin við notkun tilgreindra steypuefna.
+Heimild til steypugerðar skv. þessari grein skal vera skrifleg og bundin við einstaka tilgreinda framkvæmd, enda séu einnig uppfyllt önnur skilyrði 1. eða 2. tölul. 2. mgr. 9. gr. laga um byggingarvörur.
 
 8.4. KAFLI Stál og ál.
 
