@@ -1,6 +1,6 @@
-# Reglugerð um vigtun og skráningu sjávarafla, nr. 745/2016
+# REGLUGERÐ um vigtun og skráningu sjávarafla.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0745-2016/d/2021-10-13>
-- Date: 2021-10-13 (date of the change in the Reglugerðasafn timeline for nr. 745/2016 (amend by reglugerð nr. 1153/2021: Reglugerð um breytingu á ýmsum reglugerðum er varða sjávarútveg (viðurlagaákvæði).))
-- Text layer: html
-- Units: 57
+Stjórnartíðindi, B deild, nr. 745/2016, útgefið 2016-09-01. Í gildi frá 2016-09-01.
+
+Heimild: https://island.is/stjornartidindi/nr/884be309-64a5-4367-9e4d-f5e7216b6f40
+PDF: https://adverts.stjornartidindi.is/B_nr_745_2016.pdf
