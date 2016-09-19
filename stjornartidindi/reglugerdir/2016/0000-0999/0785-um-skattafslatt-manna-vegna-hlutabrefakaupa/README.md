@@ -1,6 +1,6 @@
-# Reglugerð um skattafslátt manna vegna hlutabréfakaupa, nr. 785/2016
+# REGLUGERÐ um skattafslátt manna vegna hlutabréfakaupa.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0785-2016/d/2019-04-11>
-- Date: 2019-04-11 (date of the change in the Reglugerðasafn timeline for nr. 785/2016 (amend by reglugerð nr. 335/2019: Reglugerð um breytingu á reglugerð nr. 785/2016, um skattafslátt manna vegna hlutabréfakaupa, með síðari breytingum.))
-- Text layer: html
-- Units: 4
+Stjórnartíðindi, B deild, nr. 785/2016, útgefið 2016-09-19. Í gildi frá 2016-09-19.
+
+Heimild: https://island.is/stjornartidindi/nr/ae5ca153-9f42-4625-a0f0-01fa2ed841a2
+PDF: https://adverts.stjornartidindi.is/B_nr_785_2016.pdf
