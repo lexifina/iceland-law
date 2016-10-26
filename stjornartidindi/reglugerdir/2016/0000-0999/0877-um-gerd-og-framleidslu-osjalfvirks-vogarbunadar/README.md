@@ -1,6 +1,6 @@
-# Reglugerð um gerð og framleiðslu ósjálfvirks vogarbúnaðar, nr. 877/2016
+# REGLUGERÐ um gerð og framleiðslu ósjálfvirks vogarbúnaðar.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0877-2016/d/2018-05-18>
-- Date: 2018-05-18 (date of the change in the Reglugerðasafn timeline for nr. 877/2016 (amend by reglugerð nr. 487/2018: Reglugerð um breytingu á reglugerð um gerð og framleiðslu ósjálfvirks vogarbúnaðar, nr. 877/2016.))
-- Text layer: html
-- Units: 32
+Stjórnartíðindi, B deild, nr. 877/2016, útgefið 2016-10-26. Í gildi frá 2016-10-26.
+
+Heimild: https://island.is/stjornartidindi/nr/21c99ff3-e136-4049-9a5f-68d6ded73f46
+PDF: https://adverts.stjornartidindi.is/B_nr_877_2016.pdf
