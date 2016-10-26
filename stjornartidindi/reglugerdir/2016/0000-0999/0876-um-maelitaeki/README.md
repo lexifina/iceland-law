@@ -1,6 +1,6 @@
-# Reglugerð um mælitæki, nr. 876/2016
+# REGLUGERÐ um mælitæki.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0876-2016/d/2018-05-18>
-- Date: 2018-05-18 (date of the change in the Reglugerðasafn timeline for nr. 876/2016 (amend by reglugerð nr. 486/2018: Reglugerð um breytingu á reglugerð um mælitæki, nr. 876/2016.))
-- Text layer: html
-- Units: 33
+Stjórnartíðindi, B deild, nr. 876/2016, útgefið 2016-10-26. Í gildi frá 2016-10-26.
+
+Heimild: https://island.is/stjornartidindi/nr/b30e9cf0-96d1-4cf5-b536-7c2371dd29ae
+PDF: https://adverts.stjornartidindi.is/B_nr_876_2016.pdf
