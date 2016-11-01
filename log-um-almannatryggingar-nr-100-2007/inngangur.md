@@ -74,8 +74,10 @@ l. 8/2014 (tóku gildi 1. febr. 2014),
 l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.),
 l. 137/2014 (tóku gildi 31. des. 2014),
 l. 88/2015 (tóku gildi 1. jan. 2016),
-l. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem taka gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.) og
-l. 130/2015 (tóku gildi 1. jan. 2016).
+l. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem taka gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.),
+l. 130/2015 (tóku gildi 1. jan. 2016),
+l. 107/2016 (tóku gildi 22. okt. 2016) og
+l. 116/2016 (taka gildi 1. jan. 2017 nema 2. málsl. 2. efnismgr. 2. gr., 4. efnismgr. 2. gr. og 4. efnismgr. 6. gr. sem taka gildi 1. jan. 2018).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
