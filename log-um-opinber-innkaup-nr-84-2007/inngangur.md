@@ -2,6 +2,8 @@
 
 # Lög um opinber innkaup, nr. 84/2007
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145b, Íslensk lög 1. nóvember 2016)
+
 2007 nr. 84 30. mars
 
 Tóku gildi 17. apríl 2007 nema 2. og 3. málsl. 2. mgr. 19. gr. sem tóku gildi 1. janúar 2008. EES-samningurinn: XVI. viðauki tilskipun 2004/18/EB. Breytt með
