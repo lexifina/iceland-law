@@ -2,6 +2,8 @@
 
 # Lög um Veiðimálastofnun, nr. 59/2006
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145b, Íslensk lög 1. nóvember 2016)
+
 2006 nr. 59 14. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
