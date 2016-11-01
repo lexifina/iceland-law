@@ -4,8 +4,6 @@
 
 1995 nr. 93 28. júní
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 30. júní 1995. Breytt með
 l. 169/2000 (tóku gildi 29. des. 2000),
 l. 164/2002 (tóku gildi 1. jan. 2003),
@@ -18,8 +16,9 @@ l. 143/2009 (tóku gildi 1. mars 2010 nema II.–IV. kafli sem tóku gildi 1. n�
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 19/2012 (tóku gildi 16. mars 2012),
 l. 31/2012 (tóku gildi 10. maí 2012),
-l. 76/2012 (tóku gildi 5. júlí 2012) og
-l. 143/2013 (tóku gildi 31. des. 2013).
+l. 76/2012 (tóku gildi 5. júlí 2012),
+l. 143/2013 (tóku gildi 31. des. 2013) og
+l. 40/2016 (tóku gildi 2. júní 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
