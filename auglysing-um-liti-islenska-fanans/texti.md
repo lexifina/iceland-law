@@ -1,5 +1,7 @@
 # Auglýsing um liti íslenska fánans, nr. 6/1991
 
+**Felld úr gildi skv. augl. A 32/2016.** (Lagasafn útgáfa 145b, Íslensk lög 1. nóvember 2016)
+
 1991 nr. 6 23. janúar
 
 Tók gildi 13. mars 1991.
