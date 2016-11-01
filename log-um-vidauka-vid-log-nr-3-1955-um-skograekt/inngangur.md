@@ -2,6 +2,8 @@
 
 # Lög um viðauka við lög nr. 3/1955, um skógrækt, nr. 22/1966
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145b, Íslensk lög 1. nóvember 2016)
+
 1966 nr. 22 16. apríl
 
 Ferill málsins á Alþingi. Frumvarp til laga.
