@@ -27,8 +27,9 @@ l. 82/2011 (tóku gildi 1. sept. 2011 nema brbákv. sem tók gildi 30. júní 20
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 145/2012 (tóku gildi 1. jan. 2013 nema 4. og 5. gr. sem tóku gildi 1. apríl 2013),
 l. 33/2015 (tóku gildi 1. júlí 2015; komu til framkvæmda skv. fyrirmælum í 22. gr.),
-l. 47/2015 (tóku gildi 1. jan. 2016 nema brbákv. og 22. og 23. gr. sem tóku gildi 15. júlí 2015) og
-l. 124/2015 (tóku gildi 1. jan. 2016 nema 12. og 34. gr. sem tóku gildi 31. des. 2015; komu til framkvæmda skv. fyrirmælum í 35. gr.).
+l. 47/2015 (tóku gildi 1. jan. 2016 nema brbákv. og 22. og 23. gr. sem tóku gildi 15. júlí 2015),
+l. 124/2015 (tóku gildi 1. jan. 2016 nema 12. og 34. gr. sem tóku gildi 31. des. 2015; komu til framkvæmda skv. fyrirmælum í 35. gr.) og
+l. 112/2016 (tóku gildi 25. okt. 2016 nema 1.–5., 8., 13.–15. og 18.–19. gr. sem taka gildi 1. jan. 2017; koma til framkvæmda skv. fyrirmælum í 21. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
