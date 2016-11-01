@@ -18,8 +18,9 @@ l. 15/2013 (tóku gildi 9. mars 2013),
 l. 115/2013 (tóku gildi 15. nóv. 2013),
 l. 129/2013 (tóku gildi 31. des. 2013),
 l. 133/2014 (tóku gildi 31. des. 2014),
-l. 37/2015 (tóku gildi 10. júlí 2015) og
-l. 78/2015 (tóku gildi 1. ágúst 2015).
+l. 37/2015 (tóku gildi 10. júlí 2015),
+l. 78/2015 (tóku gildi 1. ágúst 2015) og
+l. 117/2016 (taka gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
