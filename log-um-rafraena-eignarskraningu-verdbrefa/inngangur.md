@@ -18,8 +18,9 @@ l. 64/2008 (tóku gildi 12. júní 2008),
 l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008),
 l. 96/2008 (tóku gildi 24. júní 2008),
 l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan. 2010),
-l. 126/2011 (tóku gildi 30. sept. 2011) og
-l. 58/2015 (tóku gildi 17. júlí 2015).
+l. 126/2011 (tóku gildi 30. sept. 2011),
+l. 58/2015 (tóku gildi 17. júlí 2015) og
+l. 37/2016 (tóku gildi 23. maí 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
