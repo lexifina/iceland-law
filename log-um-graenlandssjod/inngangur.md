@@ -2,6 +2,8 @@
 
 # Lög um Grænlandssjóð, nr. 102/1980
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145b, Íslensk lög 1. nóvember 2016)
+
 1980 nr. 102 31. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
