@@ -2,6 +2,8 @@
 
 # Lög um fullnustu refsinga, nr. 49/2005
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145b, Íslensk lög 1. nóvember 2016)
+
 2005 nr. 49 17. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
