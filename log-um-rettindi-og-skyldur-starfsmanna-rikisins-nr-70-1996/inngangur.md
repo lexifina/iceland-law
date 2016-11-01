@@ -20,8 +20,10 @@ l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní
 l. 136/2009 (tóku gildi 1. jan. 2010),
 l. 86/2010 (tóku gildi 2. júlí 2010),
 l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 82/2015 (tóku gildi 23. júlí 2015 nema síðari málsliður 1. gr. sem tók gildi 1. sept. 2015) og
-l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015).
+l. 82/2015 (tóku gildi 23. júlí 2015 nema síðari málsliður 1. gr. sem tók gildi 1. sept. 2015),
+l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015),
+l. 61/2016 (tóku gildi 22. júní 2016) og
+l. 117/2016 (taka gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
