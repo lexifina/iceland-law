@@ -2,6 +2,8 @@
 
 # Lög um húsgöngu- og fjarsölusamninga, nr. 46/2000
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145b, Íslensk lög 1. nóvember 2016)
+
 2000 nr. 46 16. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
