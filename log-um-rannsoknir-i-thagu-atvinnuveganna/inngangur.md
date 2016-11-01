@@ -2,6 +2,8 @@
 
 # Lög um rannsóknir í þágu atvinnuveganna, nr. 64/1965
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145b, Íslensk lög 1. nóvember 2016)
+
 1965 nr. 64 21. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
