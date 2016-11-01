@@ -2,6 +2,8 @@
 
 # Lög um Námsmatsstofnun, nr. 168/2000
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145b, Íslensk lög 1. nóvember 2016)
+
 2000 nr. 168 21. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
