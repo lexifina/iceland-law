@@ -20,8 +20,11 @@ l. 131/2012 (tóku gildi 1. jan. 2013),
 l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.),
 l. 11/2015 (tóku gildi 27. febr. 2015),
 l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015),
-l. 115/2015 (tóku gildi 16. des. 2015) og
-l. 130/2015 (tóku gildi 1. jan. 2016).
+l. 115/2015 (tóku gildi 16. des. 2015),
+l. 130/2015 (tóku gildi 1. jan. 2016),
+l. 13/2016 (tóku gildi 1. júní 2016; EES-samningurinn: X. viðauki tilskipun 2011/24/ESB),
+l. 77/2016 (taka gildi 1. febr. 2017) og
+l. 80/2016 (taka gildi 1. jan. 2017 nema 114. og 115. gr. sem tóku gildi 1. júlí 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
