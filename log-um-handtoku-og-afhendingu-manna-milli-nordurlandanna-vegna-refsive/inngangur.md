@@ -2,6 +2,8 @@
 
 # Lög um handtöku og afhendingu manna milli Norðurlandanna vegna refsiverðra verknaða (norræn handtökuskipun), nr. 12/2010
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 145b, Íslensk lög 1. nóvember 2016)
+
 2010 nr. 12 25. febrúar
 
 Ferill málsins á Alþingi. Frumvarp til laga.
