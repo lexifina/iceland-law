@@ -152,8 +152,13 @@ l. 59/2015 (tóku gildi 17. júlí 2015),
 l. 88/2015 (tóku gildi 1. jan. 2016),
 l. 107/2015 (tóku gildi 6. nóv. 2015; komu til framkvæmda skv. fyrirmælum í 6. gr.),
 l. 122/2015 (tóku gildi 24. des. 2015),
-l. 124/2015 (tóku gildi 1. jan. 2016 nema 12. og 34. gr. sem tóku gildi 31. des. 2015; komu til framkvæmda skv. fyrirmælum í 35. gr.) og
-l. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem taka gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.).
+l. 124/2015 (tóku gildi 1. jan. 2016 nema 12. og 34. gr. sem tóku gildi 31. des. 2015; komu til framkvæmda skv. fyrirmælum í 35. gr.),
+l. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem taka gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.),
+l. 54/2016 (tóku gildi 17. júní 2016 nema 1. gr. sem tók gildi 1. júlí 2016; komu til framkvæmda skv. fyrirmælum í 10. gr.),
+l. 75/2016 (taka gildi 1. jan. 2017),
+l. 79/2016 (tóku gildi 1. júlí 2016 nema 3. og 5. gr. sem taka gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 9. gr.),
+l. 111/2016 (taka gildi 1. júlí 2017) og
+l. 112/2016 (tóku gildi 25. okt. 2016 nema 1.–5., 8., 13.–15. og 18.–19. gr. sem taka gildi 1. jan. 2017; koma til framkvæmda skv. fyrirmælum í 21. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
