@@ -13,8 +13,9 @@ l. 29/2009 (tóku gildi 2. apríl 2009),
 l. 161/2010 (tóku gildi 1. jan. 2011),
 l. 162/2010 (tóku gildi 1. jan. 2011),
 l. 10/2011 (tóku gildi 12. febr. 2011),
-l. 126/2011 (tóku gildi 30. sept. 2011) og
-l. 114/2014 (tóku gildi 4. des. 2014 nema 2. mgr. 6. gr. sem tekur gildi 1. jan. 2016; EES-samningurinn: II. viðauki reglugerð 305/2011).
+l. 126/2011 (tóku gildi 30. sept. 2011),
+l. 114/2014 (tóku gildi 4. des. 2014 nema 2. mgr. 6. gr. sem tók gildi 1. jan. 2016; EES-samningurinn: II. viðauki reglugerð 305/2011) og
+l. 65/2016 (tóku gildi 23. júní 2016; EES-samningurinn: tilskipun 2014/34/ESB).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
