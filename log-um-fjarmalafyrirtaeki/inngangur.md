@@ -43,8 +43,10 @@ l. 29/2014 (tóku gildi 8. apríl 2014),
 l. 57/2015 (tóku gildi 17. júlí 2015; komu til framkvæmda skv. fyrirmælum í 44. gr.),
 l. 58/2015 (tóku gildi 17. júlí 2015),
 l. 59/2015 (tóku gildi 17. júlí 2015),
-l. 107/2015 (tóku gildi 6. nóv. 2015; komu til framkvæmda skv. fyrirmælum í 6. gr.) og
-l. 116/2015 (tóku gildi 19. des. 2015).
+l. 107/2015 (tóku gildi 6. nóv. 2015; komu til framkvæmda skv. fyrirmælum í 6. gr.),
+l. 116/2015 (tóku gildi 19. des. 2015),
+l. 34/2016 (tóku gildi 19. maí 2016) og
+l. 96/2016 (tóku gildi 21. sept. 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
