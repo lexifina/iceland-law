@@ -1,6 +1,6 @@
 # Skipulagsreglugerð
 
-Stjórnartíðindi B, nr. 90/2013. Texti í gildi frá 2013-06-26 (breytt með reglugerð nr. 578/2013).
+Stjórnartíðindi B, nr. 90/2013. Texti í gildi frá 2016-11-03 (breytt með reglugerð nr. 903/2016).
 
 1. KAFLI Almenn ákvæði.
 
@@ -80,7 +80,7 @@ Landsskipulagsstefna: Samræmd stefna ríkisins um skipulagsmál til tólf ára 
 
 Leyfi til framkvæmda: Framkvæmdaleyfi og byggingarleyfi samkvæmt skipulagslögum eða lögum um mannvirki og önnur leyfi til starfsemi og framkvæmda samkvæmt sérlögum sem um viðkomandi framkvæmd gilda.
 
-Nýtingarhlutfall: Hlutfall milli brúttóflatarmáls bygginga á lóð eða reit og flatarmáls lóðar eða reits. Um skilgreiningu brúttóflatarmáls fer samkvæmt íslenskum staðli ÍST50.
+Nýtingarhlutfall: Hlutfall milli brúttóflatarmáls bygginga á lóð eða reit og flatarmáls lóðar eða reits. Um skilgreiningu brúttóflatarmáls fer samkvæmt íslenskum staðli ÍST50:1998 varðandi byggingarhluta í lokunarflokkum A og B. Undanskilið er brúttóflatarmál rýma með salarhæð lægri en 1,8 m, sbr. ÍST 21:1971.
 
 Mæliblöð og hæðarblöð: Hönnunargögn sem unnin eru í kjölfar deiliskipulags og lýsa með nákvæmum hætti stærðum lóða, hæðarkótum lands og bygginga, staðsetningu lagna, kvöðum og öðru er þurfa þykir. Einnig nefnd lóðablöð.
 
