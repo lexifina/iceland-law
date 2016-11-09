@@ -1,6 +1,6 @@
-# Reglugerð um meginatriði náms til að öðlast löggildingu til milligöngu við sölu fasteigna og skipa, nr. 930/2016
+# REGLUGERÐ um meginatriði náms til að öðlast löggildingu til milligöngu við sölu fasteigna og skipa.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0930-2016/d/2019-08-31>
-- Date: 2019-08-31 (date of the change in the Reglugerðasafn timeline for nr. 930/2016 (amend by reglugerð nr. 756/2019: Reglugerð um breytingu á reglugerð nr. 930/2016 um meginatriði náms til að öðlast löggildingu til milligöngu við sölu fasteigna og skipa.))
-- Text layer: html
-- Units: 7
+Stjórnartíðindi, B deild, nr. 930/2016, útgefið 2016-11-09. Í gildi frá 2016-11-09.
+
+Heimild: https://island.is/stjornartidindi/nr/14971e8c-663a-4c78-af70-b48e0d7ec959
+PDF: https://adverts.stjornartidindi.is/B_nr_930_2016.pdf
