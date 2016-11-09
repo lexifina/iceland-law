@@ -1,6 +1,6 @@
-# Reglugerð um eftirlitsnefnd fasteignasala, nr. 931/2016
+# REGLUGERÐ um eftirlitsnefnd fasteignasala.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0931-2016/d/2017-07-01>
-- Date: 2017-07-01 (date of the change in the Reglugerðasafn timeline for nr. 931/2016 (amend by reglugerð nr. 592/2017: Reglugerð um breytingu á reglugerð um eftirlitsnefnd fasteignasala, nr. 931/2016.))
-- Text layer: html
-- Units: 21
+Stjórnartíðindi, B deild, nr. 931/2016, útgefið 2016-11-09. Í gildi frá 2016-11-09.
+
+Heimild: https://island.is/stjornartidindi/nr/b0990a8b-db03-4e88-a9ce-894cb62662b7
+PDF: https://adverts.stjornartidindi.is/B_nr_931_2016.pdf
