@@ -1,6 +1,6 @@
-# Reglugerð um lyfjaauglýsingar, nr. 980/2016
+# REGLUGERÐ um lyfjaauglýsingar.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0980-2016/d/2021-07-06>
-- Date: 2021-07-06 (date of the change in the Reglugerðasafn timeline for nr. 980/2016 (repeal by reglugerð nr. 790/2021: Reglugerð um lyfjaauglýsingar.))
-- Text layer: html
-- Units: 19
+Stjórnartíðindi, B deild, nr. 980/2016, útgefið 2016-11-18. Í gildi frá 2016-11-18.
+
+Heimild: https://island.is/stjornartidindi/nr/78864519-1428-4910-999f-4f04c6c0c140
+PDF: https://adverts.stjornartidindi.is/B_nr_980_2016.pdf
