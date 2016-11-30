@@ -1,6 +1,6 @@
-# Reglugerð um skrá yfir úrgang og mat á hættulegum eiginleikum úrgangs, nr. 1040/2016
+# REGLUGERÐ um skrá yfir úrgang og mat á hættulegum eiginleikum úrgangs.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/1040-2016/d/2018-02-21>
-- Date: 2018-02-21 (date of the change in the Reglugerðasafn timeline for nr. 1040/2016 (amend by reglugerð nr. 189/2018: Reglugerð um (1.) breytingu á reglugerð, nr. 1040/2016, um skrá yfir úrgang og mat á hættulegum eiginleikum úrgangs.))
-- Text layer: html
-- Units: 5
+Stjórnartíðindi, B deild, nr. 1040/2016, útgefið 2016-11-30. Í gildi frá 2016-11-30.
+
+Heimild: https://island.is/stjornartidindi/nr/b658d675-fbdc-49ed-8ab5-aba55c236604
+PDF: https://adverts.stjornartidindi.is/B_nr_1040_2016.pdf
