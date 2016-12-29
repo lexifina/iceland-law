@@ -1,6 +1,6 @@
-# Reglugerð um húsnæðisbætur, nr. 1200/2016
+# REGLUGERÐ um húsnæðisbætur.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1200-2016/d/2026-01-01>
-- Date: 2026-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1200/2016 (amend by reglugerð nr. 1510/2025: Reglugerð um breytingu á reglugerð nr. 1200/2016, um húsnæðisbætur.) (1 January))
-- Text layer: html
-- Units: 23
+Stjórnartíðindi, B deild, nr. 1200/2016, útgefið 2016-12-29. Í gildi frá 2016-12-29.
+
+Heimild: https://island.is/stjornartidindi/nr/3ac1eca6-f112-4ede-88cf-40aa146a3807
+PDF: https://adverts.stjornartidindi.is/B_nr_1200_2016.pdf
