@@ -1,6 +1,6 @@
-# Reglugerð um frádrátt frá tekjum erlendra sérfræðinga, nr. 1202/2016
+# REGLUGERÐ um frádrátt frá tekjum erlendra sérfræðinga.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/1202-2016/d/2024-08-31>
-- Date: 2024-08-31 (date of the change in the Reglugerðasafn timeline for nr. 1202/2016 (amend by reglugerð nr. 982/2024: Reglugerð um breytingu á reglugerð nr. 1202/2016, um frádrátt frá tekjum erlendra sérfræðinga.))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 1202/2016, útgefið 2016-12-29. Í gildi frá 2017-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/fc88a7c9-e7e4-4db2-a0f7-87a5640ff5ce
+PDF: https://adverts.stjornartidindi.is/B_nr_1202_2016.pdf
