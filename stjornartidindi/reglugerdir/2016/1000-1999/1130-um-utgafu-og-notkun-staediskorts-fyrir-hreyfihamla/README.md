@@ -1,6 +1,6 @@
-# Reglugerð um útgáfu og notkun stæðiskorts fyrir hreyfihamlaða, nr. 1130/2016
+# REGLUGERÐ um útgáfu og notkun stæðiskorts fyrir hreyfihamlaða.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1130-2016/d/2022-07-27>
-- Date: 2022-07-27 (date of the change in the Reglugerðasafn timeline for nr. 1130/2016 (amend by reglugerð nr. 880/2022: Reglugerð um breytingu á reglugerð nr. 1130/2016, um útgáfu og notkun stæðiskorts fyrir hreyfihamlaða.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 1130/2016, útgefið 2016-12-21. Í gildi frá 2017-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/14e82f40-fe24-434c-94a3-4b2abddbd780
+PDF: https://adverts.stjornartidindi.is/B_nr_1130_2016.pdf
