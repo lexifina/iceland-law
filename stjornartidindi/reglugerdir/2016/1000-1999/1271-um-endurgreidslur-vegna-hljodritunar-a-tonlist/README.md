@@ -1,6 +1,6 @@
-# Reglugerð um endurgreiðslur vegna hljóðritunar á tónlist, nr. 1271/2016
+# REGLUGERÐ um endurgreiðslur vegna hljóðritunar á tónlist.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/1271-2016/d/2023-10-31>
-- Date: 2023-10-31 (date of the change in the Reglugerðasafn timeline for nr. 1271/2016 (amend by reglugerð nr. 1131/2023: Reglugerð um breytingu á reglugerð um endurgreiðslur vegna hljóðritunar á tónlist, nr. 1271/2016.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 1271/2016, útgefið 2017-01-02. Í gildi frá 2017-01-02.
+
+Heimild: https://island.is/stjornartidindi/nr/3793d02c-a87b-4efb-8d75-9459e27c3418
+PDF: https://adverts.stjornartidindi.is/B_nr_1271_2016.pdf
