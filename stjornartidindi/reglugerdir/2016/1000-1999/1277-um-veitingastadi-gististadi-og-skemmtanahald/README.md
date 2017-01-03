@@ -1,6 +1,6 @@
-# Reglugerð um veitingastaði, gististaði og skemmtanahald, nr. 1277/2016
+# REGLUGERÐ um veitingastaði, gististaði og skemmtanahald.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/1277-2016/d/2023-01-02>
-- Date: 2023-01-02 (date of the change in the Reglugerðasafn timeline for nr. 1277/2016 (amend by reglugerð nr. 402/2022: Reglugerð um breytingu á reglugerð um veitingastaði, gististaði og skemmtanahald, nr. 1277/2016.))
-- Text layer: html
-- Units: 44
+Stjórnartíðindi, B deild, nr. 1277/2016, útgefið 2017-01-03. Í gildi frá 2017-01-03.
+
+Heimild: https://island.is/stjornartidindi/nr/7b2e5340-6ca8-4607-991c-dce6bee0b326
+PDF: https://adverts.stjornartidindi.is/B_nr_1277_2016.pdf
