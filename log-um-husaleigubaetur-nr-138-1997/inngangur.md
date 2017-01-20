@@ -2,6 +2,8 @@
 
 # Lög um húsaleigubætur, nr. 138/1997
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 146a, Íslensk lög 20. janúar 2017)
+
 1997 nr. 138 23. desember
 
 Tóku gildi 1. janúar 1998. Breytt með
