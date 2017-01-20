@@ -2,6 +2,8 @@
 
 # Lög um búnaðargjald, nr. 84/1997
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 146a, Íslensk lög 20. janúar 2017)
+
 1997 nr. 84 26. maí
 
 Tóku gildi 1. janúar 1998; komu til framkvæmda skv. fyrirmælum í 7. gr. Breytt með
