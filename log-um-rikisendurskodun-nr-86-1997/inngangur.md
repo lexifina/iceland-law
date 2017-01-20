@@ -2,6 +2,8 @@
 
 # Lög um Ríkisendurskoðun, nr. 86/1997
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 146a, Íslensk lög 20. janúar 2017)
+
 1997 nr. 86 27. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
