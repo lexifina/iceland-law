@@ -4,8 +4,6 @@
 
 1952 nr. 100 23. desember
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. janúar 1953. Breytt með
 l. 49/1982 (tóku gildi 1. júlí 1982),
 l. 62/1998 (tóku gildi 1. okt. 1998 nema ákvæði til bráðabirgða sem tók gildi 18. júní 1998),
@@ -17,9 +15,10 @@ l. 26/2009 (tóku gildi 1. apríl 2009),
 l. 65/2010 (tóku gildi 27. júní 2010),
 l. 162/2010 (tóku gildi 1. jan. 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 40/2012 (tóku gildi 9. júní 2012) og
-l. 145/2013 (tóku gildi 1. febr. 2014 nema 2.–4. mgr. 24. gr. sem tóku gildi 1. júní 2014).
+l. 40/2012 (tóku gildi 9. júní 2012),
+l. 145/2013 (tóku gildi 1. febr. 2014 nema 2.–4. mgr. 24. gr. sem tóku gildi 1. júní 2014) og
+l. 80/2016 (tóku gildi 1. jan. 2017 nema 114. og 115. gr. sem tóku gildi 1. júlí 2016).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 [I. kafli. Ríkisborgararéttur við fæðingu o.fl.]
