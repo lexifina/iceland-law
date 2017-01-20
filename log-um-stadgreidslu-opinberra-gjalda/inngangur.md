@@ -35,7 +35,7 @@ l. 38/2008 (tóku gildi 29. maí 2008 nema 8. gr. sem tók gildi 1. jan. 2008; k
 l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008),
 l. 13/2009 (tóku gildi 14. mars 2009),
 l. 70/2009 (tóku gildi 30. júní 2009 nema 1.–3. gr., 12.–26. gr. og brbákv. V og VI sem tóku gildi 1. júlí 2009, 4. gr. sem tók gildi 1. sept. 2009 og brbákv. IV sem tók gildi 16. júní 2009; komu til framkvæmda skv. fyrirmælum í 29. gr., sbr. og l. 97/2009 (tóku gildi 3. sept. 2009)),
-l. 128/2009 (tóku gildi 30. des. 2009 nema 2.–6. gr., 2. efnismálsl. b-liðar og c-liður 7. gr., 10.–12. gr., 1.–4. tölul. a-liðar og b- og c-liður 13. gr., 14.–17. gr., 21.–23. gr., 25.–31. gr., b-liður 32. gr. og 33.–40. gr. sem tóku gildi 1. jan. 2010 og 1. efnismálsl. b-liðar og d-liður 7. gr. sem tóku gildi 1. jan. 2011; koma til framkvæmda skv. fyrirmælum í 41. gr.),
+l. 128/2009 (tóku gildi 30. des. 2009 nema 2.–6. gr., 2. efnismálsl. b-liðar og c-liður 7. gr., 10.–12. gr., 1.–4. tölul. a-liðar og b- og c-liður 13. gr., 14.–17. gr., 21.–23. gr., 25.–31. gr., b-liður 32. gr. og 33.–40. gr. sem tóku gildi 1. jan. 2010 og 1. efnismálsl. b-liðar og d-liður 7. gr. sem tóku gildi 1. jan. 2011; komu til framkvæmda skv. fyrirmælum í 41. gr.),
 l. 136/2009 (tóku gildi 1. jan. 2010),
 l. 65/2010 (tóku gildi 27. júní 2010),
 l. 162/2010 (tóku gildi 1. jan. 2011),
@@ -50,10 +50,11 @@ l. 139/2013 (tóku gildi 31. des. 2013 nema 1.–2., 9., 13.–14., 16.–17., 2
 l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.),
 l. 33/2015 (tóku gildi 1. júlí 2015; komu til framkvæmda skv. fyrirmælum í 22. gr.),
 l. 124/2015 (tóku gildi 1. jan. 2016 nema 12. og 34. gr. sem tóku gildi 31. des. 2015; komu til framkvæmda skv. fyrirmælum í 35. gr.),
-l. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem taka gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.),
+l. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem tóku gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.),
 l. 54/2016 (tóku gildi 17. júní 2016 nema 1. gr. sem tók gildi 1. júlí 2016; komu til framkvæmda skv. fyrirmælum í 10. gr.),
-l. 79/2016 (tóku gildi 1. júlí 2016 nema 3. og 5. gr. sem taka gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 9. gr.) og
-l. 112/2016 (tóku gildi 25. okt. 2016 nema 1.–5., 8., 13.–15. og 18.–19. gr. sem taka gildi 1. jan. 2017; koma til framkvæmda skv. fyrirmælum í 21. gr.).
+l. 79/2016 (tóku gildi 1. júlí 2016 nema 3. og 5. gr. sem tóku gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 9. gr.),
+l. 112/2016 (tóku gildi 25. okt. 2016 nema 1.–5., 8., 13.–15. og 18.–19. gr. sem tóku gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 21. gr.) og
+l. 126/2016 (tóku gildi 1. jan. 2017 nema 1., 2., c-liður 8., 9., 18., r-liður 19., 20., 22.–24., 28., 29., 41., 58., 60. og 61. gr. sem tóku gildi 31. des. 2016, s-liður 19. gr. sem tekur gildi 1. apríl 2017 og 10. gr. sem tekur gildi 1. sept. 2017; komu til framkvæmda skv. fyrirmælum í 62. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
