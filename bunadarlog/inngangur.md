@@ -12,7 +12,7 @@ l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 129/2012 (tóku gildi 1. jan. 2013),
 l. 113/2015 (tóku gildi 1. júlí 2016),
 l. 60/2016 (tóku gildi 1. júlí 2016 nema 2. og 11. gr. sem tóku gildi 22. júní 2016) og
-l. 102/2016 (taka gildi 1. jan. 2017).
+l. 102/2016 (tóku gildi 1. jan. 2017).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
