@@ -46,8 +46,12 @@ l. 129/2014 (tóku gildi 31. des. 2014),
 l. 137/2014 (tóku gildi 31. des. 2014),
 l. 54/2015 (tóku gildi 16. júlí 2015),
 l. 55/2015 (tóku gildi 16. júlí 2015),
-l. 105/2015 (tóku gildi 1. okt. 2015) og
-l. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem taka gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.).
+l. 105/2015 (tóku gildi 1. okt. 2015),
+l. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem taka gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.),
+l. 111/2016 (taka gildi 1. júlí 2017),
+l. 113/2016 (taka gildi 1. júlí 2017),
+l. 126/2016 (tóku gildi 1. jan. 2017 nema 1., 2., c-liður 8., 9., 18., r-liður 19., 20., 22.–24., 28., 29., 41., 58., 60. og 61. gr. sem tóku gildi 31. des. 2016, s-liður 19. gr. sem tekur gildi 1. apríl 2017 og 10. gr. sem tekur gildi 1. sept. 2017; komu til framkvæmda skv. fyrirmælum í 62. gr.) og
+l. 127/2016 (taka gildi 1. júní 2017 nema a-liður, 1. mgr. b-liðar, 1. mgr. c-liðar og f-liður 7. gr. og 9. gr. sem tóku gildi 31. des. 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
