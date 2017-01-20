@@ -24,7 +24,7 @@ l. 115/2015 (tóku gildi 16. des. 2015),
 l. 130/2015 (tóku gildi 1. jan. 2016),
 l. 13/2016 (tóku gildi 1. júní 2016; EES-samningurinn: X. viðauki tilskipun 2011/24/ESB),
 l. 77/2016 (taka gildi 1. febr. 2017) og
-l. 80/2016 (taka gildi 1. jan. 2017 nema 114. og 115. gr. sem tóku gildi 1. júlí 2016).
+l. 80/2016 (tóku gildi 1. jan. 2017 nema 114. og 115. gr. sem tóku gildi 1. júlí 2016).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
