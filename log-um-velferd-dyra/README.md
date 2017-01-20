@@ -1,6 +1,6 @@
 # Lög um velferð dýra, nr. 55/2013
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316233547 of http://althingi.is/lagasafn/zip/143b/allt.zip (the Lagasafn edition 143b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/143b/2013055.html>
-- Date: 2014-09-01 (Lagasafn útgáfa 143b, 'Íslensk lög 1. september 2014' (1 September 2014): the edition's own currency date; the act itself took effect 1. janúar 2014)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20170701184152 of http://www.althingi.is/lagasafn/zip/146a/allt.zip (the Lagasafn edition 146a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/146a/2013055.html>
+- Date: 2017-01-20 (Lagasafn útgáfa 146a, 'Íslensk lög 20. janúar 2017' (20 January 2017): the edition's own currency date; the act itself took effect 1. janúar 2014)
 - Text layer: html
 - Units: 49
