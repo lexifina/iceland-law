@@ -2,6 +2,6 @@
 
 # Reglugerð um hættumat vegna ofanflóða og flokkun og nýtingu hættusvæða
 
-Stjórnartíðindi B, nr. 505/2000. Texti í gildi frá 2014-04-10 (breytt með reglugerð nr. 343/2014).
+Stjórnartíðindi B, nr. 505/2000. Texti í gildi frá 2017-03-07 (breytt með reglugerð nr. 176/2017).
 
 I. KAFLI Gildissvið og skilgreiningar.
