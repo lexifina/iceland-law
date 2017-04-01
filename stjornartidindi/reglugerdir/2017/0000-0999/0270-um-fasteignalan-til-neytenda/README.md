@@ -1,6 +1,6 @@
-# Reglugerð um fasteignalán til neytenda, nr. 270/2017
+# REGLUGERÐ um fasteignalán til neytenda.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0270-2017/d/2022-04-12>
-- Date: 2022-04-12 (date of the change in the Reglugerðasafn timeline for nr. 270/2017 (amend by reglugerð nr. 427/2022: Reglugerð um breytingu á reglugerð um fasteignalán til neytenda, nr. 270/2017.))
-- Text layer: html
-- Units: 13
+Stjórnartíðindi, B deild, nr. 270/2017, útgefið 2017-03-31. Í gildi frá 2017-04-01.
+
+Heimild: https://island.is/stjornartidindi/nr/332e8a16-c16e-4961-853e-b70524b73a73
+PDF: https://adverts.stjornartidindi.is/B_nr_270_2017.pdf
