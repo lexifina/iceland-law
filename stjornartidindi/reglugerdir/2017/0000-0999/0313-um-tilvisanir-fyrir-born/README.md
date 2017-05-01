@@ -1,6 +1,6 @@
-# Reglugerð um tilvísanir fyrir börn, nr. 313/2017
+# REGLUGERÐ um tilvísanir fyrir börn.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0313-2017/d/2024-06-01>
-- Date: 2024-06-01 (date of the change in the Reglugerðasafn timeline for nr. 313/2017 (amend by reglugerð nr. 611/2024: Reglugerð um (1.) breytingu á reglugerð nr. 313/2017, um tilvísanir fyrir börn.))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 313/2017, útgefið 2017-04-11. Í gildi frá 2017-05-01.
+
+Heimild: https://island.is/stjornartidindi/nr/62217a9a-6ad6-44e9-a01a-4821528153e8
+PDF: https://adverts.stjornartidindi.is/B_nr_313_2017.pdf
