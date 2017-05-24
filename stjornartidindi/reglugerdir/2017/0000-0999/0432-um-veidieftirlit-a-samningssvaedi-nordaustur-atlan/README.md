@@ -1,6 +1,6 @@
-# Reglugerð um veiðieftirlit á samningssvæði Norðaustur-Atlantshafsfiskveiðinefndarinnar (NEAFC), nr. 432/2017
+# REGLUGERÐ um veiðieftirlit á samningssvæði Norðaustur-Atlantshafsfiskveiðinefndarinnar (NEAFC).
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0432-2017/d/2021-05-08>
-- Date: 2021-05-08 (date of the change in the Reglugerðasafn timeline for nr. 432/2017 (amend by reglugerð nr. 501/2021: Reglugerð um (1.) breytingu á reglugerð nr. 432/2017 um veiðieftirlit á samningssvæði Norðaustur-Atlantshafsfiskveiðinefndarinnar (NEAFC).))
-- Text layer: html
-- Units: 12
+Stjórnartíðindi, B deild, nr. 432/2017, útgefið 2017-05-24. Í gildi frá 2017-05-24.
+
+Heimild: https://island.is/stjornartidindi/nr/f7eb4f3b-e96c-479f-a906-dc8a649a9e9b
+PDF: https://adverts.stjornartidindi.is/B_nr_432_2017.pdf
