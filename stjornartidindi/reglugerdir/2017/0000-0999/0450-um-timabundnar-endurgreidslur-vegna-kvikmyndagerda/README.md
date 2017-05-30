@@ -1,6 +1,6 @@
-# Reglugerð um tímabundnar endurgreiðslur vegna kvikmyndagerðar á Íslandi, nr. 450/2017
+# REGLUGERÐ um tímabundnar endurgreiðslur vegna kvikmyndagerðar á Íslandi.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0450-2017/d/2024-07-12>
-- Date: 2024-07-12 (date of the change in the Reglugerðasafn timeline for nr. 450/2017 (amend by reglugerð nr. 825/2024: Reglugerð um breytingu á reglugerð nr. 450/2017, um tímabundnar endurgreiðslur vegna kvikmyndagerðar á Íslandi.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 450/2017, útgefið 2017-05-30. Í gildi frá 2017-05-30.
+
+Heimild: https://island.is/stjornartidindi/nr/9898a3d4-f962-45bc-9326-78b2c0728273
+PDF: https://adverts.stjornartidindi.is/B_nr_450_2017.pdf
