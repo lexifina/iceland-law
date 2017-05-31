@@ -1,6 +1,6 @@
-# Reglugerð um veiðar á gulllaxi, nr. 462/2017
+# REGLUGERÐ um veiðar á gulllaxi.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0462-2017/d/2021-10-13>
-- Date: 2021-10-13 (date of the change in the Reglugerðasafn timeline for nr. 462/2017 (amend by reglugerð nr. 1153/2021: Reglugerð um breytingu á ýmsum reglugerðum er varða sjávarútveg (viðurlagaákvæði).))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 462/2017, útgefið 2017-05-31. Í gildi frá 2017-05-31.
+
+Heimild: https://island.is/stjornartidindi/nr/3facad31-c330-4f93-beeb-6e6ff67b2aec
+PDF: https://adverts.stjornartidindi.is/B_nr_462_2017.pdf
