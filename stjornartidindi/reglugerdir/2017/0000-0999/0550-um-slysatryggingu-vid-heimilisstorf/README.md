@@ -1,6 +1,6 @@
-# Reglugerð um slysatryggingu við heimilisstörf, nr. 550/2017
+# REGLUGERÐ um slysatryggingu við heimilisstörf.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0550-2017/d/2022-04-29>
-- Date: 2022-04-29 (date of the change in the Reglugerðasafn timeline for nr. 550/2017 (amend by reglugerð nr. 479/2022: Reglugerð um (2.) breytingu á reglugerð um slysatryggingu við heimilisstörf nr. 550/2017.))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 550/2017, útgefið 2017-06-21. Í gildi frá 2017-06-21.
+
+Heimild: https://island.is/stjornartidindi/nr/669fa358-3f3a-4051-8492-f570b46d3116
+PDF: https://adverts.stjornartidindi.is/B_nr_550_2017.pdf
