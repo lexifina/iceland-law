@@ -1,6 +1,6 @@
-# Reglugerð um gæðamat, flokkun og merkingu sláturafurða, nr. 500/2017
+# REGLUGERÐ um gæðamat, flokkun og merkingu sláturafurða.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0500-2017/d/2021-09-10>
-- Date: 2021-09-10 (date of the change in the Reglugerðasafn timeline for nr. 500/2017 (amend by reglugerð nr. 1018/2021: Reglugerð um (1.) breytingu á reglugerð nr. 500/2017, um gæðamat, flokkun og merkingu sláturafurða.))
-- Text layer: html
-- Units: 22
+Stjórnartíðindi, B deild, nr. 500/2017, útgefið 2017-06-02. Í gildi frá 2017-07-01.
+
+Heimild: https://island.is/stjornartidindi/nr/3ec9fdcd-24f2-43a9-a36c-34f9c96e973d
+PDF: https://adverts.stjornartidindi.is/B_nr_500_2017.pdf
