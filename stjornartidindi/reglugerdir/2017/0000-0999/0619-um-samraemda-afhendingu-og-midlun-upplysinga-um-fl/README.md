@@ -1,6 +1,6 @@
-# Reglugerð um samræmda afhendingu og miðlun upplýsinga um flutninga á sjó, nr. 619/2017
+# REGLUGERÐ um samræmda afhendingu og miðlun upplýsinga um flutninga á sjó.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0619-2017/d/2026-03-03>
-- Date: 2026-03-03 (date of the change in the Reglugerðasafn timeline for nr. 619/2017 (amend by reglugerð nr. 203/2026: Reglugerð um breytingu á reglugerð nr. 619/2017 um samræmda afhendingu og miðlun upplýsinga um flutning á sjó.))
-- Text layer: html
-- Units: 5
+Stjórnartíðindi, B deild, nr. 619/2017, útgefið 2017-07-10. Í gildi frá 2017-07-10.
+
+Heimild: https://island.is/stjornartidindi/nr/cb1160f1-1c0b-44c6-98a2-c528edfe43c5
+PDF: https://adverts.stjornartidindi.is/B_nr_619_2017.pdf
