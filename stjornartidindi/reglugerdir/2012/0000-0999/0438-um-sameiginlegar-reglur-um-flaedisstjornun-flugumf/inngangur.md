@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um sameiginlegar reglur um flæðisstjórnun flugumferðar.
+# Reglugerð um sameiginlegar reglur um flæðisstjórnun flugumferðar
 
-Stjórnartíðindi B, nr. 438/2012, útgefið 2012-05-16.
+Stjórnartíðindi B, nr. 438/2012. Texti í gildi frá 2017-07-18 (breytt með reglugerð nr. 651/2017).
