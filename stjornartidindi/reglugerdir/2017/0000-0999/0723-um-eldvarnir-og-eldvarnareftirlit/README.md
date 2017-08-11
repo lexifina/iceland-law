@@ -1,6 +1,6 @@
-# Reglugerð um eldvarnir og eldvarnareftirlit, nr. 723/2017
+# REGLUGERÐ um eldvarnir og eldvarnareftirlit.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0723-2017/d/2024-10-29>
-- Date: 2024-10-29 (date of the change in the Reglugerðasafn timeline for nr. 723/2017 (amend by reglugerð nr. 1191/2024: Reglugerð um breytingu á reglugerð nr. 723/2017 um eldvarnir og eldvarnareftirlit.))
-- Text layer: html
-- Units: 31
+Stjórnartíðindi, B deild, nr. 723/2017, útgefið 2017-08-11. Í gildi frá 2017-08-11.
+
+Heimild: https://island.is/stjornartidindi/nr/c20301ed-fc90-4930-9565-4f85e73193d2
+PDF: https://adverts.stjornartidindi.is/B_nr_723_2017.pdf
