@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2016-07-21 (breytt með reglugerð nr. 666/2016).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2017-08-12 (breytt með reglugerð nr. 722/2017).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -175,6 +175,8 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 - Skipulagsáætlun: Áætlun um markmið og ákvarðanir viðkomandi stjórnvalda um framtíðarnotkun lands. Þar er gerð grein fyrir því að hvers konar framkvæmdum er stefnt og hvernig þær falla að landnotkun á tilteknu svæði. Forsendum ákvarðana er einnig lýst. Skipulagsáætlanir sveitarfélaga skiptast í þrjá flokka, svæðisskipulag, aðalskipulag og deiliskipulag. Skipulagsáætlun er sett fram í skipulagsgreinargerð og á skipulagsuppdrætti þar sem það á við.
 
 - Skipulagsskilmálar: Bindandi ákvæði í deiliskipulagi um útfærslu skipulags, svo sem um byggðamynstur, byggingarlínur, útlit mannvirkja og form, fjölda bílastæða, hæðarlegu, götur, stíga, gróður, girðingar og skilti.
+
+- Skoðunarhandbók: Handbók um yfirferð hönnunargagna og framkvæmd áfanga-, öryggis- og lokaúttekta, sbr. viðauka II með reglugerð þessari. Þar kemur fram yfirlit yfir þá þætti sem eru til skoðunar, ákvæði um verklag við framkvæmd skoðunar, skoðunaraðferðir, gerð skoðunarskýrslu, flokkun athugasemda og áhrif á afgreiðslu og framsetningu niðurstöðu.
 
 - Skoðunarskýrsla: Greinargerð úttektaraðila um niðurstöðu skoðunar.
 
@@ -680,9 +682,9 @@ Gæðastjórnunarkerfi byggingarfulltrúa og Mannvirkjastofnunar vegna yfirferð
 
 3.3.1. gr. Eftirlit skoðunarstofu.
 
-Sveitarstjórn og Mannvirkjastofnun er heimilt að ákveða að tiltekna þætti eftirlits þeirra með mannvirkjum annist skoðunarstofa sem hefur til þess starfsleyfi Mannvirkjastofnunar. Beiting réttar- og þvingunarúrræða skal þó ávallt vera í höndum leyfisveitanda í samræmi við ákvæði reglugerðar þessarar.
+Sveitarstjórn og Mannvirkjastofnun er heimilt að ákveða að tiltekna þætti eftirlits þeirra með mannvirkjum annist skoðunarstofa sem hefur til þess starfsleyfi Mannvirkjastofnunar. Auglýsa skal ákvarðanir skv. þessari málsgrein á vefsíðu Mannvirkjastofnunar og viðkomandi byggingarfulltrúaembættis. Beiting réttar- og þvingunarúrræða skal ávallt vera í höndum leyfisveitanda í samræmi við ákvæði reglugerðar þessarar.
 
-Sé hönnun mannvirkis sérstaklega vandasöm getur leyfisveitandi við meðferð byggingarleyfisumsóknar ákveðið að faggilt skoðunarstofa annist yfirferð hönnunargagna og úttektir vegna viðkomandi framkvæmdar í heild eða að hluta.
+Sé hönnun mannvirkis sérstaklega vandasöm getur leyfisveitandi við meðferð byggingarleyfisumsóknar ákveðið að faggilt skoðunarstofa annist yfirferð hönnunargagna og úttektir vegna viðkomandi framkvæmdar í heild eða að hluta. Hönnun telst sérstaklega vandasöm ef mannvirki fellur undir flokk CC3 samkvæmt töflu B1 í þjóðarviðauka við ÍST EN 1990:2002/NA:2011.
 
 3.3.2. gr. Greiðsla kostnaðar.
 
@@ -690,13 +692,17 @@ Sé hönnun mannvirkis sérstaklega vandasöm getur leyfisveitandi við meðfer�
 
 3.3.3. gr. Hlutverk leyfisveitanda vegna starfa skoðunarstofu.
 
-Hafi skoðunarstofa farið yfir hönnunargögn eða annast úttekt takmarkast yfirferð leyfisveitanda við framlagða skoðunarskýrslu. Sama gildir ef skoðunarstofa annast aðra þætti byggingareftirlits. Viðkomandi byggingarfulltrúi eða Mannvirkjastofnun getur þó tekið til athugunar að eigin frumkvæði eða samkvæmt ábendingu hvort eftirlit skoðunarstofu samræmist lögum og skilyrðum í starfsleyfi hennar. Taki byggingarfulltrúi slíkt mál til athugunar skal hann tilkynna það Mannvirkjastofnun án tafar.
+Hafi skoðunarstofa farið yfir hönnunargögn eða annast úttekt takmarkast yfirferð leyfisveitanda við framlagða skoðunarskýrslu. Sama gildir ef skoðunarstofa annast aðra þætti byggingareftirlits.
+
+Áður en skoðunarstofa framkvæmir öryggis- eða lokaúttekt vegna tiltekins mannvirkis skal liggja fyrir heimild leyfisveitanda til framkvæmdar úttektarinnar.
+
+Viðkomandi byggingarfulltrúi eða Mannvirkjastofnun getur tekið til athugunar að eigin frumkvæði eða samkvæmt ábendingu hvort eftirlit skoðunarstofu samræmist lögum og skilyrðum í starfsleyfi hennar. Verði byggingarfulltrúi þess var að eftirliti skoðunarstofu sé áfátt skal hann tilkynna það Mannvirkjastofnun án tafar.
 
 3.3.4. gr. Starfsleyfi skoðunarstofu.
 
-Skoðunarstofur skulu faggiltar og fer um faggildingu samkvæmt lögum nr. 24/2006, um faggildingu o.fl. Gæðastjórnunarkerfi og starfsaðferðir, hæfi og hæfni skoðunarstofa vegna yfirferðar hönnunargagna og úttekta skal fullnægja kröfum faggildingaraðila og ákvæðum laga um mannvirki og þessarar reglugerðar.
+Skoðunarstofur skulu faggiltar og fer um faggildingu samkvæmt lögum nr. 24/2006 um faggildingu o.fl. Gæðastjórnunarkerfi og starfsaðferðir, hæfi og hæfni skoðunarstofa vegna yfirferðar hönnunargagna og úttekta skal fullnægja kröfum faggildingaraðila og ákvæðum laga um mannvirki og þessarar reglugerðar.
 
-Mannvirkjastofnun gefur út starfsleyfi til rekstrar skoðunarstofu skv. 1. mgr. Starfsleyfi skal gefið út til tiltekins tíma, mest til fimm ára í senn. Skilyrði fyrir útgáfu starfsleyfis er að skoðunarstofa hafi hlotið faggildingu, skoðunarmenn hennar uppfylli kröfur skv. 3.4. kafla og tæknilegur stjórnandi uppfylli að lágmarki skilyrði sem skoðunarmaður vegna allra þeirra starfa sem skoðunarstofan hefur hlotið faggildingu til. Í starfsleyfi skal tilgreina þá þætti eftirlits sem skoðunarstofu er heimilt að taka að sér.
+Mannvirkjastofnun gefur út starfsleyfi til rekstrar skoðunarstofu. Starfsleyfi skal gefið út til tiltekins tíma, mest til fimm ára í senn. Skilyrði fyrir útgáfu starfsleyfis er að skoðunarstofa hafi hlotið faggildingu, skoðunarmenn hennar uppfylli kröfur skv. 3.4. kafla og tæknilegur stjórnandi uppfylli að lágmarki skilyrði sem skoðunarmaður vegna allra þeirra starfa sem skoðunarstofan hefur hlotið faggildingu til. Í starfsleyfi skal tilgreina þá þætti eftirlits sem skoðunarstofu er heimilt að taka að sér.
 
 3.3.5. gr. Svipting starfsleyfis.
 
@@ -740,9 +746,13 @@ Heimildir skoðunarmanna til starfa takmarkast af gerð mannvirkis og umfangi fr
 
 3.5.1. gr. Skoðunarhandbækur og skoðunarskýrslur.
 
-Leyfisveitandi og skoðunarstofur skulu starfa í samræmi við ákvæði skoðunarhandbókar við yfirferð hönnunargagna og skal niðurstaða hverrar einstakrar skoðunar skráð í skoðunarskýrslu. Leyfisveitandi og skoðunarstofa annast einnig úttektir á grundvelli skoðunarhandbókar og skal niðurstaða hverrar einstakrar úttektar skráð í skoðunarskýrslu.
+Leyfisveitandi og skoðunarstofur skulu við yfirferð hönnunargagna og framkvæmd áfanga-, öryggis- og lokaúttekta starfa í samræmi við ákvæði skoðunarhandbókar, skoðunarlista og stoðrita Mannvirkjastofnunar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Skoðunarhandbók er birt í viðauka við reglugerð þessa. Þar kemur fram yfirlit yfir þá þætti sem eru til skoðunar, ákvæði um verklag við framkvæmd skoðunar, skoðunaraðferðir, flokkun athugasemda og réttaráhrif, framsetningu niðurstöðu og gerð skoðunarskýrslu.
+
+Skoðunarlistar ásamt stoðritum og leiðbeiningum um túlkun og framkvæmd skoðunar skulu birtir á vefsíðu Mannvirkjastofnunar auk þess sem þeir skulu vistaðir í gagnasafni stofnunarinnar. Í skoðunarlistum skulu nánar tilgreindir þeir þættir sem skoða skal, skoðunaraðferð, samanburðarskjöl, lýsing skoðunar, staðlaðar skýringar mats og vægi athugasemda. Skoðun skal takmarkast við þá þætti sem fram koma í skoðunarlista.
+
+Niðurstaða hverrar einstakrar skoðunar skal skráð í skoðunarskýrslu, hvort sem skoðun er framkvæmd af skoðunarmanni byggingarfulltrúa, faggiltrar skoðunarstofu eða byggingarstjóra. Sé öryggis- og lokaúttekt gerð samtímis er gerð ein sameiginleg skoðunarskýrsla. Skoðunarskýrsla skal vistuð í gagnasafni Mannvirkjastofnunar og afhent leyfisveitanda strax að lokinni skoðun.
 
 3.5.2. gr. Ágreiningur um skoðunarhandbók og tilhögun eftirlits.
 
@@ -750,69 +760,49 @@ Komi upp ágreiningur um tæknileg atriði við túlkun skoðunarhandbókar og u
 
 3.6. KAFLI Yfirferð hönnunargagna o.fl.
 
-3.6.1. gr. Yfirferð hönnunargagna.
+3.6.1. gr. Samþykkt hönnunargagna.
 
-Vegna yfirferðar hönnunargagna skal í skoðunarskýrslu gerð grein fyrir niðurstöðum hverrar skoðunar með tilvísun til ákvæða skoðunarhandbókar.
-
-Fremst í skoðunarskýrslu skal koma fram skýr og rökstudd afstaða skoðunarmanns til þess hvort hann telji gögnin uppfylla settar kröfur.
-
-Allar athugasemdir sem varða yfirferð hönnunargagna skulu koma fram í skoðunarskýrslunni. Einnig skulu rakin öll samskipti sem varða yfirferðina og skipta máli vegna niðurstaðna.
-
-Sé yfirferð hönnunargagna unnin af skoðunarstofu ber henni að afhenda leyfisveitanda útfyllta og undirritaða skoðunarskýrslu áður en byggingarleyfi er gefið út eða hönnunargögn samþykkt.
-
-Hönnunarstjóra og viðkomandi hönnuði skal afhent niðurstaða skoðunar.
+Forsenda þess að leyfisveitandi geti samþykkt hönnunargögn er að þau sýni á fullnægjandi hátt að skilmálar skipulags séu uppfylltir svo og önnur viðeigandi ákvæði laga um mannvirki og reglugerðar þessarar í samræmi við ákvæði skoðunarhandbókar og skoðunarlista. Fyrir skal liggja skoðunarskýrsla um yfirferð hönnunargagna sem afhent er hönnunarstjóra og viðkomandi hönnuði. Í skoðunarhandbók er tilgreint í hvaða tilvikum og með hvaða skilyrðum leyfisveitanda er heimilt að samþykkja hönnunargögn með athugasemdum.
 
 3.6.2. gr. Greinargerð um ábyrgðarsvið.
 
-Við yfirferð á greinargerð hönnunarstjóra um ábyrgðarsvið hönnuða skal kannað sérstaklega hvort um tæmandi yfirlit sé að ræða og hvort hætta sé á skörun ábyrgðarsviðs einstakra hönnuða.
+Við yfirferð leyfisveitanda á greinargerð hönnunarstjóra um ábyrgðarsvið hönnuða skal kannað sérstaklega hvort um tæmandi yfirlit sé að ræða og hvort hætta sé á skörun ábyrgðarsviðs einstakra hönnuða.
 
-Í skoðunarskýrslu skal tekin afstaða til þess hvort greinargerð hönnunarstjóra gefi tæmandi yfirlit um ábyrgðarsvið hönnuða.
+3.6.3. gr. Ófullnægjandi eða röng hönnunargögn.
 
-3.6.3. gr. Samþykkt hönnunargagna.
+Verði leyfisveitandi var við að hönnuður skilar ítrekað ófullnægjandi eða röngum hönnunargögnum ber honum að skrá málsatvik og feril málsins í gagnasafn Mannvirkjastofnunar. Leyfisveitanda ber að tilkynna Mannvirkjastofnun formlega um slík brot með gögnum málsins að veittum andmælarétti hönnuðar. Mannvirkjastofnun skal tilkynna viðkomandi hönnuði um skráninguna og gefa honum færi á að gera athugasemdir. Mannvirkjastofnun getur einnig að eigin frumkvæði tekið til athugunar, t.d. á grundvelli skráninga í gagnasafn stofnunarinnar eða ytri kvartana, hvort hönnuður hafi vanrækt hlutverk sitt skv. reglugerð þessari.
 
-Forsenda þess að leyfisveitandi geti samþykkt hönnunargögn er að þau sýni á fullnægjandi hátt að skilmálar skipulags séu uppfylltir svo og önnur viðeigandi ákvæði laga um mannvirki og reglugerðar þessarar.
+Mannvirkjastofnun skal yfirfara öll málsatvik í kjölfar tilkynningar eða skráningar skv. 1. mgr. og getur eftir atvikum áminnt viðkomandi hönnuð eða svipt hann löggildingu í samræmi við ákvæði 57. gr. laga um mannvirki.
 
-3.6.4. gr. Ófullnægjandi eða röng hönnunargögn.
-
-Verði leyfisveitandi var við að hönnuður skilar ítrekað ófullnægjandi eða röngum hönnunargögnum ber honum að skrá málsatvik og feril málsins í gagnasafn Mannvirkjastofnunar. Leyfisveitanda ber að tilkynna Mannvirkjastofnun formlega um slík brot með gögnum málsins að veittum andmælarétti hönnuðar. Mannvirkjastofnun skal tilkynna viðkomandi hönnuði um skráninguna og gefa honum færi á að gera athugasemdir.
-
-Mannvirkjastofnun skal yfirfara öll málsatvik í kjölfar tilkynningar skv. 1. mgr. og getur eftir atvikum áminnt viðkomandi hönnuð eða svipt hann löggildingu í samræmi við ákvæði 57. gr. laga um mannvirki.
+Mannvirkjastofnun setur leiðbeiningar um nánari framkvæmd þessa ákvæðis.
 
 3.7. KAFLI Úttektir á mannvirkjum.
 
-3.7.1. gr. Almennt verklag við úttektir.
+3.7.1. gr. Framkvæmd áfangaúttekta.
 
-Gerð skal grein fyrir niðurstöðum hverrar úttektar á mannvirki í skoðunarskýrslu með tilvísun til ákvæða skoðunarhandbókar.
-
-Fremst í skoðunarskýrslu skal á skýran hátt gerð grein fyrir því hvað var skoðað við úttekt á mannvirki og þar skal tekin skýr, rökstudd afstaða til þess hvort skoðunarmaður telji verk uppfylla settar kröfur.
-
-Allar athugasemdir er skipta máli varða niðurstöður úttektar á mannvirki skulu koma fram í skoðunarskýrslu og þau formleg samskipti sem varða skoðunina beint eða niðurstöður hennar raktar.
-
-Telji skoðunarmaður að verk sé ófullnægjandi gerir hann skriflegar athugasemdir og skal byggingarstjóri sjá til þess að bætt sé úr og úttekt endurtekin.
-
-Skoðunarstofa skal afhenda leyfisveitanda skoðunarskýrslu strax að lokinni úttekt.
-
-3.7.2. gr. Framkvæmd áfangaúttekta.
-
-Áfangaúttektir skulu gerðar á einstökum verkþáttum mannvirkjagerðar þar sem eftirlitsaðili kannar hvort viðkomandi þáttur sé í samræmi við samþykkt hönnunargögn, lög um mannvirki og ákvæði þessarar reglugerðar.
+Áfangaúttektir skulu gerðar á einstökum verkþáttum mannvirkjagerðar þar sem eftirlitsaðili kannar hvort viðkomandi þáttur sé í samræmi við samþykkt hönnunargögn, lög um byggingarvörur og reglugerðir sem settar eru skv. þeim, lög um mannvirki og ákvæði þessarar reglugerðar á grundvelli ákvæða skoðunarhandbókar og skoðunarlista.
 
 Byggingarstjóri mannvirkis skal fyrir hönd eiganda þess sjá til þess að áfangaúttektir fari fram og óskar úttektar eftirlitsaðila. Byggingarstjóra er skylt að vera viðstaddur áfangaúttektir. Enn fremur skal iðnmeistari eða sá sem hann tilnefnir í sinn stað vera viðstaddur úttekt á þeim verkþáttum sem eru á hans ábyrgðarsviði nema um annað sé samið í samningi milli iðnmeistara og eiganda.
 
-3.7.3. gr. Áfangaúttektir vegna sérstakra eða óvenjulegra framkvæmda o.fl.
+Séu gerðar athugasemdir í skoðunarskýslu skal byggingarstjóri sjá til þess að bætt verði úr og úttekt endurtekin. Í skoðunarhandbók er tilgreint í hvaða tilvikum og með hvaða skilyrðum byggingarstjóra er heimilað að láta leiðrétta minniháttar frávik án kröfu um að úttekt sé endurtekin.
+
+3.7.2. gr. Áfangaúttektir vegna sérstakra eða óvenjulegra framkvæmda o.fl.
 
 Ef um sérstakar eða óvenjulegar framkvæmdir er að ræða eða nýja byggingartækni við framkvæmdina sem krefst annars fyrirkomulags áfangaúttekta en venjulega getur leyfisveitandi gert kröfu um aðferðafræði og fyrirkomulag við framkvæmd úttekta sem hann telur henta vegna viðkomandi framkvæmdar.
 
-3.7.4. gr. Eigin úttektir byggingarstjóra.
+3.7.3. gr. Eigin úttektir byggingarstjóra.
 
 Leggi eigandi mannvirkis fram skriflega greinargerð um innra eftirlit byggingarstjóra getur leyfisveitandi heimilað byggingarstjóra að gera sjálfur einstakar áfangaúttektir. Skilyrði er að byggingarstjórinn hafi gæðakerfi sem uppfyllir kröfur reglugerðar þessarar.
 
-Áður en leyfi skv. 1. mgr. er veitt skal liggja fyrir verkáætlun af hálfu byggingarstjóra og skriflegt samkomulag milli byggingarstjóra og leyfisveitanda um framkvæmd úttektanna. Í samkomulaginu skal koma fram hvenær, hve oft og hvernig byggingarstjóra ber að tilkynna leyfisveitanda um að tilskilin úttekt hafi farið fram. Jafnframt skal þar vera ákvæði um að leyfisveitanda sé tilkynnt um verklok þess verkþáttar sem heimildin tekur til svo og að byggingarstjóra beri að tilkynna um tafir á framkvæmd eða ef vinnu við framkvæmdina er hætt tímabundið.
+Áður en leyfi skv. 1. mgr. er veitt skal liggja fyrir verkáætlun af hálfu byggingarstjóra og skriflegt samkomulag milli byggingarstjóra og leyfisveitanda um framkvæmd úttektanna. Í samkomulaginu skal koma fram hvenær, hve oft og hvernig byggingarstjóra ber að skila leyfisveitanda skýrslu um framkvæmd úttektarinnar, sbr. 3. mgr. Jafnframt skal þar vera ákvæði um að leyfisveitanda sé tilkynnt um verklok þess verkþáttar sem heimildin tekur til svo og að byggingarstjóra beri að tilkynna um tafir á framkvæmd eða ef vinnu við framkvæmdina er hætt tímabundið.
 
-Gögn um eigin úttektir byggingarstjóra skulu varðveitt á byggingarstað þannig að leyfisveitandi geti haft eftirlit með því að allar úttektir hafi farið fram.
+Eigin úttekt skal unnin í samræmi við ákvæði skoðunarhandbókar og skoðunarlista og skal lokið með gerð skoðunarskýrslu sem afhent er leyfisveitanda innan tilgreindra tímamarka skv. 2. mgr. og skráð í gagnasafn Mannvirkjastofnunar. Við eigin úttekt er byggingarstjóra ekki heimilt að beita úrtaksskoðun, sbr. ákvæði skoðunarhandbókar.
+
+Gögn um eigin úttektir byggingarstjóra skulu vera aðgengileg á byggingarstað þannig að leyfisveitandi geti haft eftirlit með því að allar úttektir hafi farið fram.
 
 Starfi byggingarstjóri ekki í samræmi við samkomulag hans við leyfisveitanda um eigin úttektir er leyfisveitanda heimilt að rifta því án frekari viðvarana.
 
-3.7.5. gr. Áfangaúttektir.
+3.7.4. gr. Áfangaúttektir.
 
 Áfangaúttektar skal óskað við eftirlitsaðila með minnst sólarhrings fyrirvara. Eftirtaldir verkþættir mannvirkjagerðar skulu teknir út með áfangaúttektum:
 
@@ -858,27 +848,33 @@ Starfi byggingarstjóri ekki í samræmi við samkomulag hans við leyfisveitand
 
 - Þættir er varða eldvarnir sem verða huldir þannig að úttekt þeirra sé ekki framkvæmanleg við öryggis- eða lokaúttekt.
 
-3.7.6. gr. Vanræksla og önnur sambærileg háttsemi.
+3.7.5. gr. Vanræksla og önnur sambærileg háttsemi.
 
-Komi við úttekt í ljós vanræksla byggingarstjóra og/eða iðnmeistara eða háttsemi af þeirra hálfu sem fer í bága við ákvæði laga um mannvirki og reglugerð þessarar ber leyfisveitanda að skrá málsatvik og feril málsins í gagnasafn Mannvirkjastofnunar. Leyfisveitanda ber að tilkynna Mannvirkjastofnun formlega um slík brot. Áður en tilkynning er send Mannvirkjastofnun ásamt gögnum málsins skal byggingarfulltrúi gefa viðkomandi byggingarstjóra eða iðnmeistara kost á að koma að sínum sjónarmiðum og athugasemdum.
+Komi við úttekt í ljós vanræksla byggingarstjóra og/eða iðnmeistara eða háttsemi af þeirra hálfu sem fer í bága við ákvæði laga um mannvirki og reglugerð þessarar ber leyfisveitanda að skrá málsatvik og feril málsins í gagnasafn Mannvirkjastofnunar. Leyfisveitanda ber að tilkynna Mannvirkjastofnun formlega um slík brot. Áður en tilkynning er send Mannvirkjastofnun ásamt gögnum málsins skal byggingarfulltrúi gefa viðkomandi byggingarstjóra eða iðnmeistara kost á að koma að sínum sjónarmiðum og athugasemdum. Mannvirkjastofnun getur einnig að eigin frumkvæði tekið til athugunar, t.d. á grundvelli skráninga í gagnasafn stofnunarinnar eða ytri kvartana, hvort byggingarstjóri og/eða iðnmeistari hafi vanrækt hlutverk sitt skv. reglugerð þessari.
 
-Mannvirkjastofnun ber í kjölfar tilkynninga skv. 1. mgr. að yfirfara öll málsatvik og getur eftir atvikum áminnt viðkomandi aðila eða svipt hann starfsleyfi eða löggildingu eftir því sem við á í samræmi við ákvæði 57. gr. laga um mannvirki.
+Mannvirkjastofnun ber í kjölfar tilkynninga eða skráninga skv. 1. mgr. að yfirfara öll málsatvik og getur eftir atvikum áminnt viðkomandi aðila eða svipt hann starfsleyfi eða löggildingu eftir því sem við á í samræmi við ákvæði 57. gr. laga um mannvirki.
+
+Mannvirkjastofnun setur leiðbeiningar um nánari framkvæmd þessa ákvæðis.
 
 3.8. KAFLI Öryggisúttekt.
 
 3.8.1. gr. Framkvæmd öryggisúttektar.
 
-Þegar mannvirki er tekið í notkun skal gerð úttekt á öryggi þess og hollustuháttum. Óheimilt er að flytja inn í mannvirki eða taka það í notkun nema það uppfylli öryggis- og hollustukröfur laga um mannvirki og reglugerða sem settar eru samkvæmt þeim og leyfisveitandi hafi gefið út vottorð um öryggisúttekt. Heimilt er að gera samtímis öryggis- og lokaúttekt.
+Þegar mannvirki er tekið í notkun skal gerð úttekt á öryggi þess og hollustuháttum í samræmi við ákvæði skoðunarhandbókar og skoðunarlista. Óheimilt er að flytja inn í mannvirki eða taka það í notkun nema það uppfylli öryggis- og hollustukröfur laga um mannvirki og reglugerða sem settar eru samkvæmt þeim og leyfisveitandi hafi gefið út vottorð um öryggisúttekt. Heimilt er að gera samtímis öryggis- og lokaúttekt.
+
+Framkvæmi skoðunarstofa öryggisúttekt skal heimild leyfisveitanda til úttektarinnar liggja fyrir áður en hún fer fram.
 
 Byggingarstjóri skal fyrir hönd eiganda mannvirkis óska eftir öryggisúttekt áður en það er tekið í notkun. Einnig getur eigandi mannvirkis óskað eftir öryggisúttekt. Hafi byggingarstjóri vanrækt að óska eftir öryggisúttekt áður en mannvirki er tekið í notkun skal leyfisveitandi boða til slíkrar úttektar þegar honum er kunnugt um að notkun sé hafin og skal hann tilkynna það Mannvirkjastofnun.
 
-Byggingarstjóri eða eigandi sem óskar eftir öryggisúttekt skal tilgreina ástand mannvirkis, þ.e. hve langt verk er komið. Sé óskað öryggisúttektar vegna hluta mannvirkis skal tilgreint við hvaða hluta er átt og skal þá ástandi þess hluta lýst og jafnframt gerð almennt grein fyrir ástandi annarra hluta mannvirkisins.
+Byggingarstjóri eða eigandi sem óskar eftir öryggisúttekt skal tilgreina. hve langt verk er komið. Sé óskað öryggisúttektar vegna hluta mannvirkis skal tilgreint við hvaða hluta er átt og skal þá ástandi þess hluta lýst og jafnframt gerð almennt grein fyrir ástandi annarra hluta mannvirkisins.
 
-Fyrirhuguð starfsemi í viðkomandi mannvirki skal tilgreind við öryggisúttekt og ber leyfisveitanda að gera kröfu um að uppfylltar séu öryggis- og hollustuháttakröfur í samræmi við fyrirhugaða starfsemi. Eigandi ber ábyrgð á og hefur það hlutverk að rökstyðja að allar slíkar kröfur séu uppfylltar, komi þær ekki óumdeilanlega fram á samþykktum uppdráttum.
+Fyrirhuguð starfsemi í viðkomandi mannvirki skal tilgreind við öryggisúttekt og skulu öryggis- og hollustuháttakröfur uppfylltar í samræmi við fyrirhugaða starfsemi. Eigandi ber ábyrgð á og hefur það hlutverk að rökstyðja að allar slíkar kröfur séu uppfylltar, komi þær ekki óumdeilanlega fram á samþykktum uppdráttum.
 
 Viðstaddir öryggisúttekt skulu auk eftirlitsaðila og byggingarstjóra vera fulltrúi slökkviliðs og þeir iðnmeistarar og hönnuðir sem þess óska eða byggingarstjóri eða úttektarmaður hefur boðað. Leyfisveitanda er heimilt að óska eftir að fulltrúi heilbrigðiseftirlits, Vinnueftirlits ríkisins eða annarra hollustu- eða öryggisstofnana sé viðstaddur eða að hann hafi staðfest skriflega að mannvirkið uppfylli þeirra kröfur, þegar starfsemin varðar slíka þætti.
 
-Þar sem við á að mati leyfisveitanda ber byggingarstjóra að afhenda eftirfarandi gögn við öryggisúttekt:
+3.8.2. gr. Gögn vegna öryggisúttektar.
+
+Þar sem við á að mati leyfisveitanda ber byggingarstjóra að afhenda leyfisveitanda eftirfarandi gögn þegar sótt er um heimild til öryggisúttektar:
 
 - Staðfestingu Mannvirkjastofnunar á því að rafvirkjameistari hafi tilkynnt um að raforkuvirki þess hluta mannvirkisins sem tekinn er í notkun sé tilbúið til úttektar.
 
@@ -894,13 +890,17 @@ Viðstaddir öryggisúttekt skulu auk eftirlitsaðila og byggingarstjóra vera f
 
 - Vottorð um að aðalskoðun leiksvæðis og leikvallatækja hafi farið fram, þ.e. í þeim tilvikum sem byggingarleyfi nær til leiksvæðis og það er skoðunarskylt á grundvelli reglugerðar um öryggi leikvallatækja og leiksvæða og eftirlit með þeim.
 
+3.8.3. gr. Niðurstaða öryggisúttektar.
+
+Séu gerðar athugasemdir í skoðunarskýrslu skal byggingarstjóri sjá til þess að bætt sé úr og úttekt endurtekin. Í skoðunarhandbók er tilgreint í hvaða tilvikum og með hvaða skilyrðum byggingarstjóra er heimilað að láta leiðrétta minniháttar frávik án kröfu um að öryggisúttekt sé endurtekin.
+
 Leyfisveitanda er heimilt að krefjast bráðabirgðaráðstafana vegna öryggismála sé þeim áfátt.
 
-3.8.2. gr. Vottorð um öryggisúttekt.
+3.8.4. gr. Vottorð um öryggisúttekt.
 
-Leyfisveitandi skal að lokinni öryggisúttekt afhenda eiganda eða byggingarstjóra undirritað vottorð um að úttekt hafi farið fram. Vottorðið skal dagsett og skal þar koma fram til hvaða mannvirkis eða hluta þess öryggisúttektin hafi tekið. Þar skal ástandi mannvirkis lýst í aðalatriðum og ástandi þess hluta sem fjallað var um og einnig tilgreind sú starfsemi sem fyrirhuguð er í mannvirkinu eða eftir atvikum þeim hluta sem úttektin tók til.
+Leyfisveitandi skal að lokinni öryggisúttekt gefa út undirritað vottorð um að úttekt hafi farið fram. Vottorðið skal dagsett og skal þar koma fram til hvaða mannvirkis eða hluta þess öryggisúttektin hafi tekið. Skoðunarskýrsla skal fylgja vottorði um öryggisúttekt.
 
-Leyfisveitanda er heimilt að skrá í vottorð um öryggisúttekt alla fyrirvara og athugasemdir sem hann telur þörf á að fram komi vegna úttektarinnar. Taki úttekt til hluta mannvirkis skal hann skrá athugasemd um að ekki sé heimilt að taka aðra hluta þess í notkun nema að undangenginni öryggisúttekt.
+Leyfisveitanda er heimilt að skrá í vottorð um öryggisúttekt athugasemdir sem hann telur þörf á að fram komi vegna úttektarinnar. Í skoðunarhandbók er tilgreint í hvaða tilvikum og með hvaða skilyrðum leyfisveitanda er heimilt að samþykkja öryggisúttekt með athugasemdum. Taki úttekt til hluta mannvirkis skal skrá athugasemd um að ekki sé heimilt að taka aðra hluta þess í notkun nema að undangenginni öryggisúttekt.
 
 Á vottorði vegna öryggisúttektar skal tilgreina áætlaðan tíma fyrir lokaúttekt, þó ekki meira en þrjú ár frá öryggisúttekt.
 
@@ -908,7 +908,9 @@ Leyfisveitanda er heimilt að skrá í vottorð um öryggisúttekt alla fyrirvar
 
 3.9.1. gr. Framkvæmd lokaúttektar.
 
-Þegar mannvirkjagerð er lokið og innan þriggja ára frá því að mannvirki var tekið í notkun og öryggisúttekt fór fram skal gera lokaúttekt á því.
+Þegar mannvirkjagerð er lokið og innan þriggja ára frá því að mannvirki var tekið í notkun og öryggisúttekt fór fram skal gera lokaúttekt á því í samræmi við ákvæði skoðunarhandbókar og skoðunarlista.
+
+Framkvæmi skoðunarstofa lokaúttekt skal heimild leyfisveitanda til úttektarinnar liggja fyrir áður en hún fer fram.
 
 Byggingarstjóri skal fyrir hönd eiganda mannvirkis óska eftir lokaúttekt. Einnig getur eigandi mannvirkis óskað eftir að lokaúttekt sé gerð. Hafi byggingarstjóri vanrækt að óska eftir lokaúttekt innan þeirra tímamarka sem fram koma í 1. mgr. skal leyfisveitandi boða til slíkrar úttektar og skal hann tilkynna það Mannvirkjastofnun. Viðstaddir lokaúttekt skulu auk eftirlitsaðila vera byggingarstjóri og fulltrúi slökkviliðs.
 
@@ -916,15 +918,9 @@ Byggingarstjóri skal tilkynna iðnmeisturum og hönnuðum mannvirkis um lokaút
 
 Við lokaúttekt skal gerð úttekt á því hvort mannvirki uppfylli ákvæði laga um mannvirki, reglugerða sem settar eru samkvæmt þeim og hvort byggt hefur verið í samræmi við samþykkt hönnunargögn.
 
-Sé mannvirki ekki fullgert við lokaúttekt, ef það uppfyllir ekki að öllu leyti ákvæði reglugerðar þessarar eða er ekki að öllu leyti í samræmi við samþykkt hönnunargögn getur leyfisveitandi gefið út vottorð um lokaúttektina með athugasemdum. Ekki mega þó vera ófullgerðir verkþættir sem varða öryggis- og hollustukröfur né verkþættir sem háðir eru áfangaúttekt. Leyfisveitandi getur synjað um útgáfu vottorðs um lokaúttekt ef hann telur framkvæmd of skammt á veg komna.
-
-Uppfylli mannvirki ekki öryggis- eða hollustukröfur getur leyfisveitandi synjað um útgáfu vottorðs um lokaúttekt, fyrirskipað lokun mannvirkis og lagt fyrir eiganda þess að bæta úr. Skal lokaúttektarvottorð ekki gefið út fyrr en úrbætur hafa verið framkvæmdar.
-
-Þáttum sem varða aðgengi skal ávallt hafa verið lokið við gerð lokaúttektar.
-
 3.9.2. gr. Gögn vegna lokaúttektar.
 
-Við lokaúttekt ber byggingarstjóra að tryggja að samþykktir uppdrættir séu á byggingarstað. Að auki skal byggingarstjóri við lokaúttekt leggja fram eftirtalin gögn:
+Við lokaúttekt ber byggingarstjóra að tryggja að samþykktir uppdrættir séu á byggingarstað. Að auki skal byggingarstjóri þegar sótt er um lokaúttekt afhenda leyfisveitanda eftirtalin gögn:
 
 - Staðfestingu Mannvirkjastofnunar um að rafvirkjameistari hafi tilkynnt til hennar að raforkuvirki mannvirkisins sé tilbúið til úttektar.
 
@@ -946,11 +942,19 @@ Við lokaúttekt ber byggingarstjóra að tryggja að samþykktir uppdrættir s�
 
 - Uppfært yfirlit um innra eftirlit byggingarstjóra.
 
-3.9.3. gr. Vottorð um lokaúttekt.
+3.9.3. gr. Niðurstaða lokaúttektar.
+
+Séu gerðar athugasemdir í skoðunarskýrslu skal byggingarstjóri sjá til þess að bætt sé úr og úttekt endurtekin. Í skoðunarhandbók er tilgreint í hvaða tilvikum og með hvaða skilyrðum byggingarstjóra er heimilað að leiðrétta minniháttar frávik án kröfu um að lokaúttekt sé endurtekin.
+
+3.9.4. gr. Vottorð um lokaúttekt.
 
 Leyfisveitandi skal að lokinni lokaúttekt afhenda eiganda undirritað vottorð um að lokaúttekt hafi farið fram. Þar skal koma fram að lágmarki útgáfudagur vottorðs, hvenær lokaúttekt fór fram, hver framkvæmdi hana og til hvaða mannvirkis eða eftir atvikum hluta þess lokaúttekt hafi náð. Tilgreint skal auðkenni byggingarleyfis séu þau fyrir hendi, t.d. númer byggingarleyfis. Varði fleiri en eitt byggingarleyfi þessa tilteknu lokaúttekt skulu auðkenni allra viðkomandi byggingarleyfa tilgreind.
 
-Sé mannvirki ekki að fullu lokið skal niðurstaða úttektar tilgreind í vottorði um lokaúttekt ásamt athugasemdum.
+Sé mannvirki ekki fullgert við lokaúttekt, ef það uppfyllir ekki að öllu leyti ákvæði reglugerðar þessarar eða er ekki að öllu leyti í samræmi við samþykkt hönnunargögn getur leyfisveitandi gefið út vottorð um lokaúttektina með athugasemdum. Ekki mega þó vera ófullgerðir verkþættir sem varða öryggis- og hollustukröfur né verkþættir sem háðir eru áfangaúttekt. Í skoðunarhandbók er tilgreint í hvaða tilvikum og með hvaða skilyrðum leyfisveitanda er heimilt að samþykkja lokaúttekt með athugasemdum. Leyfisveitandi getur synjað um útgáfu vottorðs um lokaúttekt ef hann telur framkvæmd of skammt á veg komna.
+
+Uppfylli mannvirki ekki öryggis- eða hollustukröfur getur leyfisveitandi synjað um útgáfu vottorðs um lokaúttekt, fyrirskipað lokun mannvirkis og lagt fyrir eiganda þess að bæta úr. Skal lokaúttektarvottorð ekki gefið út fyrr en úrbætur hafa verið framkvæmdar.
+
+Þáttum sem varða aðgengi skal ávallt hafa verið lokið við gerð lokaúttektar.
 
 3.10. KAFLI Eftirlit með byggðu umhverfi.
 
