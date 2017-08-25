@@ -2,4 +2,4 @@
 
 # Reglugerð um lyfjafræðilega virk efni og flokkun þeirra að því er varðar hámarksgildi leifa í matvælum úr dýraríkinu
 
-Stjórnartíðindi B, nr. 167/2015. Texti í gildi frá 2017-06-01 (breytt með reglugerð nr. 464/2017).
+Stjórnartíðindi B, nr. 167/2015. Texti í gildi frá 2017-08-25 (breytt með reglugerð nr. 743/2017).
