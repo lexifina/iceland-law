@@ -22,8 +22,11 @@ l. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan.
 l. 82/2011 (tóku gildi 1. sept. 2011 nema brbákv. sem tók gildi 30. júní 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 17/2013 (tóku gildi 1. apríl 2013; EES-samningurinn: IX. viðauki tilskipun 2009/110/EB),
-l. 47/2013 (tóku gildi 11. apríl 2013) og
-l. 47/2015 (tóku gildi 1. jan. 2016 nema brbákv. og 22. og 23. gr. sem tóku gildi 15. júlí 2015).
+l. 47/2013 (tóku gildi 11. apríl 2013),
+l. 47/2015 (tóku gildi 1. jan. 2016 nema brbákv. og 22. og 23. gr. sem tóku gildi 15. júlí 2015),
+l. 130/2016 (tóku gildi 1. júlí 2017),
+l. 23/2017 (tóku gildi 23. maí 2017) og
+l. 24/2017 (tóku gildi 23. maí 2017; EES-samningurinn: IX. viðauki reglugerð 1093/2010, 1094/2010, 1095/2010, 1092/2010).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
