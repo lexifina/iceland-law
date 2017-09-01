@@ -2,6 +2,8 @@
 
 # Lög um kjararáð, nr. 47/2006
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 146b, Íslensk lög 1. september 2017)
+
 2006 nr. 47 14. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
