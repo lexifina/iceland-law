@@ -2,6 +2,8 @@
 
 # [Lög um fólksflutninga og farmflutninga á landi], nr. 73/2001
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 146b, Íslensk lög 1. september 2017)
+
 2001 nr. 73 31. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
