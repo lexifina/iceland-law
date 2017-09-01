@@ -30,9 +30,11 @@ l. 68/2010 (tóku gildi 24. júní 2010 nema ákvæði um lengingu lágmarksfres
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 8/2012 (tóku gildi 11. febr. 2012; EES-samningurinn: XXII. viðauki tilskipun 2009/109/EB),
 l. 132/2014 (tóku gildi 31. des. 2014),
-l. 73/2016 (tóku gildi 28. júní 2016; komu til framkvæmda skv. fyrirmælum í 74. gr.; EES-samningurinn: XXII. viðauki, tilskipun 2013/34/ESB) og
-l. 117/2016 (taka gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016).
+l. 73/2016 (tóku gildi 28. júní 2016; komu til framkvæmda skv. fyrirmælum í 74. gr.; EES-samningurinn: XXII. viðauki, tilskipun 2013/34/ESB),
+l. 117/2016 (taka gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016),
+l. 25/2017 (tóku gildi 25. maí 2017) og
+l. 26/2017 (tóku gildi 25. maí 2017).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við iðnaðar- og viðskiptaráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði.
