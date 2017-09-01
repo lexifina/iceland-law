@@ -1,11 +1,10 @@
 # Inngangur
 
-# Lög um landhelgi, efnahagslögsögu og landgrunn, nr. 41/1979
+# [Lög um landhelgi, aðlægt belti, efnahagslögsögu og landgrunn], nr. 41/1979
 
 1979 nr. 41 1. júní
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
-Tóku gildi 1. júní 1979.
+Tóku gildi 1. júní 1979. Breytt með
+l. 58/2017 (tóku gildi 21. júní 2017).
 
 I. Landhelgi.
