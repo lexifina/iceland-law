@@ -4,6 +4,7 @@
 
 2016 nr. 46 7. júní
 
-Taka gildi 1. janúar 2017.
+Tóku gildi 1. janúar 2017. Breytt með
+l. 130/2016 (tóku gildi 1. júlí 2017).
 
 ## I. kafli. Kosning ríkisendurskoðanda og hlutverk.
