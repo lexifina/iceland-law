@@ -13,7 +13,8 @@ l. 82/2004 (tóku gildi 1. júlí 2004),
 l. 47/2007 (tóku gildi 31. mars 2007),
 l. 58/2011 (tóku gildi 7. júní 2011 nema 2. mgr. d-liðar 10. gr. sem tók gildi 1. jan. 2012; EES-samningurinn: XX. viðauki tilskipun 2006/21/EB, II. viðauki tilskipun 2006/66/EB),
 l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 141/2013 (tóku gildi 1. jan. 2014) og
-l. 124/2014 (tóku gildi 1. jan. 2015 nema 3. gr. sem tók gildi 31. des. 2014 og a–d-, f–h- og j–l-liðir 1. gr. sem taka gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 11. gr.).
+l. 141/2013 (tóku gildi 1. jan. 2014),
+l. 124/2014 (tóku gildi 1. jan. 2015 nema 3. gr. sem tók gildi 31. des. 2014 og a–d-, f–h- og j–l-liðir 1. gr. sem tóku gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 11. gr.) og
+l. 65/2017 (tóku gildi 24. júní 2017 nema a-liður 4. gr. og b-liður 7. gr. sem taka gildi 1. jan. 2018; EES-samningurinn: XX. viðauki tilskipun 2012/19/ESB, reglugerð 1257/2013).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
