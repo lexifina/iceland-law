@@ -1,6 +1,6 @@
-# Reglugerð um söfnun, endurvinnslu og skilagjald á einnota drykkjarvöruumbúðir, nr. 750/2017
+# REGLUGERÐ um söfnun, endurvinnslu og skilagjald á einnota drykkjarvöruumbúðir.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0750-2017/d/2021-05-01>
-- Date: 2021-05-01 (date of the change in the Reglugerðasafn timeline for nr. 750/2017 (amend by reglugerð nr. 477/2021: Reglugerð um (1.) breytingu á reglugerð nr. 750/2017 um söfnun, endurvinnslu og skilagjald á einnota drykkjarvöruumbúðir.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 750/2017, útgefið 2017-08-25. Í gildi frá 2017-09-01.
+
+Heimild: https://island.is/stjornartidindi/nr/918a34ca-9832-4246-8228-ca14f044a4fe
+PDF: https://adverts.stjornartidindi.is/B_nr_750_2017.pdf
