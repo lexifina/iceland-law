@@ -4,8 +4,6 @@
 
 2001 nr. 76 31. maí
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. júlí 2001. EES-samningurinn: VII. viðauki tilskipun 92/51/EBE og XII. viðauki tilskipun 94/58/EB. Breytt með
 l. 31/2003 (tóku gildi 3. apríl 2003; EES-samningurinn: XVIII. viðauki tilskipun 93/104/EB, XIII. viðauki tilskipun 1999/63/EB, 1999/95/EB og 1999/130/EB),
 l. 72/2003 (tóku gildi 10. apríl 2003),
@@ -15,9 +13,10 @@ l. 39/2008 (tóku gildi 5. júní 2008; EES-samningurinn: XIII. viðauki regluge
 l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008),
 l. 139/2008 (tóku gildi 13. des. 2008),
 l. 162/2010 (tóku gildi 1. jan. 2011),
-l. 126/2011 (tóku gildi 30. sept. 2011) og
-l. 59/2013 (tóku gildi 1. júlí 2013).
+l. 126/2011 (tóku gildi 30. sept. 2011),
+l. 59/2013 (tóku gildi 1. júlí 2013) og
+l. 40/2017 (tóku gildi 17. júní 2017).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við samgöngu- og sveitarstjórnarráðherra eða samgöngu- og sveitarstjórnarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði.
