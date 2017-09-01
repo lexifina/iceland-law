@@ -38,8 +38,8 @@ l. 154/2010 (tóku gildi 30. des. 2010),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 157/2011 (tóku gildi 30. des. 2011),
 l. 46/2016 (tóku gildi 1. jan. 2017),
-l. 127/2016 (taka gildi 1. júní 2017 nema a-liður, 1. mgr. b-liðar, 1. mgr. c-liðar og f-liður 7. gr. og 9. gr. sem tóku gildi 31. des. 2016) og
-l. 130/2016 (taka gildi 1. júlí 2017).
+l. 127/2016 (tóku gildi 1. júní 2017 nema a-liður, 1. mgr. b-liðar, 1. mgr. c-liðar og f-liður 7. gr. og 9. gr. sem tóku gildi 31. des. 2016) og
+l. 130/2016 (tóku gildi 1. júlí 2017).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
