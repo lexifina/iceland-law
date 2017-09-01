@@ -50,7 +50,7 @@ l. 31/1995 (tóku gildi 1. jan. 1996),
 l. 37/1995 (tóku gildi 9. mars 1995),
 l. 42/1995 (tóku gildi 9. mars 1995),
 l. 101/1995 (tóku gildi 5. júlí 1995),
-l. 145/1995 (tóku gildi 29. des. 1995; komu til framkvæmda skv. fyrirmælum í 24. gr.),
+l. 145/1995 (tóku gildi 29. des. 1995; komu til framkvæmda skv. fyrirmælum í 24. gr., sbr. og l. 33/1996),
 l. 64/1996 (tóku gildi 1. júlí 1996),
 l. 73/1996 (tóku gildi 19. júní 1996),
 l. 90/1996 (tóku gildi 1. júlí 1997),
@@ -157,9 +157,11 @@ l. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 
 l. 54/2016 (tóku gildi 17. júní 2016 nema 1. gr. sem tók gildi 1. júlí 2016; komu til framkvæmda skv. fyrirmælum í 10. gr.),
 l. 75/2016 (tóku gildi 1. jan. 2017),
 l. 79/2016 (tóku gildi 1. júlí 2016 nema 3. og 5. gr. sem tóku gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 9. gr.),
-l. 111/2016 (taka gildi 1. júlí 2017),
-l. 112/2016 (tóku gildi 25. okt. 2016 nema 1.–5., 8., 13.–15. og 18.–19. gr. sem tóku gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 21. gr.) og
-l. 126/2016 (tóku gildi 1. jan. 2017 nema 1., 2., c-liður 8., 9., 18., r-liður 19., 20., 22.–24., 28., 29., 41., 58., 60. og 61. gr. sem tóku gildi 31. des. 2016, s-liður 19. gr. sem tekur gildi 1. apríl 2017 og 10. gr. sem tekur gildi 1. sept. 2017; komu til framkvæmda skv. fyrirmælum í 62. gr.).
+l. 111/2016 (tóku gildi 1. júlí 2017),
+l. 112/2016 (tóku gildi 25. okt. 2016 nema 1.–5., 8., 13.–15. og 18.–19. gr. sem tóku gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 21. gr.),
+l. 126/2016 (tóku gildi 1. jan. 2017 nema 1., 2., c-liður 8., 9., 18., r-liður 19., 20., 22.–24., 28., 29., 41., 58., 60. og 61. gr. sem tóku gildi 31. des. 2016, s-liður 19. gr. sem tók gildi 1. apríl 2017 og 10. gr. sem tók gildi 1. sept. 2017; komu til framkvæmda skv. fyrirmælum í 62. gr.),
+l. 59/2017 (tóku gildi 21. júní 2017 nema 4., 9.–11., 16. og 18.–25. gr. sem tóku gildi 1. jan. 2017 og b- og c-liður 2. gr., 3. og 6. gr. sem taka gildi 1. jan. 2018; komu til framkvæmda skv. fyrirmælum í 26. gr.) og
+l. 63/2017 (tóku gildi 1. júlí 2017 nema 6. gr. sem tók gildi 22. júní 2017).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
