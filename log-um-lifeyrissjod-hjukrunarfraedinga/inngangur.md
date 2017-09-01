@@ -20,6 +20,6 @@ l. 62/2007 (tóku gildi 4. apríl 2007),
 l. 48/2010 (tóku gildi 11. júní 2010),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 46/2016 (tóku gildi 1. jan. 2017) og
-l. 130/2016 (taka gildi 1. júlí 2017).
+l. 130/2016 (tóku gildi 1. júlí 2017).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
