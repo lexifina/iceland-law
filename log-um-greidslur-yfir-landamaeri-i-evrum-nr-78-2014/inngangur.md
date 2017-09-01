@@ -4,6 +4,5 @@
 
 2014 nr. 78 28. maí
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
-Tóku gildi 12. júní 2014.
+Tóku gildi 12. júní 2014. Breytt með
+l. 118/2016 (tóku gildi 1. apríl 2017).
