@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um leyfi til að stunda farþegaflutninga og farmflutninga á landi.
+# Reglugerð um leyfi til að stunda farþegaflutninga og farmflutninga á landi
 
-Stjórnartíðindi B, nr. 474/2017, útgefið 2017-05-31.
+Stjórnartíðindi B, nr. 474/2017. Texti í gildi frá 2017-09-02 (breytt með reglugerð nr. 777/2017).
