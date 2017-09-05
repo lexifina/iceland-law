@@ -1,6 +1,6 @@
-# Reglugerð um Framkvæmdasjóð ferðamannastaða, nr. 782/2017
+# REGLUGERÐ um Framkvæmdasjóð ferðamannastaða.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0782-2017/d/2021-01-29>
-- Date: 2021-01-29 (date of the change in the Reglugerðasafn timeline for nr. 782/2017 (amend by reglugerð nr. 57/2021: Reglugerð um breytingu á reglugerð um Framkvæmdasjóð ferðamannastaða, nr. 782/2017, með síðari breytingum.))
-- Text layer: html
-- Units: 17
+Stjórnartíðindi, B deild, nr. 782/2017, útgefið 2017-09-05. Í gildi frá 2017-09-05.
+
+Heimild: https://island.is/stjornartidindi/nr/3da23511-e024-455d-90d9-a7b176bf334a
+PDF: https://adverts.stjornartidindi.is/B_nr_782_2017.pdf
