@@ -1,6 +1,6 @@
-# Reglugerð um för yfir landamæri, nr. 866/2017
+# REGLUGERÐ um för yfir landamæri.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0866-2017/d/2024-03-20>
-- Date: 2024-03-20 (date of the change in the Reglugerðasafn timeline for nr. 866/2017 (amend by reglugerð nr. 335/2024: Reglugerð um breytingu á reglugerð um för yfir landamæri, nr. 866/2017.))
-- Text layer: html
-- Units: 36
+Stjórnartíðindi, B deild, nr. 866/2017, útgefið 2017-10-11. Í gildi frá 2017-10-11.
+
+Heimild: https://island.is/stjornartidindi/nr/8745cfe7-ea91-4c69-ae32-2b666cbc884f
+PDF: https://adverts.stjornartidindi.is/B_nr_866_2017.pdf
