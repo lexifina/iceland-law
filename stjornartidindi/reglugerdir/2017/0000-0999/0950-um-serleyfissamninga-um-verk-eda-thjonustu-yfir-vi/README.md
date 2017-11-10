@@ -1,6 +1,6 @@
-# Reglugerð um sérleyfissamninga um verk eða þjónustu yfir viðmiðunarfjárhæðum Evrópska efnahagssvæðisins, nr. 950/2017
+# REGLUGERÐ um sérleyfissamninga um verk eða þjónustu yfir viðmiðunarfjárhæðum Evrópska efnahagssvæðisins.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0950-2017/d/2024-03-06>
-- Date: 2024-03-06 (date of the change in the Reglugerðasafn timeline for nr. 950/2017 (amend by reglugerð nr. 288/2024: Reglugerð um breytingu á reglugerð nr. 950/2017, um sérleyfissamninga um verk eða þjónustu yfir viðmiðunarfjárhæðum Evrópska efnahagssvæðisins.))
-- Text layer: html
-- Units: 47
+Stjórnartíðindi, B deild, nr. 950/2017, útgefið 2017-11-10. Í gildi frá 2017-11-10.
+
+Heimild: https://island.is/stjornartidindi/nr/87d3ae35-8fea-410a-af7d-0ae02d674502
+PDF: https://adverts.stjornartidindi.is/B_nr_950_2017.pdf
