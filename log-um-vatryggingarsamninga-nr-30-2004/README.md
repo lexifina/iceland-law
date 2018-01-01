@@ -1,6 +1,6 @@
 # Lög um vátryggingarsamninga, nr. 30/2004
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20160404174021 of http://www.althingi.is/lagasafn/zip/144b/allt.zip (the Lagasafn edition 144b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/144b/2004030.html>
-- Date: 2015-09-15 (Lagasafn útgáfa 144b, 'Íslensk lög 15. september 2015' (15 September 2015): the edition's own currency date; the act itself took effect 1. janúar 2006)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320074443 of https://www.althingi.is/lagasafn/zip/148a/allt.zip (the Lagasafn edition 148a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/148a/2004030.html>
+- Date: 2018-01-01 (Lagasafn útgáfa 148a, 'Íslensk lög 1. janúar 2018' (1 January 2018): the edition's own currency date; the act itself took effect 1. janúar 2006)
 - Text layer: html
 - Units: 147
