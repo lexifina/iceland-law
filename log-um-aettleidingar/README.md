@@ -1,6 +1,6 @@
 # Lög um ættleiðingar, nr. 130/1999
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029045008 of http://www.althingi.is/lagasafn/zip/141a/allt.zip (the Lagasafn edition 141a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/141a/1999130.html>
-- Date: 2013-01-14 (Lagasafn útgáfa 141a, 'Íslensk lög 14. janúar 2013' (14 January 2013): the edition's own currency date; the act itself took effect 11. júlí 2000)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320074443 of https://www.althingi.is/lagasafn/zip/148a/allt.zip (the Lagasafn edition 148a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/148a/1999130.html>
+- Date: 2018-01-01 (Lagasafn útgáfa 148a, 'Íslensk lög 1. janúar 2018' (1 January 2018): the edition's own currency date; the act itself took effect 11. júlí 2000)
 - Text layer: html
 - Units: 43
