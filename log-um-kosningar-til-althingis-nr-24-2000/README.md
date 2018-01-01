@@ -1,6 +1,6 @@
 # Lög um kosningar til Alþingis, nr. 24/2000
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045846 of http://www.althingi.is/lagasafn/zip/147/allt.zip (the Lagasafn edition 147 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/147/2000024.html>
-- Date: 2017-11-01 (Lagasafn útgáfa 147, 'Íslensk lög 1. nóvember 2017' (1 November 2017): the edition's own currency date; the act itself took effect 19. maí 2000)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320074443 of https://www.althingi.is/lagasafn/zip/148a/allt.zip (the Lagasafn edition 148a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/148a/2000024.html>
+- Date: 2018-01-01 (Lagasafn útgáfa 148a, 'Íslensk lög 1. janúar 2018' (1 January 2018): the edition's own currency date; the act itself took effect 19. maí 2000)
 - Text layer: html
 - Units: 130
