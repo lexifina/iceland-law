@@ -31,7 +31,7 @@ l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 8/2012 (tóku gildi 11. febr. 2012; EES-samningurinn: XXII. viðauki tilskipun 2009/109/EB),
 l. 132/2014 (tóku gildi 31. des. 2014),
 l. 73/2016 (tóku gildi 28. júní 2016; komu til framkvæmda skv. fyrirmælum í 74. gr.; EES-samningurinn: XXII. viðauki, tilskipun 2013/34/ESB),
-l. 117/2016 (taka gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016),
+l. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016),
 l. 25/2017 (tóku gildi 25. maí 2017) og
 l. 26/2017 (tóku gildi 25. maí 2017).
 
