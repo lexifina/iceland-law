@@ -2,6 +2,8 @@
 
 # Lög um dómstóla, nr. 15/1998
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 148a, Íslensk lög 1. janúar 2018)
+
 1998 nr. 15 25. mars
 
 Tóku gildi 1. júlí 1998, sjá þó 35. gr. Breytt með
