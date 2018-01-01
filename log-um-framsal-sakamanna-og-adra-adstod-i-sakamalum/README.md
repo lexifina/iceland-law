@@ -1,6 +1,6 @@
 # Lög um framsal sakamanna og aðra aðstoð í sakamálum, nr. 13/1984
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20170701163331 of http://www.althingi.is/lagasafn/zip/145b/allt.zip (the Lagasafn edition 145b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/145b/1984013.html>
-- Date: 2016-11-01 (Lagasafn útgáfa 145b, 'Íslensk lög 1. nóvember 2016' (1 November 2016): the edition's own currency date; the act itself took effect 1. júlí 1984)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320074443 of https://www.althingi.is/lagasafn/zip/148a/allt.zip (the Lagasafn edition 148a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/148a/1984013.html>
+- Date: 2018-01-01 (Lagasafn útgáfa 148a, 'Íslensk lög 1. janúar 2018' (1 January 2018): the edition's own currency date; the act itself took effect 1. júlí 1984)
 - Text layer: html
 - Units: 28
