@@ -25,7 +25,7 @@ l. 39/2003 (tóku gildi 3. apríl 2003),
 l. 72/2003 (tóku gildi 10. apríl 2003),
 l. 18/2006 (tóku gildi 1. jan. 2007; EES-samningurinn: XXII. viðauki tilskipun 68/151/EBE),
 l. 88/2006 (tóku gildi 30. júní 2006),
-l. 89/2006 (tóku gildi 1. okt. 2006; EES-samningurinn: tilmæli 2004/913/EBE),
+l. 89/2006 (tóku gildi 1. okt. 2006; EES-samningurinn: tilmæli 2004/913/EB),
 l. 90/2006 (tóku gildi 30. júní 2006),
 l. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006),
 l. 54/2007 (tóku gildi 3. apríl 2007; EES-samningurinn: XXII. viðauki tilskipun 2005/56/EB),
@@ -44,7 +44,7 @@ l. 8/2012 (tóku gildi 11. febr. 2012; EES-samningurinn: XXII. viðauki tilskipu
 l. 51/2013 (tóku gildi 12. apríl 2013),
 l. 132/2014 (tóku gildi 31. des. 2014),
 l. 73/2016 (tóku gildi 28. júní 2016; komu til framkvæmda skv. fyrirmælum í 74. gr.; EES-samningurinn: XXII. viðauki, tilskipun 2013/34/ESB),
-l. 117/2016 (taka gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016),
+l. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016),
 l. 130/2016 (tóku gildi 1. júlí 2017),
 l. 25/2017 (tóku gildi 25. maí 2017) og
 l. 26/2017 (tóku gildi 25. maí 2017).
