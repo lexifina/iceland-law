@@ -7,9 +7,11 @@
 Tóku gildi 18. mars 2008. Breytt með
 l. 162/2010 (tóku gildi 1. jan. 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 62/2014 (tóku gildi 4. júní 2014; EES-samningurinn: XVIII. viðauki tilskipun 2006/54/EB, 2010/41/ESB) og
-l. 79/2015 (tóku gildi 1. sept. 2015; EES-samningurinn: XVIII. viðauki tilskipun 2004/113/EB).
+l. 62/2014 (tóku gildi 4. júní 2014; EES-samningurinn: XVIII. viðauki tilskipun 2006/54/EB, 2010/41/ESB),
+l. 79/2015 (tóku gildi 1. sept. 2015; EES-samningurinn: XVIII. viðauki tilskipun 2004/113/EB),
+l. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016) og
+l. 56/2017 (tóku gildi 1. jan. 2018).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og jafnréttismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Markmið og orðskýringar.
