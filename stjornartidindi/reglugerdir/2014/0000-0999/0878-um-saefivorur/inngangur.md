@@ -2,4 +2,4 @@
 
 # Reglugerð um sæfivörur
 
-Stjórnartíðindi B, nr. 878/2014. Texti í gildi frá 2017-12-01 (breytt með reglugerð nr. 1054/2017).
+Stjórnartíðindi B, nr. 878/2014. Texti í gildi frá 2018-03-14 (breytt með reglugerð nr. 265/2018).
