@@ -1,6 +1,6 @@
-# Reglugerð um velferð lagardýra, varnir gegn sjúkdómum og heilbrigðiseftirlit með eldisstöðvum, nr. 300/2018
+# REGLUGERÐ um velferð lagardýra, varnir gegn sjúkdómum og heilbrigðiseftirlit með eldisstöðvum.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0300-2018/d/2021-12-18>
-- Date: 2021-12-18 (date of the change in the Reglugerðasafn timeline for nr. 300/2018 (amend by reglugerð nr. 1447/2021: Reglugerð um (2.) breytingu á reglugerð nr. 300/2018 um velferð lagardýra, varnir gegn sjúkdómum og heilbrigðiseftirlit með eldisstöðvum.))
-- Text layer: html
-- Units: 23
+Stjórnartíðindi, B deild, nr. 300/2018, útgefið 2018-03-23. Í gildi frá 2018-03-23.
+
+Heimild: https://island.is/stjornartidindi/nr/f425ee65-bdb0-4fd5-89cf-3e33654ee8d9
+PDF: https://adverts.stjornartidindi.is/B_nr_300_2018.pdf
