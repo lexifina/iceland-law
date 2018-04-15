@@ -1,5 +1,7 @@
 # Lög um stofnun hlutafélags um Hitaveitu Suðurnesja, nr. 10/2001
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 148b, Íslensk lög 15. apríl 2018)
+
 2001 nr. 10 19. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
