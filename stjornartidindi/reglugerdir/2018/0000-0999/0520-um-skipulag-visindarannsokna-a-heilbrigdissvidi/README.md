@@ -1,6 +1,6 @@
-# Reglugerð um skipulag vísindarannsókna á heilbrigðissviði, nr. 520/2018
+# REGLUGERÐ um skipulag vísindarannsókna á heilbrigðissviði.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0520-2018/d/2024-04-18>
-- Date: 2024-04-18 (date of the change in the Reglugerðasafn timeline for nr. 520/2018 (amend by reglugerð nr. 471/2024: Reglugerð um (2.) breytingu á reglugerð nr. 520/2018, um skipulag vísindarannsókna á heilbrigðissviði.))
-- Text layer: html
-- Units: 17
+Stjórnartíðindi, B deild, nr. 520/2018, útgefið 2018-05-25. Í gildi frá 2018-05-25.
+
+Heimild: https://island.is/stjornartidindi/nr/f6eae74c-1d58-44d3-9aa9-aa2df07a1e31
+PDF: https://adverts.stjornartidindi.is/B_nr_520_2018.pdf
