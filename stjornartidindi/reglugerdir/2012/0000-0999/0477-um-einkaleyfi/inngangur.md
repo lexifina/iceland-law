@@ -2,6 +2,6 @@
 
 # Reglugerð um einkaleyfi
 
-Stjórnartíðindi B, nr. 477/2012. Texti í gildi frá 2013-10-26 (breytt með reglugerð nr. 938/2013).
+Stjórnartíðindi B, nr. 477/2012. Texti í gildi frá 2018-07-01 (breytt með reglugerð nr. 655/2018).
 
 I. KAFLI Gildissvið og orðskýringar.
