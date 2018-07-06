@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2017-08-12 (breytt með reglugerð nr. 722/2017).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2018-07-06 (breytt með reglugerð nr. 669/2018).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -188,7 +188,7 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Sorpskýli: Skýli á lóð ætlað fyrir sorpílát.
 
-- Smáhýsi: Skýli sem almennt er ætlað til geymslu garðáhalda o.þ.h. og er ekki ætlað til íveru. Smáhýsi er ekki upphitað og í því eru hvorki raflagnir né vatnslagnir. Hámarksstærð þess er 15 m².
+- Smáhýsi: Skýli sem almennt er ætlað til geymslu garðáhalda o.þ.h. og er ekki ætlað til íveru. Smáhýsi er ekki upphitað. Hámarksstærð þess er 15 m².
 
 - Starfsmannabúðir: Færanlegt húsnæði sem ætlað er til svefns, matar, daglegrar dvalar, vinnu eða samkomuhalds starfsfólks til skamms tíma í senn vegna atvinnustarfsemi.
 
@@ -876,7 +876,7 @@ Viðstaddir öryggisúttekt skulu auk eftirlitsaðila og byggingarstjóra vera f
 
 Þar sem við á að mati leyfisveitanda ber byggingarstjóra að afhenda leyfisveitanda eftirfarandi gögn þegar sótt er um heimild til öryggisúttektar:
 
-- Staðfestingu Mannvirkjastofnunar á því að rafvirkjameistari hafi tilkynnt um að raforkuvirki þess hluta mannvirkisins sem tekinn er í notkun sé tilbúið til úttektar.
+- Staðfestingu rafvirkjameistara um að raforkuvirki þess hluta mannvirkisins sem tekinn er í notkun sé tilbúið til úttektar.
 
 - Yfirlýsingu rafvirkjameistara um að brunaviðvörunarkerfi vegna þess hluta mannvirkis sem tekinn er í notkun sé fullbúið og þjónustusamningur vegna rekstrar þess hafi verið gerður. Einnig að útljós, neyðarlýsing, reykræsing o.þ.h. séu frágengin og skrifleg staðfesting iðnmeistara liggi fyrir um að virkni búnaðarins hafi verið prófuð. Jafnframt skal fylgja staðfesting brunahönnuðar á því að gerðar hafi verið ráðstafanir þannig að tryggt sé fullnægjandi öryggi vegna þess hluta mannvirkisins sem ófrágenginn er.
 
@@ -922,7 +922,7 @@ Við lokaúttekt skal gerð úttekt á því hvort mannvirki uppfylli ákvæði 
 
 Við lokaúttekt ber byggingarstjóra að tryggja að samþykktir uppdrættir séu á byggingarstað. Að auki skal byggingarstjóri þegar sótt er um lokaúttekt afhenda leyfisveitanda eftirtalin gögn:
 
-- Staðfestingu Mannvirkjastofnunar um að rafvirkjameistari hafi tilkynnt til hennar að raforkuvirki mannvirkisins sé tilbúið til úttektar.
+- Staðfestingu rafvirkjameistara um að raforkuvirki mannvirkisins sé tilbúið til úttektar.
 
 - Yfirlýsingu rafvirkjameistara um að brunaviðvörunarkerfi sé fullbúið og þjónustusamningur vegna rekstrar kerfisins hafi verið gerður.
 
@@ -2131,6 +2131,8 @@ Sérgeymslur skulu ekki vera sameiginlegar þvottaherbergjum/-aðstöðu íbúð
 
 Í hverri íbúð skulu vera reykskynjari og slökkvitæki.
 
+Í nýbyggingum og við endurbyggingu skal gert ráð fyrir tengibúnaði vegna hleðslu rafbíla við hvert bílastæði.
+
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.7.2. gr. Lofthæð og birtuskilyrði.
@@ -2230,6 +2232,10 @@ Kröfur til íbúðarhúsa ná einnig til bygginga sem ætlaðar eru til annarra
 Í byggingum sem falla undir þennan hluta reglugerðarinnar skal í hverjum eignarhluta séð fyrir fullnægjandi fjölda snyrtinga og ræstiklefa.
 
 Flutningaleiðir fyrir aðföng og úrgang innan og við byggingar sem falla undir þennan kafla skulu vera vel skipulagðar með greiðan aðgang að sorpgeymslu eða sorpgámum.
+
+Við hönnun slíkra bygginga og við endurbyggingu skal í hönnunargögnum gerð grein fyrir fjölda bílastæða þar sem hleðsla rafbíla er möguleg.
+
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.8.2. gr. Lofthæð og birtuskilyrði.
 
@@ -2899,7 +2905,7 @@ Glerjaðir gluggar skulu slagregnsprófaðir samkvæmt ÍST EN 1027. Gluggi skal
 
 8.3.1. gr. Almennt.
 
-Sement, steinsteypa og steinsteypuvirki skulu uppfylla ákvæði laga um byggingarvörur íslenskra þolhönnunarstaðla, sbr. 8.2.1. gr. og staðlanna ÍST EN 197-1, ÍST EN 12620 og ÍST EN 206-1 auk ákvæða um niðurlögn steypu í staðlinum ÍST EN 13670.
+Sement, steinsteypa og steinsteypuvirki skulu uppfylla ákvæði laga um byggingarvörur, íslenskra þolhönnunarstaðla, sbr. 8.2.1. gr. og staðlanna ÍST EN 197-1, ÍST EN 12620, ÍST EN 206 og ÍST EN 13670.
 
 8.3.2. gr. Gæðamat.
 
@@ -5266,7 +5272,7 @@ Um brunaviðvörunarkerfi gilda ákvæði ÍST EN 54 og leiðbeiningar Mannvirkj
 
 Inntakskassar fjarskiptalagna, rafrænna gagnaveitna og tengikassar sem tilheyra fleiri en einni íbúð eða starfsstöð skulu vera staðsettir í sameign. Kassarnir skulu annaðhvort innsiglaðir eða læstir. Um fjarskiptalagnir gilda ákvæði reglugerðar um leynd og vernd fjarskipta.
 
-Við hönnun raflagna í íbúðarhúsum skal stuðst við staðalinn ÍST 150 Raf- og fjarskiptalagnir fyrir íbúðarhúsnæði – Gerð, staðsetning og fjöldi tengistaða.
+Við hönnun raflagna í íbúðarhúsum skal stuðst við staðlana ÍST 150 og ÍST 151.
 
 Óheimilt er að nota loftræsilagnir sem lagnaleiðir fyrir raflagnir.
 
@@ -5338,7 +5344,7 @@ Um kröfur til eldvarna í fólkslyftum og fólks- og vörulyftum bygginga gilda
 
 Lyftugöng í byggingum skal loftræsa þannig að flatarmál sjálfsogandi loftrásar sé að lágmarki 1% af flatarmáli lyftuganga. Óheimilt er að tengja loftrás frá lyftu við önnur loftræsikerfi í húsinu eða leggja aðrar lagnir í lyftugöng en þær sem tilheyra lyftunni, sbr. reglugerð um fólkslyftur og fólks- og vörulyftur.
 
-Vélarrými lyftu í byggingu skal eingöngu vera fyrir vélbúnað lyftunnar sbr. reglugerð um fólkslyftur og fólks- og vörulyftur. Greiður aðgangur skal vera að klefa fyrir lyftuvél hvort sem hann er í þaki eða kjallara.
+Vélarrými lyftu í byggingu skal eingöngu vera fyrir vélbúnað lyftunnar sbr. reglugerð umreglugerð um lyftur og öryggisíhluti fyrir lyftur.. Greiður aðgangur skal vera að klefa fyrir lyftuvél hvort sem hann er í þaki eða kjallara.
 
 14.12. KAFLI Rennistigar, sjálfvirkir hurða- og gluggaopnarar og annar tæknibúnaður.
 
