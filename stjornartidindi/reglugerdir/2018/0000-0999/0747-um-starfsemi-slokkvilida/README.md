@@ -1,6 +1,6 @@
-# Reglugerð um starfsemi slökkviliða, nr. 747/2018
+# REGLUGERÐ um starfsemi slökkviliða.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0747-2018/d/2023-03-31>
-- Date: 2023-03-31 (date of the change in the Reglugerðasafn timeline for nr. 747/2018 (amend by reglugerð nr. 321/2023: Reglugerð um breytingu á reglugerð um starfsemi slökkviliða nr. 747/2018.))
-- Text layer: html
-- Units: 28
+Stjórnartíðindi, B deild, nr. 747/2018, útgefið 2018-08-01. Í gildi frá 2018-08-01.
+
+Heimild: https://island.is/stjornartidindi/nr/54c9af8e-0c63-4176-9e00-e9ee5d36bafc
+PDF: https://adverts.stjornartidindi.is/B_nr_747_2018.pdf
