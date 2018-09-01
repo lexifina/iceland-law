@@ -16,8 +16,10 @@ l. 59/2014 (tóku gildi 4. júní 2014 nema 2. málsl. efnismálsgreinar a-liða
 l. 22/2015 (tóku gildi 17. mars 2015),
 l. 87/2015 (tóku gildi 24. júlí 2015),
 l. 109/2015 (tóku gildi 14. nóv. 2015),
-l. 115/2015 (tóku gildi 16. des. 2015) og
-l. 7/2016 (tóku gildi 13. febr. 2016).
+l. 115/2015 (tóku gildi 16. des. 2015),
+l. 7/2016 (tóku gildi 13. febr. 2016),
+l. 47/2018 (tóku gildi 26. maí 2018) og
+l. 88/2018 (tóku gildi 29. júní 2018).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
