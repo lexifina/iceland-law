@@ -2,6 +2,8 @@
 
 # Lög um köfun, nr. 31/1996
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 148c, Íslensk lög 1. september 2018)
+
 1996 nr. 31 2. apríl
 
 Ferill málsins á Alþingi. Frumvarp til laga.
