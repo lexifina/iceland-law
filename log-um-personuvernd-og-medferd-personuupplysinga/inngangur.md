@@ -2,6 +2,8 @@
 
 # Lög um persónuvernd og meðferð persónuupplýsinga, nr. 77/2000
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 148c, Íslensk lög 1. september 2018)
+
 2000 nr. 77 23. maí
 
 Tóku gildi 1. janúar 2001. EES-samningurinn: XI. viðauki tilskipun 95/46/EB, XIX. viðauki tilskipun 97/7/EB og XI. viðauki tilskipun 97/66/EB. Breytt með
