@@ -1,6 +1,6 @@
 # [Lög um Matvælastofnun], nr. 80/2005
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20160404174021 of http://www.althingi.is/lagasafn/zip/144b/allt.zip (the Lagasafn edition 144b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/144b/2005080.html>
-- Date: 2015-09-15 (Lagasafn útgáfa 144b, 'Íslensk lög 15. september 2015' (15 September 2015): the edition's own currency date; the act itself took effect 1. janúar 2006)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320013546 of https://www.althingi.is/lagasafn/zip/148c/allt.zip (the Lagasafn edition 148c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/148c/2005080.html>
+- Date: 2018-09-01 (Lagasafn útgáfa 148c, 'Íslensk lög 1. september 2018' (1 September 2018): the edition's own currency date; the act is printed there as repealed: Felld úr gildi skv.)
 - Text layer: html
 - Units: 4
