@@ -2,6 +2,8 @@
 
 # [Lög um Matvælastofnun], nr. 80/2005
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 148c, Íslensk lög 1. september 2018)
+
 2005 nr. 80 24. maí
 
 Tóku gildi 1. janúar 2006. Breytt með
