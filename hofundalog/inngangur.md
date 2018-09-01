@@ -22,8 +22,9 @@ l. 38/2011 (tóku gildi 21. apríl 2011; EES-samningurinn: X. viðauki tilskipun
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 9/2016 (tóku gildi 5. mars 2016),
 l. 10/2016 (tóku gildi 5. mars 2016; EES-samningurinn: XVII. viðauki tilskipun 2012/28/ESB),
-l. 11/2016 (tóku gildi 5. mars 2016; EES-samningurinn: XVII. viðauki tilskipun 2011/77/ESB) og
-l. 109/2016 (tóku gildi 22. okt. 2016).
+l. 11/2016 (tóku gildi 5. mars 2016; EES-samningurinn: XVII. viðauki tilskipun 2011/77/ESB),
+l. 109/2016 (tóku gildi 22. okt. 2016) og
+l. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við mennta- og menningarmálaráðherra eða mennta- og menningarmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
