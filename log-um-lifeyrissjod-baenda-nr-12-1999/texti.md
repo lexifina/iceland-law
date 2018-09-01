@@ -1,5 +1,7 @@
 # Lög um Lífeyrissjóð bænda, nr. 12/1999
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 148c, Íslensk lög 1. september 2018)
+
 1999 nr. 12 11. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
