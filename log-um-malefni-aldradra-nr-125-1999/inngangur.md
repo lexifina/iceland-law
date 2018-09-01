@@ -50,8 +50,11 @@ l. 124/2015 (tóku gildi 1. jan. 2016 nema 12. og 34. gr. sem tóku gildi 31. de
 l. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem tóku gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.),
 l. 130/2015 (tóku gildi 1. jan. 2016),
 l. 116/2016 (tóku gildi 1. jan. 2017 nema 2. málsl. 2. efnismgr. 2. gr., 4. efnismgr. 2. gr. og 4. efnismgr. 6. gr. sem tóku gildi 1. jan. 2018),
-l. 126/2016 (tóku gildi 1. jan. 2017 nema 1., 2., c-liður 8., 9., 18., r-liður 19., 20., 22.–24., 28., 29., 41., 58., 60. og 61. gr. sem tóku gildi 31. des. 2016, s-liður 19. gr. sem tók gildi 1. apríl 2017 og 10. gr. sem tók gildi 1. sept. 2017; komu til framkvæmda skv. fyrirmælum í 62. gr.) og
-l. 96/2017 (tóku gildi 31. des. 2017 nema 1., 11., 13., 14., 17.–27., 31.–35. og 38.–46. gr. sem tóku gildi 1. jan. 2018; komu til framkvæmda skv. fyrirmælum í 49. gr.).
+l. 126/2016 (tóku gildi 1. jan. 2017 nema 1., 2., c-liður 8., 9., 18., r-liður 19., 20., 22.–24., 28., 29., 41., 58., 60. og 61. gr. sem tóku gildi 31. des. 2016, s-liður 19. gr. sem tók gildi 1. apríl 2017 og 10. gr. sem tók gildi 1. sept. 2017; komu til framkvæmda skv. fyrirmælum í 62. gr.),
+l. 96/2017 (tóku gildi 31. des. 2017 nema 1., 11., 13., 14., 17.–27., 31.–35. og 38.–46. gr. sem tóku gildi 1. jan. 2018; komu til framkvæmda skv. fyrirmælum í 49. gr.),
+l. 37/2018 (taka gildi 1. okt. 2018),
+l. 47/2018 (tóku gildi 26. maí 2018) og
+l. 50/2018 (tóku gildi 1. júní 2018).
 
 Ef í lögum þessum er getið um ráðherra án þess að málefnasvið sé tilgreint sérstaklega er átt við félags- og húsnæðismálaráðherra. Ef getið er um ráðherra í ákvæðum sem varða hjúkrunarheimili, dvalarheimili, dagdvöl aldraðra og Framkvæmdasjóð aldraðra er þó átt við heilbrigðisráðherra. Ef í lögum þessum er getið um ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
