@@ -21,8 +21,10 @@ l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða
 l. 115/2015 (tóku gildi 16. des. 2015),
 l. 130/2015 (tóku gildi 1. jan. 2016),
 l. 13/2016 (tóku gildi 1. júní 2016; EES-samningurinn: X. viðauki tilskipun 2011/24/ESB),
-l. 77/2016 (tóku gildi 1. maí 2017 skv. l. 8/2017, 1. gr.) og
-l. 80/2016 (tóku gildi 1. jan. 2017 nema 114. og 115. gr. sem tóku gildi 1. júlí 2016).
+l. 77/2016 (tóku gildi 1. maí 2017 skv. l. 8/2017, 1. gr.),
+l. 80/2016 (tóku gildi 1. jan. 2017 nema 114. og 115. gr. sem tóku gildi 1. júlí 2016),
+l. 80/2018 (taka gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem taka gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018) og
+l. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
