@@ -1,6 +1,6 @@
 # Lög um eftirlit með skipum, nr. 47/2003
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316215213 of http://althingi.is/lagasafn/zip/142/allt.zip (the Lagasafn edition 142 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/142/2003047.html>
-- Date: 2013-10-01 (Lagasafn útgáfa 142, 'Íslensk lög 1. október 2013' (1 October 2013): the edition's own currency date; the act itself took effect 1. janúar 2004)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320013546 of https://www.althingi.is/lagasafn/zip/148c/allt.zip (the Lagasafn edition 148c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/148c/2003047.html>
+- Date: 2018-09-01 (Lagasafn útgáfa 148c, 'Íslensk lög 1. september 2018' (1 September 2018): the edition's own currency date; the act itself took effect 1. janúar 2004)
 - Text layer: html
 - Units: 35
