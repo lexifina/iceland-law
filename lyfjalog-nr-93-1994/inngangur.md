@@ -39,15 +39,17 @@ l. 42/2011 (tóku gildi 13. maí 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 177/2011 (tóku gildi 1. jan. 2012),
 l. 34/2012 (tóku gildi 1. jan. 2013),
-l. 45/2012 (tóku gildi 4. maí 2013 nema 1. gr., a- og b-liður 2. gr. og 4. gr. sem tóku gildi 1. okt. 2012),
-l. 105/2012 (tóku gildi 29. sept. 2012),
-l. 130/2012 (tóku gildi 1. jan. 2013),
+l. 45/2012 (tóku gildi 4. maí 2013 nema 1. gr., a- og b-liður 2. gr. og 4. gr. sem tóku gildi 1. okt. 2012, sbr. l. 105/2012 og l. 130/2012),
 l. 20/2013 (tóku gildi 14. mars 2013),
 l. 42/2014 (tóku gildi 29. maí 2014),
 l. 52/2015 (tóku gildi 16. júlí 2015),
 l. 53/2015 (tóku gildi 1. nóv. 2015),
-l. 13/2016 (tóku gildi 1. júní 2016; EES-samningurinn: X. viðauki tilskipun 2011/24/ESB) og
-l. 59/2016 (tóku gildi 21. júní 2016).
+l. 13/2016 (tóku gildi 1. júní 2016; EES-samningurinn: X. viðauki tilskipun 2011/24/ESB),
+l. 59/2016 (tóku gildi 21. júní 2016),
+l. 47/2018 (tóku gildi 26. maí 2018),
+l. 51/2018 (tóku gildi 1. júní 2018; EES-samningurinn: II. viðauki tilskipun 2011/62/ESB, framkvæmdarreglugerð 699/2014),
+l. 84/2018 (tóku gildi 28. júní 2018) og
+l. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
