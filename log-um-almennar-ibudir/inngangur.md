@@ -5,8 +5,9 @@
 2016 nr. 52 10. júní
 
 Tóku gildi 15. júní 2016. Breytt með
-l. 115/2016 (tóku gildi 26. okt. 2016).
+l. 115/2016 (tóku gildi 26. okt. 2016) og
+l. 65/2018 (tóku gildi 26. júní 2018).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og jafnréttismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði.
