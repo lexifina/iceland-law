@@ -15,8 +15,9 @@ l. 77/2011 (tóku gildi 29. júní 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 131/2011 (tóku gildi 1. jan. 2012),
 l. 125/2013 (tóku gildi 31. des. 2013),
-l. 39/2014 (tóku gildi 1. sept. 2014) og
-l. 66/2016 (tóku gildi 23. júní 2016; EES-samningurinn: tilskipun 2014/30/ESB, 2014/35/ESB).
+l. 39/2014 (tóku gildi 1. sept. 2014),
+l. 66/2016 (tóku gildi 23. júní 2016; EES-samningurinn: tilskipun 2014/30/ESB, 2014/35/ESB) og
+l. 47/2018 (tóku gildi 26. maí 2018).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
