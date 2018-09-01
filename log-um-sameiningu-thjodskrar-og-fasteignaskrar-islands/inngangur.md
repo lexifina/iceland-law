@@ -2,6 +2,8 @@
 
 # Lög um sameiningu Þjóðskrár og Fasteignaskrár Íslands, nr. 77/2010
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 148c, Íslensk lög 1. september 2018)
+
 2010 nr. 77 25. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
