@@ -12,9 +12,10 @@ l. 162/2010 (tóku gildi 1. jan. 2011),
 l. 120/2011 (tóku gildi 1. des. 2011; EES-samningurinn: IX. viðauki tilskipun 2007/64/EB),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 41/2012 (tóku gildi 15. júní 2012; EES-samningurinn: IX. viðauki tilskipun 2007/64/EB),
-l. 17/2013 (tóku gildi 1. apríl 2013; EES-samningurinn: IX. viðauki tilskipun 2009/110/EB) og
-l. 6/2016 (tóku gildi 5. febr. 2016).
+l. 17/2013 (tóku gildi 1. apríl 2013; EES-samningurinn: IX. viðauki tilskipun 2009/110/EB),
+l. 6/2016 (tóku gildi 5. febr. 2016) og
+l. 91/2018 (tóku gildi 29. júní 2018).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði.
