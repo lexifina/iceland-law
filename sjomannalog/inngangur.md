@@ -15,9 +15,10 @@ l. 59/2003 (tóku gildi 7. apríl 2003),
 l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008),
 l. 162/2010 (tóku gildi 1. jan. 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 59/2013 (tóku gildi 1. júlí 2013) og
-l. 119/2014 (tóku gildi 16. des. 2014).
+l. 59/2013 (tóku gildi 1. júlí 2013),
+l. 119/2014 (tóku gildi 16. des. 2014) og
+l. 82/2018 (tóku gildi 28. júní 2018).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við samgöngu- og sveitarstjórnarráðherra eða samgöngu- og sveitarstjórnarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði.
