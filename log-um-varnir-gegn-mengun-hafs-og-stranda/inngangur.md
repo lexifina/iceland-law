@@ -14,8 +14,9 @@ l. 131/2011 (tóku gildi 1. jan. 2012),
 l. 52/2012 (tóku gildi 26. júní 2012),
 l. 157/2012 (tóku gildi 3. jan. 2013),
 l. 59/2013 (tóku gildi 1. júlí 2013),
-l. 60/2014 (tóku gildi 31. des. 2014; EES-samningurinn: XIII. viðauki tilskipun 2000/59/EB, 2005/35/EB) og
-l. 44/2017 (tóku gildi 17. júní 2017; EES-samningurinn: XIII. viðauki tilskipun 2009/123/EB, XX. viðauki tilskipun 2008/99/EB).
+l. 60/2014 (tóku gildi 31. des. 2014; EES-samningurinn: XIII. viðauki tilskipun 2000/59/EB, 2005/35/EB),
+l. 44/2017 (tóku gildi 17. júní 2017; EES-samningurinn: XIII. viðauki tilskipun 2009/123/EB, XX. viðauki tilskipun 2008/99/EB) og
+l. 88/2018 (tóku gildi 29. júní 2018).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
