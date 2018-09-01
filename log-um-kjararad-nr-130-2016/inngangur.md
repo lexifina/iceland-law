@@ -2,6 +2,8 @@
 
 # Lög um kjararáð, nr. 130/2016
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 148c, Íslensk lög 1. september 2018)
+
 2016 nr. 130 30. desember
 
 Tóku gildi 1. júlí 2017. Breytt með
