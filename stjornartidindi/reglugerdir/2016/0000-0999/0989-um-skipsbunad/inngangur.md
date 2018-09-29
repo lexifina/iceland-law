@@ -2,4 +2,4 @@
 
 # Reglugerð um skipsbúnað
 
-Stjórnartíðindi B, nr. 989/2016. Texti í gildi frá 2017-10-25 (breytt með reglugerð nr. 896/2017).
+Stjórnartíðindi B, nr. 989/2016. Texti í gildi frá 2018-09-29 (breytt með reglugerð nr. 857/2018).
