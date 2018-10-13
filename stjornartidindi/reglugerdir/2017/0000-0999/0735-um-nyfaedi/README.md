@@ -1,6 +1,6 @@
-# Reglugerð um nýfæði.
+# Reglugerð um nýfæði, nr. 735/2017
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0735-2017/original>
-- Date: 2017-08-22 (effectiveDate 2017-08-22 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2017-08-21))
+- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0735-2017/d/2018-10-13>
+- Date: 2018-10-13 (date of the change in the Reglugerðasafn timeline for nr. 735/2017 (amend by reglugerð nr. 899/2018: Reglugerð um (1.) breytingu á reglugerð nr. 735/2017 um nýfæði.))
 - Text layer: html
 - Units: 4

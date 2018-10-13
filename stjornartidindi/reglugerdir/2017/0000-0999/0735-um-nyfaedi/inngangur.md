@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um nýfæði.
+# Reglugerð um nýfæði
 
-Stjórnartíðindi B, nr. 735/2017, útgefið 2017-08-21.
+Stjórnartíðindi B, nr. 735/2017. Texti í gildi frá 2018-10-13 (breytt með reglugerð nr. 899/2018).
