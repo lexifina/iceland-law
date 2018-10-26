@@ -1,6 +1,6 @@
-# Reglugerð um gildistöku reglugerða Evrópusambandsins um vátryggingastarfsemi og vátryggingasamstæður, nr. 940/2018
+# REGLUGERÐ um gildistöku reglugerða Evrópusambandsins um vátryggingastarfsemi og vátryggingasamstæður.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0940-2018/d/2021-01-26>
-- Date: 2021-01-26 (date of the change in the Reglugerðasafn timeline for nr. 940/2018 (repeal by reglugerð nr. 55/2022: Reglugerð um gildistöku reglugerða Evrópusambandsins um vátryggingastarfsemi og vátryggingasamstæður.))
-- Text layer: html
-- Units: 3
+Stjórnartíðindi, B deild, nr. 940/2018, útgefið 2018-10-26. Í gildi frá 2018-10-26.
+
+Heimild: https://island.is/stjornartidindi/nr/c0e7eb9b-454a-4396-b622-fab9f2cb548f
+PDF: https://adverts.stjornartidindi.is/B_nr_940_2018.pdf
