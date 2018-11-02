@@ -1,6 +1,6 @@
-# Reglugerð um enduraðlögunarstyrk og ferðastyrk til umsækjanda um alþjóðlega vernd, nr. 961/2018
+# REGLUGERÐ um enduraðlögunarstyrk og ferðastyrk til umsækjanda um alþjóðlega vernd.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0961-2018/d/2023-06-20>
-- Date: 2023-06-20 (date of the change in the Reglugerðasafn timeline for nr. 961/2018 (repeal by reglugerð nr. 607/2023: Reglugerð um fjárhagsaðstoð við sjálfviljuga heimför á grundvelli laga um útlendinga.))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 961/2018, útgefið 2018-11-02. Í gildi frá 2018-11-02.
+
+Heimild: https://island.is/stjornartidindi/nr/0e71abef-52a2-4edd-9f52-28f87861d6e8
+PDF: https://adverts.stjornartidindi.is/B_nr_961_2018.pdf
