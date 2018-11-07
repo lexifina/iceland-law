@@ -1,6 +1,6 @@
-# Reglugerð um starfsemi og aðbúnað á skammtímadvalarstöðum, nr. 1037/2018
+# REGLUGERÐ um starfsemi og aðbúnað á skammtímadvalarstöðum.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/1037-2018/d/2023-04-19>
-- Date: 2023-04-19 (date of the change in the Reglugerðasafn timeline for nr. 1037/2018 (amend by reglugerð nr. 376/2023: Reglugerð um breytingu á reglugerð um starfsemi og aðbúnað á skammtímadvalarstöðum, nr. 1037/2018.))
-- Text layer: html
-- Units: 12
+Stjórnartíðindi, B deild, nr. 1037/2018, útgefið 2018-11-26. Í gildi frá 2018-11-07.
+
+Heimild: https://island.is/stjornartidindi/nr/50d39355-f06d-4cee-8049-69928c70d1e4
+PDF: https://adverts.stjornartidindi.is/B_nr_1037_2018.pdf
