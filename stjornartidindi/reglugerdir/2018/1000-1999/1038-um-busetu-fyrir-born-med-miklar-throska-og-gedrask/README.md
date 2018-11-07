@@ -1,6 +1,6 @@
-# Reglugerð um búsetu fyrir börn með miklar þroska- og geðraskanir, nr. 1038/2018
+# REGLUGERÐ um búsetu fyrir börn með miklar þroska- og geðraskanir.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/1038-2018/d/2023-01-04>
-- Date: 2023-01-04 (date of the change in the Reglugerðasafn timeline for nr. 1038/2018 (amend by reglugerð nr. 1639/2022: Reglugerð um breytingu á reglugerð um búsetu fyrir börn með miklar þroska- og geðraskanir, nr. 1038/2018.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 1038/2018, útgefið 2018-11-26. Í gildi frá 2018-11-07.
+
+Heimild: https://island.is/stjornartidindi/nr/0d4140b7-f15b-408d-b7cc-80a310d6b9fc
+PDF: https://adverts.stjornartidindi.is/B_nr_1038_2018.pdf
