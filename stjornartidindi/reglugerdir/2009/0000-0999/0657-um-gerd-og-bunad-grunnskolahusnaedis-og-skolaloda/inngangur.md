@@ -2,4 +2,4 @@
 
 # Reglugerð um gerð og búnað grunnskólahúsnæðis og skólalóða
 
-Stjórnartíðindi B, nr. 657/2009. Texti í gildi frá 2014-06-27 (breytt með reglugerð nr. 599/2014).
+Stjórnartíðindi B, nr. 657/2009. Texti í gildi frá 2018-11-08 (breytt með reglugerð nr. 972/2018).
