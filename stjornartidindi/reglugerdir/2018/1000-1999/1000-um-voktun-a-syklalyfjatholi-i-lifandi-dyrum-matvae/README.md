@@ -1,6 +1,6 @@
-# Reglugerð um vöktun á sýklalyfjaþoli í lifandi dýrum, matvælum, fóðri, áburði og sáðvöru, nr. 1000/2018
+# REGLUGERÐ um vöktun á sýklalyfjaþoli í lifandi dýrum, matvælum, fóðri, áburði og sáðvöru.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/1000-2018/d/2022-02-26>
-- Date: 2022-02-26 (date of the change in the Reglugerðasafn timeline for nr. 1000/2018 (amend by reglugerð nr. 228/2022: Reglugerð um (1.) breytingu á reglugerð nr. 1000/2018 um vöktun á sýklalyfjaþoli í lifandi dýrum, matvælum, fóðri, áburði og sáðvöru.))
-- Text layer: html
-- Units: 4
+Stjórnartíðindi, B deild, nr. 1000/2018, útgefið 2018-11-15. Í gildi frá 2018-11-15.
+
+Heimild: https://island.is/stjornartidindi/nr/e03027d8-2741-47e5-b4c6-4210119c2daf
+PDF: https://adverts.stjornartidindi.is/B_nr_1000_2018.pdf
