@@ -1,6 +1,6 @@
-# Reglugerð um raf- og rafeindatækjaúrgang, nr. 1061/2018
+# REGLUGERÐ um raf- og rafeindatækjaúrgang.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/1061-2018/d/2023-05-31>
-- Date: 2023-05-31 (date of the change in the Reglugerðasafn timeline for nr. 1061/2018 (amend by reglugerð nr. 521/2023: Reglugerð um breytingu á reglugerð nr. 1061/2018 um raf- og rafeindatækjaúrgang.))
-- Text layer: html
-- Units: 22
+Stjórnartíðindi, B deild, nr. 1061/2018, útgefið 2018-11-29. Í gildi frá 2018-11-29.
+
+Heimild: https://island.is/stjornartidindi/nr/60b78abd-eb62-4840-bdc6-8879359c7c48
+PDF: https://adverts.stjornartidindi.is/B_nr_1061_2018.pdf
