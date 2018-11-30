@@ -2,4 +2,4 @@
 
 # Reglugerð um plöntuverndarvörur
 
-Stjórnartíðindi B, nr. 544/2015. Texti í gildi frá 2018-10-18 (breytt með reglugerð nr. 911/2018).
+Stjórnartíðindi B, nr. 544/2015. Texti í gildi frá 2018-11-30 (breytt með reglugerð nr. 1065/2018).
