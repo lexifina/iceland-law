@@ -1,6 +1,6 @@
-# Reglugerð um húsnæðisáætlanir sveitarfélaga, nr. 1248/2018
+# REGLUGERÐ um húsnæðisáætlanir sveitarfélaga.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1248-2018/d/2022-12-31>
-- Date: 2022-12-31 (date of the change in the Reglugerðasafn timeline for nr. 1248/2018 (amend by reglugerð nr. 1597/2022: Reglugerð um breytingu á reglugerð nr. 1248/2018, um húsnæðisáætlanir sveitarfélaga.))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 1248/2018, útgefið 2018-12-27. Í gildi frá 2018-12-27.
+
+Heimild: https://island.is/stjornartidindi/nr/85e765eb-95ab-4f0e-8909-26453348742c
+PDF: https://adverts.stjornartidindi.is/B_nr_1248_2018.pdf
