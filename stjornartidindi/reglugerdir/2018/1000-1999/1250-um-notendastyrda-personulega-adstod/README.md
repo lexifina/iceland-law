@@ -1,6 +1,6 @@
-# Reglugerð um notendastýrða persónulega aðstoð, nr. 1250/2018
+# REGLUGERÐ um notendastýrða persónulega aðstoð.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/1250-2018/d/2023-04-19>
-- Date: 2023-04-19 (date of the change in the Reglugerðasafn timeline for nr. 1250/2018 (amend by reglugerð nr. 375/2023: Reglugerð um breytingu á reglugerð um notendastýrða persónulega aðstoð, nr. 1250/2018, með síðari breytingum.))
-- Text layer: html
-- Units: 23
+Stjórnartíðindi, B deild, nr. 1250/2018, útgefið 2018-12-27. Í gildi frá 2018-12-27.
+
+Heimild: https://island.is/stjornartidindi/nr/fa13d3ab-36c5-4f4a-9403-b277cbade4ab
+PDF: https://adverts.stjornartidindi.is/B_nr_1250_2018.pdf
