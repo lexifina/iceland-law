@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2018-07-06 (breytt með reglugerð nr. 669/2018).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2018-12-29 (breytt með reglugerð nr. 1278/2018).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -72,7 +72,7 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Brunaöryggiskerfi: Tæknileg kerfi, sem eru notuð sem hluti brunavarna byggingar s.s. viðvörunar- og slökkvikerfi og neyðarlýsing.
 
-- Byggingarleyfi: Skriflegt leyfi byggingarfulltrúa eða Mannvirkjastofnunar til að byggja hús eða önnur mannvirki, breyta þeim eða rífa, eða breyta notkun þeirra, útliti eða formi. Leyfið felur í sér samþykkt aðal- og séruppdrátta og framkvæmdaáforma, og heimild til að hefja framkvæmdir að uppfylltum skilyrðum reglugerðar þessarar og laga um mannvirki.
+- Byggingarleyfi: Skriflegt leyfi byggingarfulltrúa eða Mannvirkjastofnunar til að byggja hús eða önnur mannvirki, breyta þeim eða rífa, eða breyta notkun þeirra, útliti eða formi. Leyfið felur í sér samþykkt aðaluppdrátta og framkvæmdaáforma, og heimild til að hefja framkvæmdir að uppfylltum skilyrðum reglugerðar þessarar og laga um mannvirki.
 
 - Bygging: Hús, byggt á staðnum eða sett saman úr einingum, og önnur sambærileg mannvirki.
 
@@ -198,6 +198,8 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Stigleiðsla: Sérstök vatnsleiðsla í byggingum sem slökkvilið notar til að flytja vatn að brunastað.
 
+- Stöðuskoðun: Úrtaksskoðun leyfisveitanda, þ.e. annars vegar áfangaúttekt sem lendir í úrtaki í kjölfar tilkynningar byggingarstjóra um lok úttektarskylds verkþáttar og hins vegar að kanna framkvæmd áfangaúttekta og verkstöðu með hliðsjón af skráningum í gagnasafni Mannvirkjastofnunar.
+
 - Svalaskýli: Opnanlegur búnaður sem settur er upp á svalir, utan útveggjar, til að skapa skjól á þeim. Slíkan búnað er unnt að opna á fljótvirkan hátt þannig að svalirnar nýtist sem flóttaleið.
 
 - Tilnefndur aðili: Skoðunar-, prófunar- eða vottunarstofa sem stjórnvöld tilnefna til að annast samræmismat á byggingarvörum og hafa tilkynnt til Eftirlitsstofnunar EFTA og framkvæmdastjórnar ESB að sé hæf til að annast samræmismat fyrir byggingarvörur skv. reglugerð þessari og lögum um mannvirki.
@@ -298,7 +300,7 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 Óheimilt er að grafa grunn fyrir mannvirki, reisa það, rífa eða flytja, breyta því, burðarkerfi þess eða lagnakerfum eða breyta notkun þess, útliti eða formi nema að fengnu leyfi viðkomandi leyfisveitanda, sbr. þó 2.3.5 gr.
 
-Undanþegin byggingarleyfi eru fráveitumannvirki og dreifi- og flutningskerfi hitaveitna, vatnsveitna, rafveitna og fjarskipta og breytingar á slíkum mannvirkjum. Mannvirkjastofnun gefur út nánari leiðbeiningar um afmörkun mannvirkja er falla undir 1. málsl. Allar byggingar tengdar fráveitumannvirkjum og dreifi- og flutningskerfum hitaveitna, vatnsveitna, rafveitna og fjarskipta eru þó háðar leyfi viðkomandi leyfisveitanda, þ.m.t. fjarskiptamöstur, tengivirki og móttökudiskar.
+Fráveitumannvirki og dreifi- og flutningskerfi hitaveitna, vatnsveitna, rafveitna og fjarskipta og breytingar á slíkum mannvirkjum eru undanþegin byggingarleyfi. Mannvirkjastofnun gefur út nánari leiðbeiningar um afmörkun mannvirkja er falla undir 1. málsl. Allar byggingar tengdar fráveitumannvirkjum og dreifi- og flutningskerfum hitaveitna, vatnsveitna, rafveitna og fjarskipta eru þó háðar leyfi viðkomandi leyfisveitanda, þ.m.t. fjarskiptamöstur, tengivirki og móttökudiskar.
 
 2.3.2. gr. Byggingarleyfi byggingarfulltrúa.
 
@@ -444,11 +446,11 @@ Gögn vegna samþykktar byggingaráforma eru eftirtalin:
 
 Vegna útgáfu byggingarleyfis ber, til viðbótar gögnum skv. 2. mgr., að leggja fram eftirfarandi gögn:
 
-- Séruppdrætti og deiliuppdrætti ásamt nauðsynlegum fylgiskjölum.
+- Áætlun um verkframvindu.
 
 - Undirritaða yfirlýsingu byggingarstjóra um ábyrgð á viðkomandi framkvæmd.
 
-- Undirritaða ábyrgðaryfirlýsingu iðnmeistara sem ábyrgð bera á einstökum verkþáttum.
+- Undirritaða ábyrgðaryfirlýsingu húsasmíðameistara, múrarameistara, pípulagningameistara og rafvirkjameistara sem ábyrgð bera á einstökum verkþáttum.
 
 - Yfirlit hönnunarstjóra um innra eftirlit við framkvæmd hönnunar.
 
@@ -486,15 +488,21 @@ Skilyrði fyrir útgáfu byggingarleyfis eru eftirfarandi:
 
 - Mannvirkið og notkun þess samræmast skipulagsáætlunum á svæðinu eða fyrir liggur samþykkt sveitarstjórnar vegna leyfisumsóknar skv. ákvæðum skipulagslaga.
 
-- Aðal- og séruppdrættir hafa verið yfirfarnir og leyfisveitandi hefur áritað þá til staðfestingar á samþykki.
+- Aðaluppdrættir hafa verið yfirfarnir og leyfisveitandi hefur áritað uppdrætti til staðfestingar á samþykki.
 
 - Byggingarleyfisgjöld og önnur tilskilin gjöld hafa verið greidd, svo sem gatnagerðargjald samkvæmt ákvæðum laga um gatnagerðargjald og bílastæðagjald eða gjald fyrir skipulagsvinnu samkvæmt ákvæðum skipulagslaga, eða samið um greiðslu þeirra. Undanskilin eru þó gjöld sem falla ekki í gjalddaga fyrr en við útgáfu byggingarleyfis.
 
-- Byggingarstjóri hefur undirritað yfirlýsingu um ábyrgð sína og afhent leyfisveitanda undirritaða ábyrgðaryfirlýsingu þeirra iðnmeistara sem ábyrgð munu bera á einstökum verkþáttum.
+- Byggingarstjóri hefur undirritað yfirlýsingu um ábyrgð sína og afhent leyfisveitanda undirritaða ábyrgðaryfirlýsingu húsasmíðameistara, múrarameistara, pípulagningameistara og rafvirkjameistara sem ábyrgð munu bera á einstökum verkþáttum.
 
 - Skráð hefur verið í gagnasafn Mannvirkjastofnunar að viðkomandi byggingarstjóri og iðnmeistarar hafi gæðastjórnunarkerfi í samræmi við ákvæði reglugerðar þessarar.
 
 - Hönnunarstjóri hefur lagt fram yfirlit um innra eftirlit við framkvæmd hönnunar og yfirlit um ábyrgðarsvið einstakra hönnuða og áritað það til staðfestingar á því að um tæmandi yfirlit sé að ræða. Yfirlitið skal afhent samtímis hönnunargögnum.
+
+Séruppdrætti og tilheyrandi greinargerðir skal yfirfara og uppdrættirnir áritaðir af leyfisveitanda til staðfestingar á samþykki áður en vinna við viðkomandi verkþátt hefst.
+
+Undirritaðar yfirlýsingar um ábyrgð annarra iðnmeistara en þeirra sem tilgreindir eru í 4. tölul. 1. mgr. og nauðsynlegt er að komi að verkinu, sbr. 4.10.1. gr., skulu afhentar leyfisveitanda áður en vinna við viðkomandi verkþátt hefst. Ekki þarf þó að tilkynna um blikksmiðameistara, stálvirkjameistara, málarameistara eða veggfóðrarameistara vegna byggingar íbúðarhúss, frístundahúss, bílskúrs eða viðhalds og viðbyggingar slíkra mannvirkja til eigin nota eiganda.
+
+Áætlun um meðhöndlun byggingar- og niðurrifsúrgangs skal skilað til leyfisveitanda áður en framkvæmd hefst, sbr. 15.2.2. gr.
 
 Óheimilt er að gefa út byggingarleyfi fyrir mannvirki sem fellur undir lög um mat á umhverfisáhrifum fyrr en álit Skipulagsstofnunar um mat á umhverfisáhrifum liggur fyrir eða ákvörðun stofnunarinnar um að framkvæmd sé ekki matsskyld.
 
@@ -502,23 +510,7 @@ Leyfisveitanda er heimilt að veita umsækjanda leyfi til að kanna jarðveg á 
 
 Gæta skal að ákvæðum laga um menningarminjar vegna umsóknar um breytingu á þegar byggðu mannvirki sem fellur undir þau lög.
 
-2.4.5. gr. Byggingarleyfi veitt til einstakra þátta vegna flókinnar mannvirkjagerðar o.fl.
-
-Leyfisveitanda er heimilt, þegar um er að ræða mjög stóra, mjög sérhæfða eða flókna byggingarframkvæmd eða framkvæmd þar sem með rökum má sýna fram á að þróunarvinna þurfi að fara fram samhliða hönnun og byggingu mannvirkis, að veita skriflegt leyfi til einstakra þátta framkvæmdarinnar og takmarkast þá leyfið við samþykkt hönnunargögn.
-
-Leyfisveitanda ber, áður en leyfi er veitt skv. 1. mgr., að krefjast skriflegrar áætlunar hönnunarstjóra um skil uppdrátta og verkáætlunar auk undirritaðrar yfirlýsingar eiganda og byggingarstjóra um að framkvæmdir við einstaka verkþætti muni ekki hefjast fyrr en samþykktir uppdrættir af viðkomandi verkhluta liggi fyrir.
-
-Leyfisveitanda er ávallt heimilt að krefjast þess að eigandi ráði faggilta skoðunarstofu á eigin kostnað til yfirferðar hönnunargagna og eftirlits, sbr. 3.3. kafla.
-
-2.4.6. gr. Byggingarleyfi veitt til einstakra þátta vegna annarrar mannvirkjagerðar.
-
-Í undantekningatilvikum og þegar sérstaklega stendur á er leyfisveitanda heimilt að veita skriflegt leyfi til einstakra verkþátta byggingarframkvæmda sem ekki falla undir 2.4.5. gr. Takmarkast leyfið þá við samþykkt hönnunargögn og viðkomandi verkþátt. Eigandi mannvirkis skal óska skriflega eftir leyfi skv. þessari grein og rökstyðja hvaða sérstöku aðstæður hann telur vera fyrir hendi.
-
-Leyfisveitanda ber, áður en leyfi er veitt skv. 1. mgr., að krefjast skriflegrar áætlunar hönnunarstjóra um skil uppdrátta og verkáætlunar auk undirritaðrar yfirlýsingar eiganda og byggingarstjóra um að framkvæmdir við einstaka verkþætti muni ekki hefjast fyrr en samþykktir uppdrættir af viðkomandi verkhluta liggi fyrir.
-
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
-
-2.4.7. gr. Gildistími byggingarleyfis og stöðvun framkvæmda.
+2.4.5. gr. Gildistími byggingarleyfis og stöðvun framkvæmda.
 
 Byggingarleyfi fellur úr gildi hafi byggingarframkvæmdir ekki hafist innan 12 mánaða frá útgáfu þess. Framkvæmd telst vera hafin við fyrstu áfangaúttekt. Byggingarleyfishafi getur leitað eftir staðfestingu leyfisveitanda á að framkvæmdir séu hafnar á fyrri stigum framkvæmdar.
 
@@ -528,7 +520,7 @@ Hafi byggingarframkvæmdir stöðvast í tvö ár hið skemmsta getur leyfisveit
 
 Ítarlegri ákvæði um byggingarhraða sem sett eru af sveitarfélagi á grundvelli skipulagslaga gilda framar ákvæðum þessarar greinar.
 
-2.4.8. gr. Niðurfelling byggingarleyfis og önnur úrræði vegna brota.
+2.4.6. gr. Niðurfelling byggingarleyfis og önnur úrræði vegna brota.
 
 Leyfisveitandi getur að undangenginni aðvörun fellt byggingarleyfi úr gildi ef eigandi mannvirkisins eða aðrir þeir sem bera ábyrgð á byggingarframkvæmdum samkvæmt lögum um mannvirki og reglugerð þessari sinna ekki fyrirmælum hans við byggingareftirlit eða gerast sekir um alvarleg eða ítrekuð brot gegn lögum um mannvirki eða reglugerð þessari.
 
@@ -602,7 +594,9 @@ Eftirtaldir aðilar teljast eigendur samkvæmt þessari grein:
 
 Leyfisveitandi hefur eftirlit með því að hönnun mannvirkis sé í samræmi við ákvæði laga um mannvirki og reglugerða sem settar eru samkvæmt þeim og að byggt sé í samræmi við samþykkt hönnunargögn og lög og reglugerðir sem um mannvirkjagerðina gilda.
 
-Leyfisveitandi annast úttektir í samræmi við ákvæði skoðunarhandbóka og gefur út viðeigandi vottorð á grundvelli niðurstöðu skoðunarstofu eða eigin skoðunar. Hann hefur eftirlit með að úttektir sem skoðunarstofur annast fari fram og beitir þvingunarúrræðum í samræmi við ákvæði reglugerðar þessarar ef fyrirmælum um úrbætur er ekki sinnt eða vanrækt er að láta lögbundna úttekt fara fram.
+Leyfisveitandi annast öryggis- og lokaúttektir og eftir atvikum áfangaúttektir í samræmi við ákvæði skoðunarhandbóka og gefur út viðeigandi vottorð á grundvelli niðurstöðu skoðunarstofu eða eigin skoðunar. Hann hefur eftirlit með að úttektir sem skoðunarstofur annast fari fram og beitir þvingunarúrræðum í samræmi við ákvæði reglugerðar þessarar ef fyrirmælum um úrbætur er ekki sinnt eða vanrækt er að láta lögbundna úttekt fara fram.
+
+Leyfisveitandi gerir stöðuskoðun á verki skv. 3.7.3. gr. og hefur þannig eftirlit með því að byggingarstjóri framkvæmi áfangaúttektir samkvæmt skoðunarhandbókum eða að úttektir sem skoðunarstofur annast fari fram. Leyfisveitandi getur ákveðið að annast sjálfur áfangaúttektir eða að skoðunarstofa annist áfangaúttektir sbr. 3. mgr. 3.7.1. gr. Leyfisveitandi beitir þvingunarúrræðum í samræmi við ákvæði reglugerðar þessarar ef fyrirmælum um úrbætur er ekki sinnt eða vanrækt er að láta lögbundna úttekt fara fram.
 
 Leyfisveitandi gefur út vottorð um eftirfarandi úttektir, eftir atvikum á grundvelli skoðunarskýrslu skoðunarstofu eða eigin skoðunar:
 
@@ -668,21 +662,21 @@ Uppdrættir sem leyfisveitandi hefur samþykkt og áritað skulu ætíð liggja 
 
 3.1.3. gr. Umsagnir annarra eftirlitsaðila og ráðgjafa.
 
-Leyfisveitandi getur ávallt ákveðið að leitað skuli umsagnar annarra eftirlitsaðila eða ráðgjafa, s.s. slökkviliðs, heilbrigðiseftirlits, Vinnueftirlits ríkisins og Fornleifaverndar ríkisins við yfirferð uppdrátta óháð því hver annast byggingareftirlit.
+Leyfisveitandi getur ávallt ákveðið að leitað skuli umsagnar annarra eftirlitsaðila eða ráðgjafa, s.s. slökkviliðs, heilbrigðiseftirlits, Vinnueftirlits ríkisins og Minjastofnun Íslands við yfirferð uppdrátta óháð því hver annast byggingareftirlit.
 
 3.2. KAFLI Faggilding leyfisveitanda.
 
 3.2.1. gr. Faggilding.
 
-Mannvirkjastofnun og byggingarfulltrúar skulu hafa faggildingu til að fara yfir hönnunargögn og annast úttektir nema sá þáttur eftirlitsins hafi verið falinn skoðunarstofu. Um faggildingu fer samkvæmt lögum um faggildingu o.fl.
+Mannvirkjastofnun og byggingarfulltrúar skulu hafa faggildingu til að fara yfir hönnunargögn og annast öryggis- og lokaúttektir nema sá þáttur eftirlitsins hafi verið falinn skoðunarstofu. Um faggildingu fer samkvæmt lögum um faggildingu o.fl.
 
-Gæðastjórnunarkerfi byggingarfulltrúa og Mannvirkjastofnunar vegna yfirferðar hönnunargagna og úttekta skal fullnægja kröfum faggildingaraðila.
+Gæðastjórnunarkerfi byggingarfulltrúa og Mannvirkjastofnunar vegna yfirferðar hönnunargagna og öryggis- og lokaúttekta skal fullnægja kröfum faggildingaraðila.
 
 3.3. KAFLI Faggiltar skoðunarstofur.
 
 3.3.1. gr. Eftirlit skoðunarstofu.
 
-Sveitarstjórn og Mannvirkjastofnun er heimilt að ákveða að tiltekna þætti eftirlits þeirra með mannvirkjum annist skoðunarstofa sem hefur til þess starfsleyfi Mannvirkjastofnunar. Auglýsa skal ákvarðanir skv. þessari málsgrein á vefsíðu Mannvirkjastofnunar og viðkomandi byggingarfulltrúaembættis. Beiting réttar- og þvingunarúrræða skal ávallt vera í höndum leyfisveitanda í samræmi við ákvæði reglugerðar þessarar.
+Sveitarstjórn og Mannvirkjastofnun er heimilt að ákveða að skoðunarstofa annist yfirferð hönnunargagna og framkvæmd áfanga-, öryggis- og lokaúttekta. Slík skoðunarstofa skal hafa starfsleyfi Mannvirkjastofnunar. Auglýsa skal ákvarðanir skv. þessari málsgrein á vefsíðu Mannvirkjastofnunar og viðkomandi byggingarfulltrúaembættis. Beiting réttar- og þvingunarúrræða skal ávallt vera í höndum leyfisveitanda í samræmi við ákvæði reglugerðar þessarar.
 
 Sé hönnun mannvirkis sérstaklega vandasöm getur leyfisveitandi við meðferð byggingarleyfisumsóknar ákveðið að faggilt skoðunarstofa annist yfirferð hönnunargagna og úttektir vegna viðkomandi framkvæmdar í heild eða að hluta. Hönnun telst sérstaklega vandasöm ef mannvirki fellur undir flokk CC3 samkvæmt töflu B1 í þjóðarviðauka við ÍST EN 1990:2002/NA:2011.
 
@@ -716,9 +710,9 @@ Skoðunarmenn byggingarfulltrúa, Mannvirkjastofnunar eða skoðunarstofa skulu 
 
 - Skoðunarmaður I: Iðnmeistarar með löggildingu Mannvirkjastofnunar og a.m.k. tveggja ára reynslu sem slíkir af störfum við byggingarframkvæmdir eða byggingareftirlit sem Mannvirkjastofnun viðurkennir. Verkfræðingar, tæknifræðingar, arkitektar og byggingarfræðingar með a.m.k. tveggja ára reynslu sem slíkir af störfum við byggingarframkvæmdir eða byggingareftirlit sem Mannvirkjastofnun viðurkennir.
 
-- Skoðunarmaður II: Verkfræðingar, tæknifræðingar, arkitektar og byggingarfræðingar með löggildingu Mannvirkjastofnunar sem hönnuðir aðal- eða séruppdrátta og a.m.k. þriggja ára reynslu sem löggiltir hönnuðir af störfum við byggingarframkvæmdir, hönnun mannvirkja, byggingareftirlit eða verkstjórn við byggingarframkvæmdir.
+- Skoðunarmaður II: Verkfræðingar, tæknifræðingar, arkitektar og byggingarfræðingar með löggildingu Mannvirkjastofnunar sem hönnuðir aðal- eða séruppdrátta og a.m.k. eins árs reynslu sem löggiltir hönnuðir af störfum við byggingarframkvæmdir, hönnun mannvirkja, byggingareftirlit eða verkstjórn við byggingarframkvæmdir.
 
-- Skoðunarmaður III: Verkfræðingar og tæknifræðingar með löggildingu Mannvirkjastofnunar á sviði viðkomandi mannvirkjagerðar og að lágmarki sjö ára starfsreynslu sem löggiltir hönnuðir af verk- og byggingarstjórn við mannvirkjagerð, byggingareftirlit eða hönnun.
+- Skoðunarmaður III: Verkfræðingar og tæknifræðingar með löggildingu Mannvirkjastofnunar á sviði viðkomandi mannvirkjagerðar og að lágmarki fimm ára starfsreynslu sem löggiltir hönnuðir af verk- og byggingarstjórn við mannvirkjagerð, byggingareftirlit eða hönnun.
 
 3.4.2. gr. Starfsheimild skoðunarmanns I.
 
@@ -746,7 +740,7 @@ Heimildir skoðunarmanna til starfa takmarkast af gerð mannvirkis og umfangi fr
 
 3.5.1. gr. Skoðunarhandbækur og skoðunarskýrslur.
 
-Leyfisveitandi og skoðunarstofur skulu við yfirferð hönnunargagna og framkvæmd áfanga-, öryggis- og lokaúttekta starfa í samræmi við ákvæði skoðunarhandbókar, skoðunarlista og stoðrita Mannvirkjastofnunar.
+Leyfisveitandi, byggingarstjóri og skoðunarstofur skulu við yfirferð hönnunargagna og framkvæmd áfanga-, öryggis- og lokaúttekta starfa í samræmi við ákvæði skoðunarhandbókar, skoðunarlista og stoðrita Mannvirkjastofnunar.
 
 Skoðunarhandbók er birt í viðauka við reglugerð þessa. Þar kemur fram yfirlit yfir þá þætti sem eru til skoðunar, ákvæði um verklag við framkvæmd skoðunar, skoðunaraðferðir, flokkun athugasemda og réttaráhrif, framsetningu niðurstöðu og gerð skoðunarskýrslu.
 
@@ -780,31 +774,33 @@ Mannvirkjastofnun setur leiðbeiningar um nánari framkvæmd þessa ákvæðis.
 
 3.7.1. gr. Framkvæmd áfangaúttekta.
 
-Áfangaúttektir skulu gerðar á einstökum verkþáttum mannvirkjagerðar þar sem eftirlitsaðili kannar hvort viðkomandi þáttur sé í samræmi við samþykkt hönnunargögn, lög um byggingarvörur og reglugerðir sem settar eru skv. þeim, lög um mannvirki og ákvæði þessarar reglugerðar á grundvelli ákvæða skoðunarhandbókar og skoðunarlista.
+Áfangaúttektir skulu gerðar á einstökum verkþáttum mannvirkjagerðar þar sem byggingarstjóri eða eftirlitsaðili kannar hvort viðkomandi þáttur sé í samræmi við samþykkt hönnunargögn, lög um byggingarvörur og reglugerðir sem settar eru skv. þeim, lög um mannvirki og ákvæði þessarar reglugerðar á grundvelli ákvæða skoðunarhandbókar og skoðunarlista.
 
-Byggingarstjóri mannvirkis skal fyrir hönd eiganda þess sjá til þess að áfangaúttektir fari fram og óskar úttektar eftirlitsaðila. Byggingarstjóra er skylt að vera viðstaddur áfangaúttektir. Enn fremur skal iðnmeistari eða sá sem hann tilnefnir í sinn stað vera viðstaddur úttekt á þeim verkþáttum sem eru á hans ábyrgðarsviði nema um annað sé samið í samningi milli iðnmeistara og eiganda.
+Byggingarstjóri annast áfangaúttektir í samræmi við ákvæði skoðunarhandbóka og skoðunarlista þegar verkþátturinn er tilbúinn til úttektar.
 
-Séu gerðar athugasemdir í skoðunarskýslu skal byggingarstjóri sjá til þess að bætt verði úr og úttekt endurtekin. Í skoðunarhandbók er tilgreint í hvaða tilvikum og með hvaða skilyrðum byggingarstjóra er heimilað að láta leiðrétta minniháttar frávik án kröfu um að úttekt sé endurtekin.
+Leyfisveitandi getur ákveðið ef þörf er á, t.d. ef fram koma alvarlegar eða ítrekaðar athugasemdir í stöðuskoðun eða vegna vanrækslu byggingarstjóra, að hann sjálfur, eða eftir atvikum skoðunarstofa, annist áfangaúttektir skv. 2. mgr. Slík ákvörðun getur náð til allra áfangaúttekta vegna tiltekins mannvirkis eða einungis þeirra áfangaúttekta sem lenda í úrtaki í kjölfar tilkynningar byggingarstjóra um lok úttektarskylds verkþáttar. Úttekt eftirlitsaðila skal framkvæmd í samræmi við ákvæði skoðunarhandbóka og skoðunarlista og er heimilt að úttekt takmarkist hverju sinni við nánar skilgreint úrtak innan ákveðins verkþáttar. Niðurstöður áfangaúttekta skal skrá í gagnasafn Mannvirkjastofnunar.
+
+Byggingarstjóri mannvirkis skal fyrir hönd eiganda þess sjá til þess að áfangaúttektir fari fram og tilkynna eftirlitsaðila um lok úttektarskyldra verkþátta og fyrirhugaðar áfangaúttektir með skráningu í gagnasafn Mannvirkjastofnunar.
+
+Ef ákveðið hefur verið að áfangaúttektir séu gerðar af hálfu eftirlitsaðila skal byggingarstjóri óska eftir úttekt með minnst sólarhrings fyrirvara.
+
+Byggingarstjóri skal skrá niðurstöður áfangaúttekta í gagnasafn Mannvirkjastofnunar. Honum er skylt að vera viðstaddur allar áfangaúttektir. Ef sérstaklega stendur á, t.d. vegna veikinda, getur byggingarstjóri veitt aðila með starfsleyfi byggingarstjóra skýrt og afmarkað umboð til að mæta í eða annast tilteknar áfangaúttektir. Iðnmeistari eða sá sem hann tilnefnir í sinn stað skal vera viðstaddur úttekt á þeim verkþáttum sem eru á hans ábyrgðarsviði og undirrita úttekt nema um annað sé samið í samningi milli iðnmeistara og eiganda.
+
+Séu gerðar athugasemdir í skoðunarskýslu skal byggingarstjóri sjá til þess að bætt verði úr og úttekt endurtekin.
 
 3.7.2. gr. Áfangaúttektir vegna sérstakra eða óvenjulegra framkvæmda o.fl.
 
 Ef um sérstakar eða óvenjulegar framkvæmdir er að ræða eða nýja byggingartækni við framkvæmdina sem krefst annars fyrirkomulags áfangaúttekta en venjulega getur leyfisveitandi gert kröfu um aðferðafræði og fyrirkomulag við framkvæmd úttekta sem hann telur henta vegna viðkomandi framkvæmdar.
 
-3.7.3. gr. Eigin úttektir byggingarstjóra.
+3.7.3. gr. Stöðuskoðanir leyfisveitanda.
 
-Leggi eigandi mannvirkis fram skriflega greinargerð um innra eftirlit byggingarstjóra getur leyfisveitandi heimilað byggingarstjóra að gera sjálfur einstakar áfangaúttektir. Skilyrði er að byggingarstjórinn hafi gæðakerfi sem uppfyllir kröfur reglugerðar þessarar.
+Leyfisveitandi getur gert stöðuskoðun í samræmi við ákvæði skoðunarhandbóka hvenær sem er á meðan á framkvæmdum stendur. Leyfisveitandi skal taka mið af stærð, umfangi og áhættu einstakra framkvæmda við mat á tíðni stöðuskoðana.
 
-Áður en leyfi skv. 1. mgr. er veitt skal liggja fyrir verkáætlun af hálfu byggingarstjóra og skriflegt samkomulag milli byggingarstjóra og leyfisveitanda um framkvæmd úttektanna. Í samkomulaginu skal koma fram hvenær, hve oft og hvernig byggingarstjóra ber að skila leyfisveitanda skýrslu um framkvæmd úttektarinnar, sbr. 3. mgr. Jafnframt skal þar vera ákvæði um að leyfisveitanda sé tilkynnt um verklok þess verkþáttar sem heimildin tekur til svo og að byggingarstjóra beri að tilkynna um tafir á framkvæmd eða ef vinnu við framkvæmdina er hætt tímabundið.
-
-Eigin úttekt skal unnin í samræmi við ákvæði skoðunarhandbókar og skoðunarlista og skal lokið með gerð skoðunarskýrslu sem afhent er leyfisveitanda innan tilgreindra tímamarka skv. 2. mgr. og skráð í gagnasafn Mannvirkjastofnunar. Við eigin úttekt er byggingarstjóra ekki heimilt að beita úrtaksskoðun, sbr. ákvæði skoðunarhandbókar.
-
-Gögn um eigin úttektir byggingarstjóra skulu vera aðgengileg á byggingarstað þannig að leyfisveitandi geti haft eftirlit með því að allar úttektir hafi farið fram.
-
-Starfi byggingarstjóri ekki í samræmi við samkomulag hans við leyfisveitanda um eigin úttektir er leyfisveitanda heimilt að rifta því án frekari viðvarana.
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 3.7.4. gr. Áfangaúttektir.
 
-Áfangaúttektar skal óskað við eftirlitsaðila með minnst sólarhrings fyrirvara. Eftirtaldir verkþættir mannvirkjagerðar skulu teknir út með áfangaúttektum:
+Byggingarstjóri skal skrá fyrirhugaða áfangaúttekt í gagnasafn Mannvirkjastofnunar með að minnsta kosti fjögurra klukkustunda fyrirvara. Eftirtaldir verkþættir mannvirkjagerðar skulu teknir út með áfangaúttektum:
 
 - Jarðvegsgrunnur, áður en byrjað er á mótauppslætti eða fyllingu í slíkan grunn, þ.m.t. plötupróf.
 
@@ -860,7 +856,7 @@ Mannvirkjastofnun setur leiðbeiningar um nánari framkvæmd þessa ákvæðis.
 
 3.8.1. gr. Framkvæmd öryggisúttektar.
 
-Þegar mannvirki er tekið í notkun skal gerð úttekt á öryggi þess og hollustuháttum í samræmi við ákvæði skoðunarhandbókar og skoðunarlista. Óheimilt er að flytja inn í mannvirki eða taka það í notkun nema það uppfylli öryggis- og hollustukröfur laga um mannvirki og reglugerða sem settar eru samkvæmt þeim og leyfisveitandi hafi gefið út vottorð um öryggisúttekt. Heimilt er að gera samtímis öryggis- og lokaúttekt.
+Þegar mannvirki er tekið í notkun skal gerð úttekt á öryggi þess og hollustuháttum í samræmi við ákvæði skoðunarhandbókar og skoðunarlista. Óheimilt er að flytja inn í mannvirki eða taka það í notkun nema það uppfylli öryggis- og hollustukröfur laga um mannvirki og reglugerða sem settar eru samkvæmt þeim og leyfisveitandi hafi gefið út vottorð um öryggisúttekt. Kröfur um aðgengi sem varða öryggisþætti skulu vera uppfylltar í samræmi við samþykkta uppdrætti og ákvæði skoðunarhandbókar og skoðunarlista. Heimilt er að gera samtímis öryggis- og lokaúttekt.
 
 Framkvæmi skoðunarstofa öryggisúttekt skal heimild leyfisveitanda til úttektarinnar liggja fyrir áður en hún fer fram.
 
@@ -889,6 +885,8 @@ Viðstaddir öryggisúttekt skulu auk eftirlitsaðila og byggingarstjóra vera f
 - Yfirlýsingu blikksmíða-, pípulagninga- og rafvirkjameistara um að loftræsikerfi þess hluta mannvirkisins sem tekinn verður í notkun sé frágengið þannig að afköst þess og loftgæði séu fullnægjandi fyrir þá starfsemi sem fyrirhuguð er í mannvirkinu.
 
 - Vottorð um að aðalskoðun leiksvæðis og leikvallatækja hafi farið fram, þ.e. í þeim tilvikum sem byggingarleyfi nær til leiksvæðis og það er skoðunarskylt á grundvelli reglugerðar um öryggi leikvallatækja og leiksvæða og eftirlit með þeim.
+
+- Ef óskað er eftir öryggisúttekt á hluta mannvirkis skal beiðninni fylgja lýsing á ástandi þess hluta mannvirkis sem tekinn er í notkun, ástandi annarra hluta mannvirkisins og fyrirhugaðri starfsemi í mannvirkinu eða þeim hluta sem tekinn er í notkun.
 
 3.8.3. gr. Niðurstaða öryggisúttektar.
 
@@ -988,7 +986,9 @@ Eigandi mannvirkis skal tilnefna hönnunarstjóra sem skal hafa yfirumsjón með
 
 Hönnunarstjóri skal vera löggiltur hönnuður eða hafa réttindi til þess að leggja fram uppdrætti til samþykktar vegna byggingarleyfisumsóknar sbr. 3. tölul. ákvæða til bráðabirgða í lögum um mannvirki. Hönnunarstjóri skal árita séruppdrætti til staðfestingar á því að samræming hafi farið fram áður en leyfisveitandi samþykkir þá.
 
-Hönnunarstjóri annast innra eftirlit eiganda við hönnun mannvirkis. Hann skal áður en byggingarleyfi er gefið út leggja fram yfirlit um innra eftirlit við hönnunarstörf. Uppfært yfirlit um innra eftirlit skal lagt fram við lok hönnunar mannvirkisins. Hönnunarstjóri skal einnig áður en yfirferð hönnunargagna hefst og áður en byggingarleyfi er gefið út leggja fram yfirlit um ábyrgðarsvið einstakra hönnuða. Við gerð gæðakerfis hönnuða skal tekið tillit til þessa ákvæðis um framlagningu gagna.
+Hönnunarstjóri annast innra eftirlit eiganda við hönnun mannvirkis. Hann skal áður en byggingarleyfi er gefið út leggja fram yfirlit um innra eftirlit við hönnunarstörf. Uppfært yfirlit um innra eftirlit skal lagt fram við lok hönnunar mannvirkisins. Hönnunarstjóri skal einnig áður en yfirferð hönnunargagna hefst og áður en byggingarleyfi er gefið út leggja fram yfirlit um ábyrgðarsvið einstakra hönnuða. Við gerð gæðastjórnunarkerfis hönnuða skal tekið tillit til þessa ákvæðis um framlagningu gagna.
+
+Hönnuðir skulu fara yfir eigin verk að þeim loknum og ganga úr skugga um að ákvæði laga og reglugerða séu uppfyllt áður en hönnunargögn eru afhent leyfisveitanda til yfirferðar. Skrá skal niðurstöður innra eftirlits í gæðastjórnunarkerfi hönnuðar og skal gátlisti eða önnur staðfesting á eigin yfirferð fylgja hönnunargögnunum skv. e- og f-lið 2. mgr. 4.6.1. gr.
 
 Hönnunarstjóri kallar til aðra hönnuði mannvirkis til vinnu vegna samræmingar hönnunargagna.
 
@@ -1170,7 +1170,7 @@ Séruppdráttur er uppdráttur sem sýnir m.a. útfærslu einstakra byggingar- o
 
 Hlutauppdrættir og deiliuppdrættir til nánari skýringar á aðal- og séruppdráttum skulu vera í mælikvarða 1:20, 1:10, 1:5 og 1:1 eftir því sem við á.
 
-Óheimilt er að gera einstaka áfangaúttekt á mannvirki nema fyrir liggi samþykktir og samræmdir séruppdrættir vegna viðkomandi verkþáttar. Liggi slíkir uppdrættir ekki fyrir við úttekt ber leyfisveitanda að stöðva viðkomandi verkþátt þar til bætt hefur verið úr.
+Óheimilt er að gera einstaka áfangaúttekt á mannvirki nema fyrir liggi samþykktir og samræmdir séruppdrættir vegna viðkomandi verkþáttar. Liggi slíkir uppdrættir ekki fyrir við úttekt ber byggingarstjóra eða leyfisveitanda að stöðva viðkomandi verkþátt þar til bætt hefur verið úr.
 
 Leyfisveitandi getur krafist þess að umsækjandi byggingarleyfis láti í té uppdrætti í tilteknum mælikvarða af einstökum hlutum mannvirkis og láti að öðru leyti í té þær upplýsingar sem hann telur þörf á og máli geta skipt við mat á því hvort mannvirkið uppfylli kröfur.
 
@@ -1396,7 +1396,7 @@ Byggingarstjóri skal hafa virkt eftirlit með því að þeir sem koma að bygg
 
 Komi verulegir ágallar á mannvirki í ljós við úttekt, við lok verkhluta eða framkvæmda, eða eftir að mannvirki er tekið í notkun, sem ekki hefur verið bætt úr og rekja má til stórfelldrar vanrækslu á verksviði einstakra iðnmeistara eða hönnuða, ber byggingarstjóri meðábyrgð á ágöllunum gagnvart eiganda, enda hefðu ágallarnir ekki átt að dyljast byggingarstjóra við eftirlit.
 
-Byggingarstjóri skal gera eftirlitsaðila viðvart um lok úttektarskyldra verkþátta og vera viðstaddur úttektir. Hann skal jafnframt tilkynna viðeigandi iðnmeisturum og hönnuðum með sannanlegum hætti um úttektir nema samningur þeirra á milli kveði á um annað.
+Byggingarstjóri skal gera eftirlitsaðila viðvart um lok allra úttektarskyldra verkþátta með skráningu í gagnasafn Mannvirkjastofnunar. Byggingarstjóri annast sjálfur framkvæmd áfangaúttekta nema leyfisveitandi ákveði að annast áfangaúttekt sjálfur eða tilkynni um úrtaksskoðun og skal byggingarstjóri þá vera viðstaddur úttektina. Hann skal jafnframt tilkynna viðeigandi iðnmeisturum og hönnuðum með sannanlegum hætti um allar úttektir nema samningur þeirra á milli kveði á um annað.
 
 Hljóti eigandi eða annar þriðji maður tjón af völdum gáleysis byggingarstjóra í starfi ber hann skaðabótaábyrgð á því samkvæmt almennum reglum.
 
@@ -1410,7 +1410,7 @@ Hætti byggingarstjóri umsjón með framkvæmdum áður en lokaúttekt fer fram
 
 Eiganda er skylt að sjá til þess að framkvæmdir séu stöðvaðar þar til nýr byggingarstjóri með gilt starfsleyfi frá Mannvirkjastofnun hefur undirritað ábyrgðaryfirlýsingu, leyfisveitandi hefur staðfest að hann uppfylli skilyrði 27. til 29. gr. laga um mannvirki og úttekt á stöðu framkvæmda hefur farið fram.
 
-Leyfisveitandi skal án ástæðulauss dráttar frá móttöku tilkynningar samkvæmt 1. mgr. gera úttekt á stöðu framkvæmda og skulu bæði fráfarandi byggingarstjóri, ef þess er kostur, og hinn nýi undirrita úttektina ásamt leyfisveitanda og skal leyfisveitandi varðveita eitt eintak úttektarinnar. Leyfisveitandi skal gefa þeim, sem fráfarandi byggingarstjóri keypti ábyrgðartryggingu hjá, kost á að taka út stöðu verksins fyrir sitt leyti.
+Leyfisveitandi skal án ástæðulauss dráttar frá móttöku tilkynningar samkvæmt 1. mgr. gera úttekt á stöðu framkvæmda og skulu bæði fráfarandi byggingarstjóri, ef þess er kostur, og hinn nýi undirrita úttektina ásamt leyfisveitanda og skal leyfisveitandi skrá úttektina í gagnasafn Mannvirkjastofnunar. Leyfisveitandi skal gefa þeim, sem fráfarandi byggingarstjóri keypti ábyrgðartryggingu hjá, kost á að taka út stöðu verksins fyrir sitt leyti.
 
 Verði leyfisveitandi þess var að byggingarframkvæmdum er fram haldið án byggingarstjóra skal hann tafarlaust stöðva framkvæmdir og loka vinnusvæði ef nauðsyn krefur.
 
@@ -1428,7 +1428,7 @@ Byggingarstjóri skal hafa gæðastjórnunarkerfi. Byggingarstjóri skal í upph
 
 - skrá yfir leiðbeiningar og samskipti við byggingaryfirvöld og aðra eftirlitsaðila,
 
-- skrá yfir iðnmeistara, þá verkþætti sem þeir bera ábyrgð á og athugasemdir við störf þeirra.
+- skrá yfir iðnmeistara og þá verkþætti sem þeir bera ábyrgð á, afrit af ábyrgðaryfirlýsingum þeirra sem og athugasemdir við störf þeirra.
 
 - skrá yfir áfangaúttektir og niðurstöður ásamt öryggisúttekt,
 
@@ -1452,9 +1452,9 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 4.10.1. gr. Ábyrgð og verksvið iðnmeistara.
 
-Byggingarstjóri skal tilkynna leyfisveitanda skriflega um þá húsasmíðameistara, múrarameistara, pípulagningameistara, rafvirkjameistara, blikksmíðameistara, stálvirkjameistara, málarameistara og veggfóðrarameistara sem tekið hafa að sér að bera ábyrgð á einstökum verkþáttum framkvæmdar og nauðsynlegt er að komi að viðkomandi verki, og leggja fram undirritaða ábyrgðaryfirlýsingu þeirra. Skal slík staðfesting liggja fyrir áður en byggingarleyfi er gefið út. Ekki þarf þó að tilkynna um málarameistara eða veggfóðrarameistara vegna byggingar íbúðarhúss, frístundahúss, bílskúrs, eða viðhalds og viðbyggingar slíkra mannvirkja, til eigin nota eiganda.
+Byggingarstjóri skal í gæðastjórnunarkerfi sínu halda skrá yfir alla iðnmeistara sem koma að verkum sem hann stýrir og varðveita afrit af undirrituðum ábyrgðaryfirlýsingum þeirra. Ábyrgðaryfirlýsingar iðnmeistara skal skrá í gagnasafn Mannvirkjastofnunar. Skrá skal eftir umfangi mannvirkjagerðarinnar og eðli hennar þá húsasmíðameistara, múrarameistara, pípulagningameistara, rafvirkjameistara, blikksmíðameistara, stálvirkjameistara, málarameistara og veggfóðrarameistara sem tekið hafa að sér að bera ábyrgð á einstökum verkþáttum framkvæmdar og nauðsynlegt er að komi að viðkomandi verki.
 
-Leyfisveitandi getur heimilað að fleiri en einn iðnmeistari á hverju fagsviði beri ábyrgð og undirriti ábyrgðaryfirlýsingu skv. 1. mgr. enda beri hver iðnmeistari ábyrgð á skýrt afmörkuðum verkþætti. Ábyrgðaryfirlýsing skal afmarka skýrt til hvaða verkþátta ábyrgð hvers iðnmeistara tekur og vera undirritað af byggingarstjóra, viðkomandi iðnmeistara og öðrum iðnmeisturum sem að fagsviðinu koma.
+Leyfisveitandi getur heimilað að fleiri en einn iðnmeistari á hverju fagsviði beri ábyrgð og undirriti ábyrgðaryfirlýsingu skv. 1. mgr. enda beri hver iðnmeistari ábyrgð á skýrt afmörkuðum verkþætti. Ábyrgðaryfirlýsing skal afmarka skýrt til hvaða verkþátta ábyrgð hvers iðnmeistara tekur og vera undirrituð af byggingarstjóra, viðkomandi iðnmeistara og öðrum iðnmeisturum sem að fagsviðinu koma.
 
 Iðnmeistari ber ábyrgð á því gagnvart eiganda mannvirkis að þeir verkþættir sem hann tekur að sér séu í samræmi við viðurkennda verkhætti, samþykkta uppdrætti, verklýsingar og ákvæði laga um mannvirki og reglugerða sem settar eru samkvæmt þeim.
 
@@ -1484,15 +1484,17 @@ Iðnmeistarar skulu hafa gæðastjórnunarkerfi sem felur a.m.k. í sér:
 
 - skráning á niðurstöðu innra eftirlits.
 
+- Afrit af ábyrgðaryfirlýsingum þeirra.
+
 Iðnmeistari skal tilkynna Mannvirkjastofnun um gæðastjórnunarkerfi sitt til skráningar í gagnasafn stofnunarinnar. Sé gæðastjórnunarkefi iðnmeistara ekki vottað af faggiltri vottunarstofu skal Mannvirkjastofnun gera úttekt á gerð þess og virkni.
 
 4.10.3. gr. Iðnmeistaraskipti.
 
-Hætti iðnmeistari umsjón með verki áður en hans þætti við mannvirki er lokið skal byggingarstjóri sjá um og bera ábyrgð á að nýr iðnmeistari taki við störfum án tafar og tilkynna það leyfisveitanda.
+Hætti iðnmeistari umsjón með verki áður en hans þætti við mannvirki er lokið skal byggingarstjóri sjá um og bera ábyrgð á að nýr iðnmeistari taki við störfum án tafar og skrá það í gagnasafn Mannvirkjastofnunar.
 
-Byggingarstjóri skal sjá til þess að framkvæmdir við þá verkþætti sem fráfarandi iðnmeistari bar ábyrgð á og hafði umsjón með séu stöðvaðar þar til nýr iðnmeistari hefur undirritað ábyrgðaryfirlýsingu og hún staðfest af leyfisveitanda.
+Byggingarstjóri skal sjá til þess að framkvæmdir við þá verkþætti sem fráfarandi iðnmeistari bar ábyrgð á og hafði umsjón með séu stöðvaðar þar til nýr iðnmeistari hefur undirritað ábyrgðaryfirlýsingu og hún hefur verið skráð í gæðastjórnunarkerfi byggingarstjóra og gagnasafn Mannvirkjastofnunar. Jafnframt skal ábyrgðaryfirlýsingin send leyfisveitanda.
 
-Byggingarstjóri skal gera stöðuúttekt á þeim verkþáttum sem fráfarandi iðnmeistari hafði umsjón með og skulu bæði fráfarandi iðnmeistari, ef þess er kostur, og hinn nýi undirrita úttektina ásamt byggingarstjóra. Stöðuúttekt skal afhent leyfisveitanda til varðveislu og skal byggingarstjóri einnig varðveita eitt eintak. Nýr iðnmeistari ber ábyrgð á þeim verkþáttum sem unnir eru eftir að hann tekur við starfinu.
+Byggingarstjóri skal gera stöðuúttekt á þeim verkþáttum sem fráfarandi iðnmeistari hafði umsjón með og skulu bæði fráfarandi iðnmeistari, ef þess er kostur, og hinn nýi undirrita úttektina ásamt byggingarstjóra. Stöðuúttekt skal skráð í gæðastjórnunarkerfi byggingarstjóra og gagnasafn Mannvirkjastofnunar.. Nýr iðnmeistari ber ábyrgð á þeim verkþáttum sem unnir eru eftir að hann tekur við starfinu.
 
 4.11. KAFLI Byggingarvinnustaðurinn.
 
@@ -1626,6 +1628,8 @@ Við breytingu á mannvirki sem byggt er í gildistíð eldri byggingarregluger�
 
 Ef sérstökum erfiðleikum er bundið að uppfylla ákvæði þessa hluta reglugerðarinnar án þess að breyta að verulegu leyti megin gerð mannvirkis, burðarvirki, útliti, innra skipulagi eða öðrum sérkennum sem vert er að varðveita, getur leyfisveitandi heimilað að vikið sé frá einstökum ákvæðum þessa hluta reglugerðarinnar. Í slíkum tilvikum skal hönnuður skila sérstakri greinargerð um það hvaða ákvæðum óskað er eftir að víkja frá, um ástæður þess að ekki er unnt að uppfylla þau og hvort unnt er með öðrum hætti að tryggja aðgengi þannig að markmið þessa hluta reglugerðarinnar séu uppfyllt. Taka skal sérstakt tillit til mannvirkja sem falla undir ákvæði laga um menningarminjar.
 
+Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
 6.1.6. gr. Framsetning krafna.
 
 Um þau ákvæði þessa hluta reglugerðarinnar sem skipast í meginreglur og viðmiðunarreglur gildir að meginreglur eru ávallt ófrávíkjanlegar en viðmiðunarreglur eru frávíkjanlegar ef sýnt er fram á að aðgengi og öryggi sé tryggt með jafngildum hætti og meginregla viðkomandi ákvæðis uppfyllt. Í slíkum tilvikum skal hönnuður skila með hönnunargögnum greinargerð þar sem gerð er grein fyrir því og rökstutt með hvaða hætti meginregla ákvæðisins er uppfyllt og aðgengi og öryggi tryggt. Önnur ákvæði þessa hluta reglugerðarinnar eru ófrávíkjanleg nema annað sé sérstaklega tekið fram í viðkomandi ákvæði.
@@ -1692,7 +1696,7 @@ Hindrunarlaus leið skal vera frá bílastæðum hreyfihamlaðra að aðalinngan
 
 Bílastæði hreyfihamlaðra og umferðarleiðir frá þeim að aðalinngangi byggingar skulu vera upphituð þar sem því verður við komið.
 
-Bílastæði hreyfihamlaðra skulu vera 3,80 m x 5,00 m að stærð eða 2,80 m x 5,00 m með hindrunarlausu 1,00 m breiðu umferðarsvæði samsíða. Bílastæði heyfihamlaðra skulu vera með tryggu aðgengi að gönguleiðum. Eitt af hverjum fimm bílastæðum fyrir hreyfihamlaða, þó aldrei færri en eitt, skal vera 4,5 m x 5,0 m að stærð og við enda þeirra athafnasvæði, um 3 m að lengd. Bílastæði hreyfihamlaðra sem eru samsíða akbraut skulu vera 2,5 m x 8,0 m að stærð og þess gætt að hindrunarlaust svæði sé samsíða stæðunum gangstéttarmegin 2,0 m x 8,0 m að stærð.
+Bílastæði hreyfihamlaðra skulu vera 3,80 m x 5,00 m að stærð eða 2,80 m x 5,00 m með hindrunarlausu 1,00 m breiðu umferðarsvæði samsíða. Bílastæði hreyfihamlaðra skulu vera með tryggu aðgengi að gönguleiðum. Eitt af hverjum fimm bílastæðum fyrir hreyfihamlaða, þó aldrei færri en eitt, skal vera 4,5 m x 5,0 m að stærð og við enda þeirra athafnasvæði, um 3 m að lengd. Bílastæði hreyfihamlaðra sem eru samsíða akbraut skulu vera 2,5 m x 8,0 m að stærð og þess gætt að hindrunarlaust svæði sé samsíða stæðunum gangstéttarmegin 2,0 m x 8,0 m að stærð.
 
 Fjöldi bílastæða fyrir hreyfihamlaða við íbúðarhús, önnur en sérbýlishús, skal að lágmarki vera samkvæmt töflu 6.01. Þegar um fleiri íbúðir er að ræða bætist við eitt stæði fyrir hverjar byrjaðar 25 íbúðir.
 
@@ -1735,7 +1739,7 @@ Fjöldi sæta: Bílastæði fyrir hreyfihamlaða:
 
 1.301-1.500 10
 
-Ef fjöldi bílastæða á lóð annarra bygginga en falla undir 5. og 6. mgr. er ákvarðaður í skipulagi skal lágmarksfjöldi bílastæða fyrir hreyfihamlaða á lóð vera skv. töflu 6.03. Þegar um fleiri stæði er að ræða bætist við eitt stæði fyrir hver byrjuð 200 stæði. Ætíð skal að lágmarki gera ráð fyrir einu stæði fyrir hreyfihamlaða.
+Ef fjöldi bílastæða á lóð annarra bygginga en falla undir 5. og 6. mgr. er ákvarðaður í skipulagi skal lágmarksfjöldi bílastæða fyrir hreyfihamlaða á lóð vera skv. töflu 6.03. Þegar um fleiri stæði er að ræða bætist við eitt stæði fyrir hver byrjuð 200 stæði. Ætíð skal að lágmarki gera ráð fyrir einu stæði fyrir hreyfihamlaða. Á þéttingarreitum miðsvæða samkvæmt skipulagi er heimilt, þegar sérstaklega stendur á, að bílastæði fyrir hreyfihamlaða liggi að lóð en þá skal gætt sérstaklega að fjarlægðarmörkum að aðalinngangi samkvæmt 1. mgr. og athafnasvæði samkvæmt 4. mgr. Þetta er þó aðeins heimilt sé ekki unnt að koma slíkum bílastæðum fyrir á lóð byggingar. Slík bílastæði skulu vera sérmerkt viðkomandi lóð eða starfsemi og lóð.
 
 Tafla 6.03 Aðrar byggingar. Lágmarksfjöldi bílastæða fyrir hreyfihamlaða
 þar sem fjöldi almennra bílastæða er ákveðinn í skipulagi.
@@ -1758,7 +1762,7 @@ Fjöldi bílastæða: Þar af fyrir hreyfihamlaða:
 
 201-300 8
 
-Ef fjöldi bílastæða á lóð bygginga, annarra en falla undir 5. og 6. mgr., er ekki ákvarðaður í skipulagi skal lágmarksfjöldi bílastæða fyrir hreyfihamlaða vera skv. töflu 6.04. Þegar um fleiri starfsmenn/gesti er að ræða bætist við eitt stæði fyrir hverja byrjaða 200 starfsmenn/gesti.
+Ef fjöldi bílastæða á lóð bygginga, annarra en falla undir 5. og 6. mgr., er ekki ákvarðaður í skipulagi skal lágmarksfjöldi bílastæða fyrir hreyfihamlaða vera skv. töflu 6.04. Þegar um fleiri starfsmenn/gesti er að ræða bætist við eitt stæði fyrir hverja byrjaða 200 starfsmenn/gesti. Á þéttingarreitum miðsvæða samkvæmt skipulagi er heimilt, þegar sérstaklega stendur á, að bílastæði fyrir hreyfihamlaða liggi að lóð en þá skal gætt sérstaklega að fjarlægðarmörkum að aðalinngangi samkvæmt 1. mgr. og athafnasvæði samkvæmt 4. mgr. Þetta er þó aðeins heimilt sé ekki unnt að koma slíkum bílastæðum fyrir á lóð byggingar. Slík bílastæði skulu vera sérmerkt viðkomandi lóð eða starfsemi og lóð.
 
 Tafla 6.04 Aðrar byggingar. Lágmarksfjöldi bílastæða fyrir hreyfihamlaða
 þar sem fjöldi almennra stæða er ekki ákveðinn í skipulagi.
@@ -1786,6 +1790,10 @@ Fjöldi starfsmanna og gesta: Bílastæði fyrir hreyfihamlaða:
 501-600 10
 
 Ávallt skal gera ráð fyrir bílastæðum sem henta fyrir hreyfihamlaða í bílgeymslum sem almenningur hefur aðgang að. Leitast skal við að hafa bílastæði sem henta hreyfihömluðum í sameiginlegum bílgeymslum íbúðarhúsa í samræmi við fyrirkomulag eignarhalds í bílgeymslunni og fjölda íbúða sem hún tilheyrir. Fækka má bílastæðum á lóð mannvirkis samkvæmt töflum 6.01-6.04 sem nemur fjölda sérmerktra stæða fyrir hreyfihamlaða í sameiginlegri bílgeymslu, enda sé tryggt að gestkomandi hafi ávallt aðgang að hluta stæðanna.
+
+Sé bílastæði hreyfihamlaðra staðsett utan lóðar á svæði í umráðum sveitarfélags skal liggja fyrir samkomulag milli lóðarhafa og sveitarstjórnar um afnotarétt af slíkum bílastæðum auk þess sem þau skulu vera sérmerkt viðkomandi lóð eða starfsemi og lóð.
+
+Aðgengi að hleðslustöðvum fyrir rafbíla við bílastæði hreyfihamlaðra skal vera gott og hindrunarlaust.
 
 Sveitarfélagi er heimilt að gera frekari kröfur um fjölda bílastæða fyrir hreyfihamlaða.
 
@@ -2233,7 +2241,23 @@ Kröfur til íbúðarhúsa ná einnig til bygginga sem ætlaðar eru til annarra
 
 Flutningaleiðir fyrir aðföng og úrgang innan og við byggingar sem falla undir þennan kafla skulu vera vel skipulagðar með greiðan aðgang að sorpgeymslu eða sorpgámum.
 
-Við hönnun slíkra bygginga og við endurbyggingu skal í hönnunargögnum gerð grein fyrir fjölda bílastæða þar sem hleðsla rafbíla er möguleg.
+Við hönnun slíkra bygginga og við endurbyggingu skal í hönnunargögnum gerð grein fyrir fjölda bílastæða þar sem hleðsla rafbíla er möguleg. Lágmarksfjöldi slíkra stæða skal vera samkvæmt töflu 6.05 og miðast við hver heildarfjöldi stæða er við byggingu. Tengibúnaður vegna hleðslu rafbíla skal vera við slík stæði.
+
+Tafla 6.05 Lágmarksfjöldi bílastæða þar sem hleðsla rafbíla er möguleg
+fyrir byggingar til annara nota en íbúðar.
+
+Heildarfjöldi stæða við byggingu Lágmarksfjöldi stæða þar sem
+hleðsla rafbíla er möguleg
+
+1 - 5 1
+
+6 - 10 2
+
+11 - 15 3
+
+16 -20 4
+
+Síðan skal bæta við að lágmarki einu stæði þar sem tengibúnaður vegna hleðslu rafbíla er til staðar fyrir hver 5 stæði. Að auki skal tengibúnaður vegna hleðslu rafbíla vera til staðar við öll bílastæði fyrir hreyfihamlaða.
 
 Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -4631,6 +4655,10 @@ Við breytta notkun þegar byggðra mannvirkja skal hönnuður staðfesta að up
 
 Varði breyting á mannvirki sem byggt er í gildistíð eldri byggingarreglugerða þá þætti sem falla undir þennan hluta reglugerðarinnar gilda ákvæði reglugerðar þessarar um breytinguna.
 
+12.1.3. gr. Merkingar vegna flugumferðaröryggis.
+
+Kröfur um merkingar á há mannvirki vegna flugumferðaröryggis, þ. á m. vindmyllur, er að finna í lögum nr. 60/1998 um loftferðir og reglugerðum sem settar eru á grundvelli laganna.
+
 12.2. KAFLI Vörn gegn falli.
 
 12.2.1. gr. Birta og lýsing umferðarleiða.
@@ -5458,10 +5486,4 @@ Reglugerð þessi, sem er sett samkvæmt 1. mgr. 60. gr. laga nr. 160/2010 um ma
 
 - Að fenginni skriflegri ósk umsækjanda um byggingarleyfi er leyfisveitanda heimilt við útgáfu byggingarleyfa, til 15. apríl 2013, að ákveða að um viðkomandi mannvirkjagerð gildi ákvæði eldri byggingarreglugerðar, nr. 441/1998, með síðari breytingum varðandi þá þætti er falla undir ákvæði 6. til 16. hluta þessarar reglugerðar, að því leyti sem slíkt samræmist ákvæðum laga nr. 160/2010 um mannvirki. Í umsókn um byggingarleyfi skal gera ítarlega grein fyrir því á hvern hátt og varðandi hvaða þætti óskað er eftir að eldri reglum sé beitt. Sé heimild þessi veitt skal það koma fram við samþykkt byggingaráforma, í byggingarleyfi og á aðaluppdráttum og efni hennar tilgreint eftir atvikum nánar í sérstöku fylgiskjali með aðaluppdrætti.
 
-- Mannvirkjastofnun og byggingarfulltrúar hafa frest til 1. janúar 2018 til að afla sér faggildingar í samræmi við ákvæði 3.2. kafla. Fyrir 1. janúar 2015 skulu Mannvirkjastofnun og byggingarfulltrúar hafa komið sér upp gæðastjórnunarkerfi.
-
-- Hönnuðir, hönnunarstjórar, byggingarstjórar og iðnmeistarar hafa frest til 1. janúar 2015 til að uppfylla ákvæði 4.6.1., 4.8.1. og 4.10.2. gr. um gæðastjórnunarkerfi.
-
-- Byggingarstjóri sem hlýtur starfsleyfi á tímabilinu frá 1. janúar 2011 til 31. desember 2014 skal tilkynna Mannvirkjastofnun um gæðastjórnunarkerfi sitt til samþykktar og skráningar í gagnasafn stofnunarinnar fyrir 1. janúar 2015.
-
-- Krafa reglugerðar þessarar um að eftirlit skuli fara fram í samræmi við ákvæði skoðunarhandbóka tekur gildi 1. janúar 2015.
+- Mannvirkjastofnun og byggingarfulltrúar hafa frest til 1. janúar 2021 til að afla sér faggildingar til að yfirfara aðal- og séruppdrætti og annast úttektir í samræmi við ákvæði 3.2. kafla.
