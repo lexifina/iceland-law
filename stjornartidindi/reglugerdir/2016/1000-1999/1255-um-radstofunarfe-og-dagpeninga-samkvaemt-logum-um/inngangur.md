@@ -2,4 +2,4 @@
 
 # Reglugerð um ráðstöfunarfé og dagpeninga samkvæmt lögum um almannatryggingar
 
-Stjórnartíðindi B, nr. 1255/2016. Texti í gildi frá 2018-01-01 (breytt með reglugerð nr. 1193/2017).
+Stjórnartíðindi B, nr. 1255/2016. Texti í gildi frá 2019-01-01 (breytt með reglugerð nr. 1198/2018).
