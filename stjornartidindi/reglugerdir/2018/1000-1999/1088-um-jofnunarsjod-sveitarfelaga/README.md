@@ -1,6 +1,6 @@
-# Reglugerð um Jöfnunarsjóð sveitarfélaga, nr. 1088/2018
+# REGLUGERÐ um Jöfnunarsjóð sveitarfélaga.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1088-2018/d/2026-01-01>
-- Date: 2026-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1088/2018 (repeal by reglugerð nr. 1536/2025: Reglugerð um jöfnunarsjóð sveitarfélaga.) (1 January))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 1088/2018, útgefið 2018-12-03. Í gildi frá 2019-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/c102bac6-b862-47a3-8723-180645678c07
+PDF: https://adverts.stjornartidindi.is/B_nr_1088_2018.pdf
