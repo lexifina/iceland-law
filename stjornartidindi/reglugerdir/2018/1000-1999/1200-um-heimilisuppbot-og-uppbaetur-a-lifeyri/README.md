@@ -1,6 +1,6 @@
-# Reglugerð um heimilisuppbót og uppbætur á lífeyri, nr. 1200/2018
+# REGLUGERÐ um heimilisuppbót og uppbætur á lífeyri.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/1200-2018/d/2025-09-01>
-- Date: 2025-09-01 (date of the change in the Reglugerðasafn timeline for nr. 1200/2018 (repeal by reglugerð nr. 932/2025: Reglugerð um heimilisuppbót og uppbætur vegna kostnaðar.))
-- Text layer: html
-- Units: 15
+Stjórnartíðindi, B deild, nr. 1200/2018, útgefið 2018-12-20. Í gildi frá 2019-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/5d6318d8-0f7b-4e24-839c-a12d27ffd755
+PDF: https://adverts.stjornartidindi.is/B_nr_1200_2018.pdf
