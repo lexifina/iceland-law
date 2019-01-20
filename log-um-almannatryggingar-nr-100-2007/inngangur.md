@@ -81,10 +81,12 @@ l. 116/2016 (tóku gildi 1. jan. 2017 nema 2. málsl. 2. efnismgr. 2. gr., 4. ef
 l. 126/2016 (tóku gildi 1. jan. 2017 nema 1., 2., c-liður 8., 9., 18., r-liður 19., 20., 22.–24., 28., 29., 41., 58., 60. og 61. gr. sem tóku gildi 31. des. 2016, s-liður 19. gr. sem tók gildi 1. apríl 2017 og 10. gr. sem tók gildi 1. sept. 2017; komu til framkvæmda skv. fyrirmælum í 62. gr.),
 l. 9/2017 (tóku gildi 1. mars 2017),
 l. 96/2017 (tóku gildi 31. des. 2017 nema 1., 11., 13., 14., 17.–27., 31.–35. og 38.–46. gr. sem tóku gildi 1. jan. 2018; komu til framkvæmda skv. fyrirmælum í 49. gr.),
-l. 80/2018 (taka gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem taka gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018) og
-l. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
+l. 80/2018 (tóku gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem taka gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018),
+l. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679),
+l. 127/2018 (tóku gildi 28. des. 2018) og
+l. 138/2018 (tóku gildi 28. des. 2018 nema 1.–13., 17., 19., 23.–28. og 31. gr. sem tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 32. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og jafnréttismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 [I. kafli. Markmið, skilgreiningar og gildissvið.]
 
@@ -102,7 +104,7 @@ Með bótum og greiðslum skv. 1. mgr., ásamt þjónustu og aðstoð sem kveði
 2. Greiðsluþegi: Einstaklingur sem fær greiðslur samkvæmt lögum þessum.
 3. Bætur: Bætur greiddar í peningum og aðstoð sem veitt er á annan hátt.
 4. Tekjutengdar bætur: Bætur þar sem tekjur hafa áhrif á fjárhæð greiðslna.
-5. Búseta: Lögheimili í skilningi laga um lögheimili nema sérstakar ástæður leiði til annars.
+5. Búseta: Lögheimili í skilningi laga um lögheimili [og aðsetur] nema sérstakar ástæður leiði til annars.
 6. Hjón: Einstaklingar í hjúskap samkvæmt hjúskaparlögum.
 7. Óvígð sambúð: Sambúð tveggja einstaklinga, sem skráð er í þjóðskrá, enda eigi þeir barn saman, eigi von á barni saman eða hafi verið í sambúð samfleytt lengur en eitt ár.
 8. Tekjur: Tekjur skv. II. kafla laga um tekjuskatt, að teknu tilliti til ákvæða 28. gr. sömu laga um hvað telst ekki til tekna og frádráttarliða skv. 1., 3., 4. og 5. tölul. A-liðar 1. mgr. 30. gr. og 31. gr. sömu laga eða undantekninga og takmarkana samkvæmt öðrum sérlögum; einnig sams konar tekjur sem aflað er erlendis og ekki eru taldar fram hér á landi.
