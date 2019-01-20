@@ -11,7 +11,8 @@ l. 129/2005 (tóku gildi 30. des. 2005),
 l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008),
 l. 162/2010 (tóku gildi 1. jan. 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 59/2013 (tóku gildi 1. júlí 2013) og
-l. 21/2015 (tóku gildi 17. mars 2015).
+l. 59/2013 (tóku gildi 1. júlí 2013),
+l. 21/2015 (tóku gildi 17. mars 2015) og
+l. 149/2018 (tóku gildi 8. jan. 2019).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innanríkisráðherra eða innanríkisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
