@@ -17,9 +17,11 @@ l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 138/2011 (tóku gildi 1. jan. 2012),
 l. 19/2013 (tóku gildi 13. mars 2013),
 l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015),
-l. 115/2015 (tóku gildi 16. des. 2015) og
-l. 75/2016 (tóku gildi 1. jan. 2017).
+l. 115/2015 (tóku gildi 16. des. 2015),
+l. 75/2016 (tóku gildi 1. jan. 2017),
+l. 37/2018 (tóku gildi 1. okt. 2018) og
+l. 80/2018 (tóku gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem taka gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og jafnréttismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Markmið laganna.
