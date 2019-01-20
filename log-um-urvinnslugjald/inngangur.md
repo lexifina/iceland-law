@@ -27,8 +27,11 @@ l. 63/2014 (tóku gildi 6. júní 2014 nema 3. mgr. f-liðar 5. gr., 21.–29. g
 l. 123/2014 (tóku gildi 1. jan. 2015),
 l. 124/2014 (tóku gildi 1. jan. 2015 nema 3. gr. sem tók gildi 31. des. 2014 og a–d-, f–h- og j–l-liðir 1. gr. sem tóku gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 11. gr.),
 l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.),
-l. 39/2015 (tóku gildi 10. júlí 2015) og
-l. 126/2016 (tóku gildi 1. jan. 2017 nema 1., 2., c-liður 8., 9., 18., r-liður 19., 20., 22.–24., 28., 29., 41., 58., 60. og 61. gr. sem tóku gildi 31. des. 2016, s-liður 19. gr. sem tekur gildi 1. apríl 2017 og 10. gr. sem tekur gildi 1. sept. 2017; komu til framkvæmda skv. fyrirmælum í 62. gr.).
+l. 39/2015 (tóku gildi 10. júlí 2015),
+l. 126/2016 (tóku gildi 1. jan. 2017 nema 1., 2., c-liður 8., 9., 18., r-liður 19., 20., 22.–24., 28., 29., 41., 58., 60. og 61. gr. sem tóku gildi 31. des. 2016, s-liður 19. gr. sem tók gildi 1. apríl 2017 og 10. gr. sem tók gildi 1. sept. 2017; komu til framkvæmda skv. fyrirmælum í 62. gr.),
+l. 59/2017 (tóku gildi 21. júní 2017 nema 4., 9.–11., 16. og 18.–25. gr. sem tóku gildi 1. jan. 2017, b- og c-liður 2. gr. og 6. gr. sem tóku gildi 1. jan. 2018 og 3. gr. sem tekur gildi 1. jan. 2019 skv. l. 96/2017, 48. gr.; komu til framkvæmda skv. fyrirmælum í 26. gr.),
+l. 138/2018 (tóku gildi 28. des. 2018 nema 1.–13., 17., 19., 23.–28. og 31. gr. sem tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 32. gr.) og
+l. 142/2018 (tóku gildi 1. jan. 2019; koma til framkvæmda skv. fyrirmælum í 48. gr., sbr. einnig brbákv. í s.l.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
