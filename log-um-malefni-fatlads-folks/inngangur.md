@@ -2,6 +2,8 @@
 
 # [Lög um málefni fatlaðs fólks], nr. 59/1992
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149a, Íslensk lög 20. janúar 2019)
+
 1992 nr. 59 2. júní
 
 Tóku gildi 1. september 1992, að undanskildum 2. mgr. 35. gr. og 1. mgr. 51. gr. sem tóku gildi 1. janúar 1993. Breytt með
