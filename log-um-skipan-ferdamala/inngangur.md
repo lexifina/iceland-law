@@ -2,6 +2,8 @@
 
 # Lög um skipan ferðamála, nr. 73/2005
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149a, Íslensk lög 20. janúar 2019)
+
 2005 nr. 73 24. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
