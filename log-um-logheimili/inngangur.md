@@ -2,6 +2,8 @@
 
 # Lög um lögheimili, nr. 21/1990
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149a, Íslensk lög 20. janúar 2019)
+
 1990 nr. 21 5. maí
 
 Tóku gildi 1. janúar 1991. Breytt með
