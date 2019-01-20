@@ -30,8 +30,9 @@ l. 32/2013 (tóku gildi 1. júní 2013),
 l. 59/2013 (tóku gildi 1. júlí 2013),
 l. 76/2015 (tóku gildi 22. júlí 2015),
 l. 81/2015 (tóku gildi 23. júlí 2015),
-l. 40/2017 (tóku gildi 17. júní 2017) og
-l. 71/2018 (tóku gildi 27. júní 2018).
+l. 40/2017 (tóku gildi 17. júní 2017),
+l. 71/2018 (tóku gildi 27. júní 2018) og
+l. 150/2018 (tóku gildi 8. jan. 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við samgöngu- og sveitarstjórnarráðherra eða samgöngu- og sveitarstjórnarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
