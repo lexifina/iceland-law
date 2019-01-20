@@ -35,10 +35,11 @@ l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða
 l. 115/2015 (tóku gildi 16. des. 2015),
 l. 52/2016 (tóku gildi 15. júní 2016),
 l. 118/2016 (tóku gildi 1. apríl 2017),
-l. 130/2016 (tóku gildi 1. júlí 2017) og
-l. 65/2018 (tóku gildi 26. júní 2018).
+l. 130/2016 (tóku gildi 1. júlí 2017),
+l. 65/2018 (tóku gildi 26. júní 2018) og
+l. 141/2018 (tóku gildi 1. jan. 2019).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og jafnréttismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 1. þáttur. Almenn ákvæði.
 
