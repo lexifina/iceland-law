@@ -22,9 +22,10 @@ l. 45/2015 (tóku gildi 1. jan. 2016),
 l. 80/2015 (tóku gildi 23. júlí 2015),
 l. 128/2016 (tóku gildi 31. des. 2016),
 l. 93/2017 (tóku gildi 1. jan. 2018),
-l. 75/2018 (tóku gildi 27. júní 2018 nema 9., 10., 11. og 14. gr., 34. og 35. gr., 59. gr. og 63. gr. sem tóku gildi 1. ágúst 2018 að því er varðar þau fyrirtæki og aðila sem nánar eru tilgreindir í 70. gr. s.l.) og
-l. 81/2018 (tóku gildi 28. júní 2018).
+l. 75/2018 (tóku gildi 27. júní 2018 nema 9., 10., 11. og 14. gr., 34. og 35. gr., 59. gr. og 63. gr. sem tóku gildi 1. ágúst 2018 að því er varðar þau fyrirtæki og aðila sem nánar eru tilgreindir í 70. gr. s.l.),
+l. 81/2018 (tóku gildi 28. júní 2018) og
+l. 152/2018 (tóku gildi 9. jan. 2019).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og jafnréttismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Tilgangur og gildissvið.
