@@ -1,6 +1,6 @@
 # Lög um afréttamálefni, fjallskil o.fl, nr. 6/1986
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029045008 of http://www.althingi.is/lagasafn/zip/141a/allt.zip (the Lagasafn edition 141a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/141a/1986006.html>
-- Date: 2013-01-14 (Lagasafn útgáfa 141a, 'Íslensk lög 14. janúar 2013' (14 January 2013): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320013639 of https://www.althingi.is/lagasafn/zip/149a/allt.zip (the Lagasafn edition 149a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/149a/1986006.html>
+- Date: 2019-01-20 (Lagasafn útgáfa 149a, 'Íslensk lög 20. janúar 2019' (20 January 2019): the edition's own currency date; the act itself took effect 11. apríl 1986)
 - Text layer: html
 - Units: 69
