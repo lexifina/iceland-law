@@ -2,6 +2,8 @@
 
 # Lög um varnir gegn landbroti, nr. 91/2002
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149a, Íslensk lög 20. janúar 2019)
+
 2002 nr. 91 15. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
