@@ -2,6 +2,8 @@
 
 # Lög um landgræðslu, nr. 17/1965
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149a, Íslensk lög 20. janúar 2019)
+
 1965 nr. 17 24. apríl
 
 Tóku gildi 1. september 1965. Breytt með
