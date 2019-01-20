@@ -6,8 +6,10 @@
 
 Tóku gildi 21. júlí 2015. Breytt með
 l. 131/2015 (tóku gildi 31. des. 2015),
-l. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016) og
-l. 47/2018 (tóku gildi 26. maí 2018).
+l. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016),
+l. 47/2018 (tóku gildi 26. maí 2018),
+l. 132/2018 (tóku gildi 1. jan. 2019) og
+l. 140/2018 (tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 58. gr.; EES-samningurinn: IX. viðauki tilskipun 2015/849).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
