@@ -164,8 +164,14 @@ l. 59/2017 (tóku gildi 21. júní 2017 nema 4., 9.–11., 16. og 18.–25. gr. 
 l. 63/2017 (tóku gildi 1. júlí 2017 nema 6. gr. sem tók gildi 22. júní 2017),
 l. 96/2017 (tóku gildi 31. des. 2017 nema 1., 11., 13., 14., 17.–27., 31.–35. og 38.–46. gr. sem tóku gildi 1. jan. 2018; komu til framkvæmda skv. fyrirmælum í 49. gr.),
 l. 50/2018 (tóku gildi 1. júní 2018),
-l. 77/2018 (tóku gildi 27. júní 2018 nema 1. gr. sem tekur gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 5. gr.) og
-l. 80/2018 (taka gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem taka gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018).
+l. 77/2018 (tóku gildi 27. júní 2018 nema 1. gr. sem tók gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 5. gr.),
+l. 80/2018 (tóku gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem taka gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018),
+l. 133/2018 (tóku gildi 1. jan. 2019),
+l. 134/2018 (tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 4. gr.),
+l. 137/2018 (tóku gildi 28. des. 2018 nema 4. og 5. gr. sem tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 6. gr.),
+l. 138/2018 (tóku gildi 28. des. 2018 nema 1.–13., 17., 19., 23.–28. og 31. gr. sem tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 32. gr.),
+l. 141/2018 (tóku gildi 1. jan. 2019) og
+l. 142/2018 (tóku gildi 1. jan. 2019; koma til framkvæmda skv. fyrirmælum í 48. gr., sbr. einnig brbákv. í s.l.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
