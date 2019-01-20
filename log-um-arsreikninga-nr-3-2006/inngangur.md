@@ -29,8 +29,9 @@ l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 14/2013 (tóku gildi 9. mars 2013),
 l. 132/2014 (tóku gildi 31. des. 2014),
 l. 47/2015 (tóku gildi 1. jan. 2016 nema brbákv. og 22. og 23. gr. sem tóku gildi 15. júlí 2015),
-l. 73/2016 (tóku gildi 28. júní 2016; komu til framkvæmda skv. fyrirmælum í 74. gr.; EES-samningurinn: XXII. viðauki, tilskipun 2013/34/ESB) og
-l. 18/2018 (tóku gildi 13. apríl 2018).
+l. 73/2016 (tóku gildi 28. júní 2016; komu til framkvæmda skv. fyrirmælum í 74. gr.; EES-samningurinn: XXII. viðauki, tilskipun 2013/34/ESB),
+l. 18/2018 (tóku gildi 13. apríl 2018) og
+l. 113/2018 (tóku gildi 17. nóv. 2018; komu til framkvæmda skv. fyrirmælum í 4. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
