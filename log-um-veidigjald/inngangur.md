@@ -2,6 +2,8 @@
 
 # [Lög um veiðigjald], nr. 74/2012
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149a, Íslensk lög 20. janúar 2019)
+
 2012 nr. 74 26. júní
 
 Tóku gildi 5. júlí 2012. Breytt með
