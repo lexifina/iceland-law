@@ -2,6 +2,8 @@
 
 # Lög um alferðir, nr. 80/1994
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149a, Íslensk lög 20. janúar 2019)
+
 1994 nr. 80 19. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
