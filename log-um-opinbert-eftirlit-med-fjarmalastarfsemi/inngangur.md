@@ -26,8 +26,9 @@ l. 47/2013 (tóku gildi 11. apríl 2013),
 l. 47/2015 (tóku gildi 1. jan. 2016 nema brbákv. og 22. og 23. gr. sem tóku gildi 15. júlí 2015),
 l. 130/2016 (tóku gildi 1. júlí 2017),
 l. 23/2017 (tóku gildi 23. maí 2017),
-l. 24/2017 (tóku gildi 23. maí 2017; EES-samningurinn: IX. viðauki reglugerð 1092/2010, 1093/2010, 1094/2010, 1095/2010, 1022/2013 og
-l. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
+l. 24/2017 (tóku gildi 23. maí 2017; EES-samningurinn: IX. viðauki reglugerð 1092/2010, 1093/2010, 1094/2010, 1095/2010, 1022/2013),
+l. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679) og
+l. 141/2018 (tóku gildi 1. jan. 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
