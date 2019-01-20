@@ -25,7 +25,8 @@ l. 27/2015 (tóku gildi 8. júní 2015),
 l. 58/2015 (tóku gildi 17. júlí 2015),
 l. 60/2015 (tóku gildi 17. júlí 2015),
 l. 37/2016 (tóku gildi 23. maí 2016),
-l. 42/2016 (tóku gildi 3. júní 2016) og
-l. 105/2016 (tóku gildi 21. okt. 2016).
+l. 42/2016 (tóku gildi 3. júní 2016),
+l. 105/2016 (tóku gildi 21. okt. 2016) og
+l. 80/2018 (tóku gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem taka gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
