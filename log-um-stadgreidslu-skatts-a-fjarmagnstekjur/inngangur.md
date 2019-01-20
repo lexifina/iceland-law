@@ -30,8 +30,9 @@ l. 33/2015 (tóku gildi 1. júlí 2015; komu til framkvæmda skv. fyrirmælum í
 l. 47/2015 (tóku gildi 1. jan. 2016 nema brbákv. og 22. og 23. gr. sem tóku gildi 15. júlí 2015),
 l. 124/2015 (tóku gildi 1. jan. 2016 nema 12. og 34. gr. sem tóku gildi 31. des. 2015; komu til framkvæmda skv. fyrirmælum í 35. gr.),
 l. 112/2016 (tóku gildi 25. okt. 2016 nema 1.–5., 8., 13.–15. og 18.–19. gr. sem taka gildi 1. jan. 2017; koma til framkvæmda skv. fyrirmælum í 21. gr.),
-l. 96/2017 (tóku gildi 31. des. 2017 nema 1., 11., 13., 14., 17.–27., 31.–35. og 38.–46. gr. sem tóku gildi 1. jan. 2018; komu til framkvæmda skv. fyrirmælum í 49. gr.) og
-l. 50/2018 (tóku gildi 1. júní 2018).
+l. 96/2017 (tóku gildi 31. des. 2017 nema 1., 11., 13., 14., 17.–27., 31.–35. og 38.–46. gr. sem tóku gildi 1. jan. 2018; komu til framkvæmda skv. fyrirmælum í 49. gr.),
+l. 50/2018 (tóku gildi 1. júní 2018) og
+l. 142/2018 (tóku gildi 1. jan. 2019; koma til framkvæmda skv. fyrirmælum í 48. gr., sbr. einnig brbákv. í s.l.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
