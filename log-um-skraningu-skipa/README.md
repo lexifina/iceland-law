@@ -1,6 +1,6 @@
 # Lög um skráningu skipa, nr. 115/1985
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316215213 of http://althingi.is/lagasafn/zip/142/allt.zip (the Lagasafn edition 142 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/142/1985115.html>
-- Date: 2013-10-01 (Lagasafn útgáfa 142, 'Íslensk lög 1. október 2013' (1 October 2013): the edition's own currency date; the act itself took effect 1. janúar 1986)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320013639 of https://www.althingi.is/lagasafn/zip/149a/allt.zip (the Lagasafn edition 149a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/149a/1985115.html>
+- Date: 2019-01-20 (Lagasafn útgáfa 149a, 'Íslensk lög 20. janúar 2019' (20 January 2019): the edition's own currency date; the act itself took effect 1. janúar 1986)
 - Text layer: html
 - Units: 27
