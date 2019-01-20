@@ -5,8 +5,9 @@
 2013 nr. 61 8. apríl
 
 Tóku gildi 17. apríl 2013 nema 62.–64. gr. sem tóku gildi 1. janúar 2014. EES-samningurinn: II. viðauki tilskipun 98/8/EB, reglugerð 648/2004, II. og XX. viðauki reglugerð 842/2006, II. viðauki reglugerð 1907/2006, 1272/2008, XX. viðauki reglugerð 1005/2009, II. viðauki reglugerð 1107/2009, XX. viðauki tilskipun 2009/128/EB, II. viðauki reglugerð 1223/2009, tilskipun 2011/65/ESB. Breytt með
-l. 63/2015 (tóku gildi 18. júlí 2015) og
-l. 60/2016 (tóku gildi 1. júlí 2016 nema 2. og 11. gr. sem tóku gildi 22. júní 2016).
+l. 63/2015 (tóku gildi 18. júlí 2015),
+l. 60/2016 (tóku gildi 1. júlí 2016 nema 2. og 11. gr. sem tóku gildi 22. júní 2016) og
+l. 155/2018 (tóku gildi 10. jan. 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
