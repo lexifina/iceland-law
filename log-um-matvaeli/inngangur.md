@@ -19,7 +19,7 @@ l. 31/2012 (tóku gildi 10. maí 2012),
 l. 76/2012 (tóku gildi 5. júlí 2012),
 l. 143/2013 (tóku gildi 31. des. 2013),
 l. 40/2016 (tóku gildi 2. júní 2016),
-l. 33/2018 (taka gildi 1. jan. 2019 nema a-liður 2. gr. sem tekur gildi 1. jan. 2021) og
+l. 33/2018 (tóku gildi 1. jan. 2019 nema a-liður 2. gr. sem tekur gildi 1. jan. 2021) og
 l. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
