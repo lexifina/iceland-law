@@ -16,9 +16,9 @@ l. 115/2015 (tóku gildi 16. des. 2015),
 l. 91/2017 (tóku gildi 31. des. 2017),
 l. 46/2018 (tóku gildi 1. júlí 2018; um lagaskil sjá 19. gr.),
 l. 47/2018 (tóku gildi 26. maí 2018),
-l. 64/2018 (tóku gildi 26. júní 2018 nema 12. og 15. gr. sem taka gildi 1. jan. 2019) og
+l. 64/2018 (tóku gildi 26. júní 2018 nema 12. og 15. gr. sem tóku gildi 1. jan. 2019) og
 l. 88/2018 (tóku gildi 29. júní 2018).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði.
