@@ -10,8 +10,10 @@ l. 20/2010 (tóku gildi 31. mars 2010),
 l. 77/2011 (tóku gildi 29. júní 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 49/2013 (tóku gildi 11. apríl 2013; EES-samningurinn: XXII. viðauki ákvörðun 2010/485/ESB og 2011/30/ESB),
-l. 38/2017 (tóku gildi 16. júní 2017) og
-l. 47/2018 (tóku gildi 26. maí 2018).
+l. 38/2017 (tóku gildi 16. júní 2017),
+l. 47/2018 (tóku gildi 26. maí 2018),
+l. 140/2018 (tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 58. gr.; EES-samningurinn: IX. viðauki tilskipun 2015/849) og
+l. 141/2018 (tóku gildi 1. jan. 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
