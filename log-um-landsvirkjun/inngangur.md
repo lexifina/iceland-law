@@ -21,7 +21,8 @@ l. 21/2011 (tóku gildi 12. mars 2011),
 l. 49/2011 (tóku gildi 1. jan. 2012 nema a-liður 3. gr. og 4. gr. sem tóku gildi 1. sept. 2013),
 l. 126/2011 (tóku gildi 30. sept. 2011),
 l. 175/2011 (tóku gildi 30. des. 2011),
-l. 127/2013 (tóku gildi 31. des. 2013) og
-l. 130/2016 (tóku gildi 1. júlí 2017).
+l. 127/2013 (tóku gildi 31. des. 2013),
+l. 130/2016 (tóku gildi 1. júlí 2017) og
+l. 141/2018 (tóku gildi 1. jan. 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
