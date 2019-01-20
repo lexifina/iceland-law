@@ -2,6 +2,8 @@
 
 # Lög um aðgerðir gegn peningaþvætti og fjármögnun hryðjuverka, nr. 64/2006
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149a, Íslensk lög 20. janúar 2019)
+
 2006 nr. 64 14. júní
 
 Tóku gildi 23. júní 2006 nema 12. gr. sem tók gildi 1. janúar 2007. EES-samningurinn: tilskipun 2005/60/EB. Breytt með
