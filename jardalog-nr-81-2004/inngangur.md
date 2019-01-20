@@ -13,8 +13,9 @@ l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní
 l. 77/2010 (tóku gildi 1. júlí 2010),
 l. 123/2010 (tóku gildi 1. jan. 2011),
 l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 22/2015 (tóku gildi 17. mars 2015) og
-l. 29/2015 (tóku gildi 13. júní 2015).
+l. 22/2015 (tóku gildi 17. mars 2015),
+l. 29/2015 (tóku gildi 13. júní 2015) og
+l. 155/2018 (tóku gildi 10. jan. 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
