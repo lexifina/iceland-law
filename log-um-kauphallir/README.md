@@ -1,6 +1,6 @@
 # Lög um kauphallir, nr. 110/2007
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20160404174021 of http://www.althingi.is/lagasafn/zip/144b/allt.zip (the Lagasafn edition 144b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/144b/2007110.html>
-- Date: 2015-09-15 (Lagasafn útgáfa 144b, 'Íslensk lög 15. september 2015' (15 September 2015): the edition's own currency date; the act itself took effect 1. nóvember 2007)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320013639 of https://www.althingi.is/lagasafn/zip/149a/allt.zip (the Lagasafn edition 149a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/149a/2007110.html>
+- Date: 2019-01-20 (Lagasafn útgáfa 149a, 'Íslensk lög 20. janúar 2019' (20 January 2019): the edition's own currency date; the act itself took effect 1. nóvember 2007)
 - Text layer: html
 - Units: 42
