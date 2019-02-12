@@ -1,6 +1,6 @@
-# Reglugerð um tryggingar vegna pakkaferða og samtengdrar ferðatilhögunar, nr. 150/2019
+# REGLUGERÐ um tryggingar vegna pakkaferða og samtengdrar ferðatilhögunar.
 
-- Source: Atvinnuvega- og nýsköpunarráðuneyti (fyrrum ráðun.), <https://island.is/reglugerdir/nr/0150-2019/d/2021-07-10>
-- Date: 2021-07-10 (date of the change in the Reglugerðasafn timeline for nr. 150/2019 (repeal by reglugerð nr. 812/2021: Reglugerð um Ferðatryggingasjóð.))
-- Text layer: html
-- Units: 12
+Stjórnartíðindi, B deild, nr. 150/2019, útgefið 2019-02-12. Í gildi frá 2019-02-12.
+
+Heimild: https://island.is/stjornartidindi/nr/669b7359-7e72-458f-b68e-766b4723f99d
+PDF: https://adverts.stjornartidindi.is/B_nr_150_2019.pdf
