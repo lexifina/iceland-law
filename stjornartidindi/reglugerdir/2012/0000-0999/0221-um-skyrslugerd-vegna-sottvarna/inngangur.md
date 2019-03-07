@@ -2,6 +2,6 @@
 
 # Reglugerð um skýrslugerð vegna sóttvarna
 
-Stjórnartíðindi B, nr. 221/2012. Texti í gildi frá 2012-10-10 (breytt með reglugerð nr. 816/2012).
+Stjórnartíðindi B, nr. 221/2012. Texti í gildi frá 2019-03-07 (breytt með reglugerð nr. 226/2019).
 
 I. KAFLI Um skráningarskyldu.
