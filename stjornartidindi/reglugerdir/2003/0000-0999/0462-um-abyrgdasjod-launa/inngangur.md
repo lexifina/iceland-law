@@ -1,7 +1,7 @@
 # Inngangur
 
-# Reglugerð um Ábyrgðasjóð launa.
+# Reglugerð um Ábyrgðasjóð launa
 
-Stjórnartíðindi B, nr. 462/2003, útgefið 2003-06-30.
+Stjórnartíðindi B, nr. 462/2003. Texti í gildi frá 2019-03-26 (breytt með reglugerð nr. 278/2019).
 
 I. KAFLI Almenn ákvæði.
