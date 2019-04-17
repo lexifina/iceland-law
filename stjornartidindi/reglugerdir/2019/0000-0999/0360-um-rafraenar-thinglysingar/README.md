@@ -1,6 +1,6 @@
-# Reglugerð um rafrænar þinglýsingar, nr. 360/2019
+# REGLUGERÐ um rafrænar þinglýsingar.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0360-2019/d/2024-04-24>
-- Date: 2024-04-24 (date of the change in the Reglugerðasafn timeline for nr. 360/2019 (amend by reglugerð nr. 494/2024: Reglugerð um breytingu á reglugerð um rafrænar þinglýsingar, nr. 360/2019.))
-- Text layer: html
-- Units: 14
+Stjórnartíðindi, B deild, nr. 360/2019, útgefið 2019-04-17. Í gildi frá 2019-04-17.
+
+Heimild: https://island.is/stjornartidindi/nr/5f555503-8c8f-4205-a80e-898645fffbef
+PDF: https://adverts.stjornartidindi.is/B_nr_360_2019.pdf
