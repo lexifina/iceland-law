@@ -1,6 +1,6 @@
-# Reglugerð um gildistöku reglugerða Evrópusambandsins um afleiðuviðskipti, miðlæga mótaðila og afleiðuviðskiptaskrár, nr. 381/2019
+# REGLUGERÐ um gildistöku reglugerða Evrópusambandsins um afleiðuviðskipti, miðlæga mótaðila og afleiðuviðskiptaskrár.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0381-2019/d/2022-06-28>
-- Date: 2022-06-28 (date of the change in the Reglugerðasafn timeline for nr. 381/2019 (amend by reglugerð nr. 760/2022: Reglugerð um breytingu á reglugerð nr. 381/2019 um gildistöku reglugerða Evrópusambandsins um afleiðuviðskipti, miðlæga mótaðila og afleiðuviðskiptaskrár.))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 381/2019, útgefið 2019-04-26. Í gildi frá 2019-04-26.
+
+Heimild: https://island.is/stjornartidindi/nr/00d37599-0bf0-4a27-a76a-405165926b76
+PDF: https://adverts.stjornartidindi.is/B_nr_381_2019.pdf
