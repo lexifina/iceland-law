@@ -1,6 +1,6 @@
-# Reglugerð um stuðning við útgáfu bóka á íslensku, nr. 393/2019
+# REGLUGERÐ um stuðning við útgáfu bóka á íslensku.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0393-2019/d/2020-11-11>
-- Date: 2020-11-11 (date of the change in the Reglugerðasafn timeline for nr. 393/2019 (amend by reglugerð nr. 1089/2020: Reglugerð um breytingu á reglugerð nr. 393/2019 um stuðning við útgáfu bóka á íslensku.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 393/2019, útgefið 2019-05-02. Í gildi frá 2019-05-02.
+
+Heimild: https://island.is/stjornartidindi/nr/e288ce6e-56ae-4033-8300-718bcfe6410a
+PDF: https://adverts.stjornartidindi.is/B_nr_393_2019.pdf
