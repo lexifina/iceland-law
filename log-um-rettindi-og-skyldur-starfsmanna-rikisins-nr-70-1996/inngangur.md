@@ -25,8 +25,9 @@ l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða
 l. 61/2016 (tóku gildi 22. júní 2016),
 l. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016),
 l. 130/2016 (tóku gildi 1. júlí 2017),
-l. 37/2017 (tóku gildi 16. júní 2017) og
-l. 95/2017 (tóku gildi 1. jan. 2018).
+l. 37/2017 (tóku gildi 16. júní 2017),
+l. 95/2017 (tóku gildi 1. jan. 2018) og
+l. 15/2019 (tóku gildi 9. mars 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
