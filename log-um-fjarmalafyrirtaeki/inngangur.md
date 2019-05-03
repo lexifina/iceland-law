@@ -51,8 +51,9 @@ l. 23/2017 (tóku gildi 23. maí 2017),
 l. 61/2017 (tóku gildi 21. júní 2017),
 l. 94/2017 (tóku gildi 31. des. 2017),
 l. 34/2018 (tóku gildi 17. maí 2018),
-l. 54/2018 (tóku gildi 22. júní 2018) og
-l. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
+l. 54/2018 (tóku gildi 22. júní 2018),
+l. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679) og
+l. 8/2019 (tóku gildi 22. febr. 2019 nema 3. gr. og a-liður 6. gr. sem taka gildi 1. jan. 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
