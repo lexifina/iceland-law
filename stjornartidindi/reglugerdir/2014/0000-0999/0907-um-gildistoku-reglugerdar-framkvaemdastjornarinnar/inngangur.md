@@ -2,4 +2,4 @@
 
 # Reglugerð um gildistöku reglugerðar framkvæmdastjórnarinnar (ESB) nr. 206/2010 um skrár yfir þriðju lönd, yfirráðasvæði eða hluta þeirra, þaðan sem leyfður er aðflutningur á tilteknum dýrum og nýju kjöti til Evrópusambandsins, og um kröfur varðandi heilbrigðisvottorð fyrir dýr og dýraafurðir
 
-Stjórnartíðindi B, nr. 907/2014. Texti í gildi frá 2018-01-31 (breytt með reglugerð nr. 86/2018).
+Stjórnartíðindi B, nr. 907/2014. Texti í gildi frá 2019-05-10 (breytt með reglugerð nr. 426/2019).
