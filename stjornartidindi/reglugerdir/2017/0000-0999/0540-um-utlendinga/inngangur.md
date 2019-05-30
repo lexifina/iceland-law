@@ -2,6 +2,6 @@
 
 # Reglugerð um útlendinga
 
-Stjórnartíðindi B, nr. 540/2017. Texti í gildi frá 2018-03-15 (breytt með reglugerð nr. 276/2018).
+Stjórnartíðindi B, nr. 540/2017. Texti í gildi frá 2019-05-30 (breytt með reglugerð nr. 501/2019).
 
 I. KAFLI Almenn ákvæði.
