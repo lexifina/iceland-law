@@ -1,6 +1,6 @@
-# Reglugerð um próf til viðurkenningar bókara, nr. 649/2019
+# REGLUGERÐ um próf til viðurkenningar bókara.
 
-- Source: Atvinnuvega- og nýsköpunarráðuneyti (fyrrum ráðun.), <https://island.is/reglugerdir/nr/0649-2019/d/2021-10-02>
-- Date: 2021-10-02 (date of the change in the Reglugerðasafn timeline for nr. 649/2019 (repeal by reglugerð nr. 1101/2021: Reglugerð um próf til viðurkenningar bókara.))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 649/2019, útgefið 2019-07-10. Í gildi frá 2019-07-10.
+
+Heimild: https://island.is/stjornartidindi/nr/ab4861f5-8e92-4a31-9a00-fe3a0c6d345e
+PDF: https://adverts.stjornartidindi.is/B_nr_649_2019.pdf
