@@ -1,6 +1,6 @@
-# Reglugerð um veiðar á sæbjúgum, nr. 741/2019
+# REGLUGERÐ um veiðar á sæbjúgum.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0741-2019/d/2022-09-01>
-- Date: 2022-09-01 (date of the change in the Reglugerðasafn timeline for nr. 741/2019 (amend by reglugerð nr. 986/2022: Reglugerð um (1.) breytingu á reglugerð nr. 741/2019 um veiðar á sæbjúgum.))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 741/2019, útgefið 2019-08-26. Í gildi frá 2019-08-26.
+
+Heimild: https://island.is/stjornartidindi/nr/32d2df85-aa0b-4210-b45c-8820b3300fc4
+PDF: https://adverts.stjornartidindi.is/B_nr_741_2019.pdf
