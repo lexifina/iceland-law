@@ -4,12 +4,13 @@
 
 2011 nr. 36 15. apríl
 
-Tóku gildi 19. apríl 2011. EES-samningurinn: XX. viðauki tilskipun 2000/60/EB, 2006/118/EB, 2008/105/EB, 2009/90/EB). Breytt með
-l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 157/2012 (tóku gildi 3. jan. 2013),
-l. 59/2013 (tóku gildi 1. júlí 2013),
-l. 113/2015 (tóku gildi 1. júlí 2016) og
-l. 155/2018 (tóku gildi 10. jan. 2019).
+Tóku gildi 19. apríl 2011. EES-samningurinn: XX. viðauki tilskipun 2000/60/EB, 2006/118/EB, 2008/105/EB, 2009/90/EB). Breytt með:
+L. 126/2011 (tóku gildi 30. sept. 2011).
+L. 157/2012 (tóku gildi 3. jan. 2013).
+L. 59/2013 (tóku gildi 1. júlí 2013).
+L. 113/2015 (tóku gildi 1. júlí 2016).
+L. 155/2018 (tóku gildi 10. jan. 2019).
+L. 72/2019 (tóku gildi 5. júlí 2019 nema 9. gr. sem tekur gildi 1. jan. 2021; EES-samningurinn: XX. viðauki tilskipun 2003/4/EB).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
