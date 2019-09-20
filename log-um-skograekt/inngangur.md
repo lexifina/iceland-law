@@ -2,6 +2,8 @@
 
 # Lög um skógrækt, nr. 3/1955
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149c, Íslensk lög 20. september 2019)
+
 1955 nr. 3 6. mars
 
 Tóku gildi 1. september 1955. Breytt með
