@@ -2,6 +2,8 @@
 
 # Lög um réttarstöðu einstaklinga með kynáttunarvanda, nr. 57/2012
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149c, Íslensk lög 20. september 2019)
+
 2012 nr. 57 25. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
