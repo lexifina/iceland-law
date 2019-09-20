@@ -4,8 +4,8 @@
 
 2009 nr. 42 8. apríl
 
-Tóku gildi 17. apríl 2009. EES-samningurinn: II. og IV. viðauki tilskipun 2009/125/EB. Breytt með
-l. 126/2011 (tóku gildi 30. sept. 2011) og
-l. 118/2014 (tóku gildi 11. des. 2014).
+Tóku gildi 17. apríl 2009. EES-samningurinn: II. og IV. viðauki tilskipun 2009/125/EB. Breytt með:
+L. 126/2011 (tóku gildi 30. sept. 2011).
+L. 118/2014 (tóku gildi 11. des. 2014).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við iðnaðar- og viðskiptaráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
