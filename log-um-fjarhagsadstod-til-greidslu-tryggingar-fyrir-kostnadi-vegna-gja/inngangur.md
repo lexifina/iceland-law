@@ -4,7 +4,7 @@
 
 2014 nr. 9 30. janúar
 
-Ferill málsins á Alþingi. Frumvarp til laga.
+Tóku gildi 1. febrúar 2014. Breytt með:
+L. 48/2019 (tóku gildi 26. júní 2019).
 
-Tóku gildi 1. febrúar 2014.
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
