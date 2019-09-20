@@ -2,6 +2,8 @@
 
 # Lög um skógræktardag skólafólks, nr. 13/1952
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149c, Íslensk lög 20. september 2019)
+
 1952 nr. 13 31. janúar
 
 Tóku gildi 16. febrúar 1952.
