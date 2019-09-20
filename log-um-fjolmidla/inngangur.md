@@ -4,11 +4,12 @@
 
 2011 nr. 38 20. apríl
 
-Tóku gildi 21. apríl 2011. EES-samningurinn: X. viðauki tilskipun 89/552/EBE. Breytt með
-l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 54/2013 (tóku gildi 12. apríl 2013; EES-samningurinn: XI. viðauki tilskipun 2010/13/ESB),
-l. 87/2018 (tóku gildi 1. mars 2019) og
-l. 141/2018 (tóku gildi 1. jan. 2019).
+Tóku gildi 21. apríl 2011. EES-samningurinn: X. viðauki tilskipun 89/552/EBE. Breytt með:
+L. 126/2011 (tóku gildi 30. sept. 2011).
+L. 54/2013 (tóku gildi 12. apríl 2013; EES-samningurinn: XI. viðauki tilskipun 2010/13/ESB).
+L. 87/2018 (tóku gildi 1. mars 2019).
+L. 141/2018 (tóku gildi 1. jan. 2019).
+L. 71/2019 (tóku gildi 5. júlí 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við mennta- og menningarmálaráðherra eða mennta- og menningarmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
