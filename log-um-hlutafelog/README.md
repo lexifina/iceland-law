@@ -1,6 +1,6 @@
 # Lög um hlutafélög, nr. 2/1995
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320074443 of https://www.althingi.is/lagasafn/zip/148a/allt.zip (the Lagasafn edition 148a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/148a/1995002.html>
-- Date: 2018-01-01 (Lagasafn útgáfa 148a, 'Íslensk lög 1. janúar 2018' (1 January 2018): the edition's own currency date; the act itself took effect 1. janúar 1980, sjá þó 156. gr. laganna)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045917 of http://www.althingi.is/lagasafn/zip/149c/allt.zip (the Lagasafn edition 149c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/149c/1995002.html>
+- Date: 2019-09-20 (Lagasafn útgáfa 149c, 'Íslensk lög 20. september 2019' (20 September 2019): the edition's own currency date; the act itself took effect 1. janúar 1980, sjá þó 156. gr. laganna)
 - Text layer: html
 - Units: 158
