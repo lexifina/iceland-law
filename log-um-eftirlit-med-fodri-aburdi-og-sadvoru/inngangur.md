@@ -4,16 +4,18 @@
 
 1994 nr. 22 29. mars
 
-Tóku gildi 11. apríl 1994. EES-samningurinn: I. viðauki tilskipun 70/524/EBE og 73/103/EBE, II. viðauki tilskipun 76/116/EBE og 77/535/EBE og I. viðauki tilskipun 87/153/EBE. Breytt með
-l. 73/1996 (tóku gildi 19. júní 1996),
-l. 83/1997 (tóku gildi 6. júní 1997),
-l. 76/2005 (tóku gildi 1. jan. 2006),
-l. 167/2007 (tóku gildi 1. jan. 2008),
-l. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008),
-l. 143/2009 (tóku gildi 1. mars 2010 nema II.–IV. kafli sem tóku gildi 1. nóv. 2011 (utan 43. gr. í IV. kafla sem tók gildi 1. mars 2010) og 54. og 55. gr. og 9. efnismgr. 63. gr. sem tóku gildi 1. mars 2011; EES-samningurinn: I. og II. viðauki reglugerð 178/2002),
-l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 37/2014 (tóku gildi 27. maí 2014) og
-l. 40/2016 (tóku gildi 2. júní 2016).
+Tóku gildi 11. apríl 1994. EES-samningurinn: I. viðauki tilskipun 70/524/EBE og 73/103/EBE, II. viðauki tilskipun 76/116/EBE og 77/535/EBE og I. viðauki tilskipun 87/153/EBE. Breytt með:
+L. 73/1996 (tóku gildi 19. júní 1996).
+L. 83/1997 (tóku gildi 6. júní 1997).
+L. 76/2005 (tóku gildi 1. jan. 2006).
+L. 167/2007 (tóku gildi 1. jan. 2008).
+L. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+L. 143/2009 (tóku gildi 1. mars 2010 nema II.–IV. kafli sem tóku gildi 1. nóv. 2011 (utan 43. gr. í IV. kafla sem tók gildi 1. mars 2010) og 54. og 55. gr. og 9. efnismgr. 63. gr. sem tóku gildi 1. mars 2011; EES-samningurinn: I. og II. viðauki reglugerð 178/2002).
+L. 126/2011 (tóku gildi 30. sept. 2011).
+L. 37/2014 (tóku gildi 27. maí 2014).
+L. 40/2016 (tóku gildi 2. júní 2016).
+L. 71/2019 (tóku gildi 5. júlí 2019).
+L. 93/2019 (taka gildi 1. jan. 2020 nema 4., 10. og 11. gr. sem tóku gildi 16. júlí 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
