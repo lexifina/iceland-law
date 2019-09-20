@@ -1,6 +1,6 @@
 # Lög um umhverfismat áætlana, nr. 105/2006
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029131559 of http://www.althingi.is/lagasafn/zip/144a/allt.zip (the Lagasafn edition 144a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/144a/2006105.html>
-- Date: 2015-01-01 (Lagasafn útgáfa 144a, 'Íslensk lög 1. janúar 2015' (1 January 2015): the edition's own currency date; the act itself took effect 30. júní 2006)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045917 of http://www.althingi.is/lagasafn/zip/149c/allt.zip (the Lagasafn edition 149c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/149c/2006105.html>
+- Date: 2019-09-20 (Lagasafn útgáfa 149c, 'Íslensk lög 20. september 2019' (20 September 2019): the edition's own currency date; the act itself took effect 30. júní 2006)
 - Text layer: html
 - Units: 13
