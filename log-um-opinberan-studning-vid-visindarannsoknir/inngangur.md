@@ -4,10 +4,11 @@
 
 2003 nr. 3 3. febrúar
 
-Tóku gildi 7. febrúar 2003. Breytt með
-l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 149/2012 (tóku gildi 3. jan. 2013) og
-l. 47/2018 (tóku gildi 26. maí 2018).
+Tóku gildi 7. febrúar 2003. Breytt með:
+L. 126/2011 (tóku gildi 30. sept. 2011).
+L. 149/2012 (tóku gildi 3. jan. 2013).
+L. 47/2018 (tóku gildi 26. maí 2018).
+L. 42/2019 (tóku gildi 25. maí 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við mennta- og menningarmálaráðherra eða mennta- og menningarmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
