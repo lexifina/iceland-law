@@ -4,9 +4,10 @@
 
 2014 nr. 44 24. maí
 
-Tóku gildi 1. janúar 2015 nema brbákv. I sem tók gildi 29. maí 2014. Breytt með
-l. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
+Tóku gildi 1. janúar 2015 nema brbákv. I sem tók gildi 29. maí 2014. Breytt með:
+L. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
+L. 72/2019 (tóku gildi 5. júlí 2019 nema 9. gr. sem tekur gildi 1. jan. 2021; EES-samningurinn: XX. viðauki tilskipun 2003/4/EB).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða velferðarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Markmið og gildissvið.
