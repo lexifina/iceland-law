@@ -1,0 +1,10 @@
+# Inngangur
+
+# Lög um vinnslu persónuupplýsinga í löggæslutilgangi, nr. 75/2019
+
+2019 nr. 75 25. júní
+
+Tóku gildi 5. júlí 2019. Schengen-samningurinn: tilskipun 2016/680.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+
+## I. kafli. Markmið, orðskýringar og gildissvið.
