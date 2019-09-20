@@ -1,6 +1,6 @@
 # Lög um þjóðaröryggisráð, nr. 98/2016
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20170701163331 of http://www.althingi.is/lagasafn/zip/145b/allt.zip (the Lagasafn edition 145b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/145b/2016098.html>
-- Date: 2016-11-01 (Lagasafn útgáfa 145b, 'Íslensk lög 1. nóvember 2016' (1 November 2016): the edition's own currency date; the act itself took effect 22. september 2016)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045917 of http://www.althingi.is/lagasafn/zip/149c/allt.zip (the Lagasafn edition 149c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/149c/2016098.html>
+- Date: 2019-09-20 (Lagasafn útgáfa 149c, 'Íslensk lög 20. september 2019' (20 September 2019): the edition's own currency date; the act itself took effect 22. september 2016)
 - Text layer: html
 - Units: 12
