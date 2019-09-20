@@ -2,6 +2,8 @@
 
 # Lög um upplýsingarétt um umhverfismál, nr. 23/2006
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149c, Íslensk lög 20. september 2019)
+
 2006 nr. 23 12. apríl
 
 Ferill málsins á Alþingi. Frumvarp til laga.
