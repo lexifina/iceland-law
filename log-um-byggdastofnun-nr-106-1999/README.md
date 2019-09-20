@@ -1,6 +1,6 @@
 # Lög um Byggðastofnun, nr. 106/1999
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320013538 of https://www.althingi.is/lagasafn/zip/146b/allt.zip (the Lagasafn edition 146b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/146b/1999106.html>
-- Date: 2017-09-01 (Lagasafn útgáfa 146b, 'Íslensk lög 1. september 2017' (1 September 2017): the edition's own currency date; the act itself took effect 1. janúar 2000)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045917 of http://www.althingi.is/lagasafn/zip/149c/allt.zip (the Lagasafn edition 149c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/149c/1999106.html>
+- Date: 2019-09-20 (Lagasafn útgáfa 149c, 'Íslensk lög 20. september 2019' (20 September 2019): the edition's own currency date; the act itself took effect 1. janúar 2000)
 - Text layer: html
 - Units: 20
