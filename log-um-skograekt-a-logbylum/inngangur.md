@@ -2,6 +2,8 @@
 
 # [Lög um skógrækt á lögbýlum], nr. 95/2006
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149c, Íslensk lög 20. september 2019)
+
 2006 nr. 95 13. júní
 
 Tóku gildi 30. júní 2006. Breytt með
