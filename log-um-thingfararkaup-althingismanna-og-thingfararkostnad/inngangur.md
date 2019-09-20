@@ -4,16 +4,17 @@
 
 1995 nr. 88 28. júní
 
-Tóku gildi 1. júlí 1995. Breytt með
-l. 119/1995 (tóku gildi 22. nóv. 1995),
-l. 104/1996 (tóku gildi 27. júní 1996),
-l. 138/2003 (tóku gildi 30. des. 2003),
-l. 141/2003 (tóku gildi 30. des. 2003),
-l. 129/2004 (tóku gildi 31. des. 2005),
-l. 47/2006 (tóku gildi 1. júlí 2006),
-l. 8/2008 (tóku gildi 14. mars 2008),
-l. 84/2011 (tóku gildi 30. júní 2011 nema 1. gr. og c-liður 14. gr. sem tók gildi 1. sept. 2012),
-l. 85/2012 (tóku gildi 11. sept. 2012 nema 2. málsl. b-liðar 12. gr. sem tók gildi 1. sept. 2013) og
-l. 135/2018 (tóku gildi 1. jan. 2019).
+Tóku gildi 1. júlí 1995. Breytt með:
+L. 119/1995 (tóku gildi 22. nóv. 1995).
+L. 104/1996 (tóku gildi 27. júní 1996).
+L. 138/2003 (tóku gildi 30. des. 2003).
+L. 141/2003 (tóku gildi 30. des. 2003).
+L. 129/2004 (tóku gildi 31. des. 2005).
+L. 47/2006 (tóku gildi 1. júlí 2006).
+L. 8/2008 (tóku gildi 14. mars 2008).
+L. 84/2011 (tóku gildi 30. júní 2011 nema 1. gr. og c-liður 14. gr. sem tók gildi 1. sept. 2012).
+L. 85/2012 (tóku gildi 11. sept. 2012 nema 2. málsl. b-liðar 12. gr. sem tók gildi 1. sept. 2013).
+L. 135/2018 (tóku gildi 1. jan. 2019).
+L. 79/2019 (tóku gildi 6. júlí 2019; koma til framkvæmda skv. fyrirmælum í brbákv.).
 
 ## I. kafli. Þingfararkaup.
