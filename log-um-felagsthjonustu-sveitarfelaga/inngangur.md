@@ -4,23 +4,24 @@
 
 1991 nr. 40 27. mars
 
-Tóku gildi 17. apríl 1990 (á að vera 17. apríl 1991). Breytt með
-l. 31/1994 (tóku gildi 2. maí 1994),
-l. 130/1995 (tóku gildi 19. des. 1995),
-l. 34/1997 (tóku gildi 29. maí 1997),
-l. 65/2006 (tóku gildi 27. júní 2006),
-l. 65/2010 (tóku gildi 27. júní 2010),
-l. 66/2010 (tóku gildi 1. júlí 2010),
-l. 152/2010 (tóku gildi 1. jan. 2011),
-l. 162/2010 (tóku gildi 1. jan. 2011),
-l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 138/2011 (tóku gildi 1. jan. 2012),
-l. 19/2013 (tóku gildi 13. mars 2013),
-l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015),
-l. 115/2015 (tóku gildi 16. des. 2015),
-l. 75/2016 (tóku gildi 1. jan. 2017),
-l. 37/2018 (tóku gildi 1. okt. 2018) og
-l. 80/2018 (tóku gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem taka gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018).
+Tóku gildi 17. apríl 1990 (á að vera 17. apríl 1991). Breytt með:
+L. 31/1994 (tóku gildi 2. maí 1994).
+L. 130/1995 (tóku gildi 19. des. 1995).
+L. 34/1997 (tóku gildi 29. maí 1997).
+L. 65/2006 (tóku gildi 27. júní 2006).
+L. 65/2010 (tóku gildi 27. júní 2010).
+L. 66/2010 (tóku gildi 1. júlí 2010).
+L. 152/2010 (tóku gildi 1. jan. 2011).
+L. 162/2010 (tóku gildi 1. jan. 2011).
+L. 126/2011 (tóku gildi 30. sept. 2011).
+L. 138/2011 (tóku gildi 1. jan. 2012).
+L. 19/2013 (tóku gildi 13. mars 2013).
+L. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015).
+L. 115/2015 (tóku gildi 16. des. 2015).
+L. 75/2016 (tóku gildi 1. jan. 2017).
+L. 37/2018 (tóku gildi 1. okt. 2018).
+L. 80/2018 (tóku gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem taka gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018).
+L. 48/2019 (tóku gildi 26. júní 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
