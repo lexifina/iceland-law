@@ -2,6 +2,8 @@
 
 # Lög um miðlun vátrygginga, nr. 32/2005
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 149c, Íslensk lög 20. september 2019)
+
 2005 nr. 32 11. maí
 
 Tóku gildi 25. maí 2005. EES-samningurinn: IX. viðauki tilskipun 2002/92/EB. Breytt með
