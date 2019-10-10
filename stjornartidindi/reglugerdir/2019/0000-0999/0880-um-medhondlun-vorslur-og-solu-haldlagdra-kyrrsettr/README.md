@@ -1,6 +1,6 @@
-# Reglugerð um meðhöndlun, vörslur og sölu haldlagðra, kyrrsettra og upptækra eigna og muna, nr. 880/2019
+# REGLUGERÐ um meðhöndlun, vörslur og sölu haldlagðra, kyrrsettra og upptækra eigna og muna.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0880-2019/d/2021-02-02>
-- Date: 2021-02-02 (date of the change in the Reglugerðasafn timeline for nr. 880/2019 (amend by reglugerð nr. 96/2021: Reglugerð um breytingu á reglugerð um meðhöndlun, vörslur og sölu haldlagðra, kyrrsettra og upptækra eigna og muna, nr. 880/2019.))
-- Text layer: html
-- Units: 34
+Stjórnartíðindi, B deild, nr. 880/2019, útgefið 2019-10-10. Í gildi frá 2019-10-10.
+
+Heimild: https://island.is/stjornartidindi/nr/8eec7003-e6fc-43ab-b03f-69200a1b6596
+PDF: https://adverts.stjornartidindi.is/B_nr_880_2019.pdf
