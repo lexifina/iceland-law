@@ -1,6 +1,6 @@
-# Reglugerð um veiðar á íslenskri sumargotssíld, nr. 962/2019
+# REGLUGERÐ um veiðar á íslenskri sumargotssíld.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0962-2019/d/2021-10-13>
-- Date: 2021-10-13 (date of the change in the Reglugerðasafn timeline for nr. 962/2019 (amend by reglugerð nr. 1153/2021: Reglugerð um breytingu á ýmsum reglugerðum er varða sjávarútveg (viðurlagaákvæði).))
-- Text layer: html
-- Units: 7
+Stjórnartíðindi, B deild, nr. 962/2019, útgefið 2019-11-04. Í gildi frá 2019-11-04.
+
+Heimild: https://island.is/stjornartidindi/nr/1c521cab-9cc3-46e3-85bf-8608f7e0d1f9
+PDF: https://adverts.stjornartidindi.is/B_nr_962_2019.pdf
