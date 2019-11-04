@@ -1,6 +1,6 @@
-# Reglugerð um friðunarsvæði við Ísland, nr. 959/2019
+# REGLUGERÐ um friðunarsvæði við Ísland.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0959-2019/d/2023-03-01>
-- Date: 2023-03-01 (date of the change in the Reglugerðasafn timeline for nr. 959/2019 (repeal by reglugerð nr. 188/2023: Reglugerð um verndarráðstafanir vegna viðkvæmra hafsvæða og botnvistkerfa.))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 959/2019, útgefið 2019-11-04. Í gildi frá 2019-11-04.
+
+Heimild: https://island.is/stjornartidindi/nr/a826a08d-9cbe-4edc-bdef-1a0b6675fe50
+PDF: https://adverts.stjornartidindi.is/B_nr_959_2019.pdf
