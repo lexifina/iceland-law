@@ -1,6 +1,6 @@
-# Reglugerð um takmarkanir við veiðum með línu á djúpslóð, nr. 961/2019
+# REGLUGERÐ um takmarkanir við veiðum með línu á djúpslóð.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0961-2019/d/2021-10-13>
-- Date: 2021-10-13 (date of the change in the Reglugerðasafn timeline for nr. 961/2019 (amend by reglugerð nr. 1153/2021: Reglugerð um breytingu á ýmsum reglugerðum er varða sjávarútveg (viðurlagaákvæði).))
-- Text layer: html
-- Units: 15
+Stjórnartíðindi, B deild, nr. 961/2019, útgefið 2019-11-04. Í gildi frá 2019-11-04.
+
+Heimild: https://island.is/stjornartidindi/nr/6792de71-c606-4e5b-b4a3-41c1efb619f5
+PDF: https://adverts.stjornartidindi.is/B_nr_961_2019.pdf
