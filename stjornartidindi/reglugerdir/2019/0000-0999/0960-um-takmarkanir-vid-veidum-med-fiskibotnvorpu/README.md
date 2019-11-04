@@ -1,6 +1,6 @@
-# Reglugerð um takmarkanir við veiðum með fiskibotnvörpu, nr. 960/2019
+# REGLUGERÐ um takmarkanir við veiðum með fiskibotnvörpu.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0960-2019/d/2022-03-11>
-- Date: 2022-03-11 (date of the change in the Reglugerðasafn timeline for nr. 960/2019 (amend by reglugerð nr. 294/2022: Reglugerð um (2.) breytingu á reglugerð nr. 960/2019 um takmarkanir við veiðum með fiskibotnvörpu.))
-- Text layer: html
-- Units: 20
+Stjórnartíðindi, B deild, nr. 960/2019, útgefið 2019-11-04. Í gildi frá 2019-11-04.
+
+Heimild: https://island.is/stjornartidindi/nr/b3b85369-53f7-425c-b775-eec596ae6e2a
+PDF: https://adverts.stjornartidindi.is/B_nr_960_2019.pdf
