@@ -1,6 +1,6 @@
-# Reglugerð um veiðar á rækju, nr. 964/2019
+# REGLUGERÐ um veiðar á rækju.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0964-2019/d/2022-09-01>
-- Date: 2022-09-01 (date of the change in the Reglugerðasafn timeline for nr. 964/2019 (amend by reglugerð nr. 401/2022: Reglugerð um (2.) breytingu á reglugerð nr. 964/2019, um veiðar á rækju.))
-- Text layer: html
-- Units: 12
+Stjórnartíðindi, B deild, nr. 964/2019, útgefið 2019-11-04. Í gildi frá 2019-11-04.
+
+Heimild: https://island.is/stjornartidindi/nr/650643c5-a967-4c0c-bcdc-974b15c1d993
+PDF: https://adverts.stjornartidindi.is/B_nr_964_2019.pdf
