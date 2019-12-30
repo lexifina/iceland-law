@@ -1,6 +1,6 @@
-# Reglugerð um togveiðar á kolmunna árið 2020, nr. 1256/2019
+# REGLUGERÐ um togveiðar á kolmunna árið 2020.
 
-- Source: Stjórnarráð Íslands, <https://island.is/reglugerdir/nr/1256-2019/d/2020-12-31>
-- Date: 2020-12-31 (date of the change in the Reglugerðasafn timeline for nr. 1256/2019 (repeal by reglugerð nr. 1464/2020: Reglugerð um togveiðar á kolmunna árið 2021.))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 1256/2019, útgefið 2019-12-30. Í gildi frá 2019-12-30.
+
+Heimild: https://island.is/stjornartidindi/nr/1e5ed31f-82ae-4b39-b990-d0728994b1b0
+PDF: https://adverts.stjornartidindi.is/B_nr_1256_2019.pdf
