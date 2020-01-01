@@ -1,6 +1,6 @@
-# Reglugerð um ferðakostnað sjúkratryggðra og aðstandenda þeirra innanlands, nr. 1140/2019
+# REGLUGERÐ um ferðakostnað sjúkratryggðra og aðstandenda þeirra innanlands.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1140-2019/d/2024-07-01>
-- Date: 2024-07-01 (date of the change in the Reglugerðasafn timeline for nr. 1140/2019 (amend by reglugerð nr. 741/2024: Reglugerð um (8.) breytingu á reglugerð nr. 1140/2019, um ferðakostnað sjúkratryggðra og aðstandenda þeirra innanlands.))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 1140/2019, útgefið 2019-12-17. Í gildi frá 2020-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/103e7370-5ef6-43f3-974d-9c4aaf66db4f
+PDF: https://adverts.stjornartidindi.is/B_nr_1140_2019.pdf
