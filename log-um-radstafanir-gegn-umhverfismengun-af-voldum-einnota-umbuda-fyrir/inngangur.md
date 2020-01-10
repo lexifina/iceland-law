@@ -4,17 +4,18 @@
 
 1989 nr. 52 29. maí
 
-Tóku gildi 1. júní 1989. Breytt með
-l. 47/1990 (tóku gildi 31. maí 1990 nema 14. og 15. gr. sem tóku gildi 1. jan. 1991),
-l. 26/2000 (tóku gildi 1. júní 2000),
-l. 138/2001 (tóku gildi 31. des. 2001),
-l. 20/2003 (tóku gildi 1. maí 2003),
-l. 82/2004 (tóku gildi 1. júlí 2004),
-l. 47/2007 (tóku gildi 31. mars 2007),
-l. 58/2011 (tóku gildi 7. júní 2011 nema 2. mgr. d-liðar 10. gr. sem tók gildi 1. jan. 2012; EES-samningurinn: XX. viðauki tilskipun 2006/21/EB, II. viðauki tilskipun 2006/66/EB),
-l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 141/2013 (tóku gildi 1. jan. 2014),
-l. 124/2014 (tóku gildi 1. jan. 2015 nema 3. gr. sem tók gildi 31. des. 2014 og a–d-, f–h- og j–l-liðir 1. gr. sem tóku gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 11. gr.) og
-l. 65/2017 (tóku gildi 24. júní 2017 nema a-liður 4. gr. og b-liður 7. gr. sem taka gildi 1. jan. 2018; EES-samningurinn: XX. viðauki tilskipun 2012/19/ESB, reglugerð 1257/2013).
+Tóku gildi 1. júní 1989. Breytt með:
+L. 47/1990 (tóku gildi 31. maí 1990 nema 14. og 15. gr. sem tóku gildi 1. jan. 1991).
+L. 26/2000 (tóku gildi 1. júní 2000).
+L. 138/2001 (tóku gildi 31. des. 2001).
+L. 20/2003 (tóku gildi 1. maí 2003).
+L. 82/2004 (tóku gildi 1. júlí 2004).
+L. 47/2007 (tóku gildi 31. mars 2007).
+L. 58/2011 (tóku gildi 7. júní 2011 nema 2. mgr. d-liðar 10. gr. sem tók gildi 1. jan. 2012; EES-samningurinn: XX. viðauki tilskipun 2006/21/EB, II. viðauki tilskipun 2006/66/EB).
+L. 126/2011 (tóku gildi 30. sept. 2011).
+L. 141/2013 (tóku gildi 1. jan. 2014).
+L. 124/2014 (tóku gildi 1. jan. 2015 nema 3. gr. sem tók gildi 31. des. 2014 og a–d-, f–h- og j–l-liðir 1. gr. sem tóku gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 11. gr.).
+L. 65/2017 (tóku gildi 24. júní 2017 nema a-liður 4. gr. og b-liður 7. gr. sem taka gildi 1. jan. 2018; EES-samningurinn: XX. viðauki tilskipun 2012/19/ESB, reglugerð 1257/2013).
+L. 141/2019 (tóku gildi 1. jan. 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
