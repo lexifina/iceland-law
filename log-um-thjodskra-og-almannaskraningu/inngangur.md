@@ -2,6 +2,8 @@
 
 # Lög um þjóðskrá og almannaskráningu, nr. 54/1962
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150a, Íslensk lög 10. janúar 2020)
+
 1962 nr. 54 27. apríl
 
 Tóku gildi 16. maí 1962. Breytt með
