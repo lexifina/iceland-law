@@ -2,6 +2,8 @@
 
 # Lög um Seðlabanka Íslands, nr. 36/2001
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150a, Íslensk lög 10. janúar 2020)
+
 2001 nr. 36 22. maí
 
 Tóku gildi 23. maí 2001. Breytt með:
