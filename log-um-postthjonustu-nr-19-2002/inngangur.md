@@ -2,6 +2,8 @@
 
 # Lög um póstþjónustu, nr. 19/2002
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150a, Íslensk lög 10. janúar 2020)
+
 2002 nr. 19 18. mars
 
 Tóku gildi 3. apríl 2002. EES-samningurinn: XI. viðauki tilskipun 97/67/EB. Breytt með:
