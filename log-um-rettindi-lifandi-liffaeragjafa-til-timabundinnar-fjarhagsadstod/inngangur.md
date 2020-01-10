@@ -4,11 +4,12 @@
 
 2009 nr. 40 6. apríl
 
-Tóku gildi 1. janúar 2010. Breytt með
-l. 162/2010 (tóku gildi 1. jan. 2011),
-l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015) og
-l. 128/2018 (tóku gildi 1. jan. 2019).
+Tóku gildi 1. janúar 2010. Breytt með:
+L. 162/2010 (tóku gildi 1. jan. 2011).
+L. 126/2011 (tóku gildi 30. sept. 2011).
+L. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015).
+L. 128/2018 (tóku gildi 1. jan. 2019).
+L. 150/2019 (tóku gildi 31. des. 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
