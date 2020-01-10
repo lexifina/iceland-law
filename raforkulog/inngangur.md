@@ -25,7 +25,7 @@ L. 39/2016 (tóku gildi 2. júní 2016).
 L. 24/2018 (tóku gildi 15. maí 2018).
 L. 88/2018 (tóku gildi 29. júní 2018).
 L. 71/2019 (tóku gildi 5. júlí 2019).
-L. 112/2019 (tóku gildi 19. sept. 2019 nema a- og b-liður 6. gr. sem taka gildi 1. jan. 2020).
+L. 112/2019 (tóku gildi 19. sept. 2019 nema a- og b-liður 6. gr. sem tóku gildi 1. jan. 2020).
 L. 113/2019 (tóku gildi 19. sept. 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
