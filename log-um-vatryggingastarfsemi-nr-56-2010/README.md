@@ -1,6 +1,6 @@
 # Lög um vátryggingastarfsemi, nr. 56/2010
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20160404174021 of http://www.althingi.is/lagasafn/zip/144b/allt.zip (the Lagasafn edition 144b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/144b/2010056.html>
-- Date: 2015-09-15 (Lagasafn útgáfa 144b, 'Íslensk lög 15. september 2015' (15 September 2015): the edition's own currency date; the act itself took effect 17. júní 2010)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303050146 of http://www.althingi.is/lagasafn/zip/150a/allt.zip (the Lagasafn edition 150a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/150a/2010056.html>
+- Date: 2020-01-10 (Lagasafn útgáfa 150a, 'Íslensk lög 10. janúar 2020' (10 January 2020): the edition's own currency date; the act itself took effect 17. júní 2010)
 - Text layer: html
 - Units: 106
