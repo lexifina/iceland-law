@@ -51,8 +51,10 @@ L. 60/2016 (tóku gildi 1. júlí 2016 nema 2. og 11. gr. sem tóku gildi 22. j�
 L. 102/2016 (tóku gildi 1. jan. 2017).
 L. 142/2018 (tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 48. gr., sbr. einnig brbákv. í s.l.).
 L. 155/2018 (tóku gildi 10. jan. 2019).
-L. 44/2019 (taka gildi 1. jan. 2020 nema a-liður 3. gr. sem tók gildi 1. júní 2019 og c-liður 3. gr. og 8. gr. sem tóku gildi 1. sept. 2019).
-L. 84/2019 (taka gildi 1. jan. 2020).
+L. 44/2019 (tóku gildi 1. jan. 2020 nema a-liður 3. gr. sem tók gildi 1. júní 2019 og c-liður 3. gr. og 8. gr. sem tóku gildi 1. sept. 2019).
+L. 84/2019 (tóku gildi 1. jan. 2020).
+L. 139/2019 (tóku gildi 1. jan. 2020).
+L. 152/2019 (tóku gildi 1. jan. 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
