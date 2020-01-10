@@ -2,6 +2,8 @@
 
 # Lög um menntun og ráðningu kennara og skólastjórnenda við leikskóla, grunnskóla og framhaldsskóla, nr. 87/2008
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150a, Íslensk lög 10. janúar 2020)
+
 2008 nr. 87 12. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
