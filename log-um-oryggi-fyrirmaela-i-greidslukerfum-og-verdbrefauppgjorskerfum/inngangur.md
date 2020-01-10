@@ -4,9 +4,11 @@
 
 1999 nr. 90 30. nóvember
 
-Tóku gildi 10. desember 1999. EES-samningurinn: IX. viðauki tilskipun 98/26/EB. Breytt með
-l. 159/2012 (tóku gildi 3. jan. 2013; EES-samningurinn: IX. viðauki tilskipun 98/26/EB, tilskipun 2009/44/EB) og
-l. 15/2018 (tóku gildi 1. okt. 2018; EES-samningurinn: IX. viðauki reglugerð 648/2012).
+Tóku gildi 10. desember 1999. EES-samningurinn: IX. viðauki tilskipun 98/26/EB. Breytt með:
+L. 159/2012 (tóku gildi 3. jan. 2013; EES-samningurinn: IX. viðauki tilskipun 98/26/EB, tilskipun 2009/44/EB).
+L. 15/2018 (tóku gildi 1. okt. 2018; EES-samningurinn: IX. viðauki reglugerð 648/2012).
+L. 91/2019 (tóku gildi 1. jan. 2020 nema 133. gr. sem tók gildi 16. júlí 2019).
+L. 137/2019 (tóku gildi 31. des. 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
