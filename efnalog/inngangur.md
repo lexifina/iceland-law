@@ -10,6 +10,8 @@ L. 60/2016 (tóku gildi 1. júlí 2016 nema 2. og 11. gr. sem tóku gildi 22. j�
 L. 155/2018 (tóku gildi 10. jan. 2019).
 L. 57/2019 (tóku gildi 1. júlí 2019; EES-samningurinn: reglugerð 2017/852).
 L. 72/2019 (tóku gildi 5. júlí 2019 nema 9. gr. sem tekur gildi 1. jan. 2021; EES-samningurinn: XX. viðauki tilskipun 2003/4/EB).
+L. 137/2019 (tóku gildi 31. des. 2019).
+L. 141/2019 (tóku gildi 1. jan. 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
