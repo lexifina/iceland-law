@@ -9,7 +9,8 @@ L. 17/2013 (tóku gildi 1. apríl 2013; EES-samningurinn: IX. viðauki tilskipun
 L. 78/2014 (tóku gildi 12. júní 2014).
 L. 58/2015 (tóku gildi 17. júlí 2015).
 L. 82/2019 (tóku gildi 6. júlí 2019; EES-samningurinn: IX. viðauki tilskipun 2015/849).
-L. 91/2019 (taka gildi 1. jan. 2020 nema 133. gr. sem tók gildi 16. júlí 2019).
+L. 91/2019 (tóku gildi 1. jan. 2020 nema 133. gr. sem tók gildi 16. júlí 2019).
+L. 117/2019 (tóku gildi 1. jan. 2020 nema 7. gr. sem tók gildi 2. okt. 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
