@@ -2,6 +2,8 @@
 
 # [Lög um slátrun og sláturafurðir], nr. 96/1997
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150a, Íslensk lög 10. janúar 2020)
+
 1997 nr. 96 27. maí
 
 Tóku gildi 1. júlí 1997. Breytt með
