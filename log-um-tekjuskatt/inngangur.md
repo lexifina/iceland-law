@@ -165,7 +165,7 @@ L. 63/2017 (tóku gildi 1. júlí 2017 nema 6. gr. sem tók gildi 22. júní 201
 L. 96/2017 (tóku gildi 31. des. 2017 nema 1., 11., 13., 14., 17.–27., 31.–35. og 38.–46. gr. sem tóku gildi 1. jan. 2018; komu til framkvæmda skv. fyrirmælum í 49. gr.).
 L. 50/2018 (tóku gildi 1. júní 2018).
 L. 77/2018 (tóku gildi 27. júní 2018 nema 1. gr. sem tók gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 5. gr.).
-L. 80/2018 (tóku gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem taka gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018).
+L. 80/2018 (tóku gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem tóku gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018).
 L. 133/2018 (tóku gildi 1. jan. 2019).
 L. 134/2018 (tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 4. gr.).
 L. 137/2018 (tóku gildi 28. des. 2018 nema 4. og 5. gr. sem tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 6. gr.).
@@ -175,7 +175,13 @@ L. 142/2018 (tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 
 L. 38/2019 (tóku gildi 25. maí 2019).
 L. 60/2019 (tóku gildi 2. júlí 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
-L. 111/2019 (taka gildi 1. jan. 2020; koma til framkvæmda skv. fyrirmælum í 3. gr.).
+L. 111/2019 (tóku gildi 1. jan. 2020; koma til framkvæmda skv. fyrirmælum í 3. gr.).
+L. 132/2019 (tóku gildi 1. jan. 2020 nema 2. gr. sem tók gildi 21. des. 2019; komu til framkvæmda skv. fyrirmælum í 8. gr.).
+L. 135/2019 (tóku gildi 1. jan. 2020 nema 16. gr. sem tók gildi 24. des. 2019; komu til framkvæmda skv. fyrirmælum í 42. gr.).
+L. 137/2019 (tóku gildi 31. des. 2019).
+L. 141/2019 (tóku gildi 1. jan. 2020).
+L. 150/2019 (tóku gildi 31. des. 2019).
+L. 154/2019 (taka gildi 1. júlí 2020 nema 1. gr. og a-liður 2. gr. sem tóku gildi 1. jan. 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
