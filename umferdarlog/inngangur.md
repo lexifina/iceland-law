@@ -2,6 +2,8 @@
 
 # Umferðarlög, nr. 50/1987
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150a, Íslensk lög 10. janúar 2020)
+
 1987 nr. 50 30. mars
 
 Tóku gildi 1. mars 1988. Breytt með
