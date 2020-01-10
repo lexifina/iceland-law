@@ -2,6 +2,8 @@
 
 # Lög um endurskoðendur, nr. 79/2008
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150a, Íslensk lög 10. janúar 2020)
+
 2008 nr. 79 12. júní
 
 Tóku gildi 1. janúar 2009. EES-samningurinn: XXII. viðauki tilskipun 2006/43/EB. Breytt með
