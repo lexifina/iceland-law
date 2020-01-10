@@ -4,7 +4,6 @@
 
 2007 nr. 135 12. nóvember
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
-Tóku gildi 17. nóvember 2007. Breytt með
-l. 39/2014 (tóku gildi 1. sept. 2014).
+Tóku gildi 17. nóvember 2007. Breytt með:
+L. 39/2014 (tóku gildi 1. sept. 2014).
+L. 137/2019 (tóku gildi 31. des. 2019).
