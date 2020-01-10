@@ -1,6 +1,6 @@
 # Lög um ábyrgðarmenn, nr. 32/2009
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029045008 of http://www.althingi.is/lagasafn/zip/141a/allt.zip (the Lagasafn edition 141a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/141a/2009032.html>
-- Date: 2013-01-14 (Lagasafn útgáfa 141a, 'Íslensk lög 14. janúar 2013' (14 January 2013): the edition's own currency date; the act itself took effect 4. apríl 2009)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303050146 of http://www.althingi.is/lagasafn/zip/150a/allt.zip (the Lagasafn edition 150a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/150a/2009032.html>
+- Date: 2020-01-10 (Lagasafn útgáfa 150a, 'Íslensk lög 10. janúar 2020' (10 January 2020): the edition's own currency date; the act itself took effect 4. apríl 2009)
 - Text layer: html
 - Units: 12
