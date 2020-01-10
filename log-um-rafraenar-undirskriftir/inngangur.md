@@ -2,6 +2,8 @@
 
 # Lög um rafrænar undirskriftir, nr. 28/2001
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150a, Íslensk lög 10. janúar 2020)
+
 2001 nr. 28 7. maí
 
 Tóku gildi 16. maí 2001. EES-samningurinn: XI. viðauki tilskipun 1999/93/EB. Breytt með:
