@@ -19,6 +19,7 @@ L. 39/2014 (tóku gildi 1. sept. 2014).
 L. 66/2016 (tóku gildi 23. júní 2016; EES-samningurinn: tilskipun 2014/30/ESB, 2014/35/ESB).
 L. 47/2018 (tóku gildi 26. maí 2018).
 L. 71/2019 (tóku gildi 5. júlí 2019).
+L. 137/2019 (tóku gildi 31. des. 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
