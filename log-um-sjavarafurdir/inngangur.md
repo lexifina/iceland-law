@@ -2,6 +2,8 @@
 
 # [Lög um sjávarafurðir], nr. 55/1998
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150a, Íslensk lög 10. janúar 2020)
+
 1998 nr. 55 10. júní
 
 Tóku gildi 18. júní 1998, sjá þó 34. gr. EES-samningurinn: I. viðauki tilskipun 91/492/EBE, 91/493/EBE og 92/48/EBE. Breytt með:
