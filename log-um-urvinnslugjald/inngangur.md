@@ -4,34 +4,36 @@
 
 2002 nr. 162 20. desember
 
-Tóku gildi 1. janúar 2003. EES-samningurinn: II. viðauki tilskipun 94/62/EB, XX. viðauki tilskipun 1999/31/EB og 2000/53/EB. Breytt með
-l. 8/2003 (tóku gildi 12. mars 2003),
-l. 144/2003 (tóku gildi 1. jan. 2004),
-l. 128/2004 (tóku gildi 1. jan. 2005),
-l. 37/2005 (tóku gildi 25. maí 2005, ákvæði 1. gr. kom þó til framkvæmda 1. jan. 2005),
-l. 114/2005 (tóku gildi 1. jan. 2006),
-l. 106/2006 (tóku gildi 30. júní 2006 nema 3. og 4. mgr. f-liðar 3. gr. sem tóku gildi 1. ágúst 2006),
-l. 15/2007 (tóku gildi 1. mars 2007),
-l. 46/2007 (tóku gildi 31. mars 2007),
-l. 153/2007 (tóku gildi 1. jan. 2008),
-l. 73/2008 (tóku gildi 14. júní 2008; EES-samningurinn: XX. viðauki tilskipun 2002/96/EB),
-l. 135/2009 (tóku gildi 1. jan. 2010),
-l. 136/2009 (tóku gildi 1. jan. 2010),
-l. 69/2010 (tóku gildi 1. júlí 2010),
-l. 157/2010 (tóku gildi 1. jan. 2011),
-l. 158/2010 (tóku gildi 1. jan. 2011),
-l. 58/2011 (tóku gildi 7. júní 2011 nema 2. mgr. d-liðar 10. gr. sem tók gildi 1. jan. 2012; EES-samningurinn: XX. viðauki tilskipun 2006/21/EB, II. viðauki tilskipun 2006/66/EB),
-l. 126/2011 (tóku gildi 30. sept. 2011),
-l. 140/2013 (tóku gildi 31. des. 2013 nema 1.–2., 4.–12., 16.–18., 23.–29., 31.–32., 34.–38. og 40.–48. gr. sem tóku gildi 1. jan. 2014 og 21. gr. sem tók gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 49. gr.),
-l. 63/2014 (tóku gildi 6. júní 2014 nema 3. mgr. f-liðar 5. gr., 21.–29. gr. og 38. gr. sem tóku gildi 1. jan. 2015; EES-samningurinn: XX. viðauki tilskipun 2008/98/EB),
-l. 123/2014 (tóku gildi 1. jan. 2015),
-l. 124/2014 (tóku gildi 1. jan. 2015 nema 3. gr. sem tók gildi 31. des. 2014 og a–d-, f–h- og j–l-liðir 1. gr. sem tóku gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 11. gr.),
-l. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.),
-l. 39/2015 (tóku gildi 10. júlí 2015),
-l. 126/2016 (tóku gildi 1. jan. 2017 nema 1., 2., c-liður 8., 9., 18., r-liður 19., 20., 22.–24., 28., 29., 41., 58., 60. og 61. gr. sem tóku gildi 31. des. 2016, s-liður 19. gr. sem tók gildi 1. apríl 2017 og 10. gr. sem tók gildi 1. sept. 2017; komu til framkvæmda skv. fyrirmælum í 62. gr.),
-l. 59/2017 (tóku gildi 21. júní 2017 nema 4., 9.–11., 16. og 18.–25. gr. sem tóku gildi 1. jan. 2017, b- og c-liður 2. gr. og 6. gr. sem tóku gildi 1. jan. 2018 og 3. gr. sem tekur gildi 1. jan. 2019 skv. l. 96/2017, 48. gr.; komu til framkvæmda skv. fyrirmælum í 26. gr.),
-l. 138/2018 (tóku gildi 28. des. 2018 nema 1.–13., 17., 19., 23.–28. og 31. gr. sem tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 32. gr.) og
-l. 142/2018 (tóku gildi 1. jan. 2019; koma til framkvæmda skv. fyrirmælum í 48. gr., sbr. einnig brbákv. í s.l.).
+Tóku gildi 1. janúar 2003. EES-samningurinn: II. viðauki tilskipun 94/62/EB, XX. viðauki tilskipun 1999/31/EB og 2000/53/EB. Breytt með:
+L. 8/2003 (tóku gildi 12. mars 2003).
+L. 144/2003 (tóku gildi 1. jan. 2004).
+L. 128/2004 (tóku gildi 1. jan. 2005).
+L. 37/2005 (tóku gildi 25. maí 2005, ákvæði 1. gr. kom þó til framkvæmda 1. jan. 2005).
+L. 114/2005 (tóku gildi 1. jan. 2006).
+L. 106/2006 (tóku gildi 30. júní 2006 nema 3. og 4. mgr. f-liðar 3. gr. sem tóku gildi 1. ágúst 2006).
+L. 15/2007 (tóku gildi 1. mars 2007).
+L. 46/2007 (tóku gildi 31. mars 2007).
+L. 153/2007 (tóku gildi 1. jan. 2008).
+L. 73/2008 (tóku gildi 14. júní 2008; EES-samningurinn: XX. viðauki tilskipun 2002/96/EB).
+L. 135/2009 (tóku gildi 1. jan. 2010).
+L. 136/2009 (tóku gildi 1. jan. 2010).
+L. 69/2010 (tóku gildi 1. júlí 2010).
+L. 157/2010 (tóku gildi 1. jan. 2011).
+L. 158/2010 (tóku gildi 1. jan. 2011).
+L. 58/2011 (tóku gildi 7. júní 2011 nema 2. mgr. d-liðar 10. gr. sem tók gildi 1. jan. 2012; EES-samningurinn: XX. viðauki tilskipun 2006/21/EB, II. viðauki tilskipun 2006/66/EB).
+L. 126/2011 (tóku gildi 30. sept. 2011).
+L. 140/2013 (tóku gildi 31. des. 2013 nema 1.–2., 4.–12., 16.–18., 23.–29., 31.–32., 34.–38. og 40.–48. gr. sem tóku gildi 1. jan. 2014 og 21. gr. sem tók gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 49. gr.).
+L. 63/2014 (tóku gildi 6. júní 2014 nema 3. mgr. f-liðar 5. gr., 21.–29. gr. og 38. gr. sem tóku gildi 1. jan. 2015; EES-samningurinn: XX. viðauki tilskipun 2008/98/EB).
+L. 123/2014 (tóku gildi 1. jan. 2015).
+L. 124/2014 (tóku gildi 1. jan. 2015 nema 3. gr. sem tók gildi 31. des. 2014 og a–d-, f–h- og j–l-liðir 1. gr. sem tóku gildi 1. jan. 2016; komu til framkvæmda skv. fyrirmælum í 11. gr.).
+L. 125/2014 (tóku gildi 31. des. 2014 nema 6., 8., 13.–18., 21.–25. og 29. gr. sem tóku gildi 1. jan. 2015; komu til framkvæmda skv. fyrirmælum í 30. gr.).
+L. 39/2015 (tóku gildi 10. júlí 2015).
+L. 126/2016 (tóku gildi 1. jan. 2017 nema 1., 2., c-liður 8., 9., 18., r-liður 19., 20., 22.–24., 28., 29., 41., 58., 60. og 61. gr. sem tóku gildi 31. des. 2016, s-liður 19. gr. sem tók gildi 1. apríl 2017 og 10. gr. sem tók gildi 1. sept. 2017; komu til framkvæmda skv. fyrirmælum í 62. gr.).
+L. 59/2017 (tóku gildi 21. júní 2017 nema 4., 9.–11., 16. og 18.–25. gr. sem tóku gildi 1. jan. 2017, b- og c-liður 2. gr. og 6. gr. sem tóku gildi 1. jan. 2018 og 3. gr. sem tók gildi 1. jan. 2019 skv. l. 96/2017, 48. gr.; komu til framkvæmda skv. fyrirmælum í 26. gr.).
+L. 138/2018 (tóku gildi 28. des. 2018 nema 1.–13., 17., 19., 23.–28. og 31. gr. sem tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 32. gr.).
+L. 142/2018 (tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 48. gr., sbr. einnig brbákv. í s.l.).
+L. 135/2019 (tóku gildi 1. jan. 2020 nema 16. gr. sem tók gildi 24. des. 2019; komu til framkvæmda skv. fyrirmælum í 42. gr.).
+L. 141/2019 (tóku gildi 1. jan. 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
