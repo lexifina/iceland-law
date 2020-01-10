@@ -12,7 +12,7 @@ L. 27/2012 (tóku gildi 3. apríl 2012).
 L. 80/2012 (tóku gildi 1. jan. 2013).
 L. 135/2012 (tóku gildi 1. jan. 2013).
 L. 60/2013 (tóku gildi 15. nóv. 2015).
-L. 59/2014 (tóku gildi 4. júní 2014 nema 2. málsl. efnismálsgreinar a-liðar og b-liður 21. gr. sem taka gildi 1. jan. 2020 hvað varðar svæðisskipulag og aðalskipulag og 1. jan. 2025 hvað varðar deiliskipulag).
+L. 59/2014 (tóku gildi 4. júní 2014 nema 2. málsl. efnismálsgreinar a-liðar og b-liður 21. gr. sem tóku gildi 1. jan. 2020 hvað varðar svæðisskipulag og aðalskipulag og taka gildi 1. jan. 2025 hvað varðar deiliskipulag).
 L. 22/2015 (tóku gildi 17. mars 2015).
 L. 87/2015 (tóku gildi 24. júlí 2015).
 L. 109/2015 (tóku gildi 14. nóv. 2015).
@@ -23,6 +23,7 @@ L. 88/2018 (tóku gildi 29. júní 2018).
 L. 132/2018 (tóku gildi 1. jan. 2019).
 L. 142/2018 (tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 48. gr., sbr. einnig brbákv. í s.l.).
 L. 96/2019 (tóku gildi 1. sept. 2019; EES-samningurinn: XX. viðauki tilskipun 2014/52/ESB).
+L. 137/2019 (tóku gildi 31. des. 2019).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
