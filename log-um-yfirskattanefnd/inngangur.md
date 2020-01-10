@@ -19,6 +19,7 @@ L. 123/2014 (tóku gildi 1. jan. 2015).
 L. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem tóku gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 79/2019 (tóku gildi 6. júlí 2019; koma til framkvæmda skv. fyrirmælum í brbákv.).
+L. 141/2019 (tóku gildi 1. jan. 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
