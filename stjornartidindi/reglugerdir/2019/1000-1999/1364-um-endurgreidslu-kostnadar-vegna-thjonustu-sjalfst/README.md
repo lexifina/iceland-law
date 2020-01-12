@@ -1,6 +1,6 @@
-# Reglugerð um endurgreiðslu kostnaðar vegna þjónustu sjálfstætt starfandi sjúkraþjálfara sem starfa án samnings við Sjúkratryggingar Íslands, nr. 1364/2019
+# REGLUGERÐ um endurgreiðslu kostnaðar vegna þjónustu sjálfstætt starfandi sjúkraþjálfara sem starfa án samnings við Sjúkratryggingar Íslands.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1364-2019/d/2024-03-07>
-- Date: 2024-03-07 (date of the change in the Reglugerðasafn timeline for nr. 1364/2019 (amend by reglugerð nr. 297/2024: Reglugerð um (17.) breytingu á reglugerð nr. 1364/2019 um endurgreiðslu kostnaðar vegna þjónustu sjálfstætt starfandi sjúkraþjálfara sem starfa án samnings við ))
-- Text layer: html
-- Units: 12
+Stjórnartíðindi, B deild, nr. 1364/2019, útgefið 2020-01-10. Í gildi frá 2020-01-12.
+
+Heimild: https://island.is/stjornartidindi/nr/5fc0bb9d-b2a3-4158-85e1-69233577f389
+PDF: https://adverts.stjornartidindi.is/B_nr_1364_2019.pdf
