@@ -1,5 +1,11 @@
-# Inngangur
+1. gr. Gildistaka tiltekinna gerða Evrópusambandsins.
 
-# Reglugerð um áhættusöm þriðju lönd vegna aðgerða gegn peningaþvætti og fjármögnun hryðjuverka
+Eftirfarandi gerðir sem vísað er til í IX. viðauka samningsins um Evrópska efnahagssvæðið, skulu hafa gildi hér á landi með þeim breytingum og viðbótum sem leiðir af IX. viðauka samningsins, bókun 1 um altæka aðlögun og öðrum ákvæðum samningsins:
 
-Stjórnartíðindi B, nr. 105/2020. Texti í gildi frá 2024-04-13 (breytt með reglugerð nr. 448/2024).
+- Framseld reglugerð framkvæmdastjórnarinnar (ESB) 2016/1675 frá 14. júlí 2016, um viðbætur við tilskipun Evrópuþingsins og ráðsins (ESB) 2015/849 með því að auðkenna áhættusöm þriðju lönd með annmarka í stefnu, sem vísað er til í IX. viðauka samningsins um Evrópska efnahagssvæðið, eins og honum var breytt með ákvörðun sameiginlegu EES-nefndarinnar nr. 249/2018 frá 5. desember 2018. Reglugerðin er birt í EES-viðbæti við Stjórnartíðindi Evrópusambandsins nr. 6, 21. janúar 2019, bls. 69.
+
+- Framseld reglugerð framkvæmdastjórnarinnar (ESB) 2018/105 frá 27. október 2017 um breytingu á framseldri reglugerð (ESB) 2016/1675 að því er varðar að bæta Eþíópíu á skrána um þriðju lönd með mikla áhættu í töfluna í I. lið í viðaukanum, sem vísað er til í IX. viðauka samningsins um Evrópska efnahagssvæðið, eins og honum var breytt með ákvörðun sameiginlegu EES-nefndarinnar nr. 251/2018 frá 5. desember 2018. Reglugerðin er birt í EES-viðbæti við Stjórnartíðindi Evrópusambandsins nr. 49, 20. júní 2019, bls. 55.
+
+- Framseld reglugerð framkvæmdastjórnarinnar (ESB) 2018/212 frá 13. desember 2017 um breytingu á framseldri reglugerð (ESB) 2016/1675 um viðbætur við tilskipun Evrópuþingsins og ráðsins (ESB) 2015/849, að því er varðar að bæta Srí Lanka, Trínidad og Tóbagó, og Túnis í töfluna í I. lið í viðaukanum, sem vísað er til í IX. viðauka samningsins um Evrópska efnahagssvæðið, eins og honum var breytt með ákvörðun sameiginlegu EES-nefndarinnar nr. 251/2018 frá 5. desember 2018. Reglugerðin er birt í EES-viðbæti við Stjórnartíðindi Evrópusambandsins nr. 49, 20. júní 2019, bls. 57.
+
+- Framseld reglugerð framkvæmdastjórnarinnar (ESB) 2018/1467 frá 27. júlí 2018 um breytingu á framseldri reglugerð (ESB) 2016/1675 um viðbætur við tilskipun Evrópuþingsins og ráðsins (ESB) 2015/849, að því er varðar að bæta Pakistan í töfluna í I. lið í viðaukanum, sem vísað er til í IX. viðauka samningsins um Evrópska efnahagssvæðið, eins og honum var breytt með ákvörðun sameiginlegu EES-nefndarinnar nr. 252/2018 frá 5. desember 2018. Reglugerðin er birt í EES-viðbæti við Stjórnartíðindi Evrópusambandsins nr. 49, 20. júní 2019, bls. 59.
