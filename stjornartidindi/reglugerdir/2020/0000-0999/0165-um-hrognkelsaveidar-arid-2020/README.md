@@ -1,6 +1,6 @@
-# Reglugerð um hrognkelsaveiðar árið 2020, nr. 165/2020
+# REGLUGERÐ um hrognkelsaveiðar árið 2020.
 
-- Source: Stjórnarráð Íslands, <https://island.is/reglugerdir/nr/0165-2020/d/2021-03-18>
-- Date: 2021-03-18 (date of the change in the Reglugerðasafn timeline for nr. 165/2020 (repeal by reglugerð nr. 288/2021: Reglugerð um hrognkelsaveiðar árið 2021.))
-- Text layer: html
-- Units: 15
+Stjórnartíðindi, B deild, nr. 165/2020, útgefið 2020-02-28. Í gildi frá 2020-02-28.
+
+Heimild: https://island.is/stjornartidindi/nr/9fe56266-54fc-49ac-9237-5e096aba030f
+PDF: https://adverts.stjornartidindi.is/B_nr_165_2020.pdf
