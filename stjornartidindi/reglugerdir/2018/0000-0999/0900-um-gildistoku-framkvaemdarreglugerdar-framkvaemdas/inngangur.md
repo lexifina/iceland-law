@@ -2,4 +2,4 @@
 
 # Reglugerð um gildistöku framkvæmdarreglugerðar framkvæmdastjórnarinnar (ESB) 2017/2470 um að koma á fót skrá Sambandsins yfir nýfæði í samræmi við reglugerð Evrópuþingsins og ráðsins (ESB) 2015/2283 um nýfæði
 
-Stjórnartíðindi B, nr. 900/2018. Texti í gildi frá 2019-11-29 (breytt með reglugerð nr. 1049/2019).
+Stjórnartíðindi B, nr. 900/2018. Texti í gildi frá 2020-02-29 (breytt með reglugerð nr. 160/2020).
