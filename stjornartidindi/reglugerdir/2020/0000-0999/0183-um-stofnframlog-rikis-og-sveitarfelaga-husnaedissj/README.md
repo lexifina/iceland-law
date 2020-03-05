@@ -1,6 +1,6 @@
-# Reglugerð um stofnframlög ríkis og sveitarfélaga, húsnæðissjálfseignarstofnanir og almennar íbúðir, nr. 183/2020
+# REGLUGERÐ um stofnframlög ríkis og sveitarfélaga, húsnæðissjálfseignarstofnanir og almennar íbúðir.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0183-2020/d/2024-07-06>
-- Date: 2024-07-06 (date of the change in the Reglugerðasafn timeline for nr. 183/2020 (amend by reglugerð nr. 789/2024: Reglugerð um breytingu á reglugerð nr. 183/2020, um stofnframlög ríkis og sveitarfélaga, húsnæðissjálfseignarstofnanir og almennar íbúðir.))
-- Text layer: html
-- Units: 32
+Stjórnartíðindi, B deild, nr. 183/2020, útgefið 2020-03-05. Í gildi frá 2020-03-05.
+
+Heimild: https://island.is/stjornartidindi/nr/c3731144-4827-44a2-a7d1-7239559b483c
+PDF: https://adverts.stjornartidindi.is/B_nr_183_2020.pdf
