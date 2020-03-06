@@ -1,6 +1,6 @@
-# Reglugerð um veiðar á humri, nr. 188/2020
+# REGLUGERÐ um veiðar á humri.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0188-2020/d/2024-03-15>
-- Date: 2024-03-15 (date of the change in the Reglugerðasafn timeline for nr. 188/2020 (amend by reglugerð nr. 322/2024: Reglugerð um (3.) breytingu á reglugerð nr. 188/2020, um veiðar á humri.))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 188/2020, útgefið 2020-03-06. Í gildi frá 2020-03-06.
+
+Heimild: https://island.is/stjornartidindi/nr/a34bf7aa-d124-40a1-a9e5-1a8e53d57581
+PDF: https://adverts.stjornartidindi.is/B_nr_188_2020.pdf
