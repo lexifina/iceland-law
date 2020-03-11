@@ -1,6 +1,6 @@
-# Reglugerð um einangrun og einangrunarstöðvar fyrir gæludýr, nr. 201/2020
+# REGLUGERÐ um einangrun og einangrunarstöðvar fyrir gæludýr.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0201-2020/d/2022-07-01>
-- Date: 2022-07-01 (date of the change in the Reglugerðasafn timeline for nr. 201/2020 (amend by reglugerð nr. 786/2022: Reglugerð um (1.) breytingu á reglugerð nr. 201/2020 um einangrun og einangrunarstöðvar fyrir gæludýr.))
-- Text layer: html
-- Units: 30
+Stjórnartíðindi, B deild, nr. 201/2020, útgefið 2020-03-11. Í gildi frá 2020-03-11.
+
+Heimild: https://island.is/stjornartidindi/nr/98023802-5ced-4b70-83d4-0dbf69279df0
+PDF: https://adverts.stjornartidindi.is/B_nr_201_2020.pdf
