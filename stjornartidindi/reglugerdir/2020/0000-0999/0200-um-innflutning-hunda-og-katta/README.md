@@ -1,6 +1,6 @@
-# Reglugerð um innflutning hunda og katta, nr. 200/2020
+# REGLUGERÐ um innflutning hunda og katta.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0200-2020/d/2025-12-09>
-- Date: 2025-12-09 (date of the change in the Reglugerðasafn timeline for nr. 200/2020 (amend by reglugerð nr. 1314/2025: Reglugerð um (6.) breytingu á reglugerð nr. 200/2020 um innflutning hunda og katta.))
-- Text layer: html
-- Units: 22
+Stjórnartíðindi, B deild, nr. 200/2020, útgefið 2020-03-11. Í gildi frá 2020-03-11.
+
+Heimild: https://island.is/stjornartidindi/nr/ec498786-1a4e-491b-91fe-08312ad8a27f
+PDF: https://adverts.stjornartidindi.is/B_nr_200_2020.pdf
