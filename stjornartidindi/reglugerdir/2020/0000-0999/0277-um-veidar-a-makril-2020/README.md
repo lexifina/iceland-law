@@ -1,6 +1,6 @@
-# Reglugerð um veiðar á makríl 2020, nr. 277/2020
+# REGLUGERÐ um veiðar á makríl 2020.
 
-- Source: Stjórnarráð Íslands, <https://island.is/reglugerdir/nr/0277-2020/d/2021-06-02>
-- Date: 2021-06-02 (date of the change in the Reglugerðasafn timeline for nr. 277/2020 (repeal by reglugerð nr. 640/2021: Reglugerð um veiðar á makríl.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 277/2020, útgefið 2020-03-31. Í gildi frá 2020-03-31.
+
+Heimild: https://island.is/stjornartidindi/nr/09cb0b6e-66f1-454d-80de-9baab61fe2e4
+PDF: https://adverts.stjornartidindi.is/B_nr_277_2020.pdf
