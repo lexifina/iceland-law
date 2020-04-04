@@ -1,6 +1,6 @@
-# Reglugerð um úthlutun afgreiðslutíma flugvalla.
+# Reglugerð um úthlutun afgreiðslutíma flugvalla, nr. 858/2014
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0858-2014/original>
-- Date: 2014-10-02 (effectiveDate 2014-10-02 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2014-10-01))
+- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0858-2014/d/2020-04-04>
+- Date: 2020-04-04 (date of the change in the Reglugerðasafn timeline for nr. 858/2014 (amend by reglugerð nr. 307/2020: Reglugerð um breytingu á reglugerð nr. 858/2014 um úthlutun afgreiðslutíma flugvalla.))
 - Text layer: html
 - Units: 6
