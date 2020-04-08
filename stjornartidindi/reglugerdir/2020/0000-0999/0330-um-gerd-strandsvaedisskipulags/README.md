@@ -1,6 +1,6 @@
-# Reglugerð um gerð strandsvæðisskipulags, nr. 330/2020
+# REGLUGERÐ um gerð strandsvæðisskipulags.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0330-2020/d/2022-02-17>
-- Date: 2022-02-17 (date of the change in the Reglugerðasafn timeline for nr. 330/2020 (amend by reglugerð nr. 196/2022: Reglugerð um (1.) breytingu á reglugerð nr. 330/2020 um gerð strandsvæðisskipulags.))
-- Text layer: html
-- Units: 15
+Stjórnartíðindi, B deild, nr. 330/2020, útgefið 2020-04-08. Í gildi frá 2020-04-08.
+
+Heimild: https://island.is/stjornartidindi/nr/2438fc2e-6906-4b00-a0eb-741dada619e8
+PDF: https://adverts.stjornartidindi.is/B_nr_330_2020.pdf
