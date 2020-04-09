@@ -2,4 +2,4 @@
 
 # Reglugerð um vigtun og skráningu sjávarafla
 
-Stjórnartíðindi B, nr. 745/2016. Texti í gildi frá 2019-05-16 (breytt með reglugerð nr. 436/2019).
+Stjórnartíðindi B, nr. 745/2016. Texti í gildi frá 2020-04-09 (breytt með reglugerð nr. 325/2020).
