@@ -1,6 +1,6 @@
-# Reglugerð um rafræna söfnun meðmæla með forsetaefni, meðferð þeirra, varðveislu og eyðingu, nr. 341/2020
+# REGLUGERÐ um rafræna söfnun meðmæla með forsetaefni, meðferð þeirra, varðveislu og eyðingu.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0341-2020/d/2024-02-29>
-- Date: 2024-02-29 (date of the change in the Reglugerðasafn timeline for nr. 341/2020 (repeal by reglugerð nr. 254/2024: Reglugerð um söfnun meðmæla og skil framboða og framboðslista fyrir kosningar.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 341/2020, útgefið 2020-04-16. Í gildi frá 2020-04-16.
+
+Heimild: https://island.is/stjornartidindi/nr/7ad69259-83d8-458e-96e1-26cbe4dc1d4c
+PDF: https://adverts.stjornartidindi.is/B_nr_341_2020.pdf
