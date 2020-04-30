@@ -1,6 +1,6 @@
-# Reglugerð um bann við hrognkelsaveiðum árið 2020, nr. 407/2020
+# REGLUGERÐ um bann við hrognkelsaveiðum árið 2020.
 
-- Source: Stjórnarráð Íslands, <https://island.is/reglugerdir/nr/0407-2020/d/2021-03-18>
-- Date: 2021-03-18 (date of the change in the Reglugerðasafn timeline for nr. 407/2020 (repeal by reglugerð nr. 288/2021: Reglugerð um hrognkelsaveiðar árið 2021.))
-- Text layer: html
-- Units: 4
+Stjórnartíðindi, B deild, nr. 407/2020, útgefið 2020-04-30. Í gildi frá 2020-04-30.
+
+Heimild: https://island.is/stjornartidindi/nr/dbe3bca6-2168-478f-bc49-f010a0386c30
+PDF: https://adverts.stjornartidindi.is/B_nr_407_2020.pdf
