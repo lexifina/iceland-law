@@ -2,6 +2,6 @@
 
 # Reglugerð um menntun, réttindi og skyldur sjúkraþjálfara og skilyrði til að hljóta starfsleyfi og sérfræðileyfi
 
-Stjórnartíðindi B, nr. 1127/2012. Texti í gildi frá 2019-01-01 (breytt með reglugerð nr. 994/2016).
+Stjórnartíðindi B, nr. 1127/2012. Texti í gildi frá 2020-05-01 (breytt með reglugerð nr. 401/2020).
 
 I. KAFLI Almenn ákvæði.
