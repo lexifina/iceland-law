@@ -9,6 +9,7 @@ L. 21/2012 (tóku gildi 16. mars 2012).
 L. 12/2013 (tóku gildi 8. mars 2013; EES-samningurinn: IX. viðauki tilskipun 2007/16/EB og 2009/65/EB).
 L. 58/2015 (tóku gildi 17. júlí 2015).
 L. 91/2019 (tóku gildi 1. jan. 2020 nema 133. gr. sem tók gildi 16. júlí 2019).
+L. 7/2020 (tóku gildi 21. febr. 2020; EES-samningurinn: IX. viðauki reglugerð 909/2014, 236/2012).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
