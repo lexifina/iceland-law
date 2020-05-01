@@ -2,6 +2,8 @@
 
 # Lög um heimild til samninga um gagnaver í Reykjanesbæ, nr. 57/2010
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150b, Íslensk lög 1. maí 2020)
+
 2010 nr. 57 14. júní
 
 Tóku gildi 17. júní 2010. Breytt með
