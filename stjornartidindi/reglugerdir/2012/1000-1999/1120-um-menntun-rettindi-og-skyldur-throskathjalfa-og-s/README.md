@@ -1,6 +1,6 @@
 # Reglugerð um menntun, réttindi og skyldur þroskaþjálfa og skilyrði til að hljóta starfsleyfi, nr. 1120/2012
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1120-2012/d/2018-05-08>
-- Date: 2018-05-08 (date of the change in the Reglugerðasafn timeline for nr. 1120/2012 (amend by reglugerð nr. 451/2018: Reglugerð um (1.) breytingu á reglugerð um menntun, réttindi og skyldur þroskaþjálfa og skilyrði til að hljóta starfsleyfi, nr. 1120/2012.))
+- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1120-2012/d/2020-05-01>
+- Date: 2020-05-01 (date of the change in the Reglugerðasafn timeline for nr. 1120/2012 (amend by reglugerð nr. 401/2020: Reglugerð um breytingu á ýmsum reglugerðum vegna útgáfu starfsleyfa og sérfræðileyfa heilbrigðisstétta.))
 - Text layer: html
-- Units: 11
+- Units: 12

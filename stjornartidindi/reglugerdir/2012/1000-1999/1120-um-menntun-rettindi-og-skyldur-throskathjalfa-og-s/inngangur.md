@@ -2,6 +2,6 @@
 
 # Reglugerð um menntun, réttindi og skyldur þroskaþjálfa og skilyrði til að hljóta starfsleyfi
 
-Stjórnartíðindi B, nr. 1120/2012. Texti í gildi frá 2018-05-08 (breytt með reglugerð nr. 451/2018).
+Stjórnartíðindi B, nr. 1120/2012. Texti í gildi frá 2020-05-01 (breytt með reglugerð nr. 401/2020).
 
 I. KAFLI Almenn ákvæði.
