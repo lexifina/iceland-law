@@ -34,6 +34,7 @@ L. 40/2017 (tóku gildi 17. júní 2017).
 L. 71/2018 (tóku gildi 27. júní 2018).
 L. 150/2018 (tóku gildi 8. jan. 2019).
 L. 74/2019 (taka gildi um leið og Höfðaborgarsamningurinn og bókun um búnað loftfara taka gildi að því er Ísland varðar nema 1. gr. og 1. og 2. tölul. 12. gr. sem tóku gildi 5. júlí 2019).
+L. 21/2020 (tóku gildi 21. mars 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við samgöngu- og sveitarstjórnarráðherra eða samgöngu- og sveitarstjórnarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
