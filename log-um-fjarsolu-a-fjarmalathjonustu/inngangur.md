@@ -4,8 +4,9 @@
 
 2005 nr. 33 11. maí
 
-Tóku gildi 1. júní 2005. EES-samningurinn: IX. og XIX. viðauki tilskipun 2002/65/EB. Breytt með
-l. 120/2011 (tóku gildi 1. des. 2011; EES-samningurinn: IX. viðauki tilskipun 2007/64/EB) og
-l. 58/2015 (tóku gildi 17. júlí 2015).
+Tóku gildi 1. júní 2005. EES-samningurinn: IX. og XIX. viðauki tilskipun 2002/65/EB. Breytt með:
+L. 120/2011 (tóku gildi 1. des. 2011; EES-samningurinn: IX. viðauki tilskipun 2007/64/EB).
+L. 58/2015 (tóku gildi 17. júlí 2015).
+L. 21/2020 (tóku gildi 21. mars 2020).
 
 ## I. kafli. Gildissvið og orðskýringar.
