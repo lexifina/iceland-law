@@ -32,6 +32,7 @@ L. 88/2015 (tóku gildi 1. jan. 2016).
 L. 12/2016 (tóku gildi 12. mars 2016; EES-samningurinn: XIII. viðauki reglugerð 1177/2010).
 L. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016).
 L. 40/2017 (tóku gildi 17. júní 2017).
+L. 21/2020 (tóku gildi 21. mars 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við samgöngu- og sveitarstjórnarráðherra eða samgöngu- og sveitarstjórnarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
