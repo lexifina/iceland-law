@@ -10,5 +10,6 @@ L. 180/2000 (tóku gildi 11. jan. 2001; EES-samningurinn: XV. viðauki).
 L. 20/2011 (tóku gildi 12. mars 2011).
 L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 137/2019 (tóku gildi 31. des. 2019).
+L. 25/2020 (tóku gildi 1. apríl 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
