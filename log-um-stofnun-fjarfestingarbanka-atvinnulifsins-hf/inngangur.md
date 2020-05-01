@@ -2,6 +2,8 @@
 
 # Lög um stofnun Fjárfestingarbanka atvinnulífsins hf, nr. 60/1997
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150b, Íslensk lög 1. maí 2020)
+
 1997 nr. 60 26. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
