@@ -7,7 +7,8 @@
 Tóku gildi 1. janúar 2019; komu til framkvæmda skv. fyrirmælum í 58. gr.; EES-samningurinn: IX. viðauki tilskipun 2015/849. Breytt með:
 L. 55/2019 (tóku gildi 1. jan. 2020; EES-samningurinn: XI. viðauki reglugerð 910/2014).
 L. 91/2019 (tóku gildi 1. jan. 2020 nema 133. gr. sem tók gildi 16. júlí 2019).
-L. 163/2019 (tóku gildi 4. jan. 2020 nema 3. og 6.–9. gr. sem taka gildi 1. mars 2020).
+L. 163/2019 (tóku gildi 4. jan. 2020 nema 6.–9. gr. sem tóku gildi
+1. mars 2020 og 3. gr. sem tekur gildi 1. júní 2020, sbr. l. 8/2020, 3. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
