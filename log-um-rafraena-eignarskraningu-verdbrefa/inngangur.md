@@ -2,6 +2,8 @@
 
 # Lög um rafræna eignarskráningu verðbréfa, nr. 131/1997
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150b, Íslensk lög 1. maí 2020)
+
 1997 nr. 131 23. desember
 
 Tóku gildi 1. janúar 1998. Breytt með:
