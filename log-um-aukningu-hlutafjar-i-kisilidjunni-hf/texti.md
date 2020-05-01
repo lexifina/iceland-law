@@ -1,5 +1,7 @@
 # Lög um aukningu hlutafjár í Kísiliðjunni hf, nr. 53/1982
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150b, Íslensk lög 1. maí 2020)
+
 1982 nr. 53 11. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
