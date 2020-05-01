@@ -2,6 +2,8 @@
 
 # Lög um samvinnu stjórnvalda á Evrópska efnahagssvæðinu um neytendavernd, nr. 56/2007
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150b, Íslensk lög 1. maí 2020)
+
 2007 nr. 56 27. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
