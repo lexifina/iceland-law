@@ -26,6 +26,7 @@ L. 75/2018 (tóku gildi 27. júní 2018 nema 9., 10., 11. og 14. gr., 34. og 35.
 L. 81/2018 (tóku gildi 28. júní 2018).
 L. 152/2018 (tóku gildi 9. jan. 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
+L. 28/2020 (tóku gildi 3. apríl 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
