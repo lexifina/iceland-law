@@ -10,6 +10,7 @@ L. 54/2013 (tóku gildi 12. apríl 2013; EES-samningurinn: XI. viðauki tilskipu
 L. 87/2018 (tóku gildi 1. mars 2019).
 L. 141/2018 (tóku gildi 1. jan. 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
+L. 21/2020 (tóku gildi 21. mars 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við mennta- og menningarmálaráðherra eða mennta- og menningarmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
