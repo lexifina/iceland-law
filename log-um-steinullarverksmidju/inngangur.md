@@ -2,6 +2,8 @@
 
 # Lög um steinullarverksmiðju, nr. 61/1981
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150b, Íslensk lög 1. maí 2020)
+
 1981 nr. 61 4. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
