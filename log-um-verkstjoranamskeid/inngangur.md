@@ -2,6 +2,8 @@
 
 # Lög um verkstjóranámskeið, nr. 49/1961
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150b, Íslensk lög 1. maí 2020)
+
 1961 nr. 49 29. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
