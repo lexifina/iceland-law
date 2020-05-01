@@ -2,6 +2,8 @@
 
 # Lög um niðurfellingu laga um kísilgúrverksmiðju við Mývatn, nr. 80/1966, með síðari breytingum, og um ráðstöfun eigna Kísilgúrsjóðs, nr. 152/2008
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150b, Íslensk lög 1. maí 2020)
+
 2008 nr. 152 23. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
