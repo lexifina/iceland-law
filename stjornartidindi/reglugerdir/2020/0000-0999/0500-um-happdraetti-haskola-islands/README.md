@@ -1,6 +1,6 @@
-# Reglugerð um Happdrætti Háskóla Íslands, nr. 500/2020
+# REGLUGERÐ um Happdrætti Háskóla Íslands.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0500-2020/d/2026-01-01>
-- Date: 2026-01-01 (date of the change in the Reglugerðasafn timeline for nr. 500/2020 (amend by reglugerð nr. 1388/2025: Reglugerð um breytingu á reglugerð um happdrætti háskóla íslands, nr. 500/2020.) (1 January))
-- Text layer: html
-- Units: 26
+Stjórnartíðindi, B deild, nr. 500/2020, útgefið 2020-05-28. Í gildi frá 2020-05-28.
+
+Heimild: https://island.is/stjornartidindi/nr/0debec73-fdf0-480e-bafa-df436b60a642
+PDF: https://adverts.stjornartidindi.is/B_nr_500_2020.pdf
