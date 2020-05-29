@@ -1,6 +1,6 @@
-# Reglugerð um stuðningslán, nr. 534/2020
+# REGLUGERÐ um stuðningslán.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0534-2020/d/2023-10-31>
-- Date: 2023-10-31 (date of the change in the Reglugerðasafn timeline for nr. 534/2020 (amend by reglugerð nr. 1129/2023: Reglugerð um (6.) breytingu á reglugerð um stuðningslán, nr. 534/2020.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 534/2020, útgefið 2020-05-29. Í gildi frá 2020-05-29.
+
+Heimild: https://island.is/stjornartidindi/nr/78286c71-0c3d-4c7b-b300-7f258bc3851f
+PDF: https://adverts.stjornartidindi.is/B_nr_534_2020.pdf
