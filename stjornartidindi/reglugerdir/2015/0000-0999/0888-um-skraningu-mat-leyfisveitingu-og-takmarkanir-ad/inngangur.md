@@ -2,4 +2,4 @@
 
 # Reglugerð um skráningu, mat, leyfisveitingu og takmarkanir að því er varðar efni (REACH)
 
-Stjórnartíðindi B, nr. 888/2015. Texti í gildi frá 2019-05-22 (breytt með reglugerð nr. 471/2019).
+Stjórnartíðindi B, nr. 888/2015. Texti í gildi frá 2020-05-30 (breytt með reglugerð nr. 522/2020).
