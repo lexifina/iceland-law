@@ -1,6 +1,6 @@
 # Reglugerð um för yfir landamæri, nr. 866/2017
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0866-2017/d/2020-06-16>
-- Date: 2020-06-16 (date of the change in the Reglugerðasafn timeline for nr. 866/2017 (amend by reglugerð nr. 586/2020: Reglugerð um breytingu á reglugerð um för yfir landamæri, nr. 866/2017.))
+- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0866-2017/d/2020-07-01>
+- Date: 2020-07-01 (date of the change in the Reglugerðasafn timeline for nr. 866/2017 (amend by reglugerð nr. 655/2020: Reglugerð um breytingu á reglugerð um för yfir landamæri, nr. 866/2017.))
 - Text layer: html
 - Units: 36
