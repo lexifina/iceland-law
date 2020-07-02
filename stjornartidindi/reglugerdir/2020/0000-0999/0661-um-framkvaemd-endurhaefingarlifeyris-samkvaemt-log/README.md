@@ -1,6 +1,6 @@
-# Reglugerð um framkvæmd endurhæfingarlífeyris samkvæmt lögum um félagslega aðstoð, nr. 661/2020
+# REGLUGERÐ um framkvæmd endurhæfingarlífeyris samkvæmt lögum um félagslega aðstoð.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/0661-2020/d/2025-09-01>
-- Date: 2025-09-01 (date of the change in the Reglugerðasafn timeline for nr. 661/2020 (repeal by reglugerð nr. 933/2025: Reglugerð um sjúkra- og endurhæfingargreiðslur.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 661/2020, útgefið 2020-07-02. Í gildi frá 2020-07-02.
+
+Heimild: https://island.is/stjornartidindi/nr/155f0c04-6c85-41f6-83da-597d8851355c
+PDF: https://adverts.stjornartidindi.is/B_nr_661_2020.pdf
