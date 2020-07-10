@@ -1,6 +1,6 @@
-# Reglugerð um tímabundna endurgreiðslu virðisaukaskatts af vinnu manna, nr. 690/2020
+# REGLUGERÐ um tímabundna endurgreiðslu virðisaukaskatts af vinnu manna.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0690-2020/d/2020-12-31>
-- Date: 2020-12-31 (date of the change in the Reglugerðasafn timeline for nr. 690/2020 (amend by reglugerð nr. 1426/2020: Reglugerð um breytingu á reglugerð nr. 690/2020, um tímabundna endurgreiðslu virðisaukaskatts af vinnu manna.))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 690/2020, útgefið 2020-07-10. Í gildi frá 2020-07-10.
+
+Heimild: https://island.is/stjornartidindi/nr/e98ab864-8678-4d2d-a8b5-bb2842739927
+PDF: https://adverts.stjornartidindi.is/B_nr_690_2020.pdf
