@@ -1,6 +1,6 @@
-# Reglugerð um ráðstöfun 4.000 lesta af viðbótaraflaheimildum í makríl, nr. 725/2020
+# REGLUGERÐ um ráðstöfun 4.000 lesta af viðbótaraflaheimildum í makríl.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0725-2020/d/2022-08-18>
-- Date: 2022-08-18 (date of the change in the Reglugerðasafn timeline for nr. 725/2020 (amend by reglugerð nr. 944/2022: Reglugerð um (1.) breytingu á reglugerð nr. 725/2020 um ráðstöfun 4.000 lesta af viðbótaraflaheimildum í makríl.))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 725/2020, útgefið 2020-07-21. Í gildi frá 2020-07-21.
+
+Heimild: https://island.is/stjornartidindi/nr/5906239d-6cad-4481-baa0-52cfb775ad8f
+PDF: https://adverts.stjornartidindi.is/B_nr_725_2020.pdf
