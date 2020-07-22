@@ -1,6 +1,6 @@
-# Reglugerð um úthlutun byggðakvóta til fiskiskipa á fiskveiðiárinu 2020/2021, nr. 728/2020
+# REGLUGERÐ um úthlutun byggðakvóta til fiskiskipa á fiskveiðiárinu 2020/2021.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0728-2020/d/2021-01-28>
-- Date: 2021-01-28 (date of the change in the Reglugerðasafn timeline for nr. 728/2020 (amend by reglugerð nr. 52/2021: Reglugerð um (1.) breytingu á reglugerð nr. 728/2020 um úthlutun byggðakvóta til fiskiskipa á fiskveiðiárinu 2020/2021.))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 728/2020, útgefið 2020-07-22. Í gildi frá 2020-07-22.
+
+Heimild: https://island.is/stjornartidindi/nr/0fa88ffb-c645-4152-a7ff-d534e10071a0
+PDF: https://adverts.stjornartidindi.is/B_nr_728_2020.pdf
