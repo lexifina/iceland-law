@@ -1,6 +1,6 @@
-# Reglugerð um veiðar á ígulkerum, nr. 765/2020
+# REGLUGERÐ um veiðar á ígulkerum.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0765-2020/d/2025-08-28>
-- Date: 2025-08-28 (date of the change in the Reglugerðasafn timeline for nr. 765/2020 (repeal by reglugerð nr. 930/2025: Reglugerð um veiðar á skollakopp (ígulkerum).))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 765/2020, útgefið 2020-08-05. Í gildi frá 2020-08-05.
+
+Heimild: https://island.is/stjornartidindi/nr/7d9e3a79-7911-42bf-ab3b-d625d2184ff9
+PDF: https://adverts.stjornartidindi.is/B_nr_765_2020.pdf
