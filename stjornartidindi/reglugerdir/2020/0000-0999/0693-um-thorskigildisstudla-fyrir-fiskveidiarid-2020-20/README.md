@@ -1,6 +1,6 @@
-# Reglugerð um þorskígildisstuðla fyrir fiskveiðiárið 2020/2021, nr. 693/2020
+# REGLUGERÐ um þorskígildisstuðla fyrir fiskveiðiárið 2020/2021.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0693-2020/d/2020-09-01>
-- Date: 2020-09-01 (date of the change in the Reglugerðasafn timeline for nr. 693/2020 (amend by reglugerð nr. 701/2020: Reglugerð um (1.) breytingu á reglugerð nr. 693/2020 um þorskígildisstuðla fyrir fiskveiðiárið 2020/2021.))
-- Text layer: html
-- Units: 3
+Stjórnartíðindi, B deild, nr. 693/2020, útgefið 2020-07-10. Í gildi frá 2020-09-01.
+
+Heimild: https://island.is/stjornartidindi/nr/fa7915dc-0782-4fd2-919e-ceffb5ca092e
+PDF: https://adverts.stjornartidindi.is/B_nr_693_2020.pdf
