@@ -1,6 +1,6 @@
-# Reglugerð um veiðisvæði hörpudisks, nr. 890/2020
+# REGLUGERÐ um veiðisvæði hörpudisks.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0890-2020/d/2020-10-10>
-- Date: 2020-10-10 (date of the change in the Reglugerðasafn timeline for nr. 890/2020 (amend by reglugerð nr. 989/2020: Reglugerð um (1.) breytingu á reglugerð nr. 890/2020, um veiðisvæði hörpudisks.))
-- Text layer: html
-- Units: 4
+Stjórnartíðindi, B deild, nr. 890/2020, útgefið 2020-09-11. Í gildi frá 2020-09-11.
+
+Heimild: https://island.is/stjornartidindi/nr/3551e254-f72e-42c4-b31c-ad6fd0b6a91b
+PDF: https://adverts.stjornartidindi.is/B_nr_890_2020.pdf
