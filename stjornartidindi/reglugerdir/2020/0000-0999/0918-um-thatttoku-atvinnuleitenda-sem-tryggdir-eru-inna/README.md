@@ -1,6 +1,6 @@
-# Reglugerð um þátttöku atvinnuleitenda sem tryggðir eru innan atvinnuleysistryggingakerfisins í vinnumarkaðsaðgerðum og um greiðslu styrkja úr Atvinnuleysistryggingasjóði, nr. 918/2020
+# REGLUGERÐ um þátttöku atvinnuleitenda sem tryggðir eru innan atvinnuleysistryggingakerfisins í vinnumarkaðsaðgerðum og um greiðslu styrkja úr Atvinnuleysistryggingasjóði.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/0918-2020/d/2025-09-01>
-- Date: 2025-09-01 (date of the change in the Reglugerðasafn timeline for nr. 918/2020 (repeal by reglugerð nr. 935/2025: Reglugerð um vinnumarkaðsúrræði.))
-- Text layer: html
-- Units: 19
+Stjórnartíðindi, B deild, nr. 918/2020, útgefið 2020-09-23. Í gildi frá 2020-09-23.
+
+Heimild: https://island.is/stjornartidindi/nr/28c306fc-fecd-4583-bde5-4b0d60b6c3f6
+PDF: https://adverts.stjornartidindi.is/B_nr_918_2020.pdf
