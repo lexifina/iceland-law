@@ -2,6 +2,8 @@
 
 # Lög um kirkjumálasjóð, nr. 138/1993
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 1993 nr. 138 31. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
