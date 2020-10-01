@@ -1,6 +1,6 @@
 # Lög um félagamerki, nr. 155/2002
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045917 of http://www.althingi.is/lagasafn/zip/149c/allt.zip (the Lagasafn edition 149c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/149c/2002155.html>
-- Date: 2019-09-20 (Lagasafn útgáfa 149c, 'Íslensk lög 20. september 2019' (20 September 2019): the edition's own currency date; the act itself took effect 30. desember 2002)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045906 of http://www.althingi.is/lagasafn/zip/150c/allt.zip (the Lagasafn edition 150c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/150c/2002155.html>
+- Date: 2020-10-01 (Lagasafn útgáfa 150c, 'Íslensk lög 1. október 2020' (1 October 2020): the edition's own currency date; the act is printed there as repealed: Felld úr gildi skv.)
 - Text layer: html
 - Units: 11
