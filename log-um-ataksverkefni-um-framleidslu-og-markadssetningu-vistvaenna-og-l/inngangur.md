@@ -2,6 +2,8 @@
 
 # Lög um átaksverkefni um framleiðslu og markaðssetningu vistvænna og lífrænna afurða, nr. 27/1995
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 1995 nr. 27 3. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
