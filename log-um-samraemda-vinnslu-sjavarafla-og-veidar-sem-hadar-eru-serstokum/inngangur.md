@@ -2,6 +2,8 @@
 
 # Lög um samræmda vinnslu sjávarafla og veiðar, sem háðar eru sérstökum leyfum, nr. 12/1975
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 1975 nr. 12 25. apríl
 
 Ferill málsins á Alþingi. Frumvarp til laga.
