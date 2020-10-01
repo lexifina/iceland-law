@@ -2,6 +2,8 @@
 
 # Lög um róðrartíma fiskibáta, nr. 47/1973
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 1973 nr. 47 25. apríl
 
 Ferill málsins á Alþingi. Frumvarp til laga.
