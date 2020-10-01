@@ -15,6 +15,7 @@ L. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki regluger
 L. 149/2018 (tóku gildi 8. jan. 2019).
 L. 79/2019 (tóku gildi 6. júlí 2019; koma til framkvæmda skv. fyrirmælum í brbákv.).
 L. 121/2019 (tóku gildi 24. okt. 2019 nema 3. gr. og 1.–3. tölul. 5. gr. sem tóku gildi 1. febr. 2020, sbr. augl. A 6/2020, og 4., 5. og 7. tölul. 5. gr. sem taka gildi eins og kveðið er á um í 4. gr.; koma til framkvæmda skv. fyrirmælum í 4. gr.).
+L. 32/2020 (tóku gildi 9. maí 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
