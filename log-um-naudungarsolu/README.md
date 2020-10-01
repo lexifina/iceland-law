@@ -1,6 +1,6 @@
 # Lög um nauðungarsölu, nr. 90/1991
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045912 of http://www.althingi.is/lagasafn/zip/149b/allt.zip (the Lagasafn edition 149b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/149b/1991090.html>
-- Date: 2019-05-03 (Lagasafn útgáfa 149b, 'Íslensk lög 3. maí 2019' (3 May 2019): the edition's own currency date; the act itself took effect 1. júlí 1992)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045906 of http://www.althingi.is/lagasafn/zip/150c/allt.zip (the Lagasafn edition 150c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/150c/1991090.html>
+- Date: 2020-10-01 (Lagasafn útgáfa 150c, 'Íslensk lög 1. október 2020' (1 October 2020): the edition's own currency date; the act itself took effect 1. júlí 1992)
 - Text layer: html
 - Units: 93
