@@ -2,6 +2,8 @@
 
 # Leiklistarlög, nr. 138/1998
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 1998 nr. 138 23. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
