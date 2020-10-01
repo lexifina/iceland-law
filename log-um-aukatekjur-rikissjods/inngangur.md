@@ -54,6 +54,7 @@ L. 77/2019 (tóku gildi 1. jan. 2020).
 L. 80/2019 (tóku gildi 6. júlí 2019).
 L. 135/2019 (tóku gildi 1. jan. 2020 nema 16. gr. sem tók gildi 24. des. 2019; komu til framkvæmda skv. fyrirmælum í 42. gr.).
 L. 19/2020 (tóku gildi 19. mars 2020).
+L. 33/2020 (tóku gildi 15. maí 2020; komu til framkvæmda skv. fyrirmælum í 35. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
