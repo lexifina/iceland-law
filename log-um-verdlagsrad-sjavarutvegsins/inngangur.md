@@ -2,6 +2,8 @@
 
 # Lög um Verðlagsráð sjávarútvegsins, nr. 43/1985
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 1985 nr. 43 4. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
