@@ -50,6 +50,7 @@ L. 25/2017 (tóku gildi 25. maí 2017).
 L. 26/2017 (tóku gildi 25. maí 2017).
 L. 56/2019 (tóku gildi 28. júní 2019).
 L. 7/2020 (tóku gildi 21. febr. 2020; EES-samningurinn: IX. viðauki reglugerð 909/2014, 236/2012).
+L. 45/2020 (tóku gildi 4. júní 2020; EES-samningurinn: IX. viðauki tilskipun 2011/61/ESB, 2013/14/ESB).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
