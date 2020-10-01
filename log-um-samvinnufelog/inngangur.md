@@ -20,6 +20,7 @@ L. 49/2011 (tóku gildi 1. jan. 2012 nema a-liður 3. gr. og 4. gr. sem tóku gi
 L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016).
 L. 19/2020 (tóku gildi 19. mars 2020).
+L. 41/2020 (tóku gildi 28. maí 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
