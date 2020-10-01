@@ -16,5 +16,6 @@ L. 85/2012 (tóku gildi 11. sept. 2012 nema 2. málsl. b-liðar 12. gr. sem tók
 L. 88/2013 (tóku gildi 16. júlí 2013).
 L. 89/2016 (tóku gildi 10. sept. 2016).
 L. 162/2019 (tóku gildi 4. jan. 2020).
+L. 69/2020 (tóku gildi 3. júlí 2020).
 
 I. Þingskipun.
