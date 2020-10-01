@@ -62,6 +62,7 @@ L. 132/2019 (tóku gildi 1. jan. 2020 nema 2. gr. sem tók gildi 21. des. 2019; 
 L. 150/2019 (tóku gildi 31. des. 2019).
 L. 17/2020 (tóku gildi 14. mars 2020).
 L. 25/2020 (tóku gildi 1. apríl 2020).
+L. 33/2020 (tóku gildi 15. maí 2020; komu til framkvæmda skv. fyrirmælum í 35. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
