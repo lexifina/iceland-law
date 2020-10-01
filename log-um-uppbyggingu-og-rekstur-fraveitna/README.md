@@ -1,6 +1,6 @@
 # Lög um uppbyggingu og rekstur fráveitna, nr. 9/2009
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20170701163331 of http://www.althingi.is/lagasafn/zip/145b/allt.zip (the Lagasafn edition 145b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/145b/2009009.html>
-- Date: 2016-11-01 (Lagasafn útgáfa 145b, 'Íslensk lög 1. nóvember 2016' (1 November 2016): the edition's own currency date; the act itself took effect 13. mars 2009)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045906 of http://www.althingi.is/lagasafn/zip/150c/allt.zip (the Lagasafn edition 150c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/150c/2009009.html>
+- Date: 2020-10-01 (Lagasafn útgáfa 150c, 'Íslensk lög 1. október 2020' (1 October 2020): the edition's own currency date; the act itself took effect 13. mars 2009)
 - Text layer: html
 - Units: 23
