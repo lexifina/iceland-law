@@ -2,6 +2,8 @@
 
 # Lög um Lánasjóð íslenskra námsmanna, nr. 21/1992
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 1992 nr. 21 25. maí
 
 Tóku gildi 29. maí 1992. Breytt með
