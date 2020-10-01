@@ -2,6 +2,8 @@
 
 # Lög um bráðabirgðaútflutningsskýrslur, nr. 53/1935
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 1935 nr. 53 28. janúar
 
 Tóku gildi 30. janúar 1935. Breytt með:
