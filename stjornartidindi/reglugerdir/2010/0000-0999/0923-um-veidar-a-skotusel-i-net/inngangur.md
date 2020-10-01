@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um veiðar á skötusel í net.
+# Reglugerð um veiðar á skötusel í net
 
-Stjórnartíðindi B, nr. 923/2010, útgefið 2010-12-01.
+Stjórnartíðindi B, nr. 923/2010. Texti í gildi frá 2020-10-01 (breytt með reglugerð nr. 474/2020).
