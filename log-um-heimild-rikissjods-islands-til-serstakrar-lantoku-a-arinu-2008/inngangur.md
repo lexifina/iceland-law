@@ -2,6 +2,8 @@
 
 # Lög um heimild ríkissjóðs Íslands til sérstakrar lántöku á árinu 2008, nr. 60/2008
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 2008 nr. 60 7. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
