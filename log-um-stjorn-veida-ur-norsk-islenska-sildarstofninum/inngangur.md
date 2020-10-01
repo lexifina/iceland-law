@@ -2,6 +2,8 @@
 
 # Lög um stjórn veiða úr norsk-íslenska síldarstofninum, nr. 38/1998
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 1998 nr. 38 11. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
