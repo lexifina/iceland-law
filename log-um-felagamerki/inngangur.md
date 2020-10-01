@@ -2,6 +2,8 @@
 
 # Lög um félagamerki, nr. 155/2002
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 2002 nr. 155 18. desember
 
 Tóku gildi 30. desember 2002. EES-samningurinn: XVII. viðauki tilskipun 89/104/EBE. Breytt með:
