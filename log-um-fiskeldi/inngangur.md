@@ -15,6 +15,7 @@ L. 88/2018 (tóku gildi 29. júní 2018).
 L. 108/2018 (tóku gildi 12. október 2018).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 101/2019 (tóku gildi 19. júlí 2019 nema 15. gr., b- og c-liður 17. gr. og 18., 19. og 22. gr. sem tóku gildi 1. jan. 2020).
+L. 88/2020 (tóku gildi 22. júlí 2020 nema 14. gr. sem tekur gildi 1. jan. 2021).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
