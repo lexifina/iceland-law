@@ -1,6 +1,6 @@
 # Lög um búfjártryggingar, nr. 20/1943
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029045008 of http://www.althingi.is/lagasafn/zip/141a/allt.zip (the Lagasafn edition 141a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/141a/1943020.html>
-- Date: 2013-01-14 (Lagasafn útgáfa 141a, 'Íslensk lög 14. janúar 2013' (14 January 2013): the edition's own currency date; the act itself took effect 24. maí 1943 (12 vikur))
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045906 of http://www.althingi.is/lagasafn/zip/150c/allt.zip (the Lagasafn edition 150c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/150c/1943020.html>
+- Date: 2020-10-01 (Lagasafn útgáfa 150c, 'Íslensk lög 1. október 2020' (1 October 2020): the edition's own currency date; the act is printed there as repealed: Felld úr gildi skv.)
 - Text layer: html
 - Units: 14
