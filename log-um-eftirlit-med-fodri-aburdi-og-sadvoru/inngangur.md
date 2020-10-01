@@ -17,6 +17,7 @@ L. 40/2016 (tóku gildi 2. júní 2016).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 93/2019 (tóku gildi 1. jan. 2020 nema 4., 10. og 11. gr. sem tóku gildi 16. júlí 2019).
 L. 144/2019 (tóku gildi 21. des. 2019, birt í Stjtíð. 27. des. 2019).
+L. 101/2020 (tóku gildi 23. júlí 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
