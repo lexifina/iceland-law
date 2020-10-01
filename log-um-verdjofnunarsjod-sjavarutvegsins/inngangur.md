@@ -2,6 +2,8 @@
 
 # Lög um Verðjöfnunarsjóð sjávarútvegsins, nr. 39/1990
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 1990 nr. 39 15. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
