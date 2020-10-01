@@ -2,6 +2,8 @@
 
 # Lög um ívilnanir til nýfjárfestinga á Íslandi, nr. 41/2015
 
+**Felld úr gildi skv. 20. gr. laganna.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 2015 nr. 41 7. júlí
 
 Tóku gildi 10. júlí 2015. Breytt með
