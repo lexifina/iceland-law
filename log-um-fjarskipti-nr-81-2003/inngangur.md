@@ -27,7 +27,7 @@ L. 47/2018 (tóku gildi 26. maí 2018).
 L. 53/2018 (tóku gildi 22. júní 2018).
 L. 72/2018 (tóku gildi 27. júní 2018).
 L. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
-L. 78/2019 (taka gildi 1. sept. 2020).
+L. 78/2019 (tóku gildi 1. sept. 2020).
 L. 125/2019 (tóku gildi 1. jan. 2020; EES-samningurinn: XI. viðauki tilskipun 2014/61/ESB).
 L. 21/2020 (tóku gildi 21. mars 2020).
 
