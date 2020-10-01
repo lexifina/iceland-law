@@ -9,6 +9,7 @@ L. 36/2017 (tóku gildi 1. júní 2017; birt í Stjtíð. 15. júní 2017).
 L. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
 L. 91/2019 (tóku gildi 1. jan. 2020 nema 133. gr. sem tók gildi 16. júlí 2019).
 L. 137/2019 (tóku gildi 31. des. 2019).
+L. 62/2020 (tóku gildi 30. júní 2020; EES-samningurinn: IX. og XIX. viðauki tilskipun 2014/17/ESB).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
