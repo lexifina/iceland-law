@@ -2,6 +2,8 @@
 
 # Lög um heimild til handa [ráðherra], f.h. ríkissjóðs, til að ábyrgjast skuldabréf vegna fjármögnunar nýrrar starfsemi Íslenskrar erfðagreiningar ehf, nr. 87/2002
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 2002 nr. 87 15. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
