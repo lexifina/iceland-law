@@ -2,6 +2,8 @@
 
 # Lög um aðild Íslands að samningi um stofnun aðstoðarsjóðs á vegum Efnahags- og [framfarastofnunar], nr. 25/1976
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 1976 nr. 25 6. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
