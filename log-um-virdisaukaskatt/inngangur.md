@@ -103,8 +103,11 @@ L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 98/2019 (tóku gildi 1. jan. 2020 nema brbákv. sem tók gildi 16. júlí 2019).
 L. 141/2019 (tóku gildi 1. jan. 2020).
 L. 150/2019 (tóku gildi 31. des. 2019).
-L. 154/2019 (taka gildi 1. júlí 2020 nema 1. gr. og a-liður 2. gr. sem tóku gildi 1. jan. 2020).
+L. 154/2019 (tóku gildi 1. júlí 2020 nema 1. gr. og a-liður 2. gr. sem tóku gildi 1. jan. 2020).
 L. 25/2020 (tóku gildi 1. apríl 2020).
+L. 33/2020 (tóku gildi 15. maí 2020; komu til framkvæmda skv. fyrirmælum í 35. gr.).
+L. 37/2020 (tóku gildi 23. maí 2020).
+L. 73/2020 (tóku gildi 10. júlí 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
