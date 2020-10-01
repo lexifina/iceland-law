@@ -2,6 +2,8 @@
 
 # Lög um viðauka við lög nr. 39 15. maí 1990, um Verðjöfnunarsjóð sjávarútvegsins, nr. 88/1994
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 150c, Íslensk lög 1. október 2020)
+
 1994 nr. 88 24. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
