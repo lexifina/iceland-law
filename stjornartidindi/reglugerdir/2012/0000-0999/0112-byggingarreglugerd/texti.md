@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2018-12-29 (breytt með reglugerð nr. 1278/2018).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2020-10-09 (breytt með reglugerð nr. 977/2020).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -72,7 +72,7 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Brunaöryggiskerfi: Tæknileg kerfi, sem eru notuð sem hluti brunavarna byggingar s.s. viðvörunar- og slökkvikerfi og neyðarlýsing.
 
-- Byggingarleyfi: Skriflegt leyfi byggingarfulltrúa eða Mannvirkjastofnunar til að byggja hús eða önnur mannvirki, breyta þeim eða rífa, eða breyta notkun þeirra, útliti eða formi. Leyfið felur í sér samþykkt aðaluppdrátta og framkvæmdaáforma, og heimild til að hefja framkvæmdir að uppfylltum skilyrðum reglugerðar þessarar og laga um mannvirki.
+- Byggingarleyfi: Skriflegt leyfi byggingarfulltrúa eða Húsnæðis- og mannvirkjastofnunar til að byggja hús eða önnur mannvirki, breyta þeim eða rífa, eða breyta notkun þeirra, útliti eða formi. Leyfið felur í sér samþykkt aðaluppdrátta og framkvæmdaáforma, og heimild til að hefja framkvæmdir að uppfylltum skilyrðum reglugerðar þessarar og laga um mannvirki.
 
 - Bygging: Hús, byggt á staðnum eða sett saman úr einingum, og önnur sambærileg mannvirki.
 
@@ -80,9 +80,11 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Byggingarvara: Vara sem framleidd er með það fyrir augum að hún verði varanlegur hluti af einhvers konar mannvirki.
 
+- Deilihúsnæði: Íbúðarhúsnæði með sameiginlegt eldhús eða alrými.
+
 - Deiliuppdráttur: Uppdráttur þar sem gerð er nánari grein fyrir einstökum atriðum sem fram koma á aðal- og séruppdráttum og útfærslu þeirra í smáatriðum.
 
-- Eftirlitsaðili: Sá sem annast eftirlit skv. reglugerð þessari, þ.m.t. yfirferð hönnunargagna og framkvæmd úttekta. Eftirlitsaðilar skv. reglugerð þessari geta verið byggingarfulltrúar og starfsmenn þeirra, starfsmenn skoðunarstofa, starfsmenn Mannvirkjastofnunar og aðrir þeir aðilar sem annast eftirlit fyrir hönd Mannvirkjastofnunar.
+- Eftirlitsaðili: Sá sem annast eftirlit skv. reglugerð þessari, þ.m.t. yfirferð hönnunargagna og framkvæmd úttekta. Eftirlitsaðilar skv. reglugerð þessari geta verið byggingarfulltrúar og starfsmenn þeirra, starfsmenn skoðunarstofa, starfsmenn Húsnæðis- og mannvirkjastofnunar og aðrir þeir aðilar sem annast eftirlit fyrir hönd Húsnæðis- og mannvirkjastofnunar.
 
 - Eigið eldvarnareftirlit: Eftirlit sem rekstraraðili mannvirkis stundar á eigin kostnað, sbr. reglugerð um eigið eftirlit eigenda og forráðamanna með brunavörnum í atvinnuhúsnæði.
 
@@ -122,6 +124,10 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Hönnunarstjóri: Hönnuður aðaluppdrátta eða sá sem eigandi mannvirkis ræður til að bera ábyrgð á samræmingu hönnunargagna, sbr. lög um mannvirki.
 
+- Inngangsdyr/útidyr: Allar dyr í aðkomuleiðum að byggingum, þ.m.t. svala- og garðdyr.
+
+- Inntaksrými: Rými þar sem stofnleiðslur fyrir heitt og kalt vatn, rafmagn, síma og rafrænar gagnaveitur tengjast byggingu.
+
 - Íbúðarherbergi: Herbergi innan íbúða sem notað er til daglegrar dvalar fyrir fólk, þ.e. svefnherbergi og stofur.
 
 - Kyndiklefar: Rými fyrir hitunartæki sem ganga fyrir rafmagni eða olíu og sem framleiða heitt vatn eða gufu.
@@ -130,7 +136,7 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Leiðamerking í flóttaleið: Merking í flóttaleið sem sýnir leið að öruggu svæði.
 
-- Leyfisveitandi: Það stjórnvald, þ.e. byggingarfulltrúi viðkomandi sveitarfélags eða mannvirkjastofnun, sem gefur eða á að gefa út byggingarleyfi skv. reglugerð þessari.
+- Leyfisveitandi: Það stjórnvald, þ.e. byggingarfulltrúi viðkomandi sveitarfélags eða Húsnæðis- og mannvirkjastofnun, sem gefur eða á að gefa út byggingarleyfi skv. reglugerð þessari.
 
 - Lífsferilsgreining: Aðferð við að meta heildarumhverfisáhrif mannvirkis yfir allan vistferil þess, þ.e. allt frá vinnslu allra hráefna í það til endanlegrar förgunar.
 
@@ -192,13 +198,15 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Starfsmannabúðir: Færanlegt húsnæði sem ætlað er til svefns, matar, daglegrar dvalar, vinnu eða samkomuhalds starfsfólks til skamms tíma í senn vegna atvinnustarfsemi.
 
+- Stigahlaup: Stigi á milli stigapalla eða hæðaskila, að stigapalli frátöldum.
+
 - Stigahús: Afmarkað rými fyrir stiga.
 
 - Stigi: Byggingarhluti sem gengið er um milli hæða.
 
 - Stigleiðsla: Sérstök vatnsleiðsla í byggingum sem slökkvilið notar til að flytja vatn að brunastað.
 
-- Stöðuskoðun: Úrtaksskoðun leyfisveitanda, þ.e. annars vegar áfangaúttekt sem lendir í úrtaki í kjölfar tilkynningar byggingarstjóra um lok úttektarskylds verkþáttar og hins vegar að kanna framkvæmd áfangaúttekta og verkstöðu með hliðsjón af skráningum í gagnasafni Mannvirkjastofnunar.
+- Stöðuskoðun: Úrtaksskoðun leyfisveitanda, þ.e. annars vegar áfangaúttekt sem lendir í úrtaki í kjölfar tilkynningar byggingarstjóra um lok úttektarskylds verkþáttar og hins vegar að kanna framkvæmd áfangaúttekta og verkstöðu með hliðsjón af skráningum í gagnasafni Húsnæðis- og mannvirkjastofnunar.
 
 - Svalaskýli: Opnanlegur búnaður sem settur er upp á svalir, utan útveggjar, til að skapa skjól á þeim. Slíkan búnað er unnt að opna á fljótvirkan hátt þannig að svalirnar nýtist sem flóttaleið.
 
@@ -216,6 +224,8 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Útstætt skilti: Skilti, sem stendur meira en 0,2 m út frá því mannvirki sem því er komið fyrir á.
 
+- Veðurkápa: Ysta yfirborðsefni byggingar, með loftræstu bili að einangrun.
+
 - Votrými: Öll lagnarými, s.s. baðherbergi, ræstiherbergi, þvottaherbergi og önnur rými með þvottavél, tengirými fyrir vatn, loftræsiklefar, tengiklefar vatnsúðakerfa og önnur þess háttar rými þar sem hætta er á vatnsleka.
 
 - Öruggt svæði: Sérstakt afmarkað rými innan byggingar eða á lóð sem er varið með þeim hætti að reykur og hiti veldur ekki heilsutjóni og aðgengi slökkviliðs til björgunar er öruggt.
@@ -224,35 +234,35 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 1.2.2. gr. Staðlar og tilvísanir.
 
-Staðlar sem Staðlaráð Íslands hefur staðfest eða sett um tæknilega útfærslu eða annað sem snýr að mannvirkjum eru almennt leiðbeinandi við gerð mannvirkja. Sé vísað til ákveðins staðals í þessari reglugerð teljast ákvæði reglugerðarinnar uppfyllt ef fylgt er ákvæðum staðalsins. Sé öðrum aðferðum eða stöðlum beitt skal rökstutt að kröfur séu uppfylltar með sambærilegum hætti. Byggingarvörur skulu þó ávallt uppfylla ákvæði samhæfðra staðla sem gefnir eru út á grundvelli tilskipunar nr. 89/106/EBE, með síðari breytingum, sbr. XIII. kafla laga um mannvirki. Yfirlit yfir samhæfða staðla um byggingarvörur er birt á vefsíðu Mannvirkjastofnunar.
+Staðlar sem Staðlaráð Íslands hefur staðfest eða sett um tæknilega útfærslu eða annað sem snýr að mannvirkjum eru almennt leiðbeinandi við gerð mannvirkja. Sé vísað til ákveðins staðals í þessari reglugerð teljast ákvæði reglugerðarinnar uppfyllt ef fylgt er ákvæðum staðalsins. Sé öðrum aðferðum eða stöðlum beitt skal rökstutt að kröfur séu uppfylltar með sambærilegum hætti. Byggingarvörur skulu þó ávallt uppfylla ákvæði samhæfðra staðla sem gefnir eru út á grundvelli tilskipunar nr. 89/106/EBE, með síðari breytingum, sbr. XIII. kafla laga um mannvirki. Yfirlit yfir samhæfða staðla um byggingarvörur er birt á vefsíðu Húsnæðis- og mannvirkjastofnunar.
 
 Á þeim sviðum sem íslenskir staðlar taka ekki til skulu ákvæði norrænna staðla og ISO-staðlar vera leiðbeinandi. Við notkun staðla ber ávallt að tryggja samræmi með tilliti til íslenskra aðstæðna.
 
 Óheimilt er að nota ákvæði úr mismunandi stöðlum við úrlausn sama hönnunaratriðis.
 
-Á þeim sviðum, og að því leyti sem staðlar taka ekki til, skal við hönnun og framkvæmdir höfð hliðsjón af leiðbeiningum, tilkynningum og sérritum sem Mannvirkjastofnun og aðrar stofnanir sem annast byggingarmál gefa út.
+Á þeim sviðum, og að því leyti sem staðlar taka ekki til, skal við hönnun og framkvæmdir höfð hliðsjón af leiðbeiningum, tilkynningum og sérritum sem Húsnæðis- og mannvirkjastofnun og aðrar stofnanir sem annast byggingarmál gefa út.
 
 2. HLUTI STJÓRN MANNVIRKJAMÁLA
 
 2.1. KAFLI Almennt um stjórn mannvirkjamála.
 
-2.1.1. gr. Hlutverk Mannvirkjastofnunar.
+2.1.1. gr. Hlutverk Húsnæðis- og mannvirkjastofnunar.
 
-Umhverfisráðherra fer með yfirstjórn mannvirkjamála. Mannvirkjastofnun hefur eftirlit með framkvæmd laga um mannvirki, þessarar reglugerðar og laga um brunavarnir og reglugerða settum samkvæmt þeim, sbr. 5. gr. laga um mannvirki.
+Félags- og barnamálaráðherra fer með yfirstjórn mannvirkjamála. Húsnæðis- og mannvirkjastofnun hefur eftirlit með framkvæmd laga um mannvirki, þessarar reglugerðar og laga um brunavarnir og reglugerða settum samkvæmt þeim, sbr. 5. gr. laga um mannvirki.
 
 2.1.2. gr. Hlutverk sveitarfélaga.
 
-Sveitarstjórn ber ábyrgð á að stjórnsýsla og eftirlit byggingarfulltrúa sé í samræmi við ákvæði laga um mannvirki og reglugerðar þessarar. Byggingarfulltrúar hafa eftirlit með þeirri mannvirkjagerð sem nánar greinir í þessum hluta reglugerðarinnar. Um stjórnvöld mannvirkjamála, hlutverk Mannvirkjastofnunar, byggingarnefnda og byggingarfulltrúa fer samkvæmt ákvæðum II. kafla laga um mannvirki og einstökum ákvæðum reglugerðar þessarar.
+Sveitarstjórn ber ábyrgð á að stjórnsýsla og eftirlit byggingarfulltrúa sé í samræmi við ákvæði laga um mannvirki og reglugerðar þessarar. Byggingarfulltrúar hafa eftirlit með þeirri mannvirkjagerð sem nánar greinir í þessum hluta reglugerðarinnar. Um stjórnvöld mannvirkjamála, hlutverk Húsnæðis- og mannvirkjastofnunar, byggingarnefnda og byggingarfulltrúa fer samkvæmt ákvæðum II. kafla laga um mannvirki og einstökum ákvæðum reglugerðar þessarar.
 
 2.2. KAFLI Gagnasafn og rannsóknir.
 
-2.2.1. gr. Gagnasafn Mannvirkjastofnunar.
+2.2.1. gr. Gagnasafn Húsnæðis- og mannvirkjastofnunar.
 
-Mannvirkjastofnun skal starfrækja rafrænt gagnasafn fyrir upplýsingar um mannvirki og mannvirkjagerð. Eftirfarandi skal að lágmarki skrá í gagnasafnið:
+Húsnæðis- og mannvirkjastofnun skal starfrækja rafrænt gagnasafn fyrir upplýsingar um mannvirki og mannvirkjagerð. Eftirfarandi skal að lágmarki skrá í gagnasafnið:
 
 - Lista yfir starfandi byggingarfulltrúa, löggilta hönnuði, byggingarstjóra með starfsleyfi og löggilta iðnmeistara,
 
-- skoðunarhandbók Mannvirkjastofnunar,
+- skoðunarhandbók Húsnæðis- og mannvirkjastofnunar,
 
 - staðfestingu á gæðastjórnunarkerfi hönnuða, hönnunarstjóra, byggingarstjóra og iðnmeistara,
 
@@ -266,9 +276,9 @@ Mannvirkjastofnun skal starfrækja rafrænt gagnasafn fyrir upplýsingar um mann
 
 2.2.2. gr. Rannsóknir á slysum og tjónum.
 
-Verði manntjón eða alvarleg hætta skapast vegna tjóns á mannvirki eða tjónið er til þess fallið að skapa hættu skal Mannvirkjastofnun rannsaka tjónið og orsakir þess, tilhögun byggingareftirlits og það hvernig að hönnun og byggingarframkvæmdum var staðið. Einnig skal ef við á kanna hvernig að rekstri og viðhaldi var staðið.
+Verði manntjón eða alvarleg hætta skapast vegna tjóns á mannvirki eða tjónið er til þess fallið að skapa hættu skal Húsnæðis- og mannvirkjastofnun rannsaka tjónið og orsakir þess, tilhögun byggingareftirlits og það hvernig að hönnun og byggingarframkvæmdum var staðið. Einnig skal ef við á kanna hvernig að rekstri og viðhaldi var staðið.
 
-Ef byggingarfulltrúi fær upplýsingar um eftirfarandi tjónsatburði skal hann tilkynna Mannvirkjastofnun um þá svo og um úrbætur og önnur viðbrögð vegna þeirra ef við á:
+Ef byggingarfulltrúi fær upplýsingar um eftirfarandi tjónsatburði skal hann tilkynna Húsnæðis- og mannvirkjastofnun um þá svo og um úrbætur og önnur viðbrögð vegna þeirra ef við á:
 
 - Alvarlegar fokskemmdir á mannvirkjum og hrun.
 
@@ -280,19 +290,19 @@ Ef byggingarfulltrúi fær upplýsingar um eftirfarandi tjónsatburði skal hann
 
 - Alvarleg mengunarslys innan mannvirkja eða frá þeim ef rekja má slysið til þeirra þátta sem falla undir 2. mgr. 1.1.2. gr.
 
-Eigandi mannvirkis sem verður fyrir tjóni sem fellur undir 1. og 2. mgr. skal tilkynna það til Mannvirkjastofnunar svo fljótt sem unnt er.
+Eigandi mannvirkis sem verður fyrir tjóni sem fellur undir 1. og 2. mgr. skal tilkynna það til Húsnæðis- og mannvirkjastofnunar svo fljótt sem unnt er.
 
-Mannvirkjastofnun getur hafið rannsókn að eigin frumkvæði sé vanrækt að tilkynna um tjón samkvæmt ákvæðum þessarar greinar.
+Húsnæðis- og mannvirkjastofnun getur hafið rannsókn að eigin frumkvæði sé vanrækt að tilkynna um tjón samkvæmt ákvæðum þessarar greinar.
 
-Mannvirkjastofnun rannsakar vettvang þegar eftir að tjón hefur verið tilkynnt með aðstoð lögreglu þegar um er að ræða slys sem sætir lögreglurannsókn. Mannvirkjastofnun skal fá afrit af öllum rannsóknargögnum lögreglu að lokinni lögreglurannsókn, hafi hún farið fram.
+Húsnæðis- og mannvirkjastofnun rannsakar vettvang þegar eftir að tjón hefur verið tilkynnt með aðstoð lögreglu þegar um er að ræða slys sem sætir lögreglurannsókn. Húsnæðis- og mannvirkjastofnun skal fá afrit af öllum rannsóknargögnum lögreglu að lokinni lögreglurannsókn, hafi hún farið fram.
 
-Mannvirkjastofnun kveður til sérfróða menn vegna rannsóknar tjóna eftir því sem þörf krefur. Samráð skal haft við Vinnueftirlit ríkisins ef um er að ræða slys sem sætir jafnframt rannsókn samkvæmt lögum um aðbúnað, hollustuhætti og öryggi á vinnustöðum.
+Húsnæðis- og mannvirkjastofnun kveður til sérfróða menn vegna rannsóknar tjóna eftir því sem þörf krefur. Samráð skal haft við Vinnueftirlit ríkisins ef um er að ræða slys sem sætir jafnframt rannsókn samkvæmt lögum um aðbúnað, hollustuhætti og öryggi á vinnustöðum.
 
-Mannvirkjastofnun skal senda niðurstöður rannsóknar tjóns til viðkomandi byggingarfulltrúa og annarra hlutaðeigandi eftir eðli máls.
+Húsnæðis- og mannvirkjastofnun skal senda niðurstöður rannsóknar tjóns til viðkomandi byggingarfulltrúa og annarra hlutaðeigandi eftir eðli máls.
 
-Vátryggingarfélög skulu senda Mannvirkjastofnun upplýsingar ár hvert um bætt tjón á mannvirkjum, sundurliðaðar eftir eðli tjóns.
+Vátryggingarfélög skulu senda Húsnæðis- og mannvirkjastofnun upplýsingar ár hvert um bætt tjón á mannvirkjum, sundurliðaðar eftir eðli tjóns.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 2.3. KAFLI Byggingarleyfisskyldar framkvæmdir.
 
@@ -300,17 +310,17 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 Óheimilt er að grafa grunn fyrir mannvirki, reisa það, rífa eða flytja, breyta því, burðarkerfi þess eða lagnakerfum eða breyta notkun þess, útliti eða formi nema að fengnu leyfi viðkomandi leyfisveitanda, sbr. þó 2.3.5 gr.
 
-Fráveitumannvirki og dreifi- og flutningskerfi hitaveitna, vatnsveitna, rafveitna og fjarskipta og breytingar á slíkum mannvirkjum eru undanþegin byggingarleyfi. Mannvirkjastofnun gefur út nánari leiðbeiningar um afmörkun mannvirkja er falla undir 1. málsl. Allar byggingar tengdar fráveitumannvirkjum og dreifi- og flutningskerfum hitaveitna, vatnsveitna, rafveitna og fjarskipta eru þó háðar leyfi viðkomandi leyfisveitanda, þ.m.t. fjarskiptamöstur, tengivirki og móttökudiskar.
+Fráveitumannvirki utan lóðar og dreifi- og flutningskerfi hitaveitna, vatnsveitna, rafveitna og fjarskipta og breytingar á slíkum mannvirkjum eru undanþegin byggingarleyfi. Húsnæðis- og mannvirkjastofnun gefur út nánari leiðbeiningar um afmörkun mannvirkja er falla undir 1. málsl. Allar byggingar tengdar fráveitumannvirkjum og dreifi- og flutningskerfum hitaveitna, vatnsveitna, rafveitna og fjarskipta eru þó háðar leyfi viðkomandi leyfisveitanda, þ.m.t. fjarskiptamöstur, tengivirki og móttökudiskar.
 
 2.3.2. gr. Byggingarleyfi byggingarfulltrúa.
 
-Byggingarfulltrúi í viðkomandi sveitarfélagi veitir byggingarleyfi eftir atvikum í samræmi við samþykkt samkvæmt 1. mgr. 7. gr. laga um mannvirki, vegna hvers konar mannvirkjagerðar sem háð er byggingarleyfi samkvæmt þessum hluta reglugerðarinnar, enda sé ekki um að ræða mannvirki sem háð er byggingarleyfi Mannvirkjastofnunar. Byggingarfulltrúi veitir byggingarleyfi vegna virkjana og annarra mannvirkja sem reist eru í tengslum við slíkar framkvæmdir.
+Byggingarfulltrúi í viðkomandi sveitarfélagi veitir byggingarleyfi eftir atvikum í samræmi við samþykkt samkvæmt 1. mgr. 7. gr. laga um mannvirki, vegna hvers konar mannvirkjagerðar sem háð er byggingarleyfi samkvæmt þessum hluta reglugerðarinnar, enda sé ekki um að ræða mannvirki sem háð er byggingarleyfi Húsnæðis- og mannvirkjastofnunar. Byggingarfulltrúi veitir byggingarleyfi vegna virkjana og annarra mannvirkja sem reist eru í tengslum við slíkar framkvæmdir.
 
 Leiki vafi á því hvort mannvirki er háð byggingarleyfi eða hver skuli annast útgáfu þess skal leita niðurstöðu úrskurðarnefndar í samræmi við 4. mgr. 9. gr. laga um mannvirki. Niðurstaða nefndarinnar skal liggja fyrir innan eins mánaðar frá því að slíkt erindi berst.
 
-2.3.3. gr. Byggingarleyfi Mannvirkjastofnunar.
+2.3.3. gr. Byggingarleyfi Húsnæðis- og mannvirkjastofnunar.
 
-Mannvirkjastofnun veitir byggingarleyfi vegna hvers konar mannvirkjagerðar sem háð er byggingarleyfi á eftirfarandi svæðum:
+Húsnæðis- og mannvirkjastofnun veitir byggingarleyfi vegna hvers konar mannvirkjagerðar sem háð er byggingarleyfi á eftirfarandi svæðum:
 
 - Á hafi utan sveitarfélagamarka.
 
@@ -328,7 +338,7 @@ Eftirfarandi framkvæmdir og breytingar eru undanþegnar byggingarleyfi enda sé
 
 - Framkvæmdir innanhúss í íbúðarhúsnæði.
 
-Allt viðhald innanhúss í íbúðarhúsnæði, s.s. endurnýjun innréttinga, breytingar eða endurnýjun á léttum innveggjum, viðhald lagnabúnaðar innan íbúðar o.þ.h. Minniháttar breytingar á burðarveggjum, eldvarnarveggjum, votrými eða eldhúsi innan íbúðar eru heimilar án byggingarleyfis enda sé leyfisveitanda tilkynnt um framkvæmdir áður en þær hefjast.
+Allt viðhald innanhúss í íbúðarhúsnæði, s.s. endurnýjun innréttinga, breytingar eða endurnýjun á léttum innveggjum, viðhald lagnabúnaðar innan íbúðar o.þ.h. Minniháttar breytingar á burðarveggjum, eldvarnarveggjum, votrými eða lögnum innan íbúðar eru heimilar án byggingarleyfis enda sé leyfisveitanda tilkynnt um framkvæmdir áður en þær hefjast.
 
 - Framkvæmdir innanhúss í atvinnuhúsnæði.
 
@@ -416,7 +426,7 @@ Leyfisveitandi skal staðfesta móttöku tilkynningar eins fljótt og unnt er og
 
 Þegar um er að ræða minniháttar breytingar á burðarveggjum og eldvarnarveggjum skv. a-lið 2.3.5. gr. og framkvæmdir og breytingar samkvæmt h-, i- og j-liðum sömu greinar skal eigandi senda leyfisveitanda stutta lýsingu með upplýsingum um lok framkvæmdarinnar sem skal árituð af þeim aðila sem sá um framkvæmdina eða breytinguna.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 2.3.7. gr. Skyldur eiganda mannvirkis vegna framkvæmda sem undanþegnar eru byggingarleyfi.
 
@@ -432,7 +442,7 @@ Umsókn um byggingarleyfi skal vera skrifleg og send hlutaðeigandi leyfisveitan
 
 Gögn vegna samþykktar byggingaráforma eru eftirtalin:
 
-- Aðaluppdrættir ásamt byggingarlýsingu á pappír eða á rafrænu formi samkvæmt ákvörðun leyfisveitanda. Sé bygging eða starfsemi sérstaks eðlis getur leyfisveitandi krafist þess að greinargerð fylgi umsókn. Ennfremur skal fylgja mæli- og hæðarblað er sýnir götunafn og númer, afstöðu húss og lóðar, hæðarlegu miðað við götu, eftir því sem við á og hnitaskrá og landnúmer. Leyfisveitandi ákveður hvort og að hvaða leyti leggja þarf fram aðaluppdrætti vegna breytinga á þegar byggðum mannvirkjum.
+- Aðaluppdrættir ásamt byggingarlýsingu á pappír eða á rafrænu formi samkvæmt ákvörðun leyfisveitanda. Sé bygging eða starfsemi sérstaks eðlis getur leyfisveitandi krafist þess að viðbótargreinargerð fylgi umsókn auk greinargerða skv. 4.5.3. gr. Ennfremur skal fylgja mæli- og hæðarblað er sýnir götunafn og númer, afstöðu húss og lóðar, hæðarlegu miðað við götu, eftir því sem við á og hnitaskrá og landnúmer. Leyfisveitandi ákveður hvort og að hvaða leyti leggja þarf fram aðaluppdrætti vegna breytinga á þegar byggðum mannvirkjum.
 
 - Tilkynning um hönnunarstjóra mannvirkisins.
 
@@ -478,9 +488,9 @@ Standist mannvirkið eða hluti þess ekki prófun, vottun eða skoðun skal ley
 
 Þegar sérstaklega stendur á getur leyfisveitandi við útgáfu byggingarleyfis sett skilyrði um að prófun, vottun eða skoðun skuli framkvæmd á kostnað umsækjanda eftir að mannvirki er tekið í notkun, til að tryggja að uppfyllt séu ákvæði laga um mannvirki og reglugerðar þessarar og að gerðar séu viðeigandi aðgerðir til úrbóta.
 
-Prófun, skoðun og vottun skal fara fram í samræmi við viðeigandi staðla af aðila sem viðurkenndur er af Mannvirkjastofnun. Heimilt er leyfisveitanda að krefjast þess að faggiltur aðili annist þetta, sbr. lög um faggildingu o.fl. Séu ekki til staðlaðar prófunarlýsingar skal prófandi leggja fram skriflega lýsingu um prófunina ásamt rökstuðningi fyrir réttmæti prófunaraðferðar.
+Prófun, skoðun og vottun skal fara fram í samræmi við viðeigandi staðla af aðila sem viðurkenndur er af Húsnæðis- og mannvirkjastofnun. Heimilt er leyfisveitanda að krefjast þess að faggiltur aðili annist þetta, sbr. lög um faggildingu o.fl. Séu ekki til staðlaðar prófunarlýsingar skal prófandi leggja fram skriflega lýsingu um prófunina ásamt rökstuðningi fyrir réttmæti prófunaraðferðar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 2.4.4. gr. Útgáfa byggingarleyfis.
 
@@ -494,7 +504,7 @@ Skilyrði fyrir útgáfu byggingarleyfis eru eftirfarandi:
 
 - Byggingarstjóri hefur undirritað yfirlýsingu um ábyrgð sína og afhent leyfisveitanda undirritaða ábyrgðaryfirlýsingu húsasmíðameistara, múrarameistara, pípulagningameistara og rafvirkjameistara sem ábyrgð munu bera á einstökum verkþáttum.
 
-- Skráð hefur verið í gagnasafn Mannvirkjastofnunar að viðkomandi byggingarstjóri og iðnmeistarar hafi gæðastjórnunarkerfi í samræmi við ákvæði reglugerðar þessarar.
+- Skráð hefur verið í gagnasafn Húsnæðis- og mannvirkjastofnunar að viðkomandi byggingarstjóri og iðnmeistarar hafi gæðastjórnunarkerfi í samræmi við ákvæði reglugerðar þessarar.
 
 - Hönnunarstjóri hefur lagt fram yfirlit um innra eftirlit við framkvæmd hönnunar og yfirlit um ábyrgðarsvið einstakra hönnuða og áritað það til staðfestingar á því að um tæmandi yfirlit sé að ræða. Yfirlitið skal afhent samtímis hönnunargögnum.
 
@@ -606,7 +616,7 @@ Leyfisveitandi gefur út vottorð um eftirfarandi úttektir, eftir atvikum á gr
 
 - Úttekt við lok niðurrifs mannvirkis.
 
-Leyfisveitandi skal sjá um að hönnunargögn, eftirlitsskýrslur, gátlistar, úttektarvottorð og öll önnur gögn sem ákvarðanir hans eru byggðar á séu færð í gagnasafn Mannvirkjastofnunar.
+Leyfisveitandi skal sjá um að hönnunargögn, eftirlitsskýrslur, gátlistar, úttektarvottorð og öll önnur gögn sem ákvarðanir hans eru byggðar á séu færð í gagnasafn Húsnæðis- og mannvirkjastofnunar.
 
 2.9. KAFLI Þvingunarúrræði og viðbrögð við brotum.
 
@@ -618,33 +628,33 @@ Ef byggingarframkvæmd er hafin án þess að leyfi sé fengið fyrir henni eða
 
 Reynist öryggi mannvirkis ábótavant við öryggis- eða lokaúttekt þess eða það telst skaðlegt heilsu skal leyfisveitandi fyrirskipa lokun þess og koma í veg fyrir að mannvirkið verði tekið í notkun fyrr en úr hefur verið bætt.
 
-Ef þörf krefur er lögreglu skylt að aðstoða byggingarfulltrúa og Mannvirkjastofnun við þær aðgerðir er greinir í 1. til 3. mgr.
+Ef þörf krefur er lögreglu skylt að aðstoða byggingarfulltrúa og Húsnæðis- og mannvirkjastofnun við þær aðgerðir er greinir í 1. til 3. mgr.
 
 Sveitarfélag eða ríkið eftir atvikum á endurkröfu á eiganda mannvirkis vegna kostnaðar sem það hefur haft af ólöglegri mannvirkjagerð og lögveð fyrir kröfu sinni í hinu ófullgerða mannvirki, byggingarefni og lóð sem um ræðir.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 2.9.2. gr. Aðgerðir til að knýja fram úrbætur.
 
-Sé ásigkomulagi, frágangi, umhverfi eða viðhaldi húss, annars mannvirkis eða lóðar ábótavant, af því stafar hætta eða það telst skaðlegt heilsu að mati byggingarfulltrúa eða Mannvirkjastofnunar, eða ekki er gengið frá því samkvæmt samþykktum uppdráttum, lögum, reglugerðum og byggingarlýsingu, skal gera eiganda eða umráðamanni þess aðvart og leggja fyrir hann að bæta úr því sem áfátt er. Sama gildir ef vanrækt er að láta fara fram úttektir samkvæmt lögum um mannvirki eða reglugerðum sem settar eru samkvæmt þeim, ef notkun mannvirkis er breytt án samþykkis byggingarfulltrúa eða ef notkun mannvirkis brýtur í bága við skipulag.
+Sé ásigkomulagi, frágangi, umhverfi eða viðhaldi húss, annars mannvirkis eða lóðar ábótavant, af því stafar hætta eða það telst skaðlegt heilsu að mati byggingarfulltrúa eða Húsnæðis- og mannvirkjastofnunar, eða ekki er gengið frá því samkvæmt samþykktum uppdráttum, lögum, reglugerðum og byggingarlýsingu, skal gera eiganda eða umráðamanni þess aðvart og leggja fyrir hann að bæta úr því sem áfátt er. Sama gildir ef vanrækt er að láta fara fram úttektir samkvæmt lögum um mannvirki eða reglugerðum sem settar eru samkvæmt þeim, ef notkun mannvirkis er breytt án samþykkis byggingarfulltrúa eða ef notkun mannvirkis brýtur í bága við skipulag.
 
-Mannvirkjastofnun og byggingarfulltrúa er heimilt að beita dagsektum allt að 500.000 kr. til að knýja menn til þeirra verka sem þau skulu hlutast til um samkvæmt lögum um mannvirki eða reglugerðum sem settar eru samkvæmt þeim, eða láta af ólögmætu atferli. Dagsektir sem byggingarfulltrúi leggur á renna í sveitarsjóð en í ríkissjóð ef Mannvirkjastofnun leggur þær á.
+Húsnæðis- og mannvirkjastofnun og byggingarfulltrúa er heimilt að beita dagsektum allt að 500.000 kr. til að knýja menn til þeirra verka sem þau skulu hlutast til um samkvæmt lögum um mannvirki eða reglugerðum sem settar eru samkvæmt þeim, eða láta af ólögmætu atferli. Dagsektir sem byggingarfulltrúi leggur á renna í sveitarsjóð en í ríkissjóð ef Húsnæðis- og mannvirkjastofnun leggur þær á.
 
-Byggingarfulltrúi og Mannvirkjastofnun geta látið vinna verk, sem þau hafa lagt fyrir að unnið skyldi, á kostnað þess sem vanrækt hefur að vinna verkið.
+Byggingarfulltrúi og Húsnæðis- og mannvirkjastofnun geta látið vinna verk, sem þau hafa lagt fyrir að unnið skyldi, á kostnað þess sem vanrækt hefur að vinna verkið.
 
 Dagsektir og kostnað skv. 2. og 3. mgr. má innheimta með fjárnámi og hefur sveitarfélag eða eftir atvikum ríkið lögveð fyrir kröfu sinni í hinu ófullgerða mannvirki, byggingarefni og lóð sem um ræðir.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 2.9.3. gr. Áminning og missir löggildingar eða starfsleyfis.
 
-Ef hönnuður, byggingarstjóri eða iðnmeistari brýtur ákvæði laga, reglugerða eða samþykkta um skipulags- og byggingarmálefni, vanrækir hlutverk sitt og skyldur eða sýnir af sér ítrekaða eða alvarlega óvarkárni í starfi getur Mannvirkjastofnun veitt honum áminningu. Séu brot alvarleg eða ítrekuð getur Mannvirkjastofnun svipt hönnuð eða iðnmeistara löggildingu.
+Ef hönnuður, byggingarstjóri eða iðnmeistari brýtur ákvæði laga, reglugerða eða samþykkta um skipulags- og byggingarmálefni, vanrækir hlutverk sitt og skyldur eða sýnir af sér ítrekaða eða alvarlega óvarkárni í starfi getur Húsnæðis- og mannvirkjastofnun veitt honum áminningu. Séu brot alvarleg eða ítrekuð getur Húsnæðis- og mannvirkjastofnun svipt hönnuð eða iðnmeistara löggildingu.
 
-Mannvirkjastofnun getur svipt byggingarstjóra starfsleyfi ef hann uppfyllir ekki lengur skilyrði fyrir leyfisveitingu. Sama á við ef byggingarstjóri brýtur ákvæði laga, reglugerða eða samþykkta um skipulags- og byggingarmálefni, vanrækir hlutverk sitt og skyldur eða sýnir af sér ítrekaða eða alvarlega óvarkárni í starfi.
+Húsnæðis- og mannvirkjastofnun getur svipt byggingarstjóra starfsleyfi ef hann uppfyllir ekki lengur skilyrði fyrir leyfisveitingu. Sama á við ef byggingarstjóri brýtur ákvæði laga, reglugerða eða samþykkta um skipulags- og byggingarmálefni, vanrækir hlutverk sitt og skyldur eða sýnir af sér ítrekaða eða alvarlega óvarkárni í starfi.
 
-Byggingarfulltrúi sem verður áskynja um brot hönnuðar, byggingarstjóra eða iðnmeistara samkvæmt þessari grein skal tilkynna um það til Mannvirkjastofnunar.
+Byggingarfulltrúi sem verður áskynja um brot hönnuðar, byggingarstjóra eða iðnmeistara samkvæmt þessari grein skal tilkynna um það til Húsnæðis- og mannvirkjastofnunar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 3. HLUTI FAGGILDING, EFTIRLIT OG ÚTTEKTIR
 
@@ -652,7 +662,7 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 3.1.1. gr. Aðgangur að mannvirki.
 
-Starfsmönnum Mannvirkjastofnunar, byggingarfulltrúa og starfsmönnum hans og fulltrúum slökkviliðs, svo og starfsmönnum skoðunarstofa sem falið hefur verið eftirlit, sbr. 3.3. kafla, skal heimill frjáls aðgangur að lóðum og mannvirkjum til eftirlits með byggingarframkvæmdum.
+Starfsmönnum Húsnæðis- og mannvirkjastofnunar, byggingarfulltrúa og starfsmönnum hans og fulltrúum slökkviliðs, svo og starfsmönnum skoðunarstofa sem falið hefur verið eftirlit, sbr. 3.3. kafla, skal heimill frjáls aðgangur að lóðum og mannvirkjum til eftirlits með byggingarframkvæmdum.
 
 Liggi rökstuddur grunur fyrir um að fullbyggðu mannvirki sé verulega áfátt með tilliti til ákvæða laga og reglugerða um byggingarmál skal eftirlitsaðila heimill aðgangur þar til eftirlits. Án samþykkis eiganda eða umráðamanns er þó eigi heimilt að fara í þessum tilgangi inn í íbúðarhús sem tekið hefur verið í notkun, nema að fengnum úrskurði dómara.
 
@@ -668,21 +678,21 @@ Leyfisveitandi getur ávallt ákveðið að leitað skuli umsagnar annarra eftir
 
 3.2.1. gr. Faggilding.
 
-Mannvirkjastofnun og byggingarfulltrúar skulu hafa faggildingu til að fara yfir hönnunargögn og annast öryggis- og lokaúttektir nema sá þáttur eftirlitsins hafi verið falinn skoðunarstofu. Um faggildingu fer samkvæmt lögum um faggildingu o.fl.
+Húsnæðis- og mannvirkjastofnun og byggingarfulltrúar skulu hafa faggildingu til að fara yfir hönnunargögn og annast öryggis- og lokaúttektir nema sá þáttur eftirlitsins hafi verið falinn skoðunarstofu. Um faggildingu fer samkvæmt lögum um faggildingu o.fl.
 
-Gæðastjórnunarkerfi byggingarfulltrúa og Mannvirkjastofnunar vegna yfirferðar hönnunargagna og öryggis- og lokaúttekta skal fullnægja kröfum faggildingaraðila.
+Gæðastjórnunarkerfi byggingarfulltrúa og Húsnæðis- og mannvirkjastofnunar vegna yfirferðar hönnunargagna og öryggis- og lokaúttekta skal fullnægja kröfum faggildingaraðila.
 
 3.3. KAFLI Faggiltar skoðunarstofur.
 
 3.3.1. gr. Eftirlit skoðunarstofu.
 
-Sveitarstjórn og Mannvirkjastofnun er heimilt að ákveða að skoðunarstofa annist yfirferð hönnunargagna og framkvæmd áfanga-, öryggis- og lokaúttekta. Slík skoðunarstofa skal hafa starfsleyfi Mannvirkjastofnunar. Auglýsa skal ákvarðanir skv. þessari málsgrein á vefsíðu Mannvirkjastofnunar og viðkomandi byggingarfulltrúaembættis. Beiting réttar- og þvingunarúrræða skal ávallt vera í höndum leyfisveitanda í samræmi við ákvæði reglugerðar þessarar.
+Sveitarstjórn og Húsnæðis- og mannvirkjastofnun er heimilt að ákveða að skoðunarstofa annist yfirferð hönnunargagna og framkvæmd áfanga-, öryggis- og lokaúttekta. Slík skoðunarstofa skal hafa starfsleyfi Húsnæðis- og mannvirkjastofnunar. Auglýsa skal ákvarðanir skv. þessari málsgrein á vefsíðu Húsnæðis- og mannvirkjastofnunar og viðkomandi byggingarfulltrúaembættis. Beiting réttar- og þvingunarúrræða skal ávallt vera í höndum leyfisveitanda í samræmi við ákvæði reglugerðar þessarar.
 
 Sé hönnun mannvirkis sérstaklega vandasöm getur leyfisveitandi við meðferð byggingarleyfisumsóknar ákveðið að faggilt skoðunarstofa annist yfirferð hönnunargagna og úttektir vegna viðkomandi framkvæmdar í heild eða að hluta. Hönnun telst sérstaklega vandasöm ef mannvirki fellur undir flokk CC3 samkvæmt töflu B1 í þjóðarviðauka við ÍST EN 1990:2002/NA:2011.
 
 3.3.2. gr. Greiðsla kostnaðar.
 
-Ákveði sveitarstjórn, byggingarfulltrúi eða Mannvirkjastofnun að skoðunarstofa annist eftirlit skal eigandi mannvirkisins ráða slíka skoðunarstofu til verksins og greiða kostnað við eftirlitið. Byggingarfulltrúa og Mannvirkjastofnun er í slíkum tilvikum einungis heimilt að taka gjald sem nemur kostnaði við þá þætti eftirlitsins sem þau annast.
+Ákveði sveitarstjórn, byggingarfulltrúi eða Húsnæðis- og mannvirkjastofnun að skoðunarstofa annist eftirlit skal eigandi mannvirkisins ráða slíka skoðunarstofu til verksins og greiða kostnað við eftirlitið. Byggingarfulltrúa og Húsnæðis- og mannvirkjastofnun er í slíkum tilvikum einungis heimilt að taka gjald sem nemur kostnaði við þá þætti eftirlitsins sem þau annast.
 
 3.3.3. gr. Hlutverk leyfisveitanda vegna starfa skoðunarstofu.
 
@@ -690,29 +700,29 @@ Hafi skoðunarstofa farið yfir hönnunargögn eða annast úttekt takmarkast yf
 
 Áður en skoðunarstofa framkvæmir öryggis- eða lokaúttekt vegna tiltekins mannvirkis skal liggja fyrir heimild leyfisveitanda til framkvæmdar úttektarinnar.
 
-Viðkomandi byggingarfulltrúi eða Mannvirkjastofnun getur tekið til athugunar að eigin frumkvæði eða samkvæmt ábendingu hvort eftirlit skoðunarstofu samræmist lögum og skilyrðum í starfsleyfi hennar. Verði byggingarfulltrúi þess var að eftirliti skoðunarstofu sé áfátt skal hann tilkynna það Mannvirkjastofnun án tafar.
+Viðkomandi byggingarfulltrúi eða Húsnæðis- og mannvirkjastofnun getur tekið til athugunar að eigin frumkvæði eða samkvæmt ábendingu hvort eftirlit skoðunarstofu samræmist lögum og skilyrðum í starfsleyfi hennar. Verði byggingarfulltrúi þess var að eftirliti skoðunarstofu sé áfátt skal hann tilkynna það Húsnæðis- og mannvirkjastofnun án tafar.
 
 3.3.4. gr. Starfsleyfi skoðunarstofu.
 
 Skoðunarstofur skulu faggiltar og fer um faggildingu samkvæmt lögum nr. 24/2006 um faggildingu o.fl. Gæðastjórnunarkerfi og starfsaðferðir, hæfi og hæfni skoðunarstofa vegna yfirferðar hönnunargagna og úttekta skal fullnægja kröfum faggildingaraðila og ákvæðum laga um mannvirki og þessarar reglugerðar.
 
-Mannvirkjastofnun gefur út starfsleyfi til rekstrar skoðunarstofu. Starfsleyfi skal gefið út til tiltekins tíma, mest til fimm ára í senn. Skilyrði fyrir útgáfu starfsleyfis er að skoðunarstofa hafi hlotið faggildingu, skoðunarmenn hennar uppfylli kröfur skv. 3.4. kafla og tæknilegur stjórnandi uppfylli að lágmarki skilyrði sem skoðunarmaður vegna allra þeirra starfa sem skoðunarstofan hefur hlotið faggildingu til. Í starfsleyfi skal tilgreina þá þætti eftirlits sem skoðunarstofu er heimilt að taka að sér.
+Húsnæðis- og mannvirkjastofnun gefur út starfsleyfi til rekstrar skoðunarstofu. Starfsleyfi skal gefið út til tiltekins tíma, mest til fimm ára í senn. Skilyrði fyrir útgáfu starfsleyfis er að skoðunarstofa hafi hlotið faggildingu, skoðunarmenn hennar uppfylli kröfur skv. 3.4. kafla og tæknilegur stjórnandi uppfylli að lágmarki skilyrði sem skoðunarmaður vegna allra þeirra starfa sem skoðunarstofan hefur hlotið faggildingu til. Í starfsleyfi skal tilgreina þá þætti eftirlits sem skoðunarstofu er heimilt að taka að sér.
 
 3.3.5. gr. Svipting starfsleyfis.
 
-Mannvirkjastofnun getur svipt skoðunarstofu starfsleyfi ef hún uppfyllir ekki lengur skilyrði fyrir leyfisveitingu. Sama á við ef skoðunarstofa hlítir ekki fyrirmælum Mannvirkjastofnunar, vanrækir hlutverk sitt og skyldur eða sýnir af sér ítrekaða óvarkárni í starfi. Starfsleyfi fellur sjálfkrafa niður verði skoðunarstofa svipt faggildingu sinni.
+Húsnæðis- og mannvirkjastofnun getur svipt skoðunarstofu starfsleyfi ef hún uppfyllir ekki lengur skilyrði fyrir leyfisveitingu. Sama á við ef skoðunarstofa hlítir ekki fyrirmælum Húsnæðis- og mannvirkjastofnunar, vanrækir hlutverk sitt og skyldur eða sýnir af sér ítrekaða óvarkárni í starfi. Starfsleyfi fellur sjálfkrafa niður verði skoðunarstofa svipt faggildingu sinni.
 
 3.4. KAFLI Skoðunarmenn.
 
 3.4.1. gr. Menntunar- og starfsreynslukröfur skoðunarmanna.
 
-Skoðunarmenn byggingarfulltrúa, Mannvirkjastofnunar eða skoðunarstofa skulu uppfylla eftirfarandi skilyrði:
+Skoðunarmenn byggingarfulltrúa, Húsnæðis- og mannvirkjastofnunar eða skoðunarstofa skulu uppfylla eftirfarandi skilyrði:
 
-- Skoðunarmaður I: Iðnmeistarar með löggildingu Mannvirkjastofnunar og a.m.k. tveggja ára reynslu sem slíkir af störfum við byggingarframkvæmdir eða byggingareftirlit sem Mannvirkjastofnun viðurkennir. Verkfræðingar, tæknifræðingar, arkitektar og byggingarfræðingar með a.m.k. tveggja ára reynslu sem slíkir af störfum við byggingarframkvæmdir eða byggingareftirlit sem Mannvirkjastofnun viðurkennir.
+- Skoðunarmaður I: Iðnmeistarar með löggildingu Húsnæðis- og mannvirkjastofnunar og a.m.k. tveggja ára reynslu sem slíkir af störfum við byggingarframkvæmdir eða byggingareftirlit sem Húsnæðis- og mannvirkjastofnun viðurkennir. Verkfræðingar, tæknifræðingar, arkitektar og byggingarfræðingar með a.m.k. tveggja ára reynslu sem slíkir af störfum við byggingarframkvæmdir eða byggingareftirlit sem Húsnæðis- og mannvirkjastofnun viðurkennir.
 
-- Skoðunarmaður II: Verkfræðingar, tæknifræðingar, arkitektar og byggingarfræðingar með löggildingu Mannvirkjastofnunar sem hönnuðir aðal- eða séruppdrátta og a.m.k. eins árs reynslu sem löggiltir hönnuðir af störfum við byggingarframkvæmdir, hönnun mannvirkja, byggingareftirlit eða verkstjórn við byggingarframkvæmdir.
+- Skoðunarmaður II: Verkfræðingar, tæknifræðingar, arkitektar og byggingarfræðingar með löggildingu Húsnæðis- og mannvirkjastofnunar sem hönnuðir aðal- eða séruppdrátta og a.m.k. eins árs reynslu sem löggiltir hönnuðir af störfum við byggingarframkvæmdir, hönnun mannvirkja, byggingareftirlit eða verkstjórn við byggingarframkvæmdir.
 
-- Skoðunarmaður III: Verkfræðingar og tæknifræðingar með löggildingu Mannvirkjastofnunar á sviði viðkomandi mannvirkjagerðar og að lágmarki fimm ára starfsreynslu sem löggiltir hönnuðir af verk- og byggingarstjórn við mannvirkjagerð, byggingareftirlit eða hönnun.
+- Skoðunarmaður III: Verkfræðingar og tæknifræðingar með löggildingu Húsnæðis- og mannvirkjastofnunar á sviði viðkomandi mannvirkjagerðar og að lágmarki fimm ára starfsreynslu sem löggiltir hönnuðir af verk- og byggingarstjórn við mannvirkjagerð, byggingareftirlit eða hönnun.
 
 3.4.2. gr. Starfsheimild skoðunarmanns I.
 
@@ -740,17 +750,17 @@ Heimildir skoðunarmanna til starfa takmarkast af gerð mannvirkis og umfangi fr
 
 3.5.1. gr. Skoðunarhandbækur og skoðunarskýrslur.
 
-Leyfisveitandi, byggingarstjóri og skoðunarstofur skulu við yfirferð hönnunargagna og framkvæmd áfanga-, öryggis- og lokaúttekta starfa í samræmi við ákvæði skoðunarhandbókar, skoðunarlista og stoðrita Mannvirkjastofnunar.
+Leyfisveitandi, byggingarstjóri og skoðunarstofur skulu við yfirferð hönnunargagna og framkvæmd áfanga-, öryggis- og lokaúttekta starfa í samræmi við ákvæði skoðunarhandbókar, skoðunarlista og stoðrita Húsnæðis- og mannvirkjastofnunar.
 
 Skoðunarhandbók er birt í viðauka við reglugerð þessa. Þar kemur fram yfirlit yfir þá þætti sem eru til skoðunar, ákvæði um verklag við framkvæmd skoðunar, skoðunaraðferðir, flokkun athugasemda og réttaráhrif, framsetningu niðurstöðu og gerð skoðunarskýrslu.
 
-Skoðunarlistar ásamt stoðritum og leiðbeiningum um túlkun og framkvæmd skoðunar skulu birtir á vefsíðu Mannvirkjastofnunar auk þess sem þeir skulu vistaðir í gagnasafni stofnunarinnar. Í skoðunarlistum skulu nánar tilgreindir þeir þættir sem skoða skal, skoðunaraðferð, samanburðarskjöl, lýsing skoðunar, staðlaðar skýringar mats og vægi athugasemda. Skoðun skal takmarkast við þá þætti sem fram koma í skoðunarlista.
+Skoðunarlistar ásamt stoðritum og leiðbeiningum um túlkun og framkvæmd skoðunar skulu birtir á vefsíðu Húsnæðis- og mannvirkjastofnunar auk þess sem þeir skulu vistaðir í gagnasafni stofnunarinnar. Í skoðunarlistum skulu nánar tilgreindir þeir þættir sem skoða skal, skoðunaraðferð, samanburðarskjöl, lýsing skoðunar, staðlaðar skýringar mats og vægi athugasemda. Skoðun skal takmarkast við þá þætti sem fram koma í skoðunarlista.
 
-Niðurstaða hverrar einstakrar skoðunar skal skráð í skoðunarskýrslu, hvort sem skoðun er framkvæmd af skoðunarmanni byggingarfulltrúa, faggiltrar skoðunarstofu eða byggingarstjóra. Sé öryggis- og lokaúttekt gerð samtímis er gerð ein sameiginleg skoðunarskýrsla. Skoðunarskýrsla skal vistuð í gagnasafni Mannvirkjastofnunar og afhent leyfisveitanda strax að lokinni skoðun.
+Niðurstaða hverrar einstakrar skoðunar skal skráð í skoðunarskýrslu, hvort sem skoðun er framkvæmd af skoðunarmanni byggingarfulltrúa, faggiltrar skoðunarstofu eða byggingarstjóra. Sé öryggis- og lokaúttekt gerð samtímis er gerð ein sameiginleg skoðunarskýrsla. Skoðunarskýrsla skal vistuð í gagnasafni Húsnæðis- og mannvirkjastofnunar og afhent leyfisveitanda strax að lokinni skoðun.
 
 3.5.2. gr. Ágreiningur um skoðunarhandbók og tilhögun eftirlits.
 
-Komi upp ágreiningur um tæknileg atriði við túlkun skoðunarhandbókar og um tilhögun eftirlits á grundvelli hennar skal leita álits Mannvirkjastofnunar. Ef ágreiningur snýst um eftirlit Mannvirkjastofnunar skal leita álits ráðherra. Mannvirkjastofnun getur að eigin frumkvæði gefið út álit um tæknilegt eftirlit með tiltekinni mannvirkjagerð eða með mannvirkjagerð almennt. Álit Mannvirkjastofnunar og eftir atvikum ráðherra er bindandi fyrir alla aðila máls og sætir ekki endurskoðun úrskurðarnefndar.
+Komi upp ágreiningur um tæknileg atriði við túlkun skoðunarhandbókar og um tilhögun eftirlits á grundvelli hennar skal leita álits Húsnæðis- og mannvirkjastofnunar. Ef ágreiningur snýst um eftirlit Húsnæðis- og mannvirkjastofnunar skal leita álits ráðherra. Húsnæðis- og mannvirkjastofnun getur að eigin frumkvæði gefið út álit um tæknilegt eftirlit með tiltekinni mannvirkjagerð eða með mannvirkjagerð almennt. Álit Húsnæðis- og mannvirkjastofnunar og eftir atvikum ráðherra er bindandi fyrir alla aðila máls og sætir ekki endurskoðun úrskurðarnefndar.
 
 3.6. KAFLI Yfirferð hönnunargagna o.fl.
 
@@ -764,11 +774,11 @@ Við yfirferð leyfisveitanda á greinargerð hönnunarstjóra um ábyrgðarsvi�
 
 3.6.3. gr. Ófullnægjandi eða röng hönnunargögn.
 
-Verði leyfisveitandi var við að hönnuður skilar ítrekað ófullnægjandi eða röngum hönnunargögnum ber honum að skrá málsatvik og feril málsins í gagnasafn Mannvirkjastofnunar. Leyfisveitanda ber að tilkynna Mannvirkjastofnun formlega um slík brot með gögnum málsins að veittum andmælarétti hönnuðar. Mannvirkjastofnun skal tilkynna viðkomandi hönnuði um skráninguna og gefa honum færi á að gera athugasemdir. Mannvirkjastofnun getur einnig að eigin frumkvæði tekið til athugunar, t.d. á grundvelli skráninga í gagnasafn stofnunarinnar eða ytri kvartana, hvort hönnuður hafi vanrækt hlutverk sitt skv. reglugerð þessari.
+Verði leyfisveitandi var við að hönnuður skilar ítrekað ófullnægjandi eða röngum hönnunargögnum ber honum að skrá málsatvik og feril málsins í gagnasafn Húsnæðis- og mannvirkjastofnunar. Leyfisveitanda ber að tilkynna Húsnæðis- og mannvirkjastofnun formlega um slík brot með gögnum málsins að veittum andmælarétti hönnuðar. Húsnæðis- og mannvirkjastofnun skal tilkynna viðkomandi hönnuði um skráninguna og gefa honum færi á að gera athugasemdir. Húsnæðis- og mannvirkjastofnun getur einnig að eigin frumkvæði tekið til athugunar, t.d. á grundvelli skráninga í gagnasafn stofnunarinnar eða ytri kvartana, hvort hönnuður hafi vanrækt hlutverk sitt skv. reglugerð þessari.
 
-Mannvirkjastofnun skal yfirfara öll málsatvik í kjölfar tilkynningar eða skráningar skv. 1. mgr. og getur eftir atvikum áminnt viðkomandi hönnuð eða svipt hann löggildingu í samræmi við ákvæði 57. gr. laga um mannvirki.
+Húsnæðis- og mannvirkjastofnun skal yfirfara öll málsatvik í kjölfar tilkynningar eða skráningar skv. 1. mgr. og getur eftir atvikum áminnt viðkomandi hönnuð eða svipt hann löggildingu í samræmi við ákvæði 57. gr. laga um mannvirki.
 
-Mannvirkjastofnun setur leiðbeiningar um nánari framkvæmd þessa ákvæðis.
+Húsnæðis- og mannvirkjastofnun setur leiðbeiningar um nánari framkvæmd þessa ákvæðis.
 
 3.7. KAFLI Úttektir á mannvirkjum.
 
@@ -778,13 +788,13 @@ Mannvirkjastofnun setur leiðbeiningar um nánari framkvæmd þessa ákvæðis.
 
 Byggingarstjóri annast áfangaúttektir í samræmi við ákvæði skoðunarhandbóka og skoðunarlista þegar verkþátturinn er tilbúinn til úttektar.
 
-Leyfisveitandi getur ákveðið ef þörf er á, t.d. ef fram koma alvarlegar eða ítrekaðar athugasemdir í stöðuskoðun eða vegna vanrækslu byggingarstjóra, að hann sjálfur, eða eftir atvikum skoðunarstofa, annist áfangaúttektir skv. 2. mgr. Slík ákvörðun getur náð til allra áfangaúttekta vegna tiltekins mannvirkis eða einungis þeirra áfangaúttekta sem lenda í úrtaki í kjölfar tilkynningar byggingarstjóra um lok úttektarskylds verkþáttar. Úttekt eftirlitsaðila skal framkvæmd í samræmi við ákvæði skoðunarhandbóka og skoðunarlista og er heimilt að úttekt takmarkist hverju sinni við nánar skilgreint úrtak innan ákveðins verkþáttar. Niðurstöður áfangaúttekta skal skrá í gagnasafn Mannvirkjastofnunar.
+Leyfisveitandi getur ákveðið ef þörf er á, t.d. ef fram koma alvarlegar eða ítrekaðar athugasemdir í stöðuskoðun eða vegna vanrækslu byggingarstjóra, að hann sjálfur, eða eftir atvikum skoðunarstofa, annist áfangaúttektir skv. 2. mgr. Slík ákvörðun getur náð til allra áfangaúttekta vegna tiltekins mannvirkis eða einungis þeirra áfangaúttekta sem lenda í úrtaki í kjölfar tilkynningar byggingarstjóra um lok úttektarskylds verkþáttar. Úttekt eftirlitsaðila skal framkvæmd í samræmi við ákvæði skoðunarhandbóka og skoðunarlista og er heimilt að úttekt takmarkist hverju sinni við nánar skilgreint úrtak innan ákveðins verkþáttar. Niðurstöður áfangaúttekta skal skrá í gagnasafn Húsnæðis- og mannvirkjastofnunar.
 
-Byggingarstjóri mannvirkis skal fyrir hönd eiganda þess sjá til þess að áfangaúttektir fari fram og tilkynna eftirlitsaðila um lok úttektarskyldra verkþátta og fyrirhugaðar áfangaúttektir með skráningu í gagnasafn Mannvirkjastofnunar.
+Byggingarstjóri mannvirkis skal fyrir hönd eiganda þess sjá til þess að áfangaúttektir fari fram og tilkynna eftirlitsaðila um lok úttektarskyldra verkþátta og fyrirhugaðar áfangaúttektir með skráningu í gagnasafn Húsnæðis- og mannvirkjastofnunar.
 
 Ef ákveðið hefur verið að áfangaúttektir séu gerðar af hálfu eftirlitsaðila skal byggingarstjóri óska eftir úttekt með minnst sólarhrings fyrirvara.
 
-Byggingarstjóri skal skrá niðurstöður áfangaúttekta í gagnasafn Mannvirkjastofnunar. Honum er skylt að vera viðstaddur allar áfangaúttektir. Ef sérstaklega stendur á, t.d. vegna veikinda, getur byggingarstjóri veitt aðila með starfsleyfi byggingarstjóra skýrt og afmarkað umboð til að mæta í eða annast tilteknar áfangaúttektir. Iðnmeistari eða sá sem hann tilnefnir í sinn stað skal vera viðstaddur úttekt á þeim verkþáttum sem eru á hans ábyrgðarsviði og undirrita úttekt nema um annað sé samið í samningi milli iðnmeistara og eiganda.
+Byggingarstjóri skal skrá niðurstöður áfangaúttekta í gagnasafn Húsnæðis- og mannvirkjastofnunar. Honum er skylt að vera viðstaddur allar áfangaúttektir. Ef sérstaklega stendur á, t.d. vegna veikinda, getur byggingarstjóri veitt aðila með starfsleyfi byggingarstjóra skýrt og afmarkað umboð til að mæta í eða annast tilteknar áfangaúttektir. Iðnmeistari eða sá sem hann tilnefnir í sinn stað skal vera viðstaddur úttekt á þeim verkþáttum sem eru á hans ábyrgðarsviði og undirrita úttekt nema um annað sé samið í samningi milli iðnmeistara og eiganda.
 
 Séu gerðar athugasemdir í skoðunarskýslu skal byggingarstjóri sjá til þess að bætt verði úr og úttekt endurtekin.
 
@@ -796,11 +806,11 @@ Ef um sérstakar eða óvenjulegar framkvæmdir er að ræða eða nýja bygging
 
 Leyfisveitandi getur gert stöðuskoðun í samræmi við ákvæði skoðunarhandbóka hvenær sem er á meðan á framkvæmdum stendur. Leyfisveitandi skal taka mið af stærð, umfangi og áhættu einstakra framkvæmda við mat á tíðni stöðuskoðana.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 3.7.4. gr. Áfangaúttektir.
 
-Byggingarstjóri skal skrá fyrirhugaða áfangaúttekt í gagnasafn Mannvirkjastofnunar með að minnsta kosti fjögurra klukkustunda fyrirvara. Eftirtaldir verkþættir mannvirkjagerðar skulu teknir út með áfangaúttektum:
+Byggingarstjóri skal skrá fyrirhugaða áfangaúttekt í gagnasafn Húsnæðis- og mannvirkjastofnunar með að minnsta kosti fjögurra klukkustunda fyrirvara. Eftirtaldir verkþættir mannvirkjagerðar skulu teknir út með áfangaúttektum:
 
 - Jarðvegsgrunnur, áður en byrjað er á mótauppslætti eða fyllingu í slíkan grunn, þ.m.t. plötupróf.
 
@@ -846,11 +856,11 @@ Byggingarstjóri skal skrá fyrirhugaða áfangaúttekt í gagnasafn Mannvirkjas
 
 3.7.5. gr. Vanræksla og önnur sambærileg háttsemi.
 
-Komi við úttekt í ljós vanræksla byggingarstjóra og/eða iðnmeistara eða háttsemi af þeirra hálfu sem fer í bága við ákvæði laga um mannvirki og reglugerð þessarar ber leyfisveitanda að skrá málsatvik og feril málsins í gagnasafn Mannvirkjastofnunar. Leyfisveitanda ber að tilkynna Mannvirkjastofnun formlega um slík brot. Áður en tilkynning er send Mannvirkjastofnun ásamt gögnum málsins skal byggingarfulltrúi gefa viðkomandi byggingarstjóra eða iðnmeistara kost á að koma að sínum sjónarmiðum og athugasemdum. Mannvirkjastofnun getur einnig að eigin frumkvæði tekið til athugunar, t.d. á grundvelli skráninga í gagnasafn stofnunarinnar eða ytri kvartana, hvort byggingarstjóri og/eða iðnmeistari hafi vanrækt hlutverk sitt skv. reglugerð þessari.
+Komi við úttekt í ljós vanræksla byggingarstjóra og/eða iðnmeistara eða háttsemi af þeirra hálfu sem fer í bága við ákvæði laga um mannvirki og reglugerð þessarar ber leyfisveitanda að skrá málsatvik og feril málsins í gagnasafn Húsnæðis- og mannvirkjastofnunar. Leyfisveitanda ber að tilkynna Húsnæðis- og mannvirkjastofnun formlega um slík brot. Áður en tilkynning er send Húsnæðis- og mannvirkjastofnun ásamt gögnum málsins skal byggingarfulltrúi gefa viðkomandi byggingarstjóra eða iðnmeistara kost á að koma að sínum sjónarmiðum og athugasemdum. Húsnæðis- og mannvirkjastofnun getur einnig að eigin frumkvæði tekið til athugunar, t.d. á grundvelli skráninga í gagnasafn stofnunarinnar eða ytri kvartana, hvort byggingarstjóri og/eða iðnmeistari hafi vanrækt hlutverk sitt skv. reglugerð þessari.
 
-Mannvirkjastofnun ber í kjölfar tilkynninga eða skráninga skv. 1. mgr. að yfirfara öll málsatvik og getur eftir atvikum áminnt viðkomandi aðila eða svipt hann starfsleyfi eða löggildingu eftir því sem við á í samræmi við ákvæði 57. gr. laga um mannvirki.
+Húsnæðis- og mannvirkjastofnun ber í kjölfar tilkynninga eða skráninga skv. 1. mgr. að yfirfara öll málsatvik og getur eftir atvikum áminnt viðkomandi aðila eða svipt hann starfsleyfi eða löggildingu eftir því sem við á í samræmi við ákvæði 57. gr. laga um mannvirki.
 
-Mannvirkjastofnun setur leiðbeiningar um nánari framkvæmd þessa ákvæðis.
+Húsnæðis- og mannvirkjastofnun setur leiðbeiningar um nánari framkvæmd þessa ákvæðis.
 
 3.8. KAFLI Öryggisúttekt.
 
@@ -860,7 +870,7 @@ Mannvirkjastofnun setur leiðbeiningar um nánari framkvæmd þessa ákvæðis.
 
 Framkvæmi skoðunarstofa öryggisúttekt skal heimild leyfisveitanda til úttektarinnar liggja fyrir áður en hún fer fram.
 
-Byggingarstjóri skal fyrir hönd eiganda mannvirkis óska eftir öryggisúttekt áður en það er tekið í notkun. Einnig getur eigandi mannvirkis óskað eftir öryggisúttekt. Hafi byggingarstjóri vanrækt að óska eftir öryggisúttekt áður en mannvirki er tekið í notkun skal leyfisveitandi boða til slíkrar úttektar þegar honum er kunnugt um að notkun sé hafin og skal hann tilkynna það Mannvirkjastofnun.
+Byggingarstjóri skal fyrir hönd eiganda mannvirkis óska eftir öryggisúttekt áður en það er tekið í notkun. Einnig getur eigandi mannvirkis óskað eftir öryggisúttekt. Hafi byggingarstjóri vanrækt að óska eftir öryggisúttekt áður en mannvirki er tekið í notkun skal leyfisveitandi boða til slíkrar úttektar þegar honum er kunnugt um að notkun sé hafin og skal hann tilkynna það Húsnæðis- og mannvirkjastofnun.
 
 Byggingarstjóri eða eigandi sem óskar eftir öryggisúttekt skal tilgreina. hve langt verk er komið. Sé óskað öryggisúttektar vegna hluta mannvirkis skal tilgreint við hvaða hluta er átt og skal þá ástandi þess hluta lýst og jafnframt gerð almennt grein fyrir ástandi annarra hluta mannvirkisins.
 
@@ -910,7 +920,7 @@ Leyfisveitanda er heimilt að skrá í vottorð um öryggisúttekt athugasemdir 
 
 Framkvæmi skoðunarstofa lokaúttekt skal heimild leyfisveitanda til úttektarinnar liggja fyrir áður en hún fer fram.
 
-Byggingarstjóri skal fyrir hönd eiganda mannvirkis óska eftir lokaúttekt. Einnig getur eigandi mannvirkis óskað eftir að lokaúttekt sé gerð. Hafi byggingarstjóri vanrækt að óska eftir lokaúttekt innan þeirra tímamarka sem fram koma í 1. mgr. skal leyfisveitandi boða til slíkrar úttektar og skal hann tilkynna það Mannvirkjastofnun. Viðstaddir lokaúttekt skulu auk eftirlitsaðila vera byggingarstjóri og fulltrúi slökkviliðs.
+Byggingarstjóri skal fyrir hönd eiganda mannvirkis óska eftir lokaúttekt. Einnig getur eigandi mannvirkis óskað eftir að lokaúttekt sé gerð. Hafi byggingarstjóri vanrækt að óska eftir lokaúttekt innan þeirra tímamarka sem fram koma í 1. mgr. skal leyfisveitandi boða til slíkrar úttektar og skal hann tilkynna það Húsnæðis- og mannvirkjastofnun. Viðstaddir lokaúttekt skulu auk eftirlitsaðila vera byggingarstjóri og fulltrúi slökkviliðs.
 
 Byggingarstjóri skal tilkynna iðnmeisturum og hönnuðum mannvirkis um lokaúttekt og gefa þeim kost á að vera viðstaddir.
 
@@ -1088,7 +1098,7 @@ Niðurstöður brunahönnunar skulu koma fram á aðaluppdráttum, þar sem einn
 
 Brunavarnir skulu færðar inn á aðaluppdrátt. Greina skal frá atriðum eins og skiptingu mannvirkis í brunahólf, brunamótstöðu aðalburðarvirkja, flóttaleiðum, þ.m.t. björgunaropum, neyðarlýsingu, brunavarnabúnaði o.fl.
 
-Þar sem því verður ekki við komið að færa brunavarnir inn á aðaluppdrátt skal gera sérstakan brunavarnauppdrátt er fylgi aðaluppdráttum og þá skal vísa til brunavarnauppdráttar á aðaluppdrætti. Hafa skal hliðsjón af leiðbeiningum Mannvirkjastofnunar varðandi frágang brunavarnauppdrátta.
+Þar sem því verður ekki við komið að færa brunavarnir inn á aðaluppdrátt skal gera sérstakan brunavarnauppdrátt er fylgi aðaluppdráttum og þá skal vísa til brunavarnauppdráttar á aðaluppdrætti. Hafa skal hliðsjón af leiðbeiningum Húsnæðis- og mannvirkjastofnunar varðandi frágang brunavarnauppdrátta.
 
 Þar sem vatnsþörf slökkvikerfa mannvirkis er mjög mikil skal liggja fyrir vottorð frá hlutaðeigandi vatnsveitu um að nægjanlegt vatn og vatnsþrýstingur sé fyrir hendi. Að öðrum kosti skal koma fram á aðaluppdrætti staðsetning sérstaks vatnstanks fyrir slökkvivatn. Slíkt skal einnig koma fram á aðaluppdrætti ef fyrirsjáanlegir eru erfiðleikar vegna vatnsöflunar slökkviliðs.
 
@@ -1230,7 +1240,7 @@ Hönnuður skal í gögnum sínum setja fram kröfur er varða afköst, endingu,
 
 Ávallt ber að tryggja að fylgt sé reglugerðum Vinnueftirlits ríkisins varðandi sérstakan tæknibúnað og frágang hans. Dæmi um slíkan búnað eru togbrautir, loftræsibúnaður, lyftur, stólalyftur, lyftupallar, katlar, kælikerfi, varaaflsstöðvar, hreyfanlegur búnaður ýmis konar, s.s. rennistigar, hurðir/gluggar með vélbúnaði o.fl.
 
-Með hönnunargögnum skulu lagðar fram fullnægjandi upplýsingar varðandi allan búnað vegna öryggis, s.s. brunaviðvörunarkerfi, neyðarlýsingu, leiðakerfi, úðakerfi, læst aðgangskerfi, o.fl.
+Með hönnunargögnum skulu lagðar fram fullnægjandi upplýsingar varðandi allan búnað vegna öryggis, s.s. brunaviðvörunarkerfi, neyðarlýsingu, leiðakerfi, sjálfvirk slökkvikerfi, læst aðgangskerfi, o.fl.
 
 Þar sem þörf er á stillingum og prófun búnaðar skal því lýst í hönnunargögnum. Dæmi þar um er t.d. hita- og loftræsikerfi þar sem tilgreina skal nauðsynlegar stillingar, tilgreina gildi og lýsa nauðsynlegum prófunum búnaðar svo og prófun á samvirkni tækja.
 
@@ -1274,19 +1284,19 @@ Leyfisveitandi getur krafist frekari greinargerða vegna flókinna eða sérstak
 
 - Aðrar upplýsingar, þ.e. teikningaskrá og skrá yfir önnur fylgiskjöl hönnunargagna ásamt efnisyfirliti útreikninga.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 4.5.4. gr. Efnisyfirlit hönnunargagna.
 
 Hönnuðir skulu vinna efnisyfirlit yfir hönnunargögn sín vegna viðkomandi mannvirkis.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessa ákvæðis.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessa ákvæðis.
 
 4.5.5. gr. Yfirlit yfir útreikninga, rökstuðning og aðrar forsendur hönnunar.
 
 Hönnuður skal vinna efnisyfirlit yfir útreikninga sína vegna viðkomandi mannvirkis í samræmi við umfang og eðli verkefnisins.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 4.6. KAFLI Gæðastjórnunarkerfi hönnuða og hönnunarstjóra.
 
@@ -1320,7 +1330,7 @@ Gæðastjórnunarkerfi hönnuðar skal a.m.k. fela í sér:
 
 Gæðastjórnunarkerfi hönnunarstjóra skal innihalda sérstaka skrá um innra eftirlit hans sem hönnunarstjóra og lýsingu á því.
 
-Hönnuðir og hönnunarstjórar skulu tilkynna Mannvirkjastofnun um gæðastjórnunarkerfi sitt til samþykktar og skráningar í gagnasafn stofnunarinnar. Sé gæðastjórnunarkefi hönnuðar ekki vottað af faggiltri vottunarstofu skal Mannvirkjastofnun gera úttekt á gerð þess og virkni. Að öðrum kosti er leyfisveitanda óheimilt að taka til afgreiðslu gögn sem hönnuðir leggja fram til samþykktar.
+Hönnuðir og hönnunarstjórar skulu tilkynna Húsnæðis- og mannvirkjastofnun um gæðastjórnunarkerfi sitt til samþykktar og skráningar í gagnasafn stofnunarinnar. Sé gæðastjórnunarkefi hönnuðar ekki vottað af faggiltri vottunarstofu skal Húsnæðis- og mannvirkjastofnun gera úttekt á gerð þess og virkni. Að öðrum kosti er leyfisveitanda óheimilt að taka til afgreiðslu gögn sem hönnuðir leggja fram til samþykktar.
 
 4.7. KAFLI Byggingarstjórar.
 
@@ -1336,7 +1346,7 @@ Um umboð byggingarstjóra, verksvið og ábyrgð fer eftir ákvæðum laga um m
 
 4.7.2. gr. Ábyrgð byggingarstjóra á verkþáttum mannvirkjagerðar.
 
-Byggingarstjóra er ekki heimilt að taka að sér ábyrgð á hönnun eða framkvæmd á einstökum verkþáttum mannvirkjagerðar sem hann stýrir. Sé um að ræða smærri byggingu til eigin nota, svo sem bílskúr eða viðbyggingu við íbúðarhús eða frístundahús, getur eigandi þó falið einum af iðnmeisturum eða hönnuðum mannvirkisins byggingarstjórn þess enda hafi viðkomandi starfsleyfi Mannvirkjastofnunar sem byggingarstjóri.
+Byggingarstjóra er ekki heimilt að taka að sér ábyrgð á hönnun eða framkvæmd á einstökum verkþáttum mannvirkjagerðar sem hann stýrir. Sé um að ræða smærri byggingu til eigin nota, svo sem bílskúr eða viðbyggingu við íbúðarhús eða frístundahús, getur eigandi þó falið einum af iðnmeisturum eða hönnuðum mannvirkisins byggingarstjórn þess enda hafi viðkomandi starfsleyfi Húsnæðis- og mannvirkjastofnunar sem byggingarstjóri.
 
 Eftirfarandi telst til smærri bygginga skv. 1. mgr.:
 
@@ -1354,11 +1364,11 @@ Eftirfarandi telst til smærri bygginga skv. 1. mgr.:
 
 4.7.3. gr. Starfsleyfi byggingarstjóra.
 
-Byggingarstjóri skal hafa starfsleyfi Mannvirkjastofnunar. Skilyrði fyrir útgáfu starfsleyfis er að umsækjandi uppfylli viðeigandi hæfniskröfur skv. þessum hluta reglugerðarinnar, hafi sótt sérstakt námskeið sem Mannvirkjastofnun stendur fyrir og hafi gæðastjórnunarkerfi samkvæmt nánari fyrirmælum þessarar reglugerðar. Starfsleyfi byggingarstjóra skal gefið út til tiltekins tíma. Almennt skal fyrsta starfsleyfi gefið út til fimm ára í senn. Við endurnýjun er heimilt að gefa út starfsleyfi til allt að tíu ára í senn enda hafi byggingarstjóri starfað án áminningar eða sviptingar Mannvirkjastofnunar, sbr. 2.9.3. gr.
+Byggingarstjóri skal hafa starfsleyfi Húsnæðis- og mannvirkjastofnunar. Skilyrði fyrir útgáfu starfsleyfis er að umsækjandi uppfylli viðeigandi hæfniskröfur skv. þessum hluta reglugerðarinnar, hafi sótt sérstakt námskeið sem Húsnæðis- og mannvirkjastofnun stendur fyrir og hafi gæðastjórnunarkerfi samkvæmt nánari fyrirmælum þessarar reglugerðar. Starfsleyfi byggingarstjóra skal gefið út til tiltekins tíma. Almennt skal fyrsta starfsleyfi gefið út til fimm ára í senn. Við endurnýjun er heimilt að gefa út starfsleyfi til allt að tíu ára í senn enda hafi byggingarstjóri starfað án áminningar eða sviptingar Húsnæðis- og mannvirkjastofnunar, sbr. 2.9.3. gr.
 
-Missi byggingarstjóri starfsleyfi er honum óheimilt að fara með umsjón framkvæmda og skal hann þegar segja sig frá verkinu með skriflegri tilkynningu til eiganda og leyfisveitanda. Mannvirkjastofnun ber að upplýsa leyfisveitendur um niðurfellingu starfsleyfis byggingarstjóra.
+Missi byggingarstjóri starfsleyfi er honum óheimilt að fara með umsjón framkvæmda og skal hann þegar segja sig frá verkinu með skriflegri tilkynningu til eiganda og leyfisveitanda. Húsnæðis- og mannvirkjastofnun ber að upplýsa leyfisveitendur um niðurfellingu starfsleyfis byggingarstjóra.
 
-Mannvirkjastofnun heldur skrá um byggingarstjóra með starfsleyfi samkvæmt þessari grein og skal hún varðveitt og aðgengileg leyfisveitendum í gagnasafni stofnunarinnar.
+Húsnæðis- og mannvirkjastofnun heldur skrá um byggingarstjóra með starfsleyfi samkvæmt þessari grein og skal hún varðveitt og aðgengileg leyfisveitendum í gagnasafni stofnunarinnar.
 
 4.7.4. gr. Flokkun starfsheimilda byggingarstjóra.
 
@@ -1372,11 +1382,11 @@ Heimildir byggingarstjóra takmarkast af gerð mannvirkis og umfangi framkvæmda
 
 4.7.5. gr. Hæfniskröfur byggingarstjóra.
 
-Húsasmíðameistarar, múrarameistarar, pípulagningameistarar, blikksmíðameistarar, rafvirkjameistarar og byggingariðnfræðingar geta öðlast starfsleyfi til þess að hafa umsjón með framkvæmdum sem falla undir a lið 4.7.4. gr. Skulu þeir hafa hlotið löggildingu Mannvirkjastofnunar og hafa a.m.k. tveggja ára reynslu sem slíkir af störfum við byggingarframkvæmdir eða byggingareftirlit sem viðurkennd er af stofnuninni. Byggingarstjórar sem falla undir þessa málsgrein og hafa starfað við byggingarstjórn í þrjú ár og hafa allan þann tíma haft fullnægjandi gæðastjórnunarkerfi sem slíkir í samræmi við ákvæði laga um mannvirki geta einnig öðlast starfsleyfi til að hafa umsjón með framkvæmdum sem falla undir c lið 4.7.4. gr.
+Húsasmíðameistarar, múrarameistarar, pípulagningameistarar, blikksmíðameistarar, rafvirkjameistarar og byggingariðnfræðingar geta öðlast starfsleyfi til þess að hafa umsjón með framkvæmdum sem falla undir a lið 4.7.4. gr. Skulu þeir hafa hlotið löggildingu Húsnæðis- og mannvirkjastofnunar og hafa a.m.k. tveggja ára reynslu sem slíkir af störfum við byggingarframkvæmdir eða byggingareftirlit sem viðurkennd er af stofnuninni. Byggingarstjórar sem falla undir þessa málsgrein og hafa starfað við byggingarstjórn í þrjú ár og hafa allan þann tíma haft fullnægjandi gæðastjórnunarkerfi sem slíkir í samræmi við ákvæði laga um mannvirki geta einnig öðlast starfsleyfi til að hafa umsjón með framkvæmdum sem falla undir c lið 4.7.4. gr.
 
 Verkfræðingar, tæknifræðingar, arkitektar og byggingarfræðingar geta öðlast starfsleyfi til þess að hafa umsjón með framkvæmdum sem falla undir a og c lið 4.7.4. gr. Skulu þeir hafa a.m.k. fimm ára reynslu sem slíkir af störfum við byggingarframkvæmdir, hönnun bygginga, byggingareftirlit eða verkstjórn við byggingarframkvæmdir.
 
-Verkfræðingar og tæknifræðingar með löggildingu Mannvirkjastofnunar á sviði viðkomandi mannvirkjagerðar og að lágmarki tíu ára starfsreynslu af verkstjórn við mannvirkjagerð, byggingareftirliti eða hönnun geta öðlast starfsleyfi til þess að hafa umsjón með framkvæmdum sem falla undir a- til c-lið 4.7.4. gr. Þar af skulu þeir hafa a.m.k. þriggja ára starfsreynslu af stjórnun eða eftirliti við mannvirkjagerð.
+Verkfræðingar og tæknifræðingar með löggildingu Húsnæðis- og mannvirkjastofnunar á sviði viðkomandi mannvirkjagerðar og að lágmarki tíu ára starfsreynslu af verkstjórn við mannvirkjagerð, byggingareftirliti eða hönnun geta öðlast starfsleyfi til þess að hafa umsjón með framkvæmdum sem falla undir a- til c-lið 4.7.4. gr. Þar af skulu þeir hafa a.m.k. þriggja ára starfsreynslu af stjórnun eða eftirliti við mannvirkjagerð.
 
 4.7.6. gr. Heimild fyrirtækja og stofnana til að bera ábyrgð sem byggingarstjórar.
 
@@ -1396,7 +1406,7 @@ Byggingarstjóri skal hafa virkt eftirlit með því að þeir sem koma að bygg
 
 Komi verulegir ágallar á mannvirki í ljós við úttekt, við lok verkhluta eða framkvæmda, eða eftir að mannvirki er tekið í notkun, sem ekki hefur verið bætt úr og rekja má til stórfelldrar vanrækslu á verksviði einstakra iðnmeistara eða hönnuða, ber byggingarstjóri meðábyrgð á ágöllunum gagnvart eiganda, enda hefðu ágallarnir ekki átt að dyljast byggingarstjóra við eftirlit.
 
-Byggingarstjóri skal gera eftirlitsaðila viðvart um lok allra úttektarskyldra verkþátta með skráningu í gagnasafn Mannvirkjastofnunar. Byggingarstjóri annast sjálfur framkvæmd áfangaúttekta nema leyfisveitandi ákveði að annast áfangaúttekt sjálfur eða tilkynni um úrtaksskoðun og skal byggingarstjóri þá vera viðstaddur úttektina. Hann skal jafnframt tilkynna viðeigandi iðnmeisturum og hönnuðum með sannanlegum hætti um allar úttektir nema samningur þeirra á milli kveði á um annað.
+Byggingarstjóri skal gera eftirlitsaðila viðvart um lok allra úttektarskyldra verkþátta með skráningu í gagnasafn Húsnæðis- og mannvirkjastofnunar. Byggingarstjóri annast sjálfur framkvæmd áfangaúttekta nema leyfisveitandi ákveði að annast áfangaúttekt sjálfur eða tilkynni um úrtaksskoðun og skal byggingarstjóri þá vera viðstaddur úttektina. Hann skal jafnframt tilkynna viðeigandi iðnmeisturum og hönnuðum með sannanlegum hætti um allar úttektir nema samningur þeirra á milli kveði á um annað.
 
 Hljóti eigandi eða annar þriðji maður tjón af völdum gáleysis byggingarstjóra í starfi ber hann skaðabótaábyrgð á því samkvæmt almennum reglum.
 
@@ -1408,9 +1418,9 @@ Byggingarstjóri skal hafa í gildi tryggingu vegna fjárhagstjóns sem leitt ge
 
 Hætti byggingarstjóri umsjón með framkvæmdum áður en lokaúttekt fer fram skal hann tilkynna það á sannanlegan hátt til leyfisveitanda. Fellur ábyrgð byggingarstjóra á verkinu niður vegna verkþátta sem ólokið er þegar leyfisveitandi tekur á móti slíkri tilkynningu.
 
-Eiganda er skylt að sjá til þess að framkvæmdir séu stöðvaðar þar til nýr byggingarstjóri með gilt starfsleyfi frá Mannvirkjastofnun hefur undirritað ábyrgðaryfirlýsingu, leyfisveitandi hefur staðfest að hann uppfylli skilyrði 27. til 29. gr. laga um mannvirki og úttekt á stöðu framkvæmda hefur farið fram.
+Eiganda er skylt að sjá til þess að framkvæmdir séu stöðvaðar þar til nýr byggingarstjóri með gilt starfsleyfi frá Húsnæðis- og mannvirkjastofnun hefur undirritað ábyrgðaryfirlýsingu, leyfisveitandi hefur staðfest að hann uppfylli skilyrði 27. til 29. gr. laga um mannvirki og úttekt á stöðu framkvæmda hefur farið fram.
 
-Leyfisveitandi skal án ástæðulauss dráttar frá móttöku tilkynningar samkvæmt 1. mgr. gera úttekt á stöðu framkvæmda og skulu bæði fráfarandi byggingarstjóri, ef þess er kostur, og hinn nýi undirrita úttektina ásamt leyfisveitanda og skal leyfisveitandi skrá úttektina í gagnasafn Mannvirkjastofnunar. Leyfisveitandi skal gefa þeim, sem fráfarandi byggingarstjóri keypti ábyrgðartryggingu hjá, kost á að taka út stöðu verksins fyrir sitt leyti.
+Leyfisveitandi skal án ástæðulauss dráttar frá móttöku tilkynningar samkvæmt 1. mgr. gera úttekt á stöðu framkvæmda og skulu bæði fráfarandi byggingarstjóri, ef þess er kostur, og hinn nýi undirrita úttektina ásamt leyfisveitanda og skal leyfisveitandi skrá úttektina í gagnasafn Húsnæðis- og mannvirkjastofnunar. Leyfisveitandi skal gefa þeim, sem fráfarandi byggingarstjóri keypti ábyrgðartryggingu hjá, kost á að taka út stöðu verksins fyrir sitt leyti.
 
 Verði leyfisveitandi þess var að byggingarframkvæmdum er fram haldið án byggingarstjóra skal hann tafarlaust stöðva framkvæmdir og loka vinnusvæði ef nauðsyn krefur.
 
@@ -1438,7 +1448,7 @@ Byggingarstjóri skal hafa gæðastjórnunarkerfi. Byggingarstjóri skal í upph
 
 - lýsingu á lokaúttekt og undirbúningi hennar þar sem m.a. er gengið frá skýrslu yfir allar úttektir, frágangi handbókar, þ.m.t. er lýsing á verki og skrá um samþykkt hönnunargögn.
 
-Byggingarstjóri skal tilkynna Mannvirkjastofnun um gæðastjórnunarkerfi sitt til skráningar í gagnasafn stofnunarinnar. Sé gæðastjórnunarkefi byggingarstjóra ekki vottað af faggiltri vottunarstofu skal Mannvirkjastofnun gera úttekt á gerð þess og virkni.
+Byggingarstjóri skal tilkynna Húsnæðis- og mannvirkjastofnun um gæðastjórnunarkerfi sitt til skráningar í gagnasafn stofnunarinnar. Sé gæðastjórnunarkefi byggingarstjóra ekki vottað af faggiltri vottunarstofu skal Húsnæðis- og mannvirkjastofnun gera úttekt á gerð þess og virkni.
 
 4.9. KAFLI Samningur byggingarstjóra og eiganda.
 
@@ -1446,13 +1456,13 @@ Byggingarstjóri skal tilkynna Mannvirkjastofnun um gæðastjórnunarkerfi sitt 
 
 Samningur milli byggingarstjóra og eiganda skal m.a. fjalla um hlutverk og starfssvið byggingarstjóra með tilvísun til laga um mannvirki og þessarar reglugerðar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 4.10. KAFLI Iðnmeistarar.
 
 4.10.1. gr. Ábyrgð og verksvið iðnmeistara.
 
-Byggingarstjóri skal í gæðastjórnunarkerfi sínu halda skrá yfir alla iðnmeistara sem koma að verkum sem hann stýrir og varðveita afrit af undirrituðum ábyrgðaryfirlýsingum þeirra. Ábyrgðaryfirlýsingar iðnmeistara skal skrá í gagnasafn Mannvirkjastofnunar. Skrá skal eftir umfangi mannvirkjagerðarinnar og eðli hennar þá húsasmíðameistara, múrarameistara, pípulagningameistara, rafvirkjameistara, blikksmíðameistara, stálvirkjameistara, málarameistara og veggfóðrarameistara sem tekið hafa að sér að bera ábyrgð á einstökum verkþáttum framkvæmdar og nauðsynlegt er að komi að viðkomandi verki.
+Byggingarstjóri skal í gæðastjórnunarkerfi sínu halda skrá yfir alla iðnmeistara sem koma að verkum sem hann stýrir og varðveita afrit af undirrituðum ábyrgðaryfirlýsingum þeirra. Ábyrgðaryfirlýsingar iðnmeistara skal skrá í gagnasafn Húsnæðis- og mannvirkjastofnunar. Skrá skal eftir umfangi mannvirkjagerðarinnar og eðli hennar þá húsasmíðameistara, múrarameistara, pípulagningameistara, rafvirkjameistara, blikksmíðameistara, stálvirkjameistara, málarameistara og veggfóðrarameistara sem tekið hafa að sér að bera ábyrgð á einstökum verkþáttum framkvæmdar og nauðsynlegt er að komi að viðkomandi verki.
 
 Leyfisveitandi getur heimilað að fleiri en einn iðnmeistari á hverju fagsviði beri ábyrgð og undirriti ábyrgðaryfirlýsingu skv. 1. mgr. enda beri hver iðnmeistari ábyrgð á skýrt afmörkuðum verkþætti. Ábyrgðaryfirlýsing skal afmarka skýrt til hvaða verkþátta ábyrgð hvers iðnmeistara tekur og vera undirrituð af byggingarstjóra, viðkomandi iðnmeistara og öðrum iðnmeisturum sem að fagsviðinu koma.
 
@@ -1460,9 +1470,9 @@ Iðnmeistari ber ábyrgð á því gagnvart eiganda mannvirkis að þeir verkþ�
 
 Ábyrgðarsvið iðnmeistara vegna mannvirkjagerðar skal vera í samræmi við gildandi hæfniskröfur og námskrár til meistaraprófs í viðkomandi iðngrein á hverjum tíma. Um ábyrgðarsvið iðnmeistara vísast að öðru leyti til reglugerðar um vinnustaðanám og starfsþjálfun á vinnustað. Ef ágreiningur verður um starfssvið iðnmeistara við tiltekið verk sker leyfisveitandi úr.
 
-Þeir iðnmeistarar einir geta borið ábyrgð á einstökum verkþáttum við mannvirkjagerð sem hlotið hafa til þess löggildingu Mannvirkjastofnunar skv. lögum um mannvirki.
+Þeir iðnmeistarar einir geta borið ábyrgð á einstökum verkþáttum við mannvirkjagerð sem hlotið hafa til þess löggildingu Húsnæðis- og mannvirkjastofnunar skv. lögum um mannvirki.
 
-Mannvirkjastofnun heldur skrá yfir löggilta iðnmeistara og skal hún varðveitt í gagnasafni stofnunarinnar.
+Húsnæðis- og mannvirkjastofnun heldur skrá yfir löggilta iðnmeistara og skal hún varðveitt í gagnasafni stofnunarinnar.
 
 Iðnmeistari sem ekki hefur lokið námi í meistaraskóla en hefur leyst út meistarabréf getur hlotið staðbundna viðurkenningu leyfisveitanda til að bera ábyrgð á einstökum verkþáttum við byggingarframkvæmdir. Til þess að hljóta slíka viðurkenningu skal hann hafa lokið sveinsprófi fyrir 1. janúar 1989 og fengið áður viðurkenningu í öðru byggingarfulltrúaumdæmi. Skal hann, þegar leitað er nýrrar staðbundinnar viðurkenningar, leggja fram verkefnaskrá staðfesta af byggingarfulltrúa er sýni fram á að hann hafi að staðaldri haft umsjón með og borið ábyrgð á byggingarframkvæmdum í a.m.k. þrjú ár eftir viðurkenningu í viðkomandi umdæmi/um.
 
@@ -1486,15 +1496,15 @@ Iðnmeistarar skulu hafa gæðastjórnunarkerfi sem felur a.m.k. í sér:
 
 - Afrit af ábyrgðaryfirlýsingum þeirra.
 
-Iðnmeistari skal tilkynna Mannvirkjastofnun um gæðastjórnunarkerfi sitt til skráningar í gagnasafn stofnunarinnar. Sé gæðastjórnunarkefi iðnmeistara ekki vottað af faggiltri vottunarstofu skal Mannvirkjastofnun gera úttekt á gerð þess og virkni.
+Iðnmeistari skal tilkynna Húsnæðis- og mannvirkjastofnun um gæðastjórnunarkerfi sitt til skráningar í gagnasafn stofnunarinnar. Sé gæðastjórnunarkefi iðnmeistara ekki vottað af faggiltri vottunarstofu skal Húsnæðis- og mannvirkjastofnun gera úttekt á gerð þess og virkni.
 
 4.10.3. gr. Iðnmeistaraskipti.
 
-Hætti iðnmeistari umsjón með verki áður en hans þætti við mannvirki er lokið skal byggingarstjóri sjá um og bera ábyrgð á að nýr iðnmeistari taki við störfum án tafar og skrá það í gagnasafn Mannvirkjastofnunar.
+Hætti iðnmeistari umsjón með verki áður en hans þætti við mannvirki er lokið skal byggingarstjóri sjá um og bera ábyrgð á að nýr iðnmeistari taki við störfum án tafar og skrá það í gagnasafn Húsnæðis- og mannvirkjastofnunar.
 
-Byggingarstjóri skal sjá til þess að framkvæmdir við þá verkþætti sem fráfarandi iðnmeistari bar ábyrgð á og hafði umsjón með séu stöðvaðar þar til nýr iðnmeistari hefur undirritað ábyrgðaryfirlýsingu og hún hefur verið skráð í gæðastjórnunarkerfi byggingarstjóra og gagnasafn Mannvirkjastofnunar. Jafnframt skal ábyrgðaryfirlýsingin send leyfisveitanda.
+Byggingarstjóri skal sjá til þess að framkvæmdir við þá verkþætti sem fráfarandi iðnmeistari bar ábyrgð á og hafði umsjón með séu stöðvaðar þar til nýr iðnmeistari hefur undirritað ábyrgðaryfirlýsingu og hún hefur verið skráð í gæðastjórnunarkerfi byggingarstjóra og gagnasafn Húsnæðis- og mannvirkjastofnunar. Jafnframt skal ábyrgðaryfirlýsingin send leyfisveitanda.
 
-Byggingarstjóri skal gera stöðuúttekt á þeim verkþáttum sem fráfarandi iðnmeistari hafði umsjón með og skulu bæði fráfarandi iðnmeistari, ef þess er kostur, og hinn nýi undirrita úttektina ásamt byggingarstjóra. Stöðuúttekt skal skráð í gæðastjórnunarkerfi byggingarstjóra og gagnasafn Mannvirkjastofnunar.. Nýr iðnmeistari ber ábyrgð á þeim verkþáttum sem unnir eru eftir að hann tekur við starfinu.
+Byggingarstjóri skal gera stöðuúttekt á þeim verkþáttum sem fráfarandi iðnmeistari hafði umsjón með og skulu bæði fráfarandi iðnmeistari, ef þess er kostur, og hinn nýi undirrita úttektina ásamt byggingarstjóra. Stöðuúttekt skal skráð í gæðastjórnunarkerfi byggingarstjóra og gagnasafn Húsnæðis- og mannvirkjastofnunar. Nýr iðnmeistari ber ábyrgð á þeim verkþáttum sem unnir eru eftir að hann tekur við starfinu.
 
 4.11. KAFLI Byggingarvinnustaðurinn.
 
@@ -1602,7 +1612,7 @@ Eftirfarandi byggingar og aðkomu að þeim skal hanna og byggja á grundvelli a
 
 - Byggingar þar sem samkvæmt reglugerð þessari er krafist lyftu til fólksflutninga.
 
-- Umferðarleiðir innan jarðhæðar í íbúðum með öll meginrými á jarðhæð. Með meginrýmum er átt við stofu, eldhús, svefnherbergi og baðherbergi.
+- Íbúðir í fjölbýlis-, rað- og einbýlishúsum með öll meginrými á inngangshæð. Með meginrýmum er átt við stofu, eldhús, svefnherbergi og baðherbergi.
 
 - Öll rými og baðherbergi sem ætluð eru vistmönnum á hjúkrunarheimilum, sjúkrahúsum og dvalarheimilum.
 
@@ -1610,7 +1620,7 @@ Með kröfu um algilda hönnun skv. 1. mgr. er átt við að byggingar sem þar 
 
 Heimilt er að víkja frá kröfu 1. mgr. um algilda hönnun hvað varðar byggingar samkvæmt c- og h-lið 1. mgr. þar sem aðstæður eru þannig að krafan á ekki rétt á sér, t.d. varðandi aðkomu að byggingu þar sem landslag er þannig að það hentar ekki fötluðum til umferðar eða starfsemi innan byggingar er þess eðlis að hún hentar augljóslega ekki fötluðum. Sama gildir um sæluhús, fjallaskála, veiðihús og sambærilegar byggingar að uppfylltum skilyrðum 1. málsl. Sé vikið frá sjónarmiðum um algilda hönnun skal ítarlega rökstutt í hönnunargögnum á hvaða grundvelli það er gert.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.1.4. gr. Stærðir rýma og umferðarmál.
 
@@ -1624,11 +1634,11 @@ Ekki er heimilt að víkja frá lágmarksákvæðum þessa hluta reglugerðarinn
 
 Við breytta notkun þegar byggðra mannvirkja sem almenningur hefur aðgang að skal tryggja aðgengi í samræmi við ákvæði reglugerðar þessarar.
 
-Við breytingu á mannvirki sem byggt er í gildistíð eldri byggingarreglugerða skal eftir því sem unnt er byggja á sjónarmiðum algildrar hönnunar.
+Við breytingu á mannvirki sem byggt er í gildistíð eldri byggingarreglugerða skal almennt byggja á sjónarmiðum algildrar hönnunar, sbr. þó 3. mgr.
 
-Ef sérstökum erfiðleikum er bundið að uppfylla ákvæði þessa hluta reglugerðarinnar án þess að breyta að verulegu leyti megin gerð mannvirkis, burðarvirki, útliti, innra skipulagi eða öðrum sérkennum sem vert er að varðveita, getur leyfisveitandi heimilað að vikið sé frá einstökum ákvæðum þessa hluta reglugerðarinnar. Í slíkum tilvikum skal hönnuður skila sérstakri greinargerð um það hvaða ákvæðum óskað er eftir að víkja frá, um ástæður þess að ekki er unnt að uppfylla þau og hvort unnt er með öðrum hætti að tryggja aðgengi þannig að markmið þessa hluta reglugerðarinnar séu uppfyllt. Taka skal sérstakt tillit til mannvirkja sem falla undir ákvæði laga um menningarminjar.
+Ef sérstökum erfiðleikum er bundið að uppfylla ákvæði þessa hluta reglugerðarinnar án þess að breyta að verulegu leyti megin gerð mannvirkis, burðarvirki, útliti, innra skipulagi eða öðrum sérkennum sem vert er að varðveita, getur leyfisveitandi heimilað að vikið sé frá einstökum ákvæðum þessa hluta reglugerðarinnar. Sama gildir um kröfur til bílastæða hreyfihamlaðra í þegar byggðu hverfi. Í slíkum tilvikum skal hönnuður skila sérstakri greinargerð um það hvaða ákvæðum óskað er eftir að víkja frá, um ástæður þess að ekki er unnt að uppfylla þau og hvort unnt er með öðrum hætti að tryggja aðgengi þannig að markmið þessa hluta reglugerðarinnar séu uppfyllt. Taka skal sérstakt tillit til mannvirkja sem falla undir ákvæði laga um menningarminjar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.1.6. gr. Framsetning krafna.
 
@@ -1642,7 +1652,7 @@ Meginreglur: Byggingu skal staðsetja og fella að landi innan byggingarreits þ
 
 Viðmiðunarreglur: Lágmarkshæð undir útskagandi byggingarhluta skal ekki vera lægri en í 2,4 m hæð frá jörðu við umferðarleiðir, nema settar séu upp varnir þannig að ekki sé slysahætta vegna umferðar. Þetta gildir þó ekki ef hinn útskagandi byggingarhluti er minna en 0,7 m frá jörðu.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.2.2. gr. Aðkomuleiðir og umferðarsvæði innan lóðar.
 
@@ -1664,7 +1674,7 @@ Stæði fyrir bíla, reiðhjól og önnur farartæki skulu vera í samræmi við
 
 Svæði vegna vörumóttöku og fólksflutninga skulu vera nægjanlega stór til að anna þeim flutningum sem búast má við á svæðinu. Leitast skal við að hafa almenn umferðarsvæði og svæði vegna vöruflutninga aðskilin.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.2.3. gr. Algild hönnun aðkomu að byggingum.
 
@@ -1680,13 +1690,13 @@ Fyrir byggingar og aðkomu að þeim þar sem gerð er krafa um algilda hönnun 
 
 - Þar sem því verður við komið með hagkvæmum hætti skulu aðalgönguleiðir vera upphitaðar í fulla breidd gönguleiðar.
 
-- Gera skal áherslumerkingasvæði við hæðarbreytingar fyrir sjónskerta og blinda í samræmi við leiðbeiningar Mannvirkjastofnunar.
+- Gera skal áherslumerkingasvæði við hæðarbreytingar fyrir sjónskerta og blinda í samræmi við leiðbeiningar Húsnæðis- og Húsnæðis- og mannvirkjastofnunar.
 
-- Hallandi gönguleið að byggingu skal hafa láréttan hvíldarflöt við hverja 0,60 m hæðaraukningu. Hann skal vera a.m.k. 1,50 m að lengd og breidd, en 1,80 m x 1,80 m þar sem umferð er mikil.
+- Hallandi gönguleið að byggingu skal hafa láréttan hvíldarflöt við hverja 0,60 m hæðaraukningu. Hann skal vera a.m.k. 1,50 m að lengd og breidd, en 1,80 m x 1,80 m þar sem umferð er mikil. Halli gönguleiðar skal ekki vera meiri en 1:20. Ef umferðarleið er styttri en 3,00 m er þó heimilt að halli sé mest 1:12.
 
-- Breidd gönguleiðar að byggingum skal vera að lágmarki 1,50 m, en 1,80 m við opinberar byggingar og þar sem vænta má mikillar umferðar. Þegar gönguleiðir eru styttri en 5 m er heimilt að breidd þeirra sé að lágmarki 1,30 m enda sé við enda þeirra flötur fyrir hjólastóla, a.m.k. 1,50 m x 1,50 m að stærð eða a.m.k. 1,80 m x 1,80 m þar sem umferð er mikil.
+- Breidd gönguleiðar að byggingum skal vera að lágmarki 1,50 m, en 1,80 m við opinberar byggingar og þar sem vænta má mikillar umferðar. Þegar gönguleiðir eru styttri en 5 m er heimilt að breidd þeirra sé að lágmarki 1,30 m enda sé við enda þeirra flötur fyrir hjólastóla, a.m.k. 1,50 m x 1,50 m eða 1,30 m x 1,80 m að stærð, en a.m.k. 1,80 m x 1,80 m þar sem umferð er mikil.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.2.4. gr. Bílastæði hreyfihamlaðra.
 
@@ -1797,7 +1807,7 @@ Aðgengi að hleðslustöðvum fyrir rafbíla við bílastæði hreyfihamlaðra 
 
 Sveitarfélagi er heimilt að gera frekari kröfur um fjölda bílastæða fyrir hreyfihamlaða.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.3. KAFLI Ytra form og hjúpur mannvirkja.
 
@@ -1833,7 +1843,7 @@ Inngangsdyr/útidyr, þ.m.t. svala- og garðdyr, skulu þannig frágengnar að a
 
 Þar sem gerð er krafa um algilda hönnun bygginga skal eftirfarandi uppfyllt:
 
-- Utan við aðalinngang skal vera láréttur flötur, minnst 1,50 m x 1,50 m að stærð, utan opnunarsvæðis inngangsdyra/útidyra eða a.m.k. 1,80 m x 1,80 m þar sem umferð er mikil.
+- Utan við aðalinngang skal vera láréttur flötur, minnst 1,50 m x 1,50 m eða 1,30 m x 1,80 m að stærð, utan opnunarsvæðis inngangsdyra/útidyra eða a.m.k. 1,80 m x 1,80 m þar sem umferð er mikil.
 
 - Gert skal ráð fyrir sjálfvirkum opnunarbúnaði fyrir inngangsdyr/útidyr í aðalumferðarleiðum. Þar sem rofi er fyrir opnunarbúnað skal hann vera í u.þ.b. 1,0 m hæð. Sé um að ræða hurð á lömum skal rofinn vera staðsettur skráarmegin við dyr og skal fjarlægð rofa frá næsta innhorni eða kverk vera a.m.k. 0,50 m. Ákvæði þetta gildir ekki um sérbýlishús eða inngangsdyr íbúða.
 
@@ -1841,19 +1851,19 @@ Inngangsdyr/útidyr, þ.m.t. svala- og garðdyr, skulu þannig frágengnar að a
 
 - Þröskuldur við inngangsdyr/útidyr og svala- og garðdyr skal ekki vera hærri en 25 mm. Hæðarmunur milli svæðis framan við inngangsdyr/útidyr og gólfs skal ekki vera meiri en 25 mm, að meðtalinni hæð á þröskuldi. Gólf svala og veranda má mest vera 100 mm lægra en gólf byggingar, að þröskuldi meðtöldum, að því tilskildu að skábraut sé komið fyrir að utanverðu upp að þröskuldi.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.4.3. gr. Dyr innanhúss.
 
 Breidd og hæð innihurða skal vera þannig að fullnægt sé þörf vegna þeirrar umferðar sem gert er ráð fyrir innan byggingarinnar.
 
-Hindrunarlaus umferðarbreidd allra dyra í byggingum þar sem krafist er algildrar hönnunar skal minnst vera 0,80 m og samsvarandi hæð minnst 2,00 m. Í öðrum byggingum skal hindrunarlaus umferðarbreidd dyra innanhúss vera að lágmarki 0,70 m og samsvarandi hæð minnst 2,00 m. Heimilt er að dyr séu minni í rýmum sem telja má sem innbyggða skápa, s.s. litla ræstiklefa, lítil tæknirými o.þ.h.
+Hindrunarlaus umferðarbreidd allra dyra í byggingum þar sem krafist er algildrar hönnunar skal minnst vera 0,80 m og samsvarandi hæð minnst 2,00 m. Í öðrum byggingum skal hindrunarlaus umferðarbreidd dyra innanhúss vera að lágmarki 0,70 m og samsvarandi hæð minnst 2,00 m. Heimilt er að dyr séu minni í rýmum sem telja má sem innbyggða skápa, s.s. ræstiklefa, tæknirými o.þ.h.
 
 Dyr í byggingum skulu þannig frágengnar að allir, þar með talið fólk í hjólastól, geti opnað þær án erfiðleika. Miða skal við að átak við að opna hurð sé mest 25 N á handfangi og mesti þrýstingur eða tog ekki yfir 40 N.
 
 Dyr innan íbúða fyrir hreyfihamlaða skulu vera þröskuldslausar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.4.4. gr. Gangar og anddyri.
 
@@ -1869,11 +1879,11 @@ Meginreglur: Eftirfarandi meginreglur gilda um anddyri og ganga:
 
 - Hindrunarlaus breidd ganga og svalaganga skal að lágmarki vera 1,30 m þar sem umferð telst lítil.
 
-- Utan við hurðir, á gangi eða svalagangi, skal vera hindrunarlaus flötur, minnst 1,50 m x 1,50 m, en þó 1,80 m x 1,80 m þar sem umferð er mikil. Heimilt er að víkja frá þessu fyrir framan íbúðir minni en 55 m². Heimilt er að víkja frá þessu við geymslur í sameign.
+- Utan við hurðir, á gangi eða svalagangi, skal vera hindrunarlaus flötur, minnst 1,50 m x 1,50 m eða 1,30 m x 1,80 m, en þó 1,80 m x 1,80 m þar sem umferð er mikil. Heimilt er að víkja frá þessu fyrir framan íbúðir minni en 55 m². Heimilt er að víkja frá þessu við geymslur í sameign.
 
-- Innan íbúða skal tryggt fullnægjandi athafnasvæði fyrir hjólastól, minnst 1,50 m x 1,50 m framan við hurðir en a.m.k. 1,30 m x 1,30 m í íbúðum minni en 55 m².
+- Innan íbúða skal tryggt fullnægjandi athafnasvæði fyrir hjólastól, minnst 1,50 m x 1,50 m eða 1,30 m x 1,80 m framan við hurðir en a.m.k. 1,30 m x 1,30 m í íbúðum minni en 55 m².
 
-- Anddyri innan íbúða skulu vera með hindrunarlausu svæði sem er a.m.k. 1,50 m x 1,50 m að stærð en a.m.k. 1,30 m x 1,30 m í íbúðum minni en 55 m².
+- Anddyri innan íbúða skulu vera með hindrunarlausu svæði sem er a.m.k. 1,50 m x 1,50 m eða 1,30 m x 1,80 m að stærð en a.m.k. 1,30 m x 1,30 m í íbúðum minni en 55 m².
 
 Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um anddyri og ganga bygginga sem hannaðar eru á grundvelli algildrar hönnunar:
 
@@ -1881,9 +1891,9 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um anddyri og ganga by
 
 - Á göngum sem eru mjórri en 1,50 m skal vera mætingarsvæði hjólastóla, 1,50 m x 1,50 m að stærð með hæfilegu millibili miðað við þá umferð sem vænta má um ganginn. Þar sem umferð er mikil skal mætingarsvæði vera 1,80 m x 1,80 m.
 
-- Í stórum opnum rýmum skal gera ráð fyrir leiðarlistum fyrir blinda og sjónskerta.
+- Í opnum rýmum sem almenningur hefur aðgang að skal gera ráð fyrir leiðarlistum fyrir blinda og sjónskerta.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.4.5. gr. Jöfnun hæðarmunar og algild hönnun.
 
@@ -1901,15 +1911,15 @@ Almennt ber að forðast að hafa hvassan kant á frambrún þreps í byggingum 
 
 Bil milli þrepa í opnum stigum bygginga má ekki vera meira en 89 mm. Sé bil samsíða stiga, t.d. milli stiga og veggjar eða milli stigapalls og veggjar má slíkt bil ekki vera meira en 50 mm að breidd nema því aðeins að aðgangur að því sé hindraður t.d. með handriði.
 
-Merking hæðarbreytinga í byggingum og stigapalla skal vera í samræmi við leiðbeiningar Mannvirkjastofnunar.
+Merking hæðarbreytinga í byggingum og stigapalla skal vera í samræmi við leiðbeiningar Húsnæðis- og mannvirkjastofnunar.
 
 Hönnun, frágangur og gerð stiga, s.s. opinna stiga, brunastiga o.þ.h., skal vera þannig að ekki sé hætta á að sjónskertir eða blindir gangi á þá eða innundir þá.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-6.4.7. gr. Stigapallar.
+6.4.7. gr. Stiga- og hvíldarpallar
 
-Þar sem stigar eru milli hæða innanhúss er mælt með hvíldarpalli ekki sjaldnar en í miðri hæð stigans. Mesta heimila hæð stiga án hvíldarpalls er 3,3 m.
+Þar sem stigar eru milli hæða innanhúss er mesta heimila hæð stiga án hvíldarpalls 3,30 m.
 
 Í byggingu sem almenningur hefur aðgang að skal hafa hvíldarpall í miðri hæð stiga. Mesta heimila hæð stiga í slíkum byggingum án hvíldarpalls er 2,0 m. Hvíldarpallur skal vera jafnbreiður stiganum sem hann er í og a.m.k. 1,30 m langur.
 
@@ -1917,9 +1927,9 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 Ekki er heimilt að staðsetja hurð þannig að hún opnist út í stiga byggingar eða út úr stiga, nema af stigapalli að því tilskildu að stærð pallsins sé þannig að ekki skapist hætta og nægjanlegt rými sé til athafna framan við hurðina.
 
-Hafa skal hvíldarpall á útitröppum sem eru hærri en 1,5 m. Hvíldarpallurinn skal vera jafnbreiður tröppunum. Um lengd hvíldarpalls gildir ákvæði 2. mgr.
+Hafa skal hvíldarpall á útitröppum sem almenningur hefur aðgang að og eru hærri en 1,5 m. Hvíldarpallurinn skal vera jafnbreiður tröppunum. Um lengd hvíldarpalls gildir ákvæði 2. mgr.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.4.8. gr. Stigar og tröppur – breidd og lofthæð.
 
@@ -1933,7 +1943,7 @@ Hindrunarlaus ganghæð í stigum bygginga skal vera minnst 2,10m.
 
 Breidd útitrappa að aðalinngangi bygginga skal vera a.m.k. 1,20 m með hindrunarlausa ganghæð a.m.k. 2,10 m. Stigar/tröppur við bakinngang og á öðrum stöðum þar sem gert ráð fyrir takmörkuðum umgangi, skulu vera a.m.k. 0,90 m breiðir. Stigar/ tröppur af svölum íbúðar niður í garð mega þó vera að lágmarki 0,60 m að breidd, mælt milli handlista.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.4.9. gr. Stigar og tröppur – Gönguhlutfall, framstig, uppstig, skilgreiningar o.fl.
 
@@ -1951,7 +1961,7 @@ Fyrir aðra stiga innanhúss en greinir í 1. mgr. skal hlutfall milli uppstigs 
 
 - Ef halli er meiri en 75° (klifurstigi): h = 310 - 330 mm. Breidd klifurstiga skal að jafnaði ekki vera meiri en 500 mm og með handriði báðum megin.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.4.10. gr. Sveigðar tröppur, hringstigar og útitröppur.
 
@@ -1959,7 +1969,7 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 Framstig útitrappa skal eigi vera minna en 280 mm og uppstig skal vera á bilinu 120 - 160 mm. Halli á tröppum fyrir almenna umferð utanhúss skal almennt vera á bilinu 17° til 30°.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.4.11. gr. Skábrautir og hæðarmunur.
 
@@ -1993,7 +2003,7 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um hönnun skábrauta 
 
 - Lýsing skábrautar skal henta aðstæðum á svæðinu og fyrirhugaðri umferð.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.4.12. gr. Lyftur og lyftupallar.
 
@@ -2005,7 +2015,7 @@ Meginreglur: Eftirfarandi meginreglur gilda um lyftur og lyftupalla:
 
 - Staðsetja ber lyftur þannig að nýting þeirra verði sem best með tilliti til umferðar innan byggingarinnar. Greið leið skal vera að lyftum og merkingar sem vísa til þeirra skulu vera fullnægjandi að fjölda og gerð. Lyftur til fólksflutninga og aðkoma að þeim skulu þannig hannaðar og frágengnar að þær henti til notkunar fyrir þá einstalinga sem taldir eru upp í 6.1.2. gr. Hindrunarlaust umferðarmál dyraops að lyftu skal að lágmarki vera kemur: 0,80 m að breidd og 2,00 m að hæð.
 
-- Minnst ein lyfta skal vera í öllum byggingum sem eru tvær eða fleiri hæðir og hýsa opinbera starfsemi, hótel, samkomuhús, veitingastaði eða annað þjónustuhúsnæði s.s. skrifstofur, þjónusturými iðnaðarhúsa og verslanir svo og starfsemi sem almenningur hefur aðgang að.
+- Minnst ein lyfta skal vera í öllum byggingum sem eru tvær eða fleiri hæðir og hýsa opinbera starfsemi, hótel, samkomuhús, veitingastaði eða annað þjónustuhúsnæði s.s. skrifstofur, þjónusturými iðnaðarhúsnæðis og verslanir svo og starfsemi sem almenningur hefur aðgang að.
 
 - Í öllum byggingum sem eru þrjár hæðir eða hærri skal minnst vera ein lyfta. Ekki þarf þó lyftu í þriggja hæða íbúðarhús ef hvergi í byggingunni er meira en ein hæð milli aðalaðkomuleiðar og inngangs annars vegar og inngangs að íbúð hins vegar, t.d. ef bygging stendur í halla og aðalinngangur er á miðhæð. Einnig er heimilt að víkja frá kröfu um lyftu í þriggja hæða íbúðarhúsi með fjórum íbúðum eða færri í þegar byggðu hverfi. Slíkt er þó eingöngu heimilt þegar um nýbyggingu er að ræða á lítilli lóð. Skilyrði er að krafa um lyftu leiði til verulegrar óhagkvæmni sökum þess að rýmisþörf hennar sé verulega mikil borin saman við annað rými íbúðarhússins. Skal hönnuður rökstyðja slíkt skriflega í greinargerð.
 
@@ -2027,15 +2037,15 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um lyftur og lyftupall
 
 - Á minnst einum vegg í lyftu skal vera handlisti í hæfilegri hæð.
 
-- Hnappur við lyftudyr skal vera í 0,70 m til 1,20 m hæð frá gólfi. Gerð hnappa og fyrirkomulag skal vera skv. leiðbeiningum Mannvirkjastofnunar.
+- Hnappur við lyftudyr skal vera í 0,70 m til 1,20 m hæð frá gólfi. Gerð hnappa og fyrirkomulag skal vera skv. leiðbeiningum Húsnæðis- og mannvirkjastofnunar.
 
-- Hnappaborð í lyftu skal staðsetja minnst 0,50 m frá innhorni og í minnst 0,70 m og mest 1,20 m hæð frá gólfi og skal gerð þeirra vera í samræmi við leiðbeiningar Mannvirkjastofnunar.
+- Hnappaborð í lyftu skal staðsetja minnst 0,50 m frá innhorni og í minnst 0,70 m og mest 1,20 m hæð frá gólfi og skal gerð þeirra vera í samræmi við leiðbeiningar Húsnæðis- og mannvirkjastofnunar.
 
 - Hindrunarlaust athafnasvæði fyrir hjólastóla og sjúkraflutninga framan við lyftu skal vera minnst 1,80 m að breidd meðfram lyftudyrum og lengd þess minnst 2,00 m. Þegar um er að ræða íbúðarhúsnæði allt að þremur hæðum skal athafnasvæðið þó minnst vera 1,50 m að breidd meðfram lyftudyrum og lengd þess minnst 1,50 m.
 
 - Sé gert ráð fyrir að samskipti við lyftunotanda, sem hefur ýtt á neyðarhnapp, fari fram í gegnum samtalskerfi sem tengir lyftuklefa við þjónustumiðstöð skal samtalskerfið vera þannig að ljós kvikni þegar upplýsingar um neyðarkall eru mótteknar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.5. KAFLI Handrið og handlistar.
 
@@ -2049,7 +2059,7 @@ Handrið/handlistar skulu vera báðum megin á öllum stigum/tröppum og skábr
 
 Mesta bil milli handriða í stigum/tröppum/skábrautum má vera 2,70 m. Fari breiddin yfir það skal bæta við auka handlistum.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.5.2. gr. Frágangur handlista.
 
@@ -2057,7 +2067,7 @@ Handlistar bygginga skulu vera beggja vegna við skábrautir í 0,70 m og 0,90 m
 
 Hæð handlista í stigum og tröppum bygginga skal vera á bilinu 0,80 m - 0,90 m. Hæð handlista í tröppum mælist frá tröppunefi og lóðrétt að efri brún handlista.
 
-Handlisti skal ná minnst 0,30 m fram fyrir neðsta stigaþrep og 0,30 m upp fyrir efsta stigaþrep og ganga skal þannig frá endum hans að ekki sé hætta á slysum. Handlisti umhverfis stigapípu skal vera heill og óslitinn frá neðsta þrepi að því efsta. Gagnstæður handlisti skal vera heill og óslitinn á milli hæða, nema þar sem dyr liggja að stigapalli.
+Handlisti skal ná minnst 0,30 m fram fyrir neðsta stigaþrep og 0,30 m upp fyrir efsta stigaþrep í hverju stigahlaupi og ganga skal þannig frá endum hans að ekki sé hætta á slysum. Handlisti að ljósopi milli stigahlaupa skal vera heill og óslitinn frá neðsta þrepi að því efsta. Gagnstæður handlisti skal vera heill og óslitinn á milli hæða, nema þar sem dyr liggja að stigapalli.
 
 Þar sem handrið er í 0,90 m hæð má sleppa sérstökum handlista, að því tilskildu að efri brún handriðsins nýtist sem handlisti.
 
@@ -2065,7 +2075,7 @@ Fjarlægð handlista frá vegg eða handriði skal ekki minni en 50 mm. Handlist
 
 Þar sem krafist er algildrar hönnunar skal handlisti vera afgerandi og vel sýnilegur fólki með skerta sjón. Verði óhjákvæmilegt rof á handlista skal við enda hans koma fyrir merki sem gefur sjónskertum til kynna rof hans.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.5.3. gr. Frágangur handriðs.
 
@@ -2077,19 +2087,19 @@ Séu handrið gerð með láréttum eða hallandi rimlum, sem gefa möguleika á
 
 Á öllum glerhandriðum skal vera samfelldur handlisti með fullnægjandi festingum eða annar frágangur sem tryggir fullnægjandi fallvörn ef glerið brotnar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.5.4. gr. Hæð handriðs.
 
 Hæð handriða í stigum og tröppum byggingar skal bæði mæla frá fremstu brún þreps og frá yfirborði stigapalls að efri brún handriðs.
 
-Handrið innan íbúðar skal minnst vera 0,90 m að hæð. Handrið stigapalla, stiga og trappa utan íbúða skulu aldrei vera lægri en 0,90 m. Þar sem ljósop stigapípu er breiðara en 0,30 m eða stigi snúinn skal handrið vera minnst 1,20 m á 3. hæð byggingar og ofar. Handrið veggsvala skulu vera minnst 1,10 m að hæð, nema á hæðum ofan 2. hæðar, þar sem hæð handriðs skal vera minnst 1,20 m.
+Handrið innan íbúðar skal minnst vera 0,90 m að hæð. Handrið stigapalla, stiga og trappa utan íbúða skulu aldrei vera lægri en 0,90 m. Þar sem ljósop milli stigahlaupa er breiðara en 0,30 m eða stigi snúinn skal handrið vera minnst 1,20 m á 3. hæð byggingar og ofar. Handrið veggsvala skulu vera minnst 1,10 m að hæð, nema á hæðum ofan 2. hæðar, þar sem hæð handriðs skal vera minnst 1,20 m.
 
 Þar sem aðalinngangur íbúðar er um svalagang skal handrið svalaganga ekki vera lægra en 1,20 m.
 
 Handrið á útitröppum skulu vera í samræmi við kröfur reglugerðarinnar um hæð annarra handriða og aldrei vera lægri en 0,90 m. Þar sem ekki er fallhætta til hliðar í útitröppum er gerð krafa um handlista og skal hann aldrei vera lægri en 0,90 m.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.5.5. gr. Vörn gegn slysum á börnum.
 
@@ -2111,9 +2121,9 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um skilti, leiðbeinin
 
 - Handföng, stýringar, rofar og slíkur búnaður í byggingum þar sem krafist er algildrar hönnunar skal almennt staðsettur á bilinu frá 0,70 m til 1,20 m ofan við frágengið gólf.
 
-- Rafmagnstenglar í byggingum sem hannaðar eru á grundvelli algildrara hönnunar skulu almennt ekki hafðir nær innhorni en 0,50 m.
+- Rafmagnstenglar í byggingum sem hannaðar eru á grundvelli algildrar hönnunar skulu almennt ekki hafðir nær innhorni en 0,50 m.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.7. KAFLI Íbúðir og íbúðarhús.
 
@@ -2121,7 +2131,7 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 Hver einstök íbúð skal sérstaklega afmörkuð með gólfi, lofti og veggjum ásamt hurðum og gluggum, sem hver um sig uppfyllir ákvæði reglugerðar þessarar um hljóðvist, loftræsingu, eldvarnir og varmaeinangrun.
 
-Íbúð skal hafa að lágmarki eitt íbúðarherbergi, eldunaraðstöðu og baðherbergi. Öll slík rými innan íbúðar skulu tengd innbyrðis og ekki skal þurfa að fara um sameign á milli rýmanna. Íbúð skal tilheyra geymslurými og þvottaaðstaða í séreign eða sameign. Íbúð í fjölbýlishúsi skal fylgja geymsla fyrir barnavagna og hjól, sameiginleg eða í séreign.
+Íbúð og deilihúsnæði skal hafa að lágmarki eitt íbúðarherbergi, eldunaraðstöðu og baðherbergi. Öll slík rými innan íbúðar skulu tengd innbyrðis og ekki skal þurfa að fara um sameign á milli rýmanna. Íbúð skal tilheyra geymslurými og þvottaaðstaða í séreign eða sameign. Íbúð í fjölbýlishúsi skal fylgja geymsla fyrir barnavagna og hjól, sameiginleg eða í séreign.
 
 Öll rými íbúða, sbr. 2. mgr., skulu vera nægjanlega stór þannig að þar rúmist innréttingar af þeim gerðum sem henta stærð íbúða. Hönnuður skal rökstyðja skriflega að rýmið sé fullnægjandi að stærð miðað við áætlaðan fjölda íbúa.
 
@@ -2129,7 +2139,7 @@ Hver einstök íbúð skal sérstaklega afmörkuð með gólfi, lofti og veggjum
 
 Anddyri skal vera í íbúðum. Heimilt er að sleppa anddyri ef hönnuður sýnir fram á að kröfur um hljóðvist, loftræsingu og eldvarnir séu uppfylltar og að öryggi vegna vindálags sé tryggt.
 
-Í hverju íbúðarherbergi skal vera opnanlegur gluggi. Svefnherbergi íbúðar skulu ekki vera hvert inn af öðru og er óheimilt að hafa einu aðkomuna að öðrum íbúðarherbergjum í gegnum svefnherbergi.
+Í hverju íbúðarherbergi skal vera opnanlegur gluggi eða loftræsing. Svefnherbergi íbúðar skulu ekki vera hvert inn af öðru og er óheimilt að hafa einu aðkomuna að öðrum íbúðarherbergjum í gegnum svefnherbergi.
 
 Sérgeymslur skulu ekki vera sameiginlegar þvottaherbergjum/-aðstöðu íbúða. Sameiginleg geymsla má vera í tvennu lagi og aðgengi um sameign allra eða utan frá. Aðgengi að geymslu fyrir barnavagna um sameiginlega bílgeymslu er óheimilt. Aðgengi að reiðhjólageymslu um sameiginlega bílgeymslu er heimilt ef umferðarleið að reiðhjólageymslu er aðskilin umferðarleiðum ökutækja.
 
@@ -2141,7 +2151,7 @@ Sérgeymslur skulu ekki vera sameiginlegar þvottaherbergjum/-aðstöðu íbúð
 
 Í nýbyggingum og við endurbyggingu skal gert ráð fyrir tengibúnaði vegna hleðslu rafbíla við hvert bílastæði.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.7.2. gr. Lofthæð og birtuskilyrði.
 
@@ -2155,27 +2165,27 @@ Samanlagt ljósop glugga hvers íbúðarherbergis skal ekki vera minna en sem sv
 
 Í breiðum (djúpum) byggingum ber að huga sérstaklega að aukinni lofthæð og því að dagsbirtu gæti innan íbúðar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.7.3. gr. Íbúðir hannaðar á grundvelli algildrar hönnunar.
 
 Íbúðir sem eru hannaðar á grundvelli algildrar hönnunar skulu uppfylla eftirfarandi kröfur:
 
-- Í a.m.k. einu svefnherbergi skal vera hindrunarlaust athafnarými ekki minna en 1,50 m að þvermáli við rúm og skáp, en ekki minna en 1,30 m í íbúðum minni en 55 m².
+- Í a.m.k. einu svefnherbergi skal vera hindrunarlaust athafnarými ekki minna en 1,50 m að þvermáli eða 1,30 m x 1,80 m við rúm og skáp, en ekki minna að þvermáli en 1,30 m í íbúðum minni en 55 m².
 
-- Í stofu skal vera hindrunarlaust athafnarými sem er ekki minna en 1,50 m að þvermáli, en ekki minna en 1,30 m í íbúðum minni en 55 m².
+- Í stofu skal vera hindrunarlaust athafnarými sem er ekki minna en 1,50 m að þvermáli eða 1,30 m x 1,80 m, en ekki minna að þvermáli en 1,30 m í íbúðum minni en 55 m².
 
 - Hindrunarlaus umferðarleið skal vera að opnanlegum glugga í íbúðarherbergjum skv. a‑ og b‑lið.
 
-- Athafnarými framan við eldhúsinnréttingu skal ekki vera minna en 1,50 m að þvermáli, en ekki minna en 1,30 í íbúðum minni en 55 m², eða sýnt fram á að unnt sé að breyta innréttingunni á þann veg.
+- Athafnarými framan við eldhúsinnréttingu skal ekki vera minna en 1,50 m að þvermáli eða 1,30 m x 1,80 m, en ekki minna að þvermáli en 1,30 í íbúðum minni en 55 m², eða sýnt fram á að unnt sé að breyta innréttingunni á þann veg.
 
-- Stærð þvottaherbergis/-aðstöðu skal vera nægjanleg og grunnflötur þannig skipulagður að hægt sé að koma við hindrunarlausu snúningssvæði, a.m.k. 1,50 m að þvermáli en a.m.k. 1,30 m í íbúðum minni en 55 m².
+- Stærð þvottaherbergis/-aðstöðu skal vera nægjanleg og grunnflötur þannig skipulagður að hægt sé að koma við hindrunarlausu snúningssvæði, a.m.k. 1,50 m að þvermáli eða 1,30 m x 1,80 m en a.m.k. 1,30 m að þvermáli í íbúðum minni en 55 m².
 
 - Tryggja skal aðgengi hreyfihamlaðra að geymslum.
 
 A.m.k. eitt baðherbergi í íbúðum sem hannaðar eru á grundvelli algildrar hönnunar skal hannað þannig að það uppfylli eftirfarandi kröfur og skal hönnuður sýna fram á með greinargerð og/eða teikningu að það sé innréttanlegt á auðveldan hátt þannig að þær séu uppfylltar:
 
-- Stærð baðherbergis skal vera nægjanleg og grunnflötur þannig skipulagður að hægt sé að koma við hindrunarlausu snúningssvæði, a.m.k. 1,50 m að þvermáli, en a.m.k. 1,30 m í íbúðum minni en 55 m². Jafnframt skal vera unnt að koma við hindrunarlausu svæði, a.m.k. 0,90 m breiðu, öðrum megin salernis og a.m.k. 0,20 m að breidd hinum megin.
+- Stærð baðherbergis skal vera nægjanleg og grunnflötur þannig skipulagður að hægt sé að koma við hindrunarlausu snúningssvæði, a.m.k. 1,50 m að þvermáli eða 1,30 m x 1,80 m, en a.m.k. 1,30 m í íbúðum minni en 55 m². Jafnframt skal vera unnt að koma við hindrunarlausu svæði, a.m.k. 0,90 m breiðu, öðrum megin salernis og a.m.k. 0,20 m að breidd hinum megin.
 
 - Mögulegt skal vera að koma fyrir þreplausu sturtusvæði.
 
@@ -2183,7 +2193,7 @@ A.m.k. eitt baðherbergi í íbúðum sem hannaðar eru á grundvelli algildrar 
 
 - Hurð skal opnast út eða vera rennihurð.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.7.4. gr. Íbúðir í kjallara og á jarðhæð.
 
@@ -2203,7 +2213,7 @@ Allar aðrar kröfur til íbúða sem fram koma í reglugerð þessari gilda um 
 
 Hönnuði ber að gera sérstaka grein fyrir því að ekki sé rakaþrýstingur á niðurgrafna veggi og gólf. Að öðrum kosti skal hann gera sérstaka grein fyrir rakavörn og þéttleika niðurgrafinna veggja og gólfa.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.7.5. gr. Svalir og svalaskýli.
 
@@ -2225,7 +2235,7 @@ Samanlagt ljósop glugga hvers íbúðarherbergis skal ekki vera minna en sem sv
 
 Í breiðum (djúpum) byggingum ber að huga sérstaklega að aukinni lofthæð og því að dagsbirtu gæti innan íbúðar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.8. KAFLI Byggingar til annarra nota en íbúðar.
 
@@ -2237,7 +2247,7 @@ Kröfur til íbúðarhúsa ná einnig til bygginga sem ætlaðar eru til annarra
 
 Öll rými innan bygginga sem falla undir þennan hluta reglugerðarinnar skulu henta fyrirhugaðri starfsemi í byggingunni og þau þannig gerð að uppfylltar séu allar kröfur um vinnuvernd, hollustuhætti og öryggi og séu hagkvæm í rekstri og viðhaldi. Atvinnuhúsnæði skal uppfylla lög um aðbúnað, hollustuhætti og öryggi á vinnustöðum og reglugerðir og reglur sem settar hafa verið samkvæmt þeim lögum, sbr. m.a. reglur Vinnueftirlits ríkisins um húsnæði vinnustaða. Þá skal uppfylla ákvæði í reglugerð um hollustuhætti eftir því sem við á.
 
-Í byggingum sem falla undir þennan hluta reglugerðarinnar skal í hverjum eignarhluta séð fyrir fullnægjandi fjölda snyrtinga og ræstiklefa.
+Í byggingum sem falla undir þennan kafla reglugerðarinnar skal í hverjum eignarhluta séð fyrir fullnægjandi fjölda snyrtinga og ræstiklefa.
 
 Flutningaleiðir fyrir aðföng og úrgang innan og við byggingar sem falla undir þennan kafla skulu vera vel skipulagðar með greiðan aðgang að sorpgeymslu eða sorpgámum.
 
@@ -2259,7 +2269,7 @@ hleðsla rafbíla er möguleg
 
 Síðan skal bæta við að lágmarki einu stæði þar sem tengibúnaður vegna hleðslu rafbíla er til staðar fyrir hver 5 stæði. Að auki skal tengibúnaður vegna hleðslu rafbíla vera til staðar við öll bílastæði fyrir hreyfihamlaða.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.8.2. gr. Lofthæð og birtuskilyrði.
 
@@ -2283,7 +2293,7 @@ Við staðsetningu rýma skal tekið mið af dagsbirtu og útsýni eftir því s
 
 Séu fleiri en ein snyrting á hverri hæð atvinnuhúsnæðis er heimilt að þær séu með aðgengi að salerni frá sitt hvorri hlið. Slíkar snyrtingar skulu vera með a.m.k. 0,90 m breiðu, hindrunarlausu svæði öðru megin salernis og hinu megin, þ.e. á þeirri hlið sem handlaugin er, skal vera samsvarandi svæði, a.m.k. 0,50 m að breidd. Fjarlægð milli handlaugar og salernis skal vera slík að hægt sé að ná til blöndunartækja af salerninu.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.8.4. gr. Fjöldi og gerð snyrtinga.
 
@@ -2361,29 +2371,27 @@ Ekki er heimilt að hafa kennslurými í skólahúsnæði og öðrum byggingum n
 
 Stærð og fjöldi lyfta skal taka mið af starfseminni, en þó ávallt uppfylla lágmarkskröfur þessarar reglugerðar um lyftur.
 
-Um stærð svala gilda ákvæði 6.7.14. gr. eftir því sem við á.
-
 Gistiherbergi og baðherbergi þeirra sem ætluð eru hreyfihömluðum skulu uppfylla eftirfarandi kröfur:
 
-- Hurðarblað dyra að íbúðarherbergi og baðherbergi skal minnst vera 0,90 m að breidd og minnst 2,10 m að hæð.
+- Hindrunarlaus umferðarbreidd allra dyra að íbúðar- og baðherbergjum skal minnst vera 0,80 m að breidd og 2,00 m að hæð.
 
 - Baðherbergi skal uppfylla kröfur um aðgengi fyrir hreyfihamlaða.
 
 - Baðherbergishurð skal opnast út eða vera rennihurð.
 
-- Innan bæði herbergis og baðherbergis skal vera hindrunarlaust athafnarými, a.m.k. 1,50 m að þvermáli.
+- Innan bæði herbergis og baðherbergis skal vera hindrunarlaust athafnarými, a.m.k. 1,50 m að þvermáli eða 1,30 m x 1,80 m.
 
 - Baðaðstaða skal vera þrepa- og þröskuldalaus.
 
-- Í gistiherbergjum sem hönnuð eru á grundvelli algildrar hönnunar skal þannig gengið frá aðkomu að svölum að þröskuldur/kantur sé eigi hærri en 25 mm. Breidd hurðarblaða svaladyra skal minnst vera 0,90 m og hæð minnst 2,10 m enda sé hindrunarlaust umferðarmál a.m.k. 0,83 m.
+- Í gistiherbergjum sem hönnuð eru á grundvelli algildrar hönnunar skal þannig gengið frá aðkomu að svölum að þröskuldur/kantur sé eigi hærri en 25 mm. Hindrunarlaus umferðarbreidd allra svala- og garðdyra skal minnst vera 0,80 m og 2,00 m að hæð.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.10.2. gr. Sjúkrahús og hjúkrunar-, dvalar-, hvíldar- og hressingarheimili.
 
 Gangar á sjúkrahúsum og hjúkrunar-, dvalar-, hvíldar- og hressingarheimilum skulu vera a.m.k. 2,40 m á breidd. Einnig er heimilt að breidd ganga sé 2,0 m enda sé gangur breikkaður við hverjar dyr í 2,40 m. Lengd breikkunar skal vera nægjanleg fyrir eitt sjúkrarúm.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.10.3. gr. Hótel, gistiheimili og gistiskálar.
 
@@ -2397,7 +2405,7 @@ Innan stúdentagarða skal ein af hverjum tuttugu íbúðum og eitt af hverjum t
 
 Einstaklingsherbergi námsmanna á heimavistum gegnir hlutverki stofu, vinnu- og svefnaðstöðu. Það skal vera með baðherbergi. Því skal fylgja hæfilegt geymslurými í sameign, sameiginlegt þvottahús og sameiginleg hjólageymsla. Jafnframt skal vera sameiginlegt eldhús og mataraðstaða fyrir að hámarki tólf herbergi, nema gert sé ráð fyrir sameiginlegu mötuneyti.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.11. KAFLI Aðrar byggingar.
 
@@ -2423,15 +2431,15 @@ Frístundahús sem hönnuð eru á grundvelli algildrar hönnunar skulu að lág
 
 - Baðherbergishurð skal opnast út eða vera rennihurð.
 
-- Í einu herbergi, stofu, baðherbergi og í eldhúsi skal vera hindrunarlaust athafnarými, a.m.k. 1,50 m að þvermáli.
+- Í einu herbergi, stofu, baðherbergi og í eldhúsi skal vera hindrunarlaust athafnarými, a.m.k. 1,50 m að þvermáli eða 1,30 m x 1,80 m.
 
-- Staðsetning búnaðar og tækja í baðherbergjum skal vera skv. leiðbeiningum Mannvirkjastofnunar.
+- Staðsetning búnaðar og tækja í baðherbergjum skal vera skv. leiðbeiningum Húsnæðis- og mannvirkjastofnunar.
 
 - Baðaðstaða skal vera þrepa- og þröskuldalaus.
 
 - Umferðarleiðir skulu henta hreyfihömluðum.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.11.2. gr. Sæluhús, veiðihús, fjallaskálar o.fl.
 
@@ -2441,7 +2449,7 @@ Um öflun vatns og rotþrær gilda ákvæði laga um hollustuhætti og mengunarv
 
 Byggingar sem taldar eru upp í 1. mgr. skulu uppfylla kröfur þessarar reglugerðar í samræmi við áformaða notkun. Þær byggingar þar sem seld er gisting og/eða þar sem veitingasala fer fram skulu uppfylla kröfur þessarar reglugerðar til veitingastaða, hótela og gististaða eftir því sem við á.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.11.3. gr. Landbúnaðarbyggingar.
 
@@ -2467,7 +2475,9 @@ Ekki má nota sameiginlega bílgeymslu til annars en geymslu á ökutækjum og �
 
 Bílgeymslur og umferðarleiðir að og frá þeim skulu hannaðar á grundvelli algildrar hönnunar þegar bygging sem hún tilheyrir fellur undir ákvæði um algilda hönnun.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Í nýbyggingum og við endurbyggingu skal gera ráð fyrir tengibúnaði vegna hleðslu rafbíla við hvert bílastæði.
+
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.11.6. gr. Sérstök mannvirki.
 
@@ -2477,7 +2487,7 @@ Kröfur til öryggis og hollustuhátta og allar viðeigandi kröfur reglugerðar
 
 Fyrir sérstök mannvirki og aðkomu að þeim skulu kröfur um algilda hönnun uppfylltar eftir því sem við á.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.11.7. gr. Þjónustukjarnar.
 
@@ -2489,7 +2499,7 @@ Um öflun vatns og rotþrær gilda kröfur laga um hollustuhætti og mengunarvar
 
 Byggingar skulu uppfylla kröfur þessarar reglugerðar í samræmi við áformaða notkun.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.11.8. gr. Starfsmannabúðir.
 
@@ -2501,7 +2511,7 @@ Meta skal þörf fyrir herbergi sem henta hreyfihömluðum í samræmi við fyri
 
 Byggingar sem tilgreindar eru í 1. mgr. skulu uppfylla kröfur þessarar reglugerðar í samræmi við áformaða notkun.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.12. KAFLI Tæknirými.
 
@@ -2567,13 +2577,13 @@ Fyrir aðrar byggingar en íbúðarhús skal meta stærð og fjölda sorpíláta
 
 Ekki er heimilt að hafa sorprennur í byggingum.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.12.7. gr. Innbyggðar sorpgeymslur og sorpgeymslur byggðar í tengslum við byggingar.
 
 Inngangur í innbyggða sorpgeymslu og sorpgeymslu sem byggð er í tengslum við byggingar skal vera utan frá um læsanlegar dyr sem opnast út.
 
-Hurðarblað dyra að sorpgeymslu skal minnst vera 1,00 m að breidd og samsvarandi hæð minnst 2,10 m. Lofthæð í sorpgeymslum skal vera minnst 2,50 m. Viðkomandi sveitarfélag getur þó gert frekari kröfur um rýmisstærð og ákveðið að nota sorpgáma eða önnur ílát sem þurfa meira rými.
+Hindrunarlaust umferðarmál dyra að sorpgeymslu skal minnst vera 1,00 m að breidd og samsvarandi hæð minnst 2,00 m. Lofthæð í sorpgeymslum skal vera minnst 2,50 m. Viðkomandi sveitarfélag getur þó gert frekari kröfur um rýmisstærð og ákveðið að nota sorpgáma eða önnur ílát sem þurfa meira rými.
 
 Inngangur í sorpgeymslu skal að jafnaði ekki meira niðurgrafinn en 1,20 m. Sé inngangur niðurgrafinn skal aðkoma að sorpgeymslu vera upphituð og ekki halla meiri en 1:4.
 
@@ -2581,13 +2591,13 @@ Sorpgeymslur skulu þannig frágengnar að auðvelt sé að þrífa þær. Í in
 
 Sorpgeymslur skal loftræsa með ólokanlegri loftrist að útilofti. Loftristin skal vera staðsett á vegg eða hurð og vera músa- og rottuheld. Á lokuðum sorpgeymslum skal einnig vera loftræsirör upp úr þaki eða hún loftræst á annan fullnægjandi hátt.
 
-6.12.8. gr. Sorpgerði/sorpskýli.
+6.12.8. gr. Sorpgerði, sorpskýli og neðanjarðar sorplausnir.
 
-Sorpgerði/sorpskýli skal ekki vera fjær inngangi byggingar en sem svarar 25 m.
+Sorpgerði, sorpskýli og neðanjarðar sorplausnir skulu ekki vera fjær inngangi byggingar en sem svarar 25 m.
 
-Gólf í sorpgerði/sorpskýli skal vera úr efni sem auðvelt er að þrífa og með niðurfalli sé það 6 m² eða stærra.
+Gólf ísorpgerði og sorpskýli skal vera úr efni sem auðvelt er að þrífa og með niðurfalli sé það 6 m² eða stærra.
 
-Vegna sorpgerðis/sorpskýlis skal gert ráð fyrir vatnskrana og slöngu við byggingu, þannig staðsettri að hægt sé að nota slönguna við að þrífa sorpgerðið/sorpskýlið.
+Vegna sorpgerðis og sorpskýlis skal gert ráð fyrir vatnskrana og slöngu við byggingu, þannig staðsettri að hægt sé að nota slönguna við að þrífa sorpgerðið og sorpskýlið.
 
 Ákvæði 6.2.3. gr. um umferðarbreidd gilda gagnvart sorpgerði og sorpskýli á lóð. Sorpgerði og sorpskýli skulu ekki vera niðurgrafin.
 
@@ -2601,7 +2611,7 @@ Bréfarifur fyrir móttöku bréfapóstsendinga skulu vera minnst 25 x 260 mm a�
 
 Bréfakassasamstæður bygginga skulu staðsettar á aðalinngangshæð. Lýsing við kassasamstæðu skal vera fullnægjandi.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.13.2. gr. Dyrasímar.
 
@@ -2655,7 +2665,7 @@ Lýsing umferðarleiða útisvæða skal henta þeirri umferð sem þar er gert 
 
 Á útisvæðum sem hönnuð eru á grundvelli algildrar hönnunar skal koma fyrir bekkjum með u.þ.b. 150 m millibili meðfram gönguleiðum.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um nánari framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um nánari framkvæmd þessarar greinar.
 
 7.1.4. gr. Fallhætta.
 
@@ -2763,7 +2773,7 @@ Undirstöður mannvirkja skulu standa á föstum burðarhæfum botni, klöpp eð
 
 Liggi ekki fyrir staðfesting á því að jarðvegur sé frostþolinn skulu undirstöður mannvirkis ná niður á frostfrítt dýpi, þ.e. 1,2 - 2,0 m niður fyrir endanlegt jarðvegsyfirborð við útveggi.
 
-Ef undirstöður mannvirkja eiga að hvíla á fyllingu skal byggingarstjóri leggja fram fullnægjandi gögn frá faggiltri rannsóknarstofu á viðkomandi sviði eða rannsóknarstofu sem Mannvirkjastofnun viðurkennir um burðarþolsprófun fyllingarinnar sem staðfestir að fyllingin þoli þá áraun sem henni er ætlað að þola.
+Ef undirstöður mannvirkja eiga að hvíla á fyllingu skal byggingarstjóri leggja fram fullnægjandi gögn frá faggiltri rannsóknarstofu á viðkomandi sviði eða rannsóknarstofu sem Húsnæðis- og mannvirkjastofnun viðurkennir um burðarþolsprófun fyllingarinnar sem staðfestir að fyllingin þoli þá áraun sem henni er ætlað að þola.
 
 Undirstöður mannvirkja skulu vera úr varanlegu efni og skal breidd þeirra valin í samræmi við burðarþol jarðvegs og það álag sem þær eiga að bera. Þær skulu þola þá veðrun og/eða hrörnum sem gera má ráð fyrir að þær verði fyrir á endingartíma mannvirkis.
 
@@ -2993,7 +3003,7 @@ Við útreikning á vatnssementstölu (v/s) er ekki heimilt að beita hvatastuð
 
 Heimild steypustöðvar til að framleiða steinsteypu til notkunar í mannvirkjum skv. reglugerð þessari er háð því að viðkomandi rekstraraðili hafi gefið út yfirlýsingu um nothæfi steinsteypunnar samkvæmt ákvæðum III. kafla laga um um byggingarvörur á grundvelli jákvæðrar umsagnar óháðrar rannsóknarstofu sem umhverfis- og auðlindaráðherra viðurkennir í samræmi við ákvæði 2. mgr. 12. gr. laga um byggingarvörur. Leyfisveitandi skal gæta þess að yfirlýsing um nothæfi og jákvæð umsögn um steypustöð liggi fyrir vegna mannvirkjagerðar í hans umdæmi.
 
-Ef steinsteypa uppfyllir ekki kröfur gæðamats sbr. 8.3.1. til 8.3.9. gr. skal leyfisveitandi banna notkun hennar uns úr hefur verið bætt og tilkynna það til Mannvirkjastofnunar.
+Ef steinsteypa uppfyllir ekki kröfur gæðamats sbr. 8.3.1. til 8.3.9. gr. skal leyfisveitandi banna notkun hennar uns úr hefur verið bætt og tilkynna það til Húsnæðis- og mannvirkjastofnunar.
 
 8.3.11. gr. Framleiðsla steinsteypu þar sem ekki er steypustöð.
 
@@ -3133,7 +3143,7 @@ Mannvirki eða rými þar sem gert er ráð fyrir að fólk gisti. Fólk sem er 
 
 - Notkunarflokkur 5
 
-Mannvirki eða rými þar sem einhverjir innan mannvirkisins eru ekki færir um að koma sér sjálfir út úr mannvirkinu eða á öruggt svæði við eldsvoða.
+Mannvirki eða rými þar sem fólk innan mannvirkisins er ekki fært um að koma sér sjálft út úr mannvirkinu eða á öruggt svæði við eldsvoða.
 
 - Notkunarflokkur 6
 
@@ -3146,11 +3156,11 @@ Flokkur Dæmi um notkun Sofið Þekkja flóttaleiðir Geta bjargað sér
 1 Mannvirki þar sem fólk starfar, s.s. allt almennt atvinnuhúsnæði, iðnaðarhúsnæði, lager, skrifstofur, bankar, smærri verslanir (< 150 m²), skólar sem ekki flokkast undir flokk 2, 4 eða 5*, tilheyrandi bílgeymslur starfsmanna og byggingar fyrir dýr**.
 Sameiginlegar bílgeymslur fjölbýlishúsa. Nei Já Já
 
-2 Mannvirki þar sem gert er ráð fyrir að fólk geti safnast saman, s.s. fyrirlestrasalir, kirkjur, kvikmyndahús, leikhús, veitingastaðir, diskótek, íþróttasalir, vöruhús, stærri verslanir og verslanamiðstöðvar, aðstaða fyrir dans, nám og frístundastarf og bílgeymslur aðrar en í notkunarflokki 1 eða 3. Nei Nei Já
+2 Mannvirki þar sem gert er ráð fyrir að fólk geti safnast saman, s.s. fyrirlestrasalir, kirkjur, kvikmyndahús, leikhús, veitingastaðir, diskótek, íþróttasalir, vöruhús, stærri verslanir og verslunarmiðstöðvar, aðstaða fyrir dans, nám og frístundastarf og bílgeymslur aðrar en í notkunarflokki 1 eða 3. Nei Nei Já
 
 3 Mannvirki þar sem fólk býr, s.s. einbýlishús og fjölbýlishús***, frístundahús og einstök gistiherbergi, þ.m.t. heimagisting****. Já Já Já
 
-4 Mannvirki þar sem gisting er boðin, s.s. hótel og aðrir gististaðir, frístundahús til útleigu og skálar til útleigu og húsnæði þar sem boðin er tilfallandi gisting, þ.m.t. í skólum. Já Nei Já
+4 Mannvirki þar sem gisting er boðin, s.s. hótel og aðrir gististaðir, frístundahús til útleigu og skálar til útleigu og húsnæði þar sem boðin er tilfallandi gisting, þ.m.t. í skólum og vinnubúðum. Já Nei Já
 
 5 Mannvirki sem hýsir meðferðar- og legudeildir sjúkrahúsa, vöggustofur, íbúðir og stofnanir fyrir aldraða eða fatlaða, leikskólar og yngstu deildir grunnskóla (1. til 4. bekkur). Já Nei Nei
 
@@ -3181,7 +3191,7 @@ Við hönnun brunavarna mannvirkis skal einni af eftirtöldum aðferðum beitt:
 
 - Ákvarða brunavarnir eingöngu á grundvelli ákvæða þessarar reglugerðar.
 
-- Ákvarða brunavarnir á grundvelli ákvæða þessarar reglugerðar með tilgreindum frávikum frá viðmiðunarreglum (með tækniskiptum) sem sýnt er fram á að uppfylli meginmarkmið reglugerðarinnar og meginreglur viðkomandi ákvæða. Brunaöryggi skal vera jafn mikið og fengist við að ákvarða brunavarnir á grundvelli a-liðar. Á aðaluppdráttum skal gera grein fyrir þeim tækniskiptum sem beitt hefur verið skv. þessari grein.
+- Ákvarða brunavarnir á grundvelli ákvæða þessarar reglugerðar með tilgreindum frávikum frá viðmiðunarreglum (með tækniskiptum) sem sýnt er fram á í greinargerð að uppfylli meginmarkmið reglugerðarinnar og meginreglur viðkomandi ákvæða. Brunaöryggi skal vera jafn mikið og fengist við að ákvarða brunavarnir á grundvelli a-liðar. Á aðaluppdráttum og í greinargerð skal gera grein fyrir þeim tækniskiptum sem beitt hefur verið skv. þessari grein.
 
 - Ákvarða brunavarnir á grundvelli brunahönnunar sem sýnt er fram á að uppfylli meginmarkmið reglugerðarinnar og meginreglur viðkomandi ákvæða. Slíkt getur falist í einni eða fleiri af eftirfarandi aðferðum:
 
@@ -3199,7 +3209,7 @@ Umfang greinargerðar hönnuðar skal m.a. taka mið af stærð og mikilvægi ma
 
 Sannprófun lausna skal einnig taka til líklegra frávika frá þeirri lausn sem sannreynd er.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.2.4. gr. Krafa um brunahönnun og áhættumat.
 
@@ -3227,7 +3237,7 @@ Leyfisveitandi getur ávallt farið fram á að gerð sé brunahönnun og áhæt
 
 Ávallt skal vinna áhættumat fyrir mannvirki og starfsemi á lóðum sem talin eru sérlega varasöm m.t.t. eld- eða sprengihættu, eru samfélagslega mikilvæg, geta skapað almannahættu, geta haft mikil áhrif á mögulega landnotkun eða geta valdið alvarlegum umhverfisspjöllum við bruna.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.2.5. gr. Staðfesting brunavarna vegna breytinga á þegar byggðum mannvirkjum.
 
@@ -3237,7 +3247,7 @@ Ef minniháttar breyting er gerð á þáttum er varða brunavarnir í þegar by
 
 Ef sérstökum erfiðleikum er bundið að uppfylla ákvæði þessa hluta reglugerðarinnar án þess að breyta að verulegu leyti megingerð mannvirkis, burðarvirki, útliti, innra skipulagi eða öðrum sérkennum sem vert er að varðveita, getur leyfisveitandi heimilað að vikið sé frá einstökum ákvæðum þessa hluta reglugerðarinnar. Í slíkum tilvikum skal hönnuður skila sérstakri greinargerð um það hvernig brunaöryggi er tryggt og meginmarkmið 9.1.1. gr. eru uppfyllt. Umfang slíkrar greinargerðar skal vera í samræmi við umfang breytinganna. Taka skal sérstakt tillit til mannvirkja sem falla undir ákvæði laga um menningarminjar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.2.6. gr. Þátttaka slökkviliðs í björgun.
 
@@ -3245,7 +3255,7 @@ Meginreglur: Við ákvörðun brunavarna í mannvirki skal taka tillit til getu 
 
 Viðmiðunarreglur: Ekki er heimilt að hanna byggingar með rýmingu um svalir ofan þeirrar hæðar sem búnaður viðkomandi slökkviliðs ræður við. Umfang rýmingar um svalir skal takmarka við afkastagetu slökkviliðs til björgunar af svölum.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.3. KAFLI Almennar kröfur vegna brunavarna.
 
@@ -3271,7 +3281,7 @@ Viðmiðunarreglur: Stigahús 1 má ekki vera í meira en fjögurra hæða eða 
 
 Meginreglur: Stigahús 2 í byggingum skal vera sjálfstætt brunahólf, minnst EI 60, og skal sérstaklega varið þannig að eldur og reykur komist ekki inn í stigahúsið. Brunahólfun skal ráðast af þeirri starfsemi sem tengist stigahúsinu. Gengið skal inn í stigahús 2 um brunastúku eða milligang sem er sérstakt brunahólf.
 
-Viðmiðunarreglur: Stigahús 2 má vera í allt að sjö hæða eða 23 m háu húsi. Samband milli kjallara og stigahúss 2 skal vera um útisvæði eða brunastúku.
+Viðmiðunarreglur: Stigahús 2 má vera í allt að átta hæða eða 23 m háu húsi. Samband milli kjallara og stigahúss 2 skal vera um útisvæði eða brunastúku.
 
 9.3.6. gr. Stigahús 3.
 
@@ -3321,13 +3331,13 @@ Skólar og starfsemi þeim tengd þar sem fólksfjöldi er yfir 50 manns. Mannvi
 
 6 Öll mannvirki.
 
-- Í mannvirkjum þar sem í reglugerð þessari er krafist brunaviðvörunarkerfis er heimilt að hafa í staðinn, að öllu leyti eða hluta, viðurkennt slökkvikerfi, enda sé sýnt fram á að viðvörun verði innan ásættanlegra marka.
+- Í mannvirkjum þar sem í reglugerð þessari er krafist brunaviðvörunarkerfis er heimilt að hafa í staðinn, að öllu leyti eða hluta, viðurkennt slökkvikerfi, enda sé sýnt fram á með útreikningum að viðvörun verði innan ásættanlegra marka.
 
-- Í mannvirkjum sem eru yfir þeim mörkum sem greinir í dálki B í töflu 9.02 en undir mörkum í dálki A skal nota sambyggð bruna- og innbrotaviðvörunarkerfi eða sjálfvirkt brunaviðvörunarkerfi. Allur búnaður skal uppfylla viðkomandi EN staðla og skal viðvörun frá honum, uppsetning, allur rekstur og viðhald vera í samræmi við leiðbeiningar Mannvirkjastofnunar.
+- Í mannvirkjum sem eru yfir þeim mörkum sem greinir í dálki B í töflu 9.02 en undir mörkum í dálki A skal nota sambyggð bruna- og innbrotaviðvörunarkerfi eða sjálfvirkt brunaviðvörunarkerfi. Allur búnaður skal uppfylla viðkomandi EN staðla og skal viðvörun frá honum, uppsetning, allur rekstur og viðhald vera í samræmi við leiðbeiningar Húsnæðis- og mannvirkjastofnunar.
 
 - Hönnun, uppsetning og viðhald sjálfvirks brunaviðvörunarkerfis skal vera í samræmi við ÍST EN 54.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.4.3. gr. Stakir reykskynjarar.
 
@@ -3337,21 +3347,23 @@ Viðmiðunarreglur: Fjöldi og staðsetning reykskynjara skulu valin þannig að
 
 9.4.4. gr. Handslökkvitæki.
 
-Í öllum byggingum skulu vera handslökkvitæki sem samræmast ákvæðum reglugerðar um slökkvitæki. Handslökkvitæki skulu vera í öllum rýmum þar sem slíkt er nauðsynlegt til að tryggja brunavarnir. Þau skulu valin með hliðsjón af þeirri gerð elds sem líklegt er að geti orðið í viðkomandi rými. Handslökkvitæki skal vera í hverri íbúð í notkunarflokki 3 og í öllum bílgeymslum.
+Meginreglur: Í öllum byggingum skulu vera handslökkvitæki sem samræmast ákvæðum reglugerðar um slökkvitæki. Handslökkvitæki skulu vera í öllum rýmum þar sem slíkt er nauðsynlegt til að tryggja brunavarnir. Þau skulu valin með hliðsjón af þeirri gerð elds sem líklegt er að geti orðið í viðkomandi rými. Handslökkvitæki skal vera í hverri íbúð í notkunarflokki 3 og í öllum bílgeymslum.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Viðmiðunarreglur: Slökkvitæki skulu uppfylla ÍST EN 3.
+
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.4.5. gr. Slöngukefli.
 
 Meginreglur: Setja skal slöngukefli innanhúss í mannvirkjum þegar slíkt er nauðsynlegt til að tryggja brunavarnir. Þar sem slöngukefli eru staðsett skal vera hægt að ná með slöngunni út í öll horn viðkomandi rýma. Slöngukefli skal staðsetja þannig að ekki sé hætta á að notandi þeirra teppist inni vegna reyks eða elds. Slöngukefli skulu vera í samræmi við ákvæði reglugerðar um slökkvitæki.
 
-Viðmiðunarreglur: Slöngukefli skulu sett í notkunareiningar í notkunarflokki 1 og 2 sem eru stærri en 500 m² svo og í byggingar í öðrum notkunarflokkum en notkunarflokki 3, þar sem þess er þörf vegna brunaálags og brunaáhættu. Lagnir að slöngukeflum skulu gerðar með þeim hætti að nægjanlegt vatnsrennsli að þeim sé tryggt í minnst 15 mínútur. Við val á slöngukefli skal miða við eftirfarandi lágmarkskröfur fyrir vatnsrennsli og þrýsting:
+Viðmiðunarreglur: Slöngukefli skulu sett í notkunareiningar í notkunarflokki 1 og 2 sem eru stærri en 500 m² svo og í byggingar í öðrum notkunarflokkum en notkunarflokki 3, þar sem þess er þörf vegna brunaálags og brunaáhættu. Lagnir að slöngukeflum skulu gerðar með þeim hætti að nægjanlegt vatnsrennsli að þeim sé tryggt í minnst 15 mínútur. Slöngukefli skulu uppfylla ÍST EN 671-1. Við val á slöngukefli skal miða við eftirfarandi lágmarkskröfur fyrir vatnsrennsli og þrýsting:
 
 - Fyrir aðrar byggingar en tilgreindar eru í b-lið skal miðað við 20 l/mín vatnsrennsli og 9 m kastlengd.
 
 - Fyrir stór iðnaðar- og geymsluhús og byggingar þar sem eldhætta er mjög mikil og brunaálag yfir 800 MJ/m² skal miða við 40 l/mín vatnsrennsli og 9 m kastlengd.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.4.6. gr. Sjálfvirk slökkvikerfi.
 
@@ -3359,9 +3371,9 @@ Meginreglur: Setja skal sjálfvirkan búnað til að slökkva eld þar sem það
 
 Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um sjálfvirk slökkvikerfi:
 
-- Sjálfvirk úðakerfi skulu vera í mannvirkjum skv. því sem tilgreint er í töflu 9.03.
+- Sjálfvirk vatnsúðakerfi skulu vera í mannvirkjum skv. því sem tilgreint er í töflu 9.03.
 
-Tafla 9.03 Krafa um sjálfvirk úðakerfi í mannvirkjum.
+Tafla 9.03 Krafa um sjálfvirk vatnsúðakerfi í mannvirkjum.
 
 Notkunar-flokkur Stærðarmörk
 
@@ -3382,19 +3394,21 @@ Bílgeymslur, sömu kröfur og fyrir bílgeymslur sem falla undir notkunarflokk 
 
 6 Lokaðar deildir sjúkrahúsa o.þ.h.
 
-- Í byggingum þar sem krafist er sjálfvirks úðakerfis kann að þurfa að setja upp annars konar slökkvikerfi í hluta mannvirkis ef starfsemi er með þeim hætti að ekki megi nota vatn sem slökkvimiðil.
+- Í byggingum þar sem krafist er sjálfvirks vatnsúðakerfis kann að þurfa að setja upp annars konar slökkvikerfi í hluta mannvirkis ef starfsemi er með þeim hætti að ekki megi nota vatn sem slökkvimiðil.
 
-- Sjálfvirk úðakerfi skulu hönnuð og þeim viðhaldið í samræmi við staðalinn ÍST EN 12845 og ÍST EN 12259 eða aðra staðla sem Mannvirkjastofnun viðurkennir.
+- Sjálfvirk vatnsúðakerfi skulu hönnuð og þeim viðhaldið í samræmi við staðalinn ÍST EN 12845 og ÍST EN 12259 eða aðra staðla sem Húsnæðis- og mannvirkjastofnun viðurkennir.
 
-- Þokukerfi skal hanna í samræmi við leiðbeiningar sem Mannvirkjastofnun gefur út.
+- Þokukerfi skal hanna í samræmi við leiðbeiningar sem Húsnæðis- og mannvirkjastofnun gefur út.
 
-- Heimilt er að úðakerfi í íbúðum í notkunarflokkum 3 og í notkunarflokkum 5 og 6 séu gerð í samræmi við INSTA 900.
+- Í íbúðarhúsum skal nota hraðvirka úðastúta þegar hannað er samkvæmt ÍST EN 12845. Heimilt er að nota staðalinn ÍST EN 16925 við gerð vatnsúðakerfa í íbúðarhúsnæði í notkunarflokki 4, hótelherbergjum í notkunarflokki 4 og sjúkrarýmum í notkunarflokki 5 að því skilyrði uppfylltu að hótelherbergi og sjúkrarými séu sér brunahólf.
 
-- Slökkvikerfi í eldhúsháfa og slökkvikerfi sem nota aðrar gerðir slökkvimiðla skulu gerð í samræmi við leiðbeiningar Mannvirkjastofnunar.
+- Heimilt er að vatnsúðakerfi fyrir notkunarflokk 6 séu gerð í samræmi við ÍST EN 12845 eða í samræmi við ÍST EN 16925.
 
-- Byggingarfulltrúi getur óskað eftir staðfestingu frá Mannvirkjastofnun um áhættuflokk sjálfvirkra slökkvikerfa.
+- Slökkvikerfi í eldhúsháfa og slökkvikerfi sem nota aðrar gerðir slökkvimiðla skulu gerð í samræmi við leiðbeiningar Húsnæðis- og mannvirkjastofnunar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+- Byggingarfulltrúi getur óskað eftir staðfestingu frá Húsnæðis- og mannvirkjastofnun um áhættuflokk sjálfvirkra slökkvikerfa.
+
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.4.7. gr. Hurðalokari (pumpa).
 
@@ -3402,7 +3416,7 @@ Meginreglur: Setja skal hurðalokara í byggingar þar sem slíkt er nauðsynleg
 
 Viðmiðunarreglur: Á hurð sem er í mikilli notkun skal lokari vera í flokki C5 skv. ÍST EN 14600 en nota má flokk C2 eða betri á hurð sem yfirleitt stendur opin á hurðarsegli. Þar sem ekki er skilgreint hvaða flokk á að nota skal hönnuður velja viðkomandi flokk með tilliti til umferðar um hurð.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.4.8. gr. Sjálfvirk reyklosun.
 
@@ -3410,7 +3424,7 @@ Meginreglur: Markmið með sjálfvirkri reyklosun úr mannvirki er að losa út 
 
 Viðmiðunarreglur: Sjálfvirk reyklosun úr mannvirki skal hönnuð í samræmi við ÍST EN 12101. Í gluggalausum samkomusölum í notkunarflokki 2, sem eru stærri en 200 m², skal setja reyklosunarbúnað á þak eða upp fyrir þak. Samanlagt opnunarflatarmál skal vera a.m.k. 0,5% af gólffleti. Búnaðurinn skal vera sjálfvirkur og stjórnað af reykskynjara.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.4.9. gr. Reyktálmar.
 
@@ -3432,7 +3446,7 @@ Meginreglur: Eftirfarandi meginreglur gilda um neyðarlýsingu:
 
 - Neyðarlýsing skal vera nægjanleg þannig að rýming byggingar sé möguleg við straumrof.
 
-- Í byggingum í öllum notkunarflokkum, öðrum en flokki 3, skal vera neyðarlýsing. Í öllum stigahúsum yfir fjórar hæðir í notkunarflokki 3 og í öllum gluggalausum stigahúsum skal vera neyðarlýsing. Við tæknibúnað sem þarf að vinna við þegar straumrof verður skal vera fullnægjandi neyðarlýsing.
+- Í byggingum í öllum notkunarflokkum, öðrum en flokki 3, skal vera neyðarlýsing. Í öllum stigahúsum yfir fjórar hæðir í notkunarflokki 3 og í öllum gluggalausum stigahúsum og göngum skal vera neyðarlýsing. Við tæknibúnað sem þarf að vinna við þegar straumrof verður skal vera fullnægjandi neyðarlýsing.
 
 - Neyðarlýsing í byggingum skal að lágmarki lýsa í 60 mín eftir straumrof.
 
@@ -3442,13 +3456,13 @@ Meginreglur: Eftirfarandi meginreglur gilda um neyðarlýsingu:
 
 - Varastraumgjafar skulu vera vararafstöðvar, rafhlöður eða annar jafntryggur búnaður sem tekur sjálfvirkt við ef aðalstraumgjafi bilar.
 
-Viðmiðunarreglur: Raflagnir í neyðarlýsingu bygginga skulu varðar fyrir eldi í 30 mín. Raflagnir innan hvers EI 90 brunahólfs skulu vera óháðar raflögnum í öðrum EI 90 brunahólfum. Setja skal neyðarlýsingu fyrir utan útihurðir í flóttaleið nema þar sem farið er út á jafnsléttu og önnur lýsing gefur fullnægjandi birtu. Út- og neyðarlýsing skal vera í flóttaleiðum fjölbýlishúsa. Hönnun neyðarlýsingar skal vera í samræmi við ÍST EN 1838, ÍST EN 50171, ÍST EN 50172, ÍST 150 og ÍST EN 60598-2-22.
+Viðmiðunarreglur: Raflagnir í neyðarlýsingu bygginga skulu varðar fyrir eldi í 30 mín. Raflagnir innan hvers EI 90 brunahólfs skulu vera óháðar raflögnum í öðrum EI 90 brunahólfum. Setja skal neyðarlýsingu fyrir utan útihurðir í flóttaleið nema þar sem farið er út á jafnsléttu og önnur lýsing gefur fullnægjandi birtu. Hönnun neyðarlýsingar skal vera í samræmi við ÍST EN 1838, ÍST EN 50171, ÍST EN 50172, ÍST 150 og ÍST EN 60598-2-22.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.4.13. gr. Búnaður til að draga úr sprengiþrýstingi.
 
-Ef starfsemi í mannvirki eða hluta þess er slík að sérstök hætta er talin vera á sprengingu, t.d. af völdum gass eða vökva, skal mannvirkið þannig hannað og byggt að það hrynji ekki eða laskist verulega af völdum sprengingar. Á slíkum rýmum skulu vera sprengilúgur, gluggar, léttir útveggir eða þakhlutar sem láta undan við sprengingu.
+Meginreglur: Ef starfsemi í mannvirki eða hluta þess er slík að sérstök hætta er talin vera á sprengingu, t.d. af völdum gass eða vökva, skal mannvirkið þannig hannað og byggt að það hrynji ekki eða laskist verulega af völdum sprengingar. Á slíkum rýmum skulu vera sprengilúgur, gluggar, léttir útveggir eða þakhlutar sem láta undan við sprengingu.
 
 Búnaður til þrýstiminnkunar má ekki vera þannig staðsettur í mannvirki að hann stofni vegfarendum eða nálægum byggingum í hættu.
 
@@ -3456,7 +3470,9 @@ Gera skal grein fyrir sprengihættu og aðgerðum til að tryggja öryggi vegna 
 
 Við hönnun og gerð bygginga eða einstakra rýma þar sem fyrirhuguð starfsemi fellur undir reglugerðir Vinnueftirlits ríkisins, t.d. vegna ketilrýmis fyrir gufukatla, vélarýmis fyrir kæli- og frystivélar o.þ.h., skal tryggja að gerð rýmisins sé þannig að ákvæði reglugerðanna séu uppfyllt.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Viðmiðunarreglur: Um hönnun og greiningu á sprengifimu andrúmslofti fer eftir ákvæðum reglugerða um sprengifimt andrúmsloft á vinnustöðum og um búnað og verndarkerfi sem eru ætluð til notkunar í mögulega sprengifimu lofti. Taka skal mið af ÍST EN 60079 við slíka hönnun.
+
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5. KAFLI Rýming við eldsvoða.
 
@@ -3484,7 +3500,7 @@ Við ákvörðun flóttaleiða skal tekið tillit til krafna um algilda hönnun.
 
 Uppdráttur sem sýnir útgönguleiðir í mannvirkjum í notkunarflokki 3 og 4 þar sem seld er gisting skal vera festur á vegg við eða á inngangshurð í öllum gistirýmum ásamt upplýsingum um viðbrögð gesta við eldsvoða.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.3. gr. Aðgengi að flóttaleiðum.
 
@@ -3506,17 +3522,33 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um aðgengi að flótt
 
 - Svalir í flóttaleið á íbúðarhúsum í notkunarflokki 3 skulu vera a.m.k. 4,0 m² að stærð og ekki mjórri en 1,60 m.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-9.5.4. gr. Ein flóttaleið frá rými.
+9.5.4. gr. Ein flóttaleið frá notkunareiningu.
 
-Ef sérstökum erfiðleikum er háð að uppfylla kröfur 1. tölul. 1. mgr. 9.5.3. gr. um tvær flóttaleiðir frá rými, getur leyfisveitandi í undantekningartilvikum heimilað, að fenginni jákvæðri umsögn slökkviliðs, að ein flóttaleið sé frá rými eða notkunareiningu í notkunarflokki 1 og 2 þegar slíkt hefur ekki í för með sér sérstaka hættu og um er að ræða lítið rými sem ætlað er fyrir takmarkaðan fjölda fólks. Flóttaleiðin skal liggja beint út á öruggan stað undir beru lofti á jörðu niðri eða að gangi sem er sjálfstætt brunahólf og liggur í gagnstæðar áttir að tveimur óháðum útgöngum.
+Meginreglur: Heimilt er að ein flóttaleið sé frá íbúð eða notkunareiningu þegar slíkt hefur ekki í för með sér sérstaka hættu og um er að ræða lítið rými sem ætlað er fyrir takmarkaðan fjölda fólks. Flóttaleiðin skal liggja beint út á öruggan stað undir beru lofti á jörðu niðri eða að gangi sem er sjálfstætt brunahólf og liggur í gagnstæðar áttir að tveimur óháðum útgöngum.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um notkunareiningar með eina flóttaleið.
+
+- Í greinargerð brunahönnuðar skal sýna fram á að flóttaleið frá rýminu liggi að öruggum stað og að meginmarkmiðum sé náð.
+
+- Sjálfvirk brunaviðvörun skal vera samkvæmt 9.4.2. gr.
+
+- Rýmið skal vera sér brunahólf.
+
+- Hámarksgöngulengd skal mæld með veggjum og hornrétt á þá samkvæmt 1. tölul. 2. mgr. 9.5.6. gr. og gönguleiðir reiknast tvöfalt í samræmi við töflu 9.04. Með vatnsúðakerfi má lengja göngulengdir um 30% skv. 4. tölul. 2. mgr. 9.5.6. gr.
+
+- Innréttingar í rýminu skulu vera með þeim hætti að góð yfirsýn sé að útgangi og hindrunarlausri greiðfærri flóttaleið. Sé yfirsýn takmörkuð skal nota brunaviðvörun, neyðarlýsingu og merkingar sem mótvægi eins og þörf krefur.
+
+- Meta skal brunaálag og brunaáhættu í notkunareiningum. Sé það meira en almennt gerist skal nota vatnsúðakerfi sem mótvægi eins og þörf krefur.
+
+- Notkunareiningar í flokki 3, 5, og 6 skulu vera með vatnsúðakerfi.
+
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.5. gr. Björgunarop.
 
-Meginreglur: Björgunarop má nota sem aðra flóttaleið fyrir takmarkaðan fjölda fólks í mannvirkjum þar sem ekki er gerð krafa um algilda hönnun ef tryggt er að rýming geti átt sér stað innan ásættanlegs tíma. Björgunarop í byggingum eru auðopnanlegir gluggar eða hlerar sem nota má við flótta úr eldsvoða til öruggs svæðis og til að gera vart við sig. Björgunarop skulu haldast opin við rýmingu og þau skal vera hægt að opna án lykils eða annarra verkfæra. Á björgunaropum skal vera búnaður sem hindrar að lítil börn geti opnað þau meira en 89 mm. Þar sem flóttaleið liggur út á þak skulu gerðar viðunandi öryggisráðstafanir til skrikvarnar.
+Meginreglur: Björgunarop má nota sem aðra flóttaleið fyrir takmarkaðan fjölda fólks í mannvirkjum þar sem ekki er gerð krafa um algilda hönnun ef tryggt er að rýming geti átt sér stað innan ásættanlegs tíma. Björgunarop í byggingum eru auðopnanlegir gluggar eða hlerar sem nota má við flótta úr eldsvoða til öruggs svæðis og til að gera vart við sig. Björgunarop skulu haldast opin við rýmingu og þau skal vera hægt að opna án lykils eða annarra verkfæra. Á björgunaropum skal vera búnaður sem hindrar að yngri börn geti opnað þau meira en 89 mm. Þar sem flóttaleið liggur út á þak skulu gerðar viðunandi öryggisráðstafanir til skrikvarnar.
 
 Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um björgunarop:
 
@@ -3530,7 +3562,7 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um björgunarop:
 
 - Björgunarop skal vera á hvern tug svefnplássa í svefnskálum og eitt umfram það.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.6. gr. Göngulengd flóttaleiða.
 
@@ -3548,10 +3580,10 @@ Forsendur Dæmi Hámarks- göngulengd
 
 Mannvirki þar sem flóttaleiðir eru greiðfærar og yfirsýn góð, þar sem brunaálag er < 50 MJ/m² og eldhætta lítil. Mannvirki í notkunarflokki 1, s.s. steypueiningaframleiðsla og vélaverkstæði. 60 m
 
-Mannvirki þar sem fáir eru og sem hafa þekkingu á flóttaleiðum. Mannvirki í notkunarflokki 1, t.d. skrifstofur o.þ.h. rými, lager og almennur iðnaður. Bílgeymsluhús í notkunarflokki 1 og notkunarflokki 2 með úðakerfi. 45 m
+Mannvirki þar sem fáir eru og sem hafa þekkingu á flóttaleiðum. Mannvirki í notkunarflokki 1, t.d. skrifstofur o.þ.h. rými, lager og almennur iðnaður. Bílgeymsluhús í notkunarflokki 1 og notkunarflokki 2 með vatnsúðakerfi. 45 m
 
 Mannvirki þar sem fleiri en 50 manns eru og þar sem fólk þekkir ekki vel til aðstæðna eða þar sem hætta er á hraðri útbreiðslu elds. Mannvirki í notkunarflokki 1, t.d. tré- og plastiðnaður og lager í iðnaði.
-Mannvirki í notkunarflokki 2 s.s. verslanir, bílgeymsluhús án úðakerfis, veitingahús, skólar, sýningahús og hliðstæðar byggingar opnar almenningi.
+Mannvirki í notkunarflokki 2 s.s. verslanir, bílgeymsluhús án vatnsúðakerfis, veitingahús, skólar, sýningahús og hliðstæðar byggingar opnar almenningi.
 Mannvirki í notkunarflokki 4, 5 og 6. 30 m
 
 Íbúðir í notkunarflokki 3. Í allt að fjögurra hæða húsum með einu stigahúsi. Fjarlægð frá íbúðardyrum að stigahúsdyrum í svalagangshúsum með opnum svalagangi þar sem hæð upp að efri brún svalahandriðs frá jörðu er mest 10,8 m enda sé hægt að reisa stiga slökkviliðs við enda svalagangsins fjærst stigahúsinu. 25 m
@@ -3563,7 +3595,7 @@ Vínveitingahús þar sem hætta er á þvögumyndun. 15 m
 
 - Þar sem flóttaleið í mannvirki er einungis í eina átt skal hún ekki vera lengri en fram kemur í töflu 9.05.
 
-Tafla 9.05 Hámarksgöngulengd þar sem flóttaleið er í eina átt.
+Tafla 9.05 Hámarksgöngulengd í göngum þar sem flóttaleið er í eina átt.
 
 Notkunarflokkur Hámarksgöngulengd þar sem flóttaleið er í eina átt
 
@@ -3575,7 +3607,7 @@ Notkunarflokkur Hámarksgöngulengd þar sem flóttaleið er í eina átt
 
 - Þar sem göngulengdir flóttaleiða í töflu 9.04 og 9.05 ákvarðast af brunahættu má í brunahönnun auka lengdir þeirra um 30% ef vatnsúðakerfi er til staðar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.7. gr. Fólksfjöldi.
 
@@ -3583,7 +3615,7 @@ Meginreglur: Hönnun flóttaleiða í byggingum skal miðuð við mesta fjölda 
 
 Viðmiðunarreglur: Reikna skal með að 1% þeirra sem eru í rýminu séu hreyfihamlaðir, þó aldrei færri en einn maður.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.8. gr. Gerð flóttaleiða.
 
@@ -3595,15 +3627,15 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um gerð flóttaleiða
 
 - Til að tryggja sem jafnasta dreifingu flóttaleiða frá rými skal miða við að ein flóttaleið á hverju svæði geti lokast og má þá reikna með að flutningsgeta annarra flóttaleiða sé 200 manns á hvern 1,0 m í breidd flóttaleiðar.
 
-- Gangur í flóttaleið skal vera sjálfstætt brunahólf EI 60 og ef hann er lengri en 50 m skal skipta honum með a.m.k. E 30-CSm hurðum. Frá þeim stað þar sem tvær eða fleiri flóttaleiðir sameinast skal flóttaleiðin í framhaldi af því anna öllum fjöldanum. Breidd stiga í flóttaleið, þar sem aðeins þarf að rýma eina hæð í einu og hver hæð er sérstakt brunahólf, skal miðuð við þá hæð þar sem mesti fjöldinn er. Þar sem rýma þarf fleiri en eina hæð samtímis skal stigabreiddin miðast við mesta fjölda sem þá þarf að nota hann. Ekki þarf að reikna með rýmingu á meira en þremur hæðum samtímis. Hringstiga má ekki nota í flóttaleið sem er ætluð fyrir fleiri en 50 manns né fyrir meira en fjórar hæðir og ekki fyrir samkomusali í notkunarflokki 2 né fyrir byggingar í notkunarflokkum 5 og 6. Frá byggingum í notkunarflokki 2 skulu flóttaleiðir liggja í gegnum ganga eða stigahús eða beint út.
+- Gangur í flóttaleið skal vera sjálfstætt brunahólf EI 60 og ef hann er lengri en 50 m skal skipta honum með a.m.k. E 30-CS200 hurðum. Frá þeim stað þar sem tvær eða fleiri flóttaleiðir sameinast skal flóttaleiðin í framhaldi af því anna öllum fjöldanum. Breidd stiga í flóttaleið, þar sem aðeins þarf að rýma eina hæð í einu og hver hæð er sérstakt brunahólf, skal miðuð við þá hæð þar sem mesti fjöldinn er. Þar sem rýma þarf fleiri en eina hæð samtímis skal stigabreiddin miðast við mesta fjölda sem þá þarf að nota hann. Ekki þarf að reikna með rýmingu á meira en þremur hæðum samtímis. Hringstiga má ekki nota í flóttaleið sem er ætluð fyrir fleiri en 50 manns né fyrir meira en fjórar hæðir og ekki fyrir samkomusali í notkunarflokki 2 né fyrir byggingar í notkunarflokkum 5 og 6. Frá byggingum í notkunarflokki 2 skulu flóttaleiðir liggja í gegnum ganga eða stigahús eða beint út.
 
 - Brunahólf sem reiknað er fyrir fleiri en 600 manns skal hafa minnst þrjá útganga og fjóra ef brunahólfið er reiknað fyrir fleiri en 1.000 manns. Lágmarksbreidd flóttaleiðar (hurðar) frá rými með meira en 300 manns skal vera 1,2 m.
 
-- Stigahús í flóttaleið skal vera með hurð sem opnast beint út undir bert loft eða inn í anddyri sem er brunahólf EI 60 með hurðum minnst E 30-CSm.
+- Stigahús í flóttaleið skal vera með hurð sem opnast beint út undir bert loft eða inn í anddyri sem er brunahólf EI 60 með hurðum minnst E 30-CS200.
 
 - Í kvikmyndasölum, leikhúsum og fyrirlestrasölum í notkunarflokki 2, og öðrum þeim sölum sem eru notaðir sem slíkir, skulu stólar vera festir við gólf. Fjarlægð milli stólaraða, mæld milli sætisbaka, skal vera minnst 0,80 m séu stólarnir búnir veltisetum, en 1,00 m séu setur fastar. Breidd einstakra sæta skal vera a.m.k. 0,50 m. Stólar skulu þannig festir að rýming sé greiðfær og þeir valdi ekki hættu við rýmingu. Ekki mega vera fleiri en 12 stólar í samfelldri röð að gönguleið og stólaraðir ekki fleiri en 20. Lágmarksbreidd gönguleiðar þvert á raðir skal vera 1,30 m, og einnig meðfram röðum, ef stólar eru festir í gólf, en 2,00 m, ef þeir eru spenntir saman. Í stórum byggingum skal við útreikning breiddar gönguleiðar miða við a.m.k. 0,01 m fyrir hvern mann sem um hana skal fara til að komast að útgöngudyrum salar. Í stúkum með allt að 10 stólum mega stólar vera lausir.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.9. gr. Dyr í flóttaleið.
 
@@ -3611,7 +3643,7 @@ Meginreglur: Eftirfarandi meginreglur gilda um dyr í flóttaleið:
 
 - Dyr í flóttaleið bygginga skulu vera vel merktar og sýnilegar. Þær skulu opnast í flóttaátt og skal vera auðvelt að opna þær án tafar og án þess að nota lykil eða sérstök verkfæri.
 
-- Í rýmum bygginga þar sem ekki er hætta á þvögumyndun, fjöldi er undir 30 manns og allir eru kunnugir umhverfinu, má nota hurðir sem opnast á móti flóttaátt í flóttaleiðir eða láréttar handvirkar rennihurðir. Þar sem aðgangsstýring eða raflæsing er á dyrum og þar sem opnunarbúnaður er á dyrum fyrir hreyfihamlaða skal sá búnaður einnig vera virkur við eldsvoða og straumleysi. Þess skal gætt að opnar hurðir þrengi ekki flóttaleið og hindri þannig rýmingu.
+- Í rýmum bygginga þar sem ekki er hætta á þvögumyndun og allir eru kunnugir umhverfinu, má nota hurðir sem opnast á móti flóttaátt í flóttaleiðir eða láréttar handvirkar rennihurðir. Þar sem aðgangsstýring eða raflæsing er á dyrum og þar sem opnunarbúnaður er á dyrum fyrir hreyfihamlaða skal sá búnaður einnig vera virkur við eldsvoða og straumleysi. Þess skal gætt að opnar hurðir þrengi ekki flóttaleið og hindri þannig rýmingu.
 
 - Ekki er heimilt að hafa í flóttaleiðum læstar hurðir sem eingöngu eru opnanlegar með boði frá sjálfvirku brunaviðvörunarkerfi.
 
@@ -3620,6 +3652,8 @@ Meginreglur: Eftirfarandi meginreglur gilda um dyr í flóttaleið:
 - Byggingar fyrir dýr og aðrar sambærilegar byggingar skulu þannig gerðar að auðvelt sé að koma dýrum út ef eldur verður laus.
 
 Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um dyr í flóttaleið:
+
+- Í rýmum þar sem fólksfjöldi er 30 manns eða færri er almennt ekki hætta á þvögumyndun.
 
 - Hurðir í flóttaleið skulu vera hliðarhengdar.
 
@@ -3635,7 +3669,7 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um dyr í flóttaleið
 
 - Hindrunarlaus umferðarbreidd dyra í mannvirkjum fyrir dýr skal vera 0,87 m en 1,2 m fyrir stórgripi og skulu minnst tvennar dyr vera á hverju húsi.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.10. gr. Öruggt svæði fyrir hreyfihamlaða.
 
@@ -3643,7 +3677,7 @@ Meginreglur: Í byggingum sem hannaðar eru á grundvelli algildrar hönnunar sk
 
 Viðmiðunarreglur: Reikna skal með að 1% gesta í byggingum í notkunarflokki 2 þurfi að nýta öruggt svæði og skulu þau rúma þann fjölda. Opnunarkraftur á handfangi hurðar að öruggu svæði má ekki vera yfir 25 N.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.5.11. gr. Leiðamerkingar á flóttaleiðum.
 
@@ -3661,7 +3695,7 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um leiðamerkingar á 
 
 - Í leikhúsum og kvikmyndahúsum í notkunarflokki 2 má dimma merki á meðan á sýningu stendur, þó þannig að ljómi sé ekki minni en 2 cd/m² á skiltinu þar sem hún er minnst. Stærð merkja miðast við þá fjarlægð sem þau þurfa að sjást í. Taka skal tillit til aðstæðna við ákvörðun á stærð merkinga. Stigaþrep skulu eftir aðstæðum búin leiðarlýsingu.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um ákvæði þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um ákvæði þessarar greinar.
 
 9.6. KAFLI Varnir gegn útbreiðslu elds og reyks.
 
@@ -3677,19 +3711,19 @@ Hitakerfi í mannvirkjum skal þannig hannað að það valdi ekki hættu á spr
 
 Meginreglur: Kyndiklefar í mannvirkjum skulu þannig byggðir og staðsettir að þeir valdi ekki hættu á íkviknun og rýming frá klefunum sé örugg. Tryggja skal næga loftræsingu og að ekki sé eld-, sprengi- eða eitrunarhætta í kyndiklefum. Tryggja skal fullnægjandi aðkomu til viðgerða og hreinsunar. Við kyndiklefa skal vera handslökkvitæki af viðurkenndri gerð. Kyndiklefi skal aðgengilegur utan frá.
 
-Viðmiðunarreglur: Hitakatlar skulu vera í sérstökum kyndiklefa minnst EI 60 með klæðningum í flokki 1. Í öðrum húsum en sérbýlishúsum þar sem innangengt er í kyndiklefa skulu hurðir vera EI2 60-CSm A2-s1,d0 og opnast inn í klefann. Á klefanum skulu þá einnig vera útidyr sem opnast út. Kyndiklefar skulu vera við útvegg með opnanlegum glugga og ólokanlegri útiloftrist til þess að tryggja nægilegt ferskt loftstreymi vegna hitamyndunar og bruna í kynditæki. Þar skal vera niðurfall og skolkrani.
+Viðmiðunarreglur: Hitakatlar skulu vera í sérstökum kyndiklefa minnst EI 60 með klæðningum í flokki 1. Í öðrum húsum en sérbýlishúsum þar sem innangengt er í kyndiklefa skulu hurðir vera EI2 60-CS200 A2-s1,d0 og opnast inn í klefann. Á klefanum skulu þá einnig vera útidyr sem opnast út. Kyndiklefar skulu vera við útvegg með opnanlegum glugga og ólokanlegri útiloftrist til þess að tryggja nægilegt ferskt loftstreymi vegna hitamyndunar og bruna í kynditæki. Þar skal vera niðurfall og skolkrani.
 
 9.6.4. gr. Olíugeymar og olíuskiljur.
 
 Olíugeymar skulu vera úr endingargóðum efnum og þannig frágengnir að ekki sé hætta á slysum eða olíumengun. Olíugeyma skal staðsetja þannig að ekki sé hætta á að eldur geti borist í þá frá mannvirkjum eða vegna starfsemi eða geymslu brennanlegra efna á lóð. Á milli olíugeymis og kynditækis skal vera öryggisloki sem lokar fyrir olíurennsli við eldsvoða eða óheft rennsli. Olíuskiljur skulu staðsettar þannig að eldur geti ekki borist í þær frá mannvirkjum eða starfsemi á lóð og að útloftun frá þeim valdi ekki hættu.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um frágang og staðsetningu olíugeyma og olíuskilja að höfðu samráði við Umhverfisstofnun.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um frágang og staðsetningu olíugeyma og olíuskilja að höfðu samráði við Umhverfisstofnun.
 
 9.6.5. gr. Eldstæði.
 
 Opin og lokuð föst eldstæði í mannvirkjum fyrir fast eldsneyti, fljótandi eða á gasformi og allur búnaður þeim tengdur skal þannig gerður og frágenginn að hægt sé að kynda með honum á öruggan hátt og að notkun hans, hreinsun og viðhald hafi ekki í för með sér eld-, sprengi- eða eitrunarhættu, né heilsuspillandi áhrif vegna reyks. Eftir föngum skal hitaeinangra þá fleti á eldstæðum sem ætla má að hætta geti stafað af ef þeir eru snertir. Öll eldstæði skal tengja við reykháf. Eldstæðum skal tryggt nægjanlegt aðstreymi fersks lofts vegna bruna.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.6. gr. Reykháfar.
 
@@ -3697,7 +3731,7 @@ Meginreglur: Reykháfar bygginga skulu vera úr óbrennanlegum efnum, vörðum g
 
 Viðmiðunarreglur: Óaðgengilegir reykháfar skulu þannig gerðir að yfirborðshiti á úthlið þeirra eða brennanlegra byggingarefna verði ekki hærri en 80°C. Aðgengilega og snertanlega reykháfa skal hitaeinangra til varnar húðbruna þannig að hitastig verði ekki hærra en 60°C. Allir reykháfar skulu búnir stillanlegu súgspjaldi og sótlúgu. Reykháfar skulu gerðir í samræmi við ÍST EN 1443, ÍST EN 15287-1 eða ÍST EN 15287-2. Þversnið reykops skal ákvarða eftir ÍST EN 13384-1, 13384-2 og 13384-3
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um reykháfa og hreinsun þeirra.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um reykháfa og hreinsun þeirra.
 
 9.6.7. gr. Sorpgeymslur.
 
@@ -3741,15 +3775,17 @@ Viðmiðunarreglur: Gólfefni skal vera í flokki Dfl-s1. Gólfefni í stigahús
 
 9.6.10. gr. Brunaeiginleikar einangrunar.
 
-Meginreglur: Röraeinangrun í byggingum skal ekki auka brunahættu umfram aðrar klæðningar í rýminu. Einangrunarefni húsa og tæknibúnaðar skal vera óbrennanlegt nema í eftirtöldum rýmum eða með eftirfarandi undantekningum:
+Meginreglur: Einangrunarefni húsa og tæknibúnaðar skal vera óbrennanlegt nema í eftirtöldum rýmum eða með eftirfarandi undantekningum:
 
 - Undir steyptum gólfplötum á fyllingu.
 
 - Í útveggjum á undirlagi úr steinsteypu eða öðru jafngóðu óbrennanlegu efni þar sem einangrunin er klædd af með klæðningu í flokki 1 sem liggur þétt að einangruninni. Ekkert holrúm má vera í slíkum vegg.
 
-- Nota má stálklæddar húseiningar sem uppfylla ákvæði ÍST EN 14509 með brennanlegri einangrun í þök og veggi einnar hæðar húsa í notkunarflokkum 1 og 2 þar sem rökstutt er að slíkt sé talið hættulítið. Slíkar einingar skulu uppfylla að lágmarki flokk C-s2,d0 og mega ekki vera með einangrun sem bráðnar við hita.
+- Nota má stálklæddar húseiningar sem uppfylla ákvæði ÍST EN 14509 með brennanlegri einangrun í þök og veggi í allt að tveggja hæða hús í notkunarflokkum 1 og 2 þar sem rökstutt er að slíkt sé talið hættulítið. Slíkar einingar skulu uppfylla að lágmarki flokk C-s2,d0 og mega ekki vera með einangrun sem bráðnar við hita.
 
 - Nota má brennanlega einangrun ofan á steypta þakplötu utanhúss enda komi þakklæðning í flokki B(roof) (t2) ofan á einangrunina. Brennanlega einangrun má ekki nota í léttbyggð þök eða veggi eða óvarða ofan á steypta loftplötu að þakrými.
+
+- Röraeinangrun í byggingum skal ekki auka brunahættu í mannvirkjum, sbr. 9.1.1. gr. um meginmarkmið 9. hluta. Þar sem ekki verður við komið að nota óbrennanlega einangrun skal miða við viðmiðunarreglur eða greiningu á áhættu í brunahönnun.
 
 Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunaeiginleika einangrunar:
 
@@ -3763,7 +3799,7 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunaeiginleika ein
 
 - Röraeinangrun sem nær ekki flokki DL-s2,d0 má ekki nota óvarða í byggingum og skal hún varin með klæðningu í flokki 1 eða 2 eftir aðstæðum.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.11. gr. Brunahólfun.
 
@@ -3781,9 +3817,9 @@ Hæð bygginga Brunamótstaða eftir brunaálagi (MJ/m²)
 
 Ein til tvær hæðir EI 90 EI 90 EI 120
 
-Í byggingum með sjálfvirku úðakerfi má í brunahönnun lækka brunahólfun um einn flokk.
+Í byggingum með sjálfvirku vatnsúðakerfi má í brunahönnun lækka brunahólfun um einn flokk.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.12. gr. Brunahólfun stærri bygginga.
 
@@ -3807,19 +3843,15 @@ Brunahönnun og áhættugreining Ekkert hámark Ekkert hámark
 
 Meginreglur: Hurðir og hlerar í brunahólfandi skilum bygginga skulu þannig útfærðir að þeir auki ekki líkur á útbreiðslu elds og reyks. Taka skal tillit til öryggis fólks og dýra við ákvörðun á kröfum til brunahólfandi skila. Sjálflokandi hurðum bygginga má halda í opinni stöðu með segulgripum ef þau eru tengd sjálfvirku eða sjálfstæðu brunaviðvörunarkerfi með reykskynjurum. Lyftur skulu þannig hannaðar og frá þeim gengið að þær rýri hvorki brunahólfun byggingar né stuðli að útbreiðslu elds og reyks við bruna.
 
-Viðmiðunarreglur: Brunamótstaða brunahólfandi hurða, hlera og glugga í byggingum skal vera sú sama og byggingarhlutans sem þeir eru í. Taka má tillit til brunaálags t.d. vegna brunahólfunar að göngum og rýmum með lágu brunaálagi með tækniskiptum eða rökstuðningi í brunahönnun. Í byggingum með úðakerfi eða þar sem brunaálag er lægra en 200 MJ/m² má nota hurðir og hlera með minni brunamótstöðu og án einangrunar en brunamótstaðan skal þó ekki lækka um meira en 30 mínútur og aldrei vera minni en E 30-Sm. Hurðir að stigahúsum bygginga skulu vera reykþéttar í flokki Sm. Hurðir í og sem liggja að flóttaleiðum skulu vera sjálflokandi nema hurðir sem almennt eru læstar, s.s. að tækjaklefum og vélarrými lyftu.
+Viðmiðunarreglur: Brunamótstaða brunahólfandi hurða, hlera og glugga í byggingum skal vera sú sama og byggingarhlutans sem þeir eru í. Taka má tillit til brunaálags t.d. vegna brunahólfunar að göngum og rýmum með lágu brunaálagi með tækniskiptum eða rökstuðningi í brunahönnun. Í byggingum með vatnsúðakerfi eða þar sem brunaálag er lægra en 200 MJ/m² má nota hurðir og hlera með minni brunamótstöðu og án einangrunar en brunamótstaðan skal þó ekki lækka um meira en 30 mínútur og aldrei vera minni en E 30-S200. Hurðir að stigahúsum bygginga skulu vera reykþéttar í flokki S200. Hurðir í og sem liggja að flóttaleiðum skulu vera sjálflokandi nema hurðir sem almennt eru læstar, s.s. að tækjaklefum og vélarrými lyftu.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.14. gr. Brunavarnir í loftræsikerfum.
 
 Meginreglur: Eftirfarandi meginreglur gilda um brunavarnir í loftræsikerfum:
 
 - Loftræsikerfi skal þannig hannað og frá því gengið að það rýri hvorki brunahólfun byggingar né stuðli að útbreiðslu elds og reyks við bruna.
-
-- Í loftrásum skal vera óbrennanlegt efni, A2-s1,d0. Sú krafa gildir ekki fyrir loftsíur, reimar, raflagnir o.þ.h.
-
-- Loftrásir, ætlaðar til að flytja eim frá veitingastöðum eða öðrum byggingum með starfsemi þar sem steiking matvæla eða sambærileg matseld fer fram, skulu vera með heilsoðnum samsetningum og ganga órofnar út. Þær skulu vera EI 30 B-s1,d0 og þannig gerðar að auðvelt sé að hreinsa þær. Þær skulu hafa viðeigandi eldvarnarbúnað og fitugildrur.
 
 - Loftblásarar sem eru hluti brunavarna mannvirkja skulu þola þann hita sem þeir verða fyrir á brunatímanum.
 
@@ -3831,15 +3863,25 @@ Meginreglur: Eftirfarandi meginreglur gilda um brunavarnir í loftræsikerfum:
 
 Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunavarnir í loftræsikerfum:
 
-- Heimilt er að beita þeim ákvæðum staðalsins DS 428 eða annarra staðla sem Mannvirkjastofnun samþykkir og samrýmast meginreglum þessarar greinar. Í einbýlishúsum mega stokkar í útsogum vera í flokki E nema útsog frá eldhúsum sem skal vera EI 30 A2-s1,d0.
+- Heimilt er að beita þeim ákvæðum staðalsins DS 428 eða annarra staðla sem Húsnæðis- og mannvirkjastofnun samþykkir og samrýmast meginreglum þessarar greinar.
+
+- Í loftrásum skal vera óbrennanlegt efni, A2-s1,d0. Sú krafa gildir ekki fyrir eftirfarandi liði:
+
+- loftsíur, reimar, taudreifara, raflagnir o.þ.h.,
+
+- innsteyptar loftrásir úr plastefnum sem uppfylla brunaflokk B2, enda liggja loftrásirnar innan sama brunahólfs og sýnt fram á að slíkt valdi ekki aukinni eldhættu,
+
+- stokkar í útsogum sérbýlishúsa mega vera í flokki E nema útsog frá eldhúsum sem skal vera EI 30 A2-s1,d0.
+
+- Loftrásir, ætlaðar til að flytja eim frá veitingastöðum eða öðrum byggingum með starfsemi þar sem steiking matvæla eða sambærileg matseld fer fram, skulu vera með brunatæknilega viðurkenndum samsetningum og ganga órofnar út. Þær skulu vera EI 30 B-s1,d0 og þannig gerðar að auðvelt sé að hreinsa þær. Þær skulu hafa viðeigandi eldvarnarbúnað og fitugildrur.
 
 - Innan lagnastokks skal loftræsistokkur einangraður EI 30 frá brennanlegum rörum og rafköplum.
 
-- Loftræsiherbergi í byggingum skal vera brunahólf EI 60 með EI2 30-Sm hurðum.
+- Loftræsiherbergi í byggingum skal vera brunahólf EI 60 með EI2 30-S200 hurðum.
 
 - Fyrir notkunarflokka 3, 4, 5 og 6 sem og flóttaleiðir og örugg svæði skal miða við að reykur sé mest 1% af rúmmáli þess rýmis sem reykurinn breiðist út til. Fyrir notkunarflokka 1 og 2 skal miða við að reykur sé mest 5% af rúmmáli þess rýmis sem reykurinn breiðist út til.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.15. gr. Þakrými.
 
@@ -3859,7 +3901,7 @@ Meginreglur: Eftirfarandi meginreglur gilda um brunavarnir vegna svalaskýla:
 
 - Þar sem sett er upp svalaskýli má það ekki rýra gildi svalanna sem flóttaleiðar eða rýra brunahólfun byggingar. Brunahólfandi skil milli tveggja svalaskýla skulu vera með þeim hætti að brunahólfun sé ekki skert.
 
-- Þegar svölum er lokað með einföldum glerskífum sem unnt er að opna að lágmarki 85% á einfaldan hátt er ekki krafist sérstakra ráðstafana vegna eldvarna enda sé búnaðurinn samþykktur af Mannvirkjastofnun.
+- Þegar svölum er lokað með einföldum glerskífum sem unnt er að opna að lágmarki 85% á einfaldan hátt er ekki krafist sérstakra ráðstafana vegna eldvarna enda sé búnaðurinn samþykktur af Húsnæðis- og mannvirkjastofnun.
 
 - Í opnanlega glugga á svalaskýli með föstum byggingarhluta skal nota hert öryggisgler (perlugler).
 
@@ -3867,15 +3909,15 @@ Meginreglur: Eftirfarandi meginreglur gilda um brunavarnir vegna svalaskýla:
 
 Viðmiðunarreglur: Þegar svölum er lokað með föstum byggingarhluta með opnanlegum gluggum gilda eftirfarandi viðmiðunarreglur:
 
-- Í fjölbýlishúsi þar sem setja á svalaskýli skulu hurðir íbúða að stigahúsi vera EI2 30-CSm, eða EI2 60-CSm þar sem þess er krafist og að kjallara.
+- Í fjölbýlishúsi þar sem setja á svalaskýli skulu hurðir íbúða að stigahúsi vera EI2 30-CS200, eða EI2 60-CS200 þar sem þess er krafist og að kjallara.
 
 - Milli svalaskýlis og íbúðar skal vera reykþéttur byggingarhluti (útveggur) og er óheimilt að fjarlægja hann eða opna á annan hátt á milli íbúðar og svalaskýlis.
 
-- Opnanlegir gluggar á svalaskýlum skulu vera rennigluggar eða hliðarhengdir gluggar og skal stærð þeirra vera ákvörðuð þannig að svalaskýlið rýri ekki gildi svalanna sem flóttaleiðar úr bruna. Samanlögð stærð opnanlegu glugganna skal að lágmarki vera 2,0 m² og minnsta kantmál ops 1,0 m. Hæð upp í neðri brún ops skal uppfylla ákvæði um hæð handriða á veggsvölum. Opnunarbúnaður skal vera samþykktur af Mannvirkjastofnun.
+- Opnanlegir gluggar á svalaskýlum skulu vera rennigluggar eða hliðarhengdir gluggar og skal stærð þeirra vera ákvörðuð þannig að svalaskýlið rýri ekki gildi svalanna sem flóttaleiðar úr bruna. Samanlögð stærð opnanlegu glugganna skal að lágmarki vera 2,0 m² og minnsta kantmál ops 1,0 m. Hæð upp í neðri brún ops skal uppfylla ákvæði um hæð handriða á veggsvölum. Opnunarbúnaður skal vera samþykktur af Húsnæðis- og mannvirkjastofnun.
 
 - Breytingum sem gera þarf á byggingu vegna brunavarna skal vera lokið áður en hafist er handa við byggingu svalaskýlis.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.18. gr. Sérákvæði um brunavarnir í notkunarflokki 1.
 
@@ -3883,15 +3925,15 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í not
 
 - Stærð brunahólfa í skrifstofuhúsnæði má ekki vera meiri en 500 m² sé hús meira en ein hæð, en 1.000 m² í einnar hæðar húsi. Sé sett upp sjálfvirkt brunaviðvörunarkerfi má tvöfalda hámarksstærðir rýma.
 
-- Kjallara í mannvirkjum í notkunarflokki 1 skal aðskilja frá efri hæðum með REI 60 byggingarhlutum og EI 60-CSm hurðum.
+- Kjallara í mannvirkjum í notkunarflokki 1 skal aðskilja frá efri hæðum með REI 60 byggingarhlutum og EI2 60-CS200 hurðum.
 
-- Í mannvirkjum sem eru fjórar hæðir eða lægri í notkunarflokki 1, öðrum en skólum, er heimilt að hafa dyr beint úr stigahúsi 1 inn í skrifstofur. Hurðir skulu vera EI2 30-CSm en EI2 60-CSm að kjallara og þakrými.
+- Í mannvirkjum sem eru fjórar hæðir eða lægri í notkunarflokki 1, öðrum en skólum, er heimilt að hafa dyr beint úr stigahúsi 1 inn í skrifstofur. Hurðir skulu vera EI2 30-CS200 en EI2 60-CS200 að kjallara og þakrými.
 
-- Bílgeymslur skulu vera sjálfstæð brunahólf EI 90. Tengsl milli bílgeymslu og annarra hluta byggingar skal vera um brunastúku. Hurð bílgeymslumegin skal vera EI2 60-CSm, A2-s1,d0 en EI2 30-CSm að öðru brunahólfi.
+- Bílgeymslur skulu vera sjálfstæð brunahólf EI 90. Tengsl milli bílgeymslu og flóttaleiða skal vera um brunastúku. Hurð bílgeymslumegin skal vera EI2 60-CS200, A2-s1,d0 en EI2 30-CS200 að öðru brunahólfi.
 
-- Ganga má í lyftu úr bílgeymslu ef hurð á lyftuhúsi er EI2 60-CSm og EI2 30-CSm á öðrum hæðum. Annars skal aðgengi að lyftu úr bílgeymslunni vera um brunastúku.
+- Ganga má í lyftu úr bílgeymslu ef hurð á lyftuhúsi er EI2 60-CS200 og EI2 30-CS200 á öðrum hæðum. Annars skal aðgengi að lyftu úr bílgeymslunni vera um brunastúku.
 
-- Bílgeymsla með gólf undir yfirborði jarðar, en loft við eða yfir yfirborði jarðar, sem ekki er búin sjálfvirku úðakerfi, sbr. töflu 9.03, skal búin reyklosun samkvæmt öðrum hvorum eftirtalinna stafliða ef gólfflötur er stærri en 600 m² en 2.000 m² sé gólf ofanjarðar, en gólf má telja ofanjarðar ef a.m.k. tvær hliðar eða hálft ummálið (á neðstu hæð) er alveg upp úr jörð:
+- Bílgeymsla með gólf undir yfirborði jarðar, en loft við eða yfir yfirborði jarðar, sem ekki er búin sjálfvirku vatnsúðakerfi, sbr. töflu 9.03, skal búin reyklosun samkvæmt öðrum hvorum eftirtalinna stafliða ef gólfflötur er stærri en 600 m² en 2.000 m² sé gólf ofanjarðar, en gólf má telja ofanjarðar ef a.m.k. tvær hliðar eða hálft ummálið (á neðstu hæð) er alveg upp úr jörð:
 
 - Í lofti eða uppi við loft skulu vera op út undir bert loft, samanlagt a.m.k. 5% af gólffleti, til reyklosunar. Opin skulu dreifast jafnt og ekki má vera hægt að loka þeim. Enginn staður í bílgeymslunni má vera fjær opi en 12 m, mælt lárétt frá opi.
 
@@ -3899,21 +3941,21 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í not
 
 - Byggingar fyrir dýr skulu vera sérstakt brunahólf EI 60 með EI2 30-CS hurð að öðrum rýmum. Sé brunahólf stærra en 200 m² skal það aðskilið frá hlöðu, vélageymslu og verkstæði með eldvarnarvegg REI 120-M. Hurð skal vera EI2 60-C. Í súgþurrkunarklefa má aðeins vera blásari og það sem honum fylgir. Loftstokk frá blásara í hlöðu skal vera hægt að loka með hlera E 60 þannig að hægt sé að fyrirbyggja að eldur í hlöðunni fái loft frá honum. Þar sem tækjabúnaði, s.s. sjálfvirkum mjaltatækjum og gjafabúnaði, er komið fyrir í byggingum fyrir dýr án brunahólfunar skal gera sérstaklega grein fyrir brunavörnum vegna þeirra.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.19. gr. Sérákvæði um brunavarnir í notkunarflokki 2.
 
 Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í notkunarflokki 2:
 
-- Leiksvið sem er stærra en 100 m² skal vera hægt að skilja frá áhorfendasal með stáltjaldi sem renna má niður á stuttum tíma. Tjaldið skal varið með úðakerfi.
+- Leiksvið sem er stærra en 100 m² skal vera hægt að skilja frá áhorfendasal með stáltjaldi sem renna má niður á stuttum tíma. Tjaldið skal varið með vatnsúðakerfi.
 
 - Leiksvið skal hafa reyklosunarbúnað á þaki eða uppi við þak. Opnunarflatarmál skal vera a.m.k. 10% af gólffleti. Reykræsilúgum skal vera hægt að stjórna frá leiksviðsgólfi og frá aðkomu slökkviliðs.
 
 - Leiksvið sem er með sjálfvirkt vatnsúðakerfi í lofti þarf ekki að vera sérstakt brunahólf.
 
-- Samkomusalur skal vera sjálfstætt brunahólf EI 60 skilið með EI2 30-CSm hurðum frá öðrum rýmum. Þegar leyft er að hafa opið á milli salar og eldhúss skulu brunavarnir auknar í eldhúsinu, s.s. með því að setja sjálfvirkt slökkvikerfi í eldunaraðstöðu.
+- Samkomusalur skal vera sjálfstætt brunahólf EI 60 skilið með EI2 30-CS200 hurðum frá öðrum rýmum. Þegar leyft er að hafa opið á milli salar og eldhúss skulu brunavarnir auknar í eldhúsinu, s.s. með því að setja sjálfvirkt slökkvikerfi í eldunaraðstöðu.
 
-- Samkomusalur í einnar hæðar húsi má vera stærri en 1.500 m² ef salurinn afmarkast á tvo eða fleiri vegu af útveggjum og er skilinn frá öðrum hlutum hússins með hurðum EI2 30-CSm.
+- Samkomusalur í einnar hæðar húsi má vera stærri en 1.500 m² ef salurinn afmarkast á tvo eða fleiri vegu af útveggjum og er skilinn frá öðrum hlutum hússins með hurðum EI2 30-CS200.
 
 - Ef verslunarhús er meira en ein hæð þá má hvert EI 90 brunahólf ekki vera stærra en 1.000 m², en 2.000 m² í einnar hæðar húsi. Ekki má vera opið á milli fleiri en þriggja hæða í verslunarhúsi, að kjallara meðtöldum.
 
@@ -3925,15 +3967,15 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í not
 
 - Ákvæði 4.-6. tölul. 1. mgr. 9.6.18. gr. gilda einnig um bílgeymslur í notkunarflokki 2.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.20. gr. Sérákvæði um brunavarnir í notkunarflokki 3.
 
 Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í notkunarflokki 3:
 
-- Hurð á milli íbúðar og bílskúrs skal vera EI2 60-CSm. Heimilt er að slík hurð sé EI2 30-CSm ef dyrnar opnast inn í millirými, svo sem geymslu, þvottahús eða anddyri sem hefur hurð að íbúð.
+- Hurð á milli íbúðar og bílskúrs skal vera EI2 60-CS200. Heimilt er að slík hurð sé EI2 30-CS200 ef dyrnar opnast inn í millirými, svo sem geymslu, þvottahús eða anddyri sem hefur hurð að íbúð.
 
-- Í byggingum sem eru fjórar hæðir er heimilt að hafa dyr beint úr stigahúsi 1 inn í íbúðir. Hurðir skulu vera EI2 30-CSm en EI2 60-CSm að kjallara og þakrými.
+- Í byggingum sem eru fjórar hæðir er heimilt að hafa dyr beint úr stigahúsi 1 inn í íbúðir. Hurðir skulu vera EI2 30-CS200 en EI2 60-CS200 að kjallara og þakrými.
 
 - Brunahólfun milli íbúða og að sameign skal vera EI 90 en EI 60 að stigahúsi. Hæðarskil skulu vera a.m.k. REI 90.
 
@@ -3941,15 +3983,15 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í not
 
 - Veggir að og hæðarskil yfir bílskúr eða bílskýli í sérbýlishúsum skulu vera a.m.k. REI 60.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.21. gr. Sérákvæði um brunavarnir í notkunarflokki 4.
 
 Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í notkunarflokki 4:
 
-- Brunahólfun milli gistiherbergja, innbyrðis og að sameiginlegum rýmum, skal vera EI 60 með hurðum EI2 30-CSm, nema þar sem 10 manns eða færri gista.
+- Brunahólfun milli gistiherbergja, innbyrðis og að sameiginlegum rýmum, skal vera EI 60 með hurðum EI2 30-CS200, nema þar sem 10 manns eða færri gista.
 
-- Hvert gistiherbergi eða gistirými, með tilheyrandi forstofu og snyrtiherbergi, skal mynda sjálfstætt brunahólf EI 60 með EI2 30-CSm hurð fram á gang. Ef innangengt er úr gistirými í eitt eða fleiri nærliggjandi herbergi, sem hafa dyr út á gang, skulu þau hvert um sig mynda brunahólf. Hurð á milli slíkra herbergja skal vera EI2 30-CSm.
+- Hvert gistiherbergi eða gistirými, með tilheyrandi forstofu og snyrtiherbergi, skal mynda sjálfstætt brunahólf EI 60 með EI2 30-CS200 hurð fram á gang. Ef innangengt er úr gistirými í eitt eða fleiri nærliggjandi herbergi, sem hafa dyr út á gang, skulu þau hvert um sig mynda brunahólf. Hurð á milli slíkra herbergja skal vera EI2 30-CS200.
 
 - Ekki mega vera dyr á milli gistiherbergis eða gistirýmis og stigahúss í byggingum.
 
@@ -3959,7 +4001,7 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í not
 
 - Hvert EI 90 brunahólf skal ekki vera stærra en 1.000 m² í einnar hæðar byggingum og 600 m² í hærri byggingum.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.22. gr. Sérákvæði um brunavarnir í notkunarflokki 5.
 
@@ -3969,9 +4011,9 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um brunahólfun í not
 
 - Í byggingum þar sem fólk þarf aðstoð við rýmingu, s.s. á hjúkrunarheimilum, legudeildum og á deildum sem fólk er í einangrun eða lokað inni, skal brunahólfun vera þannig að öryggi fólks í rýmingu sé tryggt. Örugg brunahólfun skal vera á milli deilda.
 
-- Brunahólfun innbyrðis milli íbúðareininga og sameiginlegra rýma bygginga skal vera EI 60 með hurðum EI2 30-CSm. Brunahólfun einstakra íbúðarherbergja, sjúkrastofa og einstakra deilda leikskóla skal vera EI 60. Hvert brunahólf skal einungis ná til einnar hæðar nema í stigahúsum.
+- Brunahólfun innbyrðis milli íbúðareininga og sameiginlegra rýma bygginga skal vera EI 60 með hurðum EI2 30-CS200. Brunahólfun einstakra íbúðarherbergja, sjúkrastofa og einstakra deilda leikskóla skal vera EI 60. Hvert brunahólf skal einungis ná til einnar hæðar nema í stigahúsum.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.23. gr. Starfsemi sem sérstök hætta stafar af.
 
@@ -3979,7 +4021,7 @@ Meginreglur: Starfsemi í byggingum þar sem unnið er með eldfim og önnur hæ
 
 Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda fyrir byggingar þar sem fram fer starfsemi sem sérstök hætta stafar af, sbr. 1. mgr.:
 
-- Almennt skal hólfun vera EI 60 með EI2 60-CSm hurð.
+- Almennt skal hólfun vera EI 60 með EI2 60-CS200 hurð.
 
 - Í brunahólfum bygginga sem eru stærri en 600 m² skal vera sjálfvirk reyklosun.
 
@@ -3993,13 +4035,13 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda fyrir byggingar þar s
 
 - Hleðsla á rafdrifnum lyfturum og sambærilegum tækjum í byggingum, sem skapa hættulegar lofttegundir, skal fara fram í sérstöku herbergi sem skal afmarka með byggingarhlutum EI 60 og EI2 30-CSa hurð. Herbergið skal loftræst á fullnægjandi hátt meðan á hleðslu stendur.
 
-- Vararafstöðvar og slíkur búnaður skal vera í sérstöku brunahólfi EI 60 með EI2 60-CSm hurð. Í slíkum klefa er heimilt að hafa daggeymi með diselolíu. Gera skal ráðstafanir til að olía geti ekki runnið frá klefanum og valdið hættu.
+- Vararafstöðvar og slíkur búnaður skal vera í sérstöku brunahólfi EI 60 með EI2 60-CS200 hurð. Í slíkum klefa er heimilt að hafa daggeymi með diselolíu. Gera skal ráðstafanir til að olía geti ekki runnið frá klefanum og valdið hættu.
 
 - Í rýmum þar sem sérstök hætta er á íkviknun, t.d. í stóreldhúsum, skal gera sérstakar ráðstafanir til að hindra útbreiðslu elds, t.d. með því að setja upp sjálfvirk slökkvikerfi í útsogsháf og yfir eldunartækjum.
 
 - Geymsla á gaskútum fyrir brennanlegt gas skal vera utanhúss og skal brunahólfun að byggingu vera a.m.k. EI 60. Geymslan skal loftræst og í henni skal vera gasskynjari og sjálfvirkur loki sem lokar fyrir kútana verði gasleki.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.24. gr. Lyftur.
 
@@ -4007,15 +4049,21 @@ Meginreglur: Gengið skal þannig frá lyftuhúsum bygginga að ekki sé hætta 
 
 Viðmiðunarreglur: Lyftuhús í byggingum ásamt rými fyrir drifbúnað og vélar skulu vera sjálfstæð brunahólf EI 60 með EI 60 hurðum. Sé lyfta hluti af stigahúsi skal lyftuhúsið vera úr óbrennanlegu efni, A2-s1,d0. Koma má drifbúnaði fyrir í lyftuhúsi ef brunaálag og reykmyndun frá því er lítil og veldur ekki hættu í lyftunni og lyftuhúsið er loftræst með tilliti til þessa. Gengið skal úr lyftu í kjallara um brunastúku nema um sé að ræða sama brunahólfið.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.25. gr. Háhýsi.
 
 Meginreglur: Brunavarnir háhýsa skulu taka mið af aukinni hættu vegna hæðar m.t.t. öryggis fólks og björgunaraðila.
 
-Viðmiðunarreglur: Í háhýsum skal vera stigahús af gerð 3. Í slíkum húsum skal hver notkunareining hafa aðgang að stigahúsinu um opna eða yfirþrýsta brunastúku. Í háhýsum skal vera sjálfvirkt úðakerfi.
+Viðmiðunarreglur:
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+- Háhýsi teljast hús hærri en átta hæðir eða yfir 23 m há, mælt frá meðalhæð jarðvegs umhverfis húsið.
+
+- Í háhýsum skal vera stigahús af gerð 3. Í slíkum húsum skal hver notkunareining hafa aðgang að stigahúsinu um opna eða yfirþrýsta brunastúku.
+
+- Í háhýsum skal vera sjálfvirkt vatnsúðakerfi.
+
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.26. gr. Gluggar í útveggjum.
 
@@ -4043,25 +4091,25 @@ Gluggar í veggjum undir minnst 180°horni < 0,6 m Annar glugginn E 30 eða bá�
 
 Fyrir önnur gildi á innbyrðis afstöðu skal miða við línulega breytingu.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.6.27. gr. Brunastúkur.
 
 Meginreglur: Brunastúka skal minnka líkur á eld- og reykútbreiðslu á milli þeirra brunahólfa sem hún tengir. Brunastúku má ekki nota til annars en umferðar. Brunastúkur í mannvirkjum skulu vera sjálfstæð brunahólf og skulu hurðir á þeim samanlagt hafa minnst sömu brunamótstöðu og skilin milli brunahólfanna.
 
-Viðmiðunarreglur: Brunastúkur í mannvirkjum skulu að jafnaði ekki vera mjórri en 1,3 m og lengd þeirra vera á bilinu frá 2 m til 6 m. Við brunahólfun EI 90 eða meiri skulu hurðir hafa brunamótstöðu minnst EI 60-CSm en að stigahúsi má nota hurð sem er allt að einum flokki lægri, þó ekki lægri en EI 30-CSm. Allar klæðningar á veggjum og í lofti skulu vera í flokki 1 og gólfefni í flokki G.
+Viðmiðunarreglur: Brunastúkur í mannvirkjum skulu að jafnaði ekki vera mjórri en 1,3 m og lengd þeirra vera á bilinu frá 2 m til 6 m. Við brunahólfun EI 90 eða meiri skulu hurðir hafa brunamótstöðu minnst EI2 60-CS200 en að stigahúsi má nota hurð sem er allt að einum flokki lægri, þó ekki lægri en EI2 30-CS200. Allar klæðningar á veggjum og í lofti skulu vera í flokki 1 og gólfefni í flokki Dfl s1.
 
 9.7. KAFLI Varnir gegn útbreiðslu elds milli bygginga.
 
 9.7.1. gr. Varnir gegn útbreiðslu elds.
 
-Byggingar skulu vera með nægjanlegum vörnum gegn útbreiðslu elds á milli þeirra.
+Meginreglur: Byggingar skulu vera með nægjanlegum vörnum gegn útbreiðslu elds á milli þeirra.
 
-Einangrun bygginga má ekki auka líkur á útbreiðslu elds á milli þeirra.
+Viðmiðunarreglur: Einangrun bygginga má ekki auka líkur á útbreiðslu elds á milli þeirra.
 
 Geislun á milli bygginga skal vera minni en 13 kW/m² nema sýnt sé fram á að meiri geislun sé ásættanleg með útreikningum í brunahönnun.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.7.2. gr. Útveggir.
 
@@ -4075,9 +4123,9 @@ Meginreglur: Yfirborðsfletir útveggja skulu vera þannig að þeir valdi ekki 
 
 Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um yfirborðsfleti útveggja:
 
-- Yfirborðsfletir útveggja í einnar hæðar byggingum skulu að lágmarki vera klæðningar í flokki 2.
+- Yfirborðsfletir útveggja í einnar hæðar byggingum skulu að lágmarki vera klæðningar í flokki 2. Einnig er heimilt að nota klæðningar í flokki 2 í tveggja hæða byggingum ef rökstutt er í greinargerð að slíkt sé talið hættulítið.
 
-- Yfirborðsfletir útveggja í byggingum sem eru meira en ein hæð skulu að lágmarki vera klæðningar í flokki 1. Utan á vegginn má setja regnhlíf og skulu öll efni tengd henni vera A2-s1,d0. Undir regnhlífinni (í loftræsta bilinu ef það er) skal vera samsvarandi brunavörn og er í þeirri brunahólfun hússins sem nær að útveggnum.
+- Yfirborðsfletir útveggja í byggingum sem eru meira en tvær hæðir skulu að lágmarki vera klæðningar í flokki 1. Utan á vegginn má setja veðurkápu og skulu öll efni tengd henni vera A2-s1,d0. Undir veðurkápunni skal vera samsvarandi brunavörn og er í þeirri brunahólfun hússins sem nær að útveggnum og ef loftræst bil er til staðar skal brunavörnin vera þar.
 
 - Í allt að átta hæða byggingum mega allt að 20% hvers veggflatar utanhúss vera afmarkaðir smáfletir með klæðningu í flokki 2. Mesta hæð hvers slíks flatar skal vera innan við 50% af salarhæð viðkomandi hæðar. Þá má ekki staðsetja þannig að þeir auki hættu á útbreiðslu elds milli hæða eða vera í flóttaleið.
 
@@ -4101,7 +4149,7 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um eldvarnarveggi:
 
 - Þak skal hafa brunamótstöðu EI 60 á a.m.k. 1,2 m svæði beggja vegna eldvarnarveggjarins. Þegar eldvarnarveggurinn er útveggur skal brunamótstaða þaksins vera REI 60 á a.m.k. 1,2 m svæði inn á þakið. Einnig er heimilt að eldvarnarveggurinn nái minnst 300 mm upp fyrir frágengið yfirborð þaks, mælt hornrétt á þakflötinn og út úr útvegg og rjúfi þakkant.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.7.5. gr. Bil á milli bygginga.
 
@@ -4125,19 +4173,19 @@ Eldvarnarveggur 0 m 0 m 0 m
 
 - Fjarlægðir frá mjög stórum byggingum, þar sem brunaálag er yfir 780 MJ/m² eða þar sem fram fer starfsemi sem sérstök eldhætta stafar af, skal ákvarða sérstaklega í hönnun byggingar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.7.6. gr. Smáhýsi.
 
 Eingöngu er heimilt að setja smáhýsi á lóðir ef slíkt veldur ekki hættu fyrir nærliggjandi byggingar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.7.7. gr. Þakklæðning.
 
 Meginreglur: Þakklæðning skal ekki auka hættu á útbreiðslu elds milli bygginga eða um byggingu.
 
-Viðmiðunarreglur: Þakklæðing skal almennt vera í flokki T.
+Viðmiðunarreglur: Þakklæðing skal almennt vera í flokki Broof (t2).
 
 9.8. KAFLI Aðstaða og búnaður vegna aðkomu slökkviliðs.
 
@@ -4157,13 +4205,15 @@ Meginreglur: Eftirfarandi meginreglur gilda um björgunarsvæði og aðkomu sjú
 
 - Slökkvilið skal hafa aðgang að öllum mannvirkjum vegna slökkvi- og björgunarstarfs. Þegar um er að ræða lokuð svæði, lóðir eða mannvirki skal eigandi gera ráðstafanir til að tryggja greiðan aðgang slökkviliðs í samráði við slökkviliðsstjóra.
 
-- Hafa skal samráð við slökkviliðsstjóra varðandi staðsetningu stjórnbúnaðar þeirra öryggiskerfa sem slökkviliði er ætlað að nota við slökkvi- og björgunarstörf.
+- Í brunahönnun skal gera grein fyrir staðsetningu stjórnbúnaðar þeirra öryggiskerfa sem slökkviliði er ætlað að nota við slökkvi- og björgunarstörf.
 
 - Í byggingum þar sem tæki slökkviliðs ná ekki til vegna hæðar þeirra eða búnaður þess nægir ekki til björgunar, skal vera stigahús 3.
 
 - Veggsvalir bygginga sem ætlaðar eru sem flóttaleið skulu staðsettar þannig að stigar eða annar búnaður slökkviliðs nái til þeirra.
 
 Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um björgunarsvæði og aðkomu sjúkra- og slökkviliðs:
+
+- Hafa skal samráð við slökkviliðsstjóra varðandi búnað sem ætlaður er slökkviliði og aðkomu sjúkra- og slökkviliðs að byggingum og lóðum.
 
 - Meðfram byggingum, sem eru hærri en fjórar hæðir eða með efstu gólfplötu 11 m yfir hæð björgunarsvæðis skulu vera merkt björgunarsvæði nema því aðeins að aðgangur að stigahúsi 3 sé úr öllum brunahólfum hússins.
 
@@ -4181,7 +4231,7 @@ Viðmiðunarreglur: Jafnan skal komið fyrir manngengum loftlúgum frá stigahú
 
 Meginreglur: Eftirfarandi meginreglur gilda um reyklosun:
 
-- Reyklosun skal þannig hönnuð og gerð að hún geti virkað á réttan hátt í þann tíma sem nauðsynlegur er vegna öryggis þeirra er dvelja í mannvirki og björgunarliðs svo og öryggis mannvirkis.
+- Reyklosun skal þannig hönnuð og gerð að hún geti virkað á réttan hátt í þann tíma sem nauðsynlegur er vegna öryggis þeirra er dvelja í mannvirki og björgunarliðs svo og öryggis mannvirkis. Ávallt skal gera ráð fyrir aðlofti óháð því hvort reyklosun sé sjálfvirk eða ekki.
 
 - Í stærri kjöllurum og öðrum niðurgröfnum rýmum bygginga, skal koma fyrir reyklosun. Staðsetning reyklosunaropa skal vera þannig að ekki sé hætta á að eldur eða reykur geti breiðst út um þau til annarra hluta byggingarinnar.
 
@@ -4193,13 +4243,13 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um reyklosun:
 
 - Ætíð skulu vera fyrir hendi op í bílgeymslu í notkunarflokki 1 eða 2 til reyklosunar með tækjum slökkviliðs, staðsett á heppilegum stöðum. Opin skulu vera a.m.k. 0,5% af gólffleti en a.m.k. 0,1% ef bílgeymslan er varin með sjálfvirku vatnsúðakerfi. Ekkert opanna skal vera minna en 1 m² að stærð. Nýta má aðkomudyr, glugga og reyklosunarop í þessu skyni eftir því sem aðstæður leyfa.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.8.5. gr. Stigleiðsla.
 
 Meginreglur: Eftirfarandi meginreglur gilda um stigleiðslu:
 
-- Stigleiðslu skal setja í mannvirki þar sem slökkvistarf er erfiðleikum bundið svo sem þegar hæð þess, aðkoma eða byggingarmáti er með þeim hætti að erfiðleikum er bundið að koma vatni að brunastað. Stigleiðslu skal einnig setja í byggingu sem er hærri en 18 m eða með fleiri hæðir en sex, svo og í kjallara þar sem botnplata er 10 m eða meira undir jarðvegsyfirborði eða þar sem fyrirsjáanlegt er að slökkvilið þurfi að leggja slöngur langa leið við slökkvistarf. Ávallt skal vera stigleiðsla í stigahúsum 2 og 3 og í stigahúsum þar sem breidd ljósops stiga er minna en 0,20 m.
+- Stigleiðslu skal setja í mannvirki þar sem slökkvistarf er erfiðleikum bundið svo sem þegar hæð þess, aðkoma eða byggingarmáti er með þeim hætti að erfiðleikum er bundið að koma vatni að brunastað. Stigleiðslu skal einnig setja í byggingu sem er hærri en 18 m eða með fleiri hæðir en sex, svo og í kjallara þar sem botnplata er 10 m eða meira undir jarðvegsyfirborði eða þar sem fyrirsjáanlegt er að slökkvilið þurfi að leggja slöngur langa leið við slökkvistarf.
 
 - Á hverri hæð byggingar og á hverjum tengipunkti slökkviliðs skal vera grein með loka og tengingu fyrir slöngur slökkviliðs. Staðsetja skal búnaðinn þannig að hættu á því að eldur eða reykur geti borist á milli brunahólfa við slökkvistarf sé haldið í lágmarki.
 
@@ -4209,17 +4259,17 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um stigleiðslu:
 
 - Úttakstengi slökkviliðs skulu að jafnaði vera 75 mm og þannig staðsett að ekki komi brot í slöngur sem lagðar eru frá tengingunni. Úttakstengi stigleiðslu skulu vera við stigahús og staðsett þannig að slökkvilið þurfi ekki að nota lengri slöngu en 40 m við slökkvistarf innanhúss.
 
-- Á jarðhæð byggingar skal vera búnaður til að tengja stigleiðslu við tæki slökkviliðs. Hann skal greinilega merktur: "Stigleiðsla". Mesta heimila fjarlægð tengistaðar frá aðkomu slökkviliðs er 20 m. Tæming skal vera á neðsta punkti leiðslunnar.
+- Á jarðhæð byggingar skal vera búnaður til að tengja stigleiðslu við tæki slökkviliðs. Hann skal greinilega merktur: "Stigleiðsla". Mesta fjarlægð tengistaðar frá aðkomu slökkviliðs er 20 m. Tæming skal vera á neðsta punkti leiðslunnar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.8.6. gr. Brunavarnar- og flóttalyftur.
 
-Meginreglur: Brunavarnalyftur og flóttalyftur skal nota þar sem slíkt er nauðsynlegt vegna slökkvi- og björgunarstarfa eða öryggis fólks. Í byggingum sem eru átta hæðir og hærri skal vera brunavarnarlyfta í lyftustokk sem er sjálfstætt brunahólf. Framan við lyftuna á hverri hæð skal vera brunastúka. Slík lyfta skal ætíð hafa minnst tvo óháða straumgjafa.
+Meginreglur: brunavarnarlyftur og flóttalyftur skal nota þar sem slíkt er nauðsynlegt vegna slökkvi- og björgunarstarfa eða öryggis fólks. Í byggingum sem eru átta hæðir og hærri skal vera brunavarnarlyfta í lyftustokk sem er sjálfstætt brunahólf. Framan við lyftuna á hverri hæð skal vera brunastúka. Slík lyfta skal ætíð hafa minnst tvo óháða straumgjafa.
 
 Viðmiðunarreglur: Í byggingum sem tilgreindar eru í 1. mgr. og eru með grunnflöt stærri en 900 m² eða hærri en fimmtán hæðir skulu að jafnaði vera a.m.k. tvær brunavarnarlyftur. Brunavarnarlyfta skal rúma sjúkrabörur og skal ekki nota hana sem almenna flóttalyftu. Séu lyftur þannig frágengnar að nota megi þær sem flóttaleið skulu þær vera sérstaklega merktar. Brunavarnarlyfta sem slökkvilið getur nýtt við björgun úr byggingum skal uppfylla ákvæði ÍST EN 81-72 um brunavarnarlyftur.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.8.7. gr. Merkingar.
 
@@ -4231,7 +4281,7 @@ Brunavarnabúnað bygginga, þ.m.t. brunahólfandi hurðir og öryggisbúnað, s
 
 Auðkenni um staðsetningu frístundahúsa, fjallaskála, skíðaskála, veiðihúsa og annarra slíkra bygginga sem gefa má upp til neyðarlínu skal vera utandyra á útvegg.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.9. KAFLI Burðarvirki við bruna.
 
@@ -4303,7 +4353,7 @@ Mjög mikil R 120 (*R 90) R 180 (*R 120) R 240 (*R 180)
 
 * með sjálfvirku vatnsúðakerfi skv. 9.4.6. gr. má lækka kröfuna um eitt þrep.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.9.4. gr. Brunamótstaða svala.
 
@@ -4347,7 +4397,7 @@ Ef hægt er að sýna fram á að bruni nái ekki yfirtendrun má hanna samkvæm
 
 Heimilt er að lækka álagsforsendur vegna brunaálags um 40% ef sjálfvirkt slökkvikerfi er í rýminu sbr. 9.4.6. gr.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 9.9.6. gr. Yfirtendraður bruni.
 
@@ -4451,15 +4501,15 @@ Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um ákvörðun loftmag
 
 Íveruherbergi í skólum, frístundaheimilum og sambærilegum byggingum skal loftræsa með loftræsibúnaði sem er bæði með innblástur og útsog og þar sem varmaorka útsogs er endurnýtt. Búnaðurinn skal tryggja gott og heilnæmt inniloft. Innblásið ferskloft og útsog skal vera minnst 5 l/s fyrir hvert barn og minnst 7 l/s fyrir einstaklinga 6 ára og eldri. Að lágmarki skal þó innblásið magn fersklofts vera 0,35 l/s á m² heildargólfflatar á meðan byggingin eða einstök rými eru í notkun. Þegar bygging er ekki í notkun skal magn fersklofts vera minnst 0,2 l/s á m² gólfflatar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar. Í leiðbeiningunum skal m.a. skilgreina lágmarksgildi sem höfð skulu til viðmiðunar við hönnun loftræsingar í einstökum rýmum bygginga skv. þessari grein.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar. Í leiðbeiningunum skal m.a. skilgreina lágmarksgildi sem höfð skulu til viðmiðunar við hönnun loftræsingar í einstökum rýmum bygginga skv. þessari grein.
 
 10.2.7. gr. Loftræsing atvinnuhúsnæðis.
 
-Að jafnaði skal magn fersklofts í atvinnuhúsnæði og byggingum ætluðum almenningi að lágmarki vera 7,0 l/s á mann, þegar ekki er gert ráð fyrir mikilli áreynslu eða hreyfingu. Sé áreynsla eða hreyfing mikil innan rýmisins skal auka magn fersklofts þannig að loftgæði séu fullnægjandi.
+Magn fersklofts í atvinnuhúsnæði og byggingum ætluðum almenningi skal að lágmarki vera 7,0 l/s á mann. Sé áreynsla eða hreyfing mikil innan rýmisins skal auka magn fersklofts þannig að loftgæði séu fullnægjandi.
 
 Í rýmum bygginga skv. 1. mgr. þar sem lykt, mengun eða önnur óþægindi eru frá byggingarefnum eða búnaði innanhúss, skal magn fersklofts vera minnst 0,7 l/s á m² gólfflatar meðan byggingin eða rýmin eru í notkun. Þegar byggingin er ekki í notkun skal magn fersklofts vera minnst 0,2 l/s á m² gólfflatar.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar. Í leiðbeiningunum skal m.a. skilgreina lágmarksgildi sem höfð skulu til viðmiðunar við hönnun loftræsingar í einstökum rýmum bygginga skv. þessari grein.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar. Í leiðbeiningunum skal m.a. skilgreina lágmarksgildi sem höfð skulu til viðmiðunar við hönnun loftræsingar í einstökum rýmum bygginga skv. þessari grein.
 
 10.2.8. gr. Mesta leyfilegt magn CO2 í innilofti.
 
@@ -4469,7 +4519,7 @@ Tryggt skal að CO2 magn í innilofti verði ekki meira að jafnaði en 0,08% CO
 
 10.3.1. gr. Markmið.
 
-Mannvirki skulu þannig hönnuð og byggð að þægindi hvað varðar hita raka og hreyfingu lofts á þeim svæðum þar sem fólk dvelur séu fullnægjandi og ávallt í eðlilegu samræmi við þær athafnir og þá starfsemi sem fram fer í mannvirkinu.
+Mannvirki skulu þannig hönnuð og byggð að þægindi hvað varðar hita, raka og hreyfingu lofts á þeim svæðum þar sem fólk dvelur séu fullnægjandi og ávallt í eðlilegu samræmi við þær athafnir og þá starfsemi sem fram fer í mannvirkinu.
 
 10.3.2. gr. Innivist.
 
@@ -4487,7 +4537,7 @@ Við hönnun á útilýsingu skal þess gætt að ekki verði um óþarfa ljósm
 
 Lýsing vinnustaða skal uppfylla að lágmarki kröfur staðalsins ÍST EN 12464-1 fyrir vinnustaði innandyra og staðalsins ÍST EN 12464-2 fyrir vinnustaði utandyra.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 10.5. KAFLI Raki.
 
@@ -4535,7 +4585,7 @@ e. Þakdúkur 1:40
 
 f. Viðsnúin þök 1:40
 
-- Ef um aðra efnisnotkun er að ræða en tilgreind er í 1. tölul. skal leyfishafi afhenda leyfisveitanda prófun sem seljandi efnisins útvegar frá faggiltri rannsóknarstofu um fullnægjandi vatnsþéttleika efnisins við fyrirhugaðar aðstæður eða frá rannsóknarstofu sem Mannvirkjastofnun samþykkir.
+- Ef um aðra efnisnotkun er að ræða en tilgreind er í 1. tölul. skal leyfishafi afhenda leyfisveitanda prófun sem seljandi efnisins útvegar frá faggiltri rannsóknarstofu um fullnægjandi vatnsþéttleika efnisins við fyrirhugaðar aðstæður eða frá rannsóknarstofu sem Húsnæðis- og mannvirkjastofnun samþykkir.
 
 Ákvæði þessarar greinar eiga ekki við um einföld skýli, s.s. einfaldar óeinangraðar landbúnaðarbyggingar, opin bílskýli eða opnar bílgeymslur þar sem ekki er gerð krafa um fulla regnvörn þaks og ekki er hætta á skemmdum byggingarhluta vegna raka og leka.
 
@@ -4625,7 +4675,7 @@ Um hávaðavarnir við vinnu gildir reglugerð Vinnueftirlits ríkisins um varni
 
 Hönnuðir skulu ávallt leggja fram greinargerð vegna hljóðvistar með öðrum hönnunargögnum, sbr. 4.5.3. gr., vegna skóla, frístundaheimila, heilbrigðisstofnana, dvalarheimila, gististaða, stórra fjölbýlishúsa, stórra opinna vinnurýma, hávaðasamra vinnustaða og þegar um óhefðbundnar byggingaraðferðir er að ræða.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 11.1.3. gr. Staðfesting hljóðvistar vegna breytinga þegar byggðra mannvirkja.
 
@@ -4637,7 +4687,7 @@ Við breytingu á þegar byggðu mannvirki eða við breytta notkun skal hönnu�
 
 - Sé byggt við hús eða annað mannvirki eða hluti þess eða heild er endurnýjuð ber hönnuði að staðfesta að hljóðvist hins nýja, breytta eða endurnýjaða mannvirkis fullnægi þeim kröfum sem gerðar eru til hljóðvistar vegna þeirrar starfsemi sem fyrirhuguð er í mannvirkinu skv. ákvæðum laga um mannvirki, þessarar reglugerðar og þeirra staðla sem hún vísar til.
 
-Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 12. HLUTI ÖRYGGI VIÐ NOTKUN
 
@@ -4645,7 +4695,7 @@ Mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 12.1.1. gr. Markmið.
 
-Byggingar og lóðir skulu þannig hannaðar og byggðar að hætta á slysum sé í lágmarki. Gera skal þær ráðstafanir sem þarf til að koma í veg fyrir slysahættur, s.s. vegna hæðarmunar í byggingum eða á lóðum, vegna oddhvassra hluta, hálla gólfa, of mikils hita, sprengihættu, hættu á eitrun eða raflosti.
+Byggingar og lóðir skulu þannig hannaðar og byggðar að hætta á slysum sé í lágmarki. Gera skal þær ráðstafanir sem þarf til að koma í veg fyrir slysahættur, s.s. vegna hæðarmunar í byggingum eða á lóðum, vegna oddhvassra hluta, hálla gólfa, hita, sprengihættu, hættu á eitrun eða raflosti.
 
 Frágangur og umhirða byggingarvinnustaða skal ávallt vera þannig að ekki skapist þar óþarfa hætta á slysum.
 
@@ -5216,8 +5266,6 @@ Hanna skal neysluvatnskerfi þannig að ekki sé hætta á húðbruna almenns no
 
 - Hitastig vatns við töppunarstaði, sem börn geta komist að, skal ekki fara yfir 38°C á leikskólum.
 
-- Tekið skal tillit til hættu á hermannaveiki vegna lækkunar vatnshita og vegna upphitunar á köldu vatni í leiðslum.
-
 Við endurnýjun blöndunartækja við alla töppunarstaði í baðherbergjum og á snyrtingum í eldri byggingum skal nota hitastýrð blöndunartæki. Við endurnýjun tengigrinda í eldri byggingum skal uppfylla öryggiskröfur þessarar reglugerðar.
 
 Við rekstur neysluvatnskerfa þar sem hitastig á heitu vatni er lægra en 60°C, s.s. í sturtukerfum, skal þess gætt að kerfin séu yfirhituð með minnst 70°C heitu vatni nægjanlega oft til að koma í veg fyrir hættu á hermannaveiki.
@@ -5296,11 +5344,11 @@ Um raflagnatákn á séruppdráttum gilda ákvæði staðals IEC 60617.
 
 Um raflagnir, rafkerfi, rafföng, frágang þeirra og meðferð gilda ákvæði reglugerðar um raforkuvirki ásamt tæknilegum tengiskilmálum rafveitna.
 
-Um brunaviðvörunarkerfi gilda ákvæði ÍST EN 54 og leiðbeiningar Mannvirkjastofnunar.
+Um brunaviðvörunarkerfi gilda ákvæði ÍST EN 54 og leiðbeiningar Húsnæðis- og mannvirkjastofnunar.
 
-Inntakskassar fjarskiptalagna, rafrænna gagnaveitna og tengikassar sem tilheyra fleiri en einni íbúð eða starfsstöð skulu vera staðsettir í sameign. Kassarnir skulu annaðhvort innsiglaðir eða læstir. Um fjarskiptalagnir gilda ákvæði reglugerðar um leynd og vernd fjarskipta.
+Inntakskassar fjarskiptalagna, rafrænna gagnaveitna og tengikassar sem tilheyra fleiri en einni íbúð eða starfsstöð skulu vera staðsettir í sameign. Í fjölbýlishúsum skal koma fyrir tengilista í inntakskassa þar sem heimtaug tengist við innanhússfjarskiptalögn. Kassarnir skulu annaðhvort innsiglaðir eða læstir. Um fjarskiptalagnir gilda ákvæði reglugerðar um leynd og vernd fjarskipta.
 
-Við hönnun raflagna í íbúðarhúsum skal stuðst við staðlana ÍST 150 og ÍST 151.
+Við hönnun raf- og fjarskiptalagna í íbúðarhúsum skal stuðst við staðlana ÍST 150 og ÍST 151. Fjarskiptalagnir í öllum mannvirkjum skulu að lágmarki uppfylla kröfur ÍST 151 um lagnaleiðir.
 
 Óheimilt er að nota loftræsilagnir sem lagnaleiðir fyrir raflagnir.
 
@@ -5308,11 +5356,11 @@ Við hönnun raflagna í íbúðarhúsum skal stuðst við staðlana ÍST 150 og
 
 14.8.1. gr. Gaslagnir í atvinnuhúsnæði.
 
-Gaslagnir í atvinnuhúsnæði skulu hannaðar af þar til bærum lagnahönnuði og uppfylla öll viðeigandi ákvæði reglugerða Vinnueftirlits ríkisins. Að auki skal fylgja leiðbeiningum Mannvirkjastofnunar um uppsetningu og frágang F-gas búnaðar í atvinnuhúsnæði.
+Gaslagnir í atvinnuhúsnæði skulu hannaðar af þar til bærum lagnahönnuði og uppfylla öll viðeigandi ákvæði reglugerða Vinnueftirlits ríkisins. Að auki skal fylgja leiðbeiningum Húsnæðis- og mannvirkjastofnunar um uppsetningu og frágang F-gas búnaðar í atvinnuhúsnæði.
 
 14.8.2. gr. Gaslagnir á heimilum.
 
-Gaslagnir í íbúðarhúsnæði, frístundahúsnæði o.þ.h. skulu hannaðar af þar til bærum lagnahönnuði og uppsettar og frágengnar í samræmi við leiðbeiningar Mannvirkjastofnunar um uppsetningu og frágang F-gas búnaðar á heimilum.
+Gaslagnir í íbúðarhúsnæði, frístundahúsnæði o.þ.h. skulu hannaðar af þar til bærum lagnahönnuði og uppsettar og frágengnar í samræmi við leiðbeiningar Húsnæðis- og mannvirkjastofnunar um uppsetningu og frágang F-gas búnaðar á heimilum.
 
 14.9. KAFLI Loftræsibúnaður.
 
@@ -5362,17 +5410,17 @@ Olíuþrýstikerfi innan og við byggingar, lagnir með þrýstilofti svo og all
 
 14.11.1. gr. Almennar kröfur.
 
-Fólkslyftur og fólks- og vörulyftur í byggingum skulu uppfylla reglugerð Vinnueftirlits ríkisins um fólkslyftur og fólks- og vörulyftur og vera í samræmi við gildandi staðla sem og reglugerð um skráningu, eftirlit og umsjón með lyftum og lyftubúnaði til fólks og vöruflutninga. Hanna skal lyftur og smíða þannig að engin hætta sé á að maður geti klemmst í lyftugöngum þegar lyftustóllinn er á ystu mörkum. Vörulyftur og lyftur fyrir hreyfihamlaða skulu uppfylla reglugerð Vinnueftirlits ríkisins um vélar og tæknilegan búnað og vera í samræmi við gildandi staðla.
+Fólkslyftur og fólks- og vörulyftur í byggingum skulu uppfylla reglugerð um lyftur og öryggisíhluti fyrir lyftur og vera í samræmi við gildandi staðla sem og reglugerð um skráningu, eftirlit og umsjón með lyftum og lyftubúnaði til fólks og vöruflutninga. Hanna skal lyftur og smíða þannig að engin hætta sé á að maður geti klemmst í lyftugöngum þegar lyftustóllinn er á ystu mörkum. Vörulyftur og lyftur fyrir hreyfihamlaða skulu uppfylla reglugerð Vinnueftirlits ríkisins um vélar og tæknilegan búnað og vera í samræmi við gildandi staðla.
 
 Um stærðarkröfur, kröfur um aðgengi og almennar kröfur um lyftur í byggingum gilda ákvæði 6.4.12. gr.
 
-Um kröfur til eldvarna í fólkslyftum og fólks- og vörulyftum bygginga gilda ákvæði 9. hluta þessarar reglugerðar, þ.m.t. sérstakar kröfur til brunavarnalyftu og flóttalyftu sem nota má við eldsvoða.
+Um kröfur til eldvarna í fólkslyftum og fólks- og vörulyftum bygginga gilda ákvæði 9. hluta þessarar reglugerðar, þ.m.t. sérstakar kröfur til brunavarnarlyftu og flóttalyftu sem nota má við eldsvoða.
 
 14.11.2. gr. Lyftugöng, vélarrými og loftræsing.
 
 Lyftugöng í byggingum skal loftræsa þannig að flatarmál sjálfsogandi loftrásar sé að lágmarki 1% af flatarmáli lyftuganga. Óheimilt er að tengja loftrás frá lyftu við önnur loftræsikerfi í húsinu eða leggja aðrar lagnir í lyftugöng en þær sem tilheyra lyftunni, sbr. reglugerð um fólkslyftur og fólks- og vörulyftur.
 
-Vélarrými lyftu í byggingu skal eingöngu vera fyrir vélbúnað lyftunnar sbr. reglugerð umreglugerð um lyftur og öryggisíhluti fyrir lyftur.. Greiður aðgangur skal vera að klefa fyrir lyftuvél hvort sem hann er í þaki eða kjallara.
+Vélarrými lyftu í byggingu skal eingöngu vera fyrir vélbúnað lyftunnar sbr. reglugerð um lyftur og öryggisíhluti fyrir lyftur. Greiður aðgangur skal vera að klefa fyrir lyftuvél hvort sem hann er í þaki eða kjallara.
 
 14.12. KAFLI Rennistigar, sjálfvirkir hurða- og gluggaopnarar og annar tæknibúnaður.
 
@@ -5422,7 +5470,7 @@ Til mannvirkjagerðar skal eftir því sem aðstæður leyfa velja endurunnið o
 
 Taki framkvæmd til fleiri en eins mannvirkis skal reikna heildarverkið sem eina samfellda framkvæmd.
 
-Mannvirkjastofnun skal að höfðu samráði við Umhverfisstofnun gefa út leiðbeiningar um gerð áætlunar um meðhöndlun byggingar- og niðurrifsúrgangs.
+Húsnæðis- og mannvirkjastofnun skal að höfðu samráði við Umhverfisstofnun gefa út leiðbeiningar um gerð áætlunar um meðhöndlun byggingar- og niðurrifsúrgangs.
 
 15.2.3. gr. Skrá yfir hættuleg efni.
 
@@ -5468,7 +5516,7 @@ Gerður skal listi yfir byggingar- og niðurrifsúrgang sem verður til vegna by
 
 Við mjög einföld verk er heimilt að sleppa gerð handbókar mannvirkis.
 
-Nánar skal gera grein fyrir því í hvaða tilvikum skylt er að afhenda handbók mannvirkis sem og hvert innihald hennar skal vera í leiðbeiningum Mannvirkjastofnunar.
+Nánar skal gera grein fyrir því í hvaða tilvikum skylt er að afhenda handbók mannvirkis sem og hvert innihald hennar skal vera í leiðbeiningum Húsnæðis- og mannvirkjastofnunar.
 
 17. HLUTI ÝMIS ÁKVÆÐI
 
@@ -5486,4 +5534,4 @@ Reglugerð þessi, sem er sett samkvæmt 1. mgr. 60. gr. laga nr. 160/2010 um ma
 
 - Að fenginni skriflegri ósk umsækjanda um byggingarleyfi er leyfisveitanda heimilt við útgáfu byggingarleyfa, til 15. apríl 2013, að ákveða að um viðkomandi mannvirkjagerð gildi ákvæði eldri byggingarreglugerðar, nr. 441/1998, með síðari breytingum varðandi þá þætti er falla undir ákvæði 6. til 16. hluta þessarar reglugerðar, að því leyti sem slíkt samræmist ákvæðum laga nr. 160/2010 um mannvirki. Í umsókn um byggingarleyfi skal gera ítarlega grein fyrir því á hvern hátt og varðandi hvaða þætti óskað er eftir að eldri reglum sé beitt. Sé heimild þessi veitt skal það koma fram við samþykkt byggingaráforma, í byggingarleyfi og á aðaluppdráttum og efni hennar tilgreint eftir atvikum nánar í sérstöku fylgiskjali með aðaluppdrætti.
 
-- Mannvirkjastofnun og byggingarfulltrúar hafa frest til 1. janúar 2021 til að afla sér faggildingar til að yfirfara aðal- og séruppdrætti og annast úttektir í samræmi við ákvæði 3.2. kafla.
+- Húsnæðis- og mannvirkjaun og byggingarfulltrúar hafa frest til 1. janúar 2021 til að afla sér faggildingar til að yfirfara aðal- og séruppdrætti og annast úttektir í samræmi við ákvæði 3.2. kafla.
