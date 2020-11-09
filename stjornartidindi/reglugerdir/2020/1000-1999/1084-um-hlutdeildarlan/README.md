@@ -1,6 +1,6 @@
-# Reglugerð um hlutdeildarlán, nr. 1084/2020
+# REGLUGERÐ um hlutdeildarlán.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1084-2020/d/2023-06-21>
-- Date: 2023-06-21 (date of the change in the Reglugerðasafn timeline for nr. 1084/2020 (amend by reglugerð nr. 631/2023: Reglugerð um (3.) breytingu á reglugerð nr. 1084/2020, um hlutdeildarlán, með síðari breytingum.))
-- Text layer: html
-- Units: 27
+Stjórnartíðindi, B deild, nr. 1084/2020, útgefið 2020-11-09. Í gildi frá 2020-11-09.
+
+Heimild: https://island.is/stjornartidindi/nr/a54678bd-da43-498f-ac3e-70efd7adb160
+PDF: https://adverts.stjornartidindi.is/B_nr_1084_2020.pdf
