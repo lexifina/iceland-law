@@ -1,6 +1,6 @@
-# Reglugerð um heilbrigðisumdæmi og hlutverk, starfsemi og þjónustu heilsugæslustöðva, heilbrigðisstofnana og sjúkrahúsa, nr. 1111/2020
+# REGLUGERÐ um heilbrigðisumdæmi og hlutverk, starfsemi og þjónustu heilsugæslustöðva, heilbrigðisstofnana og sjúkrahúsa.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1111-2020/d/2022-07-16>
-- Date: 2022-07-16 (date of the change in the Reglugerðasafn timeline for nr. 1111/2020 (amend by reglugerð nr. 857/2022: Reglugerð um (1.) breytingu á reglugerð nr. 1111/2020, um heilbrigðisumdæmi og hlutverk, starfsemi og þjónustu heilsugæslustöðva, heilbrigðisstofnana og sjúkrah))
-- Text layer: html
-- Units: 30
+Stjórnartíðindi, B deild, nr. 1111/2020, útgefið 2020-11-17. Í gildi frá 2020-11-17.
+
+Heimild: https://island.is/stjornartidindi/nr/743e7009-c589-4066-8359-e39921bf7c10
+PDF: https://adverts.stjornartidindi.is/B_nr_1111_2020.pdf
