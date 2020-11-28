@@ -2,4 +2,4 @@
 
 # Reglugerð um gæði eldsneytis
 
-Stjórnartíðindi B, nr. 960/2016. Texti í gildi frá 2018-10-26 (breytt með reglugerð nr. 936/2018).
+Stjórnartíðindi B, nr. 960/2016. Texti í gildi frá 2020-11-28 (breytt með reglugerð nr. 1164/2020).
