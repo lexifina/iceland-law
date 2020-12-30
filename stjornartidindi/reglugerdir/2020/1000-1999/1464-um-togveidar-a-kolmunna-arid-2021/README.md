@@ -1,6 +1,6 @@
-# Reglugerð um togveiðar á kolmunna árið 2021, nr. 1464/2020
+# REGLUGERÐ um togveiðar á kolmunna árið 2021.
 
-- Source: Atvinnuvega- og nýsköpunarráðuneyti (fyrrum ráðun.), <https://island.is/reglugerdir/nr/1464-2020/d/2022-01-01>
-- Date: 2022-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1464/2020 (repeal by reglugerð nr. 1661/2021: Reglugerð um togveiðar á kolmunna árið 2022.) (1 January))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 1464/2020, útgefið 2020-12-30. Í gildi frá 2020-12-30.
+
+Heimild: https://island.is/stjornartidindi/nr/9b3441db-d101-4286-8661-4b1b372c441f
+PDF: https://adverts.stjornartidindi.is/B_nr_1464_2020.pdf
