@@ -1,6 +1,6 @@
-# Reglugerð um mengaðan jarðveg, nr. 1400/2020
+# REGLUGERÐ um mengaðan jarðveg.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/1400-2020/d/2026-02-27>
-- Date: 2026-02-27 (date of the change in the Reglugerðasafn timeline for nr. 1400/2020 (amend by reglugerð nr. 190/2026: Reglugerð um (1.) breytingu á reglugerð nr. 1400/2020 um mengaðan jarðveg.))
-- Text layer: html
-- Units: 17
+Stjórnartíðindi, B deild, nr. 1400/2020, útgefið 2020-12-29. Í gildi frá 2021-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/3af52060-222e-40bc-93a3-2106329b9d7a
+PDF: https://adverts.stjornartidindi.is/B_nr_1400_2020.pdf
