@@ -1,6 +1,6 @@
-# Reglugerð um heimildir hjúkrunarfræðinga og ljósmæðra til að ávísa lyfjum, um námskröfur og veitingu leyfa, nr. 871/2020
+# REGLUGERÐ um heimildir hjúkrunarfræðinga og ljósmæðra til að ávísa lyfjum, um námskröfur og veitingu leyfa.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0871-2020/d/2021-01-01>
-- Date: 2021-01-01 (date of the change in the Reglugerðasafn timeline for nr. 871/2020 (amend by reglugerð nr. 1029/2020: Reglugerð um (1.) breytingu á reglugerð nr. 871/2020, um heimildir hjúkrunarfræðinga og ljósmæðra til að ávísa lyfjum, um námskröfur og veitingu leyfa.) (1 January))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 871/2020, útgefið 2020-09-07. Í gildi frá 2021-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/5fdd7330-f836-48f5-87dd-6a387b0ce046
+PDF: https://adverts.stjornartidindi.is/B_nr_871_2020.pdf
