@@ -2,4 +2,4 @@
 
 # Reglugerð um samráðsnefnd eftirlitsskyldra aðila
 
-Stjórnartíðindi B, nr. 562/2001. Texti í gildi frá 2009-01-22 (breytt með reglugerð nr. 32/2009).
+Stjórnartíðindi B, nr. 562/2001. Texti í gildi frá 2021-01-16 (breytt með reglugerð nr. 17/2021).
