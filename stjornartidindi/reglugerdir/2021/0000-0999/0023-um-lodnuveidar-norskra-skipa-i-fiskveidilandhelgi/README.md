@@ -1,6 +1,6 @@
-# Reglugerð um loðnuveiðar norskra skipa í fiskveiðilandhelgi Íslands fiskveiðiárið 2020/2021, nr. 23/2021
+# REGLUGERÐ um loðnuveiðar norskra skipa í fiskveiðilandhelgi Íslands fiskveiðiárið 2020/2021.
 
-- Source: Atvinnuvega- og nýsköpunarráðuneyti (fyrrum ráðun.), <https://island.is/reglugerdir/nr/0023-2021/d/2021-10-15>
-- Date: 2021-10-15 (date of the change in the Reglugerðasafn timeline for nr. 23/2021 (repeal by reglugerð nr. 1164/2021: Reglugerð um loðnuveiðar norskra skipa í fiskveiðilandhelgi Íslands fiskveiðiárið 2021/2022.))
-- Text layer: html
-- Units: 12
+Stjórnartíðindi, B deild, nr. 23/2021, útgefið 2021-01-18. Í gildi frá 2021-01-18.
+
+Heimild: https://island.is/stjornartidindi/nr/245d378a-29c2-47e1-b626-2231679deb2a
+PDF: https://adverts.stjornartidindi.is/B_nr_23_2021.pdf
