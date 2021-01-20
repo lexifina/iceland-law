@@ -60,6 +60,7 @@ L. 138/2018 (tóku gildi 28. des. 2018 nema 1.–13., 17., 19., 23.–28. og 31.
 L. 135/2019 (tóku gildi 1. jan. 2020 nema 16. gr. sem tók gildi 24. des. 2019; komu til framkvæmda skv. fyrirmælum í 42. gr.).
 L. 150/2019 (tóku gildi 31. des. 2019).
 L. 42/2020 (tóku gildi 29. maí 2020).
+L. 133/2020 (tóku gildi 1. jan. 2021 nema 37. og 38. gr. sem tóku gildi 17. des. 2020; komu til framkvæmda skv. fyrirmælum í 40. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Ef getið er um ráðherra í ákvæðum sem varða hjúkrunarheimili, dvalarheimili, dagdvöl aldraðra og Framkvæmdasjóð aldraðra er þó átt við heilbrigðisráðherra. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
