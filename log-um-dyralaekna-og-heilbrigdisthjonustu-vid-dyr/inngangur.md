@@ -16,7 +16,7 @@ L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 55/2013 (tóku gildi 1. jan. 2014).
 L. 33/2018 (tóku gildi 1. jan. 2019 nema a-liður 2. gr. sem tekur gildi 1. jan. 2022).
 L. 129/2018 (tóku gildi 28. des. 2018).
-L. 100/2020 (taka gildi 1. jan. 2021 nema 5. mgr. 53. gr. og 79. gr. sem tóku gildi 23. júlí 2020; EES-samningurinn: sjá 110. gr.).
+L. 100/2020 (tóku gildi 1. jan. 2021 nema 5. mgr. 53. gr. og 79. gr. sem tóku gildi 23. júlí 2020; EES-samningurinn: sjá 110. gr.).
 L. 101/2020 (tóku gildi 23. júlí 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
