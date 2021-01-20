@@ -2,6 +2,8 @@
 
 # Lyfjalög, nr. 93/1994
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151a, Íslensk lög 20. janúar 2021)
+
 1994 nr. 93 20. maí
 
 Tóku gildi 1. júlí 1994. EES-samningurinn: II. viðauki tilskipun 2010/84/ESB, reglugerð 1235/2010. Breytt með:
