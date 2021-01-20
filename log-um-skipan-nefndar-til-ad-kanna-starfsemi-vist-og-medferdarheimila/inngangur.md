@@ -2,6 +2,8 @@
 
 # Lög um skipan nefndar til að kanna starfsemi vist- og meðferðarheimila fyrir börn, nr. 26/2007
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151a, Íslensk lög 20. janúar 2021)
+
 2007 nr. 26 23. mars
 
 Tóku gildi 29. mars 2007. Breytt með:
