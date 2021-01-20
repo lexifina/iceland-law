@@ -28,7 +28,7 @@ L. 29/2011 (tóku gildi 9. apríl 2011).
 L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 134/2011 (tóku gildi 1. okt. 2011).
 L. 180/2011 (tóku gildi 30. des. 2011).
-L. 84/2012 (tóku gildi 5. júlí 2012 nema ákvæði 3. gr., um hæfisskilyrði stjórnarmanna Íbúðalánasjóðs, sem taka gildi skv. 19. gr. s.l.).
+L. 84/2012 (tóku gildi 5. júlí 2012 nema ákvæði 3. gr., um hæfisskilyrði stjórnarmanna Íbúðalánasjóðs, sem tóku gildi skv. 19. gr. s.l.).
 L. 40/2014 (tóku gildi 27. maí 2014).
 L. 56/2014 (tóku gildi 4. júní 2014).
 L. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og ákvæði til bráðabirgða I sem tóku gildi 24. júlí 2015).
@@ -42,6 +42,7 @@ L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 91/2019 (tóku gildi 1. jan. 2020 nema 133. gr. sem tók gildi 16. júlí 2019).
 L. 137/2019 (tóku gildi 31. des. 2019).
 L. 148/2019 (tóku gildi 1. jan. 2020).
+L. 113/2020 (tóku gildi 1. nóv. 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
