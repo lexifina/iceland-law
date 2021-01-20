@@ -13,6 +13,7 @@ L. 120/2012 (tóku gildi 5. des. 2012; komu til framkvæmda 1. júlí 2013).
 L. 59/2013 (tóku gildi 1. júlí 2013).
 L. 14/2015 (tóku gildi 28. febr. 2015; EES-samningurinn: XIII. viðauki tilskipun 2006/38/EB og 1999/62/EB).
 L. 146/2019 (tóku gildi 28. des. 2019).
+L. 139/2020 (tóku gildi 31. des. 2020).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við samgöngu- og sveitarstjórnarráðherra eða samgöngu- og sveitarstjórnarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
