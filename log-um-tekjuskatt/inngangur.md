@@ -188,8 +188,11 @@ L. 33/2020 (tóku gildi 15. maí 2020; komu til framkvæmda skv. fyrirmælum í 
 L. 37/2020 (tóku gildi 23. maí 2020).
 L. 41/2020 (tóku gildi 28. maí 2020).
 L. 45/2020 (tóku gildi 4. júní 2020; EES-samningurinn: IX. viðauki tilskipun 2011/61/ESB, 2013/14/ESB).
-L. 86/2020 (taka gildi 1. jan. 2021; koma til framkvæmda skv. fyrirmælum í 2. gr.).
+L. 86/2020 (tóku gildi 1. jan. 2021; komu til framkvæmda skv. fyrirmælum í 2. gr.).
 L. 87/2020 (tóku gildi 22. júlí 2020).
+L. 133/2020 (tóku gildi 1. jan. 2021 nema 37. og 38. gr. sem tóku gildi 17. des. 2020; komu til framkvæmda skv. fyrirmælum í 40. gr.).
+L. 140/2020 (tóku gildi 1. jan. 2021 nema 5. gr. sem gildir frá og með 1. sept. 2020; komu til framkvæmda skv. fyrirmælum í 21. gr.).
+L. 142/2020 (tóku gildi 31. des. 2020; komu til framkvæmda skv. fyrirmælum í 4. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
