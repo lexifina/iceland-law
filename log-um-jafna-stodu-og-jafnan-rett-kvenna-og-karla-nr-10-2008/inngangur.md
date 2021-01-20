@@ -2,6 +2,8 @@
 
 # Lög um jafna stöðu og jafnan rétt kvenna og karla, nr. 10/2008
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151a, Íslensk lög 20. janúar 2021)
+
 2008 nr. 10 6. mars
 
 Tóku gildi 18. mars 2008. Breytt með:
