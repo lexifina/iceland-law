@@ -12,7 +12,8 @@ L. 141/2018 (tóku gildi 1. jan. 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 21/2020 (tóku gildi 21. mars 2020).
 L. 37/2020 (tóku gildi 23. maí 2020).
-L. 100/2020 (taka gildi 1. jan. 2021 nema 5. mgr. 53. gr. og 79. gr. sem tóku gildi 23. júlí 2020; EES-samningurinn: sjá 110. gr.).
+L. 100/2020 (tóku gildi 1. jan. 2021 nema 5. mgr. 53. gr. og 79. gr. sem tóku gildi 23. júlí 2020; EES-samningurinn: sjá 110. gr.).
+L. 153/2020 (tóku gildi 6. jan. 2021).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við mennta- og menningarmálaráðherra eða mennta- og menningarmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
