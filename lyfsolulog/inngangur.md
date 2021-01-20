@@ -2,6 +2,8 @@
 
 # Lyfsölulög, nr. 30/1963
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151a, Íslensk lög 20. janúar 2021)
+
 1963 nr. 30 29. apríl
 
 Ferill málsins á Alþingi. Frumvarp til laga.
