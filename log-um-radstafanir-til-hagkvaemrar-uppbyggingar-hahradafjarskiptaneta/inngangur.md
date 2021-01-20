@@ -4,7 +4,9 @@
 
 2019 nr. 125 29. október
 
-Tóku gildi 1. janúar 2020. EES-samningurinn: XI. viðauki tilskipun 2014/61/ESB.
+Tóku gildi 1. janúar 2020. EES-samningurinn: XI. viðauki tilskipun 2014/61/ESB. Breytt með:
+L. 131/2020 (tóku gildi 17. des. 2020; EES-samningurinn: XVII. viðauki tilskipun 2016/943).
+
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við samgöngu- og sveitarstjórnarráðherra eða samgöngu- og sveitarstjórnarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði.
