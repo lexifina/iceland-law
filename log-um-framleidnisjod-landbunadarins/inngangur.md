@@ -2,6 +2,8 @@
 
 # Lög um Framleiðnisjóð landbúnaðarins, nr. 89/1966
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151a, Íslensk lög 20. janúar 2021)
+
 1966 nr. 89 17. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
