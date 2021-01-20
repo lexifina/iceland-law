@@ -2,6 +2,8 @@
 
 # Lög um jöfnun á flutningskostnaði olíuvara, nr. 103/1994
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151a, Íslensk lög 20. janúar 2021)
+
 1994 nr. 103 20. maí
 
 Tóku gildi 1. september 1994. Breytt með
