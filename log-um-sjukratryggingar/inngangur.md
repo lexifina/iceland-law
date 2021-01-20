@@ -29,9 +29,9 @@ L. 126/2018 (tóku gildi 28. des. 2018).
 L. 52/2019 (tóku gildi 26. júní 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 92/2020 (tóku gildi 22. júlí 2020).
-L. 93/2020 (taka gildi 1. jan. 2021).
+L. 93/2020 (tóku gildi 1. jan. 2021).
 L. 99/2020 (tóku gildi 23. júlí 2020).
-L. 100/2020 (taka gildi 1. jan. 2021 nema 5. mgr. 53. gr. og 79. gr. sem tóku gildi 23. júlí 2020; EES-samningurinn: sjá 110. gr.).
+L. 100/2020 (tóku gildi 1. jan. 2021 nema 5. mgr. 53. gr. og 79. gr. sem tóku gildi 23. júlí 2020; EES-samningurinn: sjá 110. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
