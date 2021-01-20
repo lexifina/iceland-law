@@ -37,5 +37,8 @@ L. 138/2018 (tóku gildi 28. des. 2018 nema 1.–13., 17., 19., 23.–28. og 31.
 L. 97/2019 (tóku gildi 16. júlí 2019 nema d-liður 1. gr. og 2. gr. sem tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 3. gr.).
 L. 135/2019 (tóku gildi 1. jan. 2020 nema 16. gr. sem tók gildi 24. des. 2019; komu til framkvæmda skv. fyrirmælum í 42. gr.).
 L. 75/2020 (tóku gildi 1. sept. 2020).
+L. 127/2020 (tóku gildi 11. des. 2020 nema 1. gr. sem tók gildi 1. jan. 2021).
+L. 133/2020 (tóku gildi 1. jan. 2021 nema 37. og 38. gr. sem tóku gildi 17. des. 2020; komu til framkvæmda skv. fyrirmælum í 40. gr.).
+L. 153/2020 (tóku gildi 6. jan. 2021).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
