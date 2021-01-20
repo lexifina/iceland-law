@@ -33,7 +33,7 @@ L. 73/2016 (tóku gildi 28. júní 2016; komu til framkvæmda skv. fyrirmælum �
 L. 18/2018 (tóku gildi 13. apríl 2018).
 L. 113/2018 (tóku gildi 17. nóv. 2018; komu til framkvæmda skv. fyrirmælum í 4. gr.).
 L. 68/2020 (tóku gildi 3. júlí 2020).
-L. 102/2020 (tóku gildi 23. júlí 2020 nema 1., 6. og 7. gr. sem taka gildi 1. jan. 2021; koma til framkvæmda skv. fyrirmælum í 8. gr.).
+L. 102/2020 (tóku gildi 23. júlí 2020 nema 1., 6. og 7. gr. sem tóku gildi 1. jan. 2021; komu til framkvæmda skv. fyrirmælum í 8. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
