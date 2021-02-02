@@ -1,6 +1,6 @@
-# Reglugerð um veiðar íslenskra skipa á Norðuríshafsþorski árið 2021 innan efnahagslögsögu Noregs, nr. 101/2021
+# REGLUGERÐ um veiðar íslenskra skipa á Norðuríshafsþorski árið 2021 innan efnahagslögsögu Noregs.
 
-- Source: Atvinnuvega- og nýsköpunarráðuneyti (fyrrum ráðun.), <https://island.is/reglugerdir/nr/0101-2021/d/2022-01-01>
-- Date: 2022-01-01 (date of the change in the Reglugerðasafn timeline for nr. 101/2021 (repeal by reglugerð nr. 1480/2021: Reglugerð um veiðar íslenskra skipa á Norðuríshafsþorski árið 2022 innan efnahagslögsögu Noregs.) (1 January))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 101/2021, útgefið 2021-02-02. Í gildi frá 2021-02-02.
+
+Heimild: https://island.is/stjornartidindi/nr/4ad20fb6-42ad-4111-95b5-62cb8c3dcbc3
+PDF: https://adverts.stjornartidindi.is/B_nr_101_2021.pdf
