@@ -1,6 +1,6 @@
-# Reglugerð um fjárhagslegar viðmiðanir, nr. 162/2021
+# REGLUGERÐ um fjárhagslegar viðmiðanir.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0162-2021/d/2026-08-27>
-- Date: 2026-08-27 (date of the change in the Reglugerðasafn timeline for nr. 162/2021 (amend by reglugerð nr. 918/2026: Reglugerð um (5.) breytingu á reglugerð um fjárhagslegar viðmiðanir, nr. 162/2021.))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 162/2021, útgefið 2021-02-18. Í gildi frá 2021-02-18.
+
+Heimild: https://island.is/stjornartidindi/nr/95254118-4768-4fd1-9c65-1db5d2247728
+PDF: https://adverts.stjornartidindi.is/B_nr_162_2021.pdf
