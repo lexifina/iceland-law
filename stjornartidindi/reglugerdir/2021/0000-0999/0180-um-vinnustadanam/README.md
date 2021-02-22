@@ -1,6 +1,6 @@
-# Reglugerð um vinnustaðanám, nr. 180/2021
+# REGLUGERÐ um vinnustaðanám.
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/0180-2021/d/2021-02-24>
-- Date: 2021-02-24 (date of the change in the Reglugerðasafn timeline for nr. 180/2021 (amend by reglugerð nr. 189/2021: Reglugerð um breytingu á reglugerð um vinnustaðanám, nr. 180/2021.))
-- Text layer: html
-- Units: 14
+Stjórnartíðindi, B deild, nr. 180/2021, útgefið 2021-02-22. Í gildi frá 2021-02-22.
+
+Heimild: https://island.is/stjornartidindi/nr/a5ad815c-cb49-4022-a7b0-2fce99422d4f
+PDF: https://adverts.stjornartidindi.is/B_nr_180_2021.pdf
