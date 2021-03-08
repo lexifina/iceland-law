@@ -1,6 +1,6 @@
-# Reglugerð um Kríu – sprota- og nýsköpunarsjóð, nr. 255/2021
+# REGLUGERÐ um Kríu – sprota- og nýsköpunarsjóð.
 
-- Source: Háskóla-, iðnaðar- og nýsköpunarráðuneyti, <https://island.is/reglugerdir/nr/0255-2021/d/2024-12-24>
-- Date: 2024-12-24 (date of the change in the Reglugerðasafn timeline for nr. 255/2021 (repeal by reglugerð nr. 1597/2024: Reglugerð um Nýsköpunarsjóðinn Kríu.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 255/2021, útgefið 2021-03-08. Í gildi frá 2021-03-08.
+
+Heimild: https://island.is/stjornartidindi/nr/40e50251-ef3b-4ed2-9c87-1356db9d8ce3
+PDF: https://adverts.stjornartidindi.is/B_nr_255_2021.pdf
