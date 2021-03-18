@@ -2,6 +2,6 @@
 
 # Reglugerð um sóttvarnaráðstafanir
 
-Stjórnartíðindi B, nr. 817/2012. Texti í gildi frá 2020-07-23 (breytt með reglugerð nr. 703/2020).
+Stjórnartíðindi B, nr. 817/2012. Texti í gildi frá 2021-03-18 (breytt með reglugerð nr. 299/2021).
 
 I. KAFLI Almennt.
