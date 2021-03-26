@@ -2,4 +2,4 @@
 
 # Reglugerð um stuðningslán
 
-Stjórnartíðindi B, nr. 534/2020. Texti í gildi frá 2021-01-01 (breytt með reglugerð nr. 1427/2020).
+Stjórnartíðindi B, nr. 534/2020. Texti í gildi frá 2021-03-26 (breytt með reglugerð nr. 324/2021).
