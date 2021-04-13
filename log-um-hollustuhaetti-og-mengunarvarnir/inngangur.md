@@ -29,12 +29,13 @@ L. 44/2017 (tóku gildi 17. júní 2017; EES-samningurinn: XIII. viðauki tilski
 L. 66/2017 (tóku gildi 1. júlí 2017 nema k-liður 7. gr. sem tók gildi 1. júlí 2018; EES-samningurinn: XX. viðauki tilskipun 2010/75/ESB).
 L. 88/2018 (tóku gildi 29. júní 2018).
 L. 89/2018 (tóku gildi 29. júní 2018).
-L. 34/2019 (tóku gildi 1. júlí 2019 nema b-liður 4. gr. sem tók gildi 1. sept. 2019 og c-liður 4. gr. sem tekur gildi 1. jan. 2021; EES-samningurinn: II. viðauki tilskipun 2015/720).
+L. 34/2019 (tóku gildi 1. júlí 2019 nema b-liður 4. gr. sem tók gildi 1. sept. 2019 og c-liður 4. gr. sem tók gildi 1. jan. 2021; EES-samningurinn: II. viðauki tilskipun 2015/720).
 L. 58/2019 (tóku gildi 1. júlí 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 101/2019 (tóku gildi 19. júlí 2019 nema 15. gr., b- og c-liður 17. gr. og 18., 19. og 22. gr. sem taka gildi 1. jan. 2020).
 L. 66/2020 (tóku gildi 1. júlí 2020).
 L. 90/2020 (taka gildi 3. júlí 2021).
+L. 12/2021 (tóku gildi 25. mars 2021; EES-samningurinn: XX. viðauki tilskipun 2009/31/EB).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
