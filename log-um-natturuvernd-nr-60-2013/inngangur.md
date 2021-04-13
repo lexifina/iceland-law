@@ -12,6 +12,7 @@ L. 113/2015 (tóku gildi 1. júlí 2016).
 L. 60/2016 (tóku gildi 1. júlí 2016 nema 2. og 11. gr. sem tóku gildi 22. júní 2016).
 L. 155/2018 (tóku gildi 10. jan. 2019).
 L. 43/2020 (tóku gildi 29. maí 2020).
+L. 6/2021 (tóku gildi 17. febr. 2021; um lagaskil sjá brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis- og auðlindaráðherra eða umhverfis- og auðlindaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
