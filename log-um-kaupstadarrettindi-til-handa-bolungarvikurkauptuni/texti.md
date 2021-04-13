@@ -1,5 +1,7 @@
 # Lög um kaupstaðarréttindi til handa Bolungarvíkurkauptúni, nr. 17/1974
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151b, Íslensk lög 13. apríl 2021)
+
 1974 nr. 17 10. apríl
 
 Ferill málsins á Alþingi. Frumvarp til laga.
