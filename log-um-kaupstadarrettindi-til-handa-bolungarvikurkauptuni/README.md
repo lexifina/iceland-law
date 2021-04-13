@@ -1,6 +1,6 @@
 # Lög um kaupstaðarréttindi til handa Bolungarvíkurkauptúni, nr. 17/1974
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316213447 of http://althingi.is/lagasafn/zip/136a/allt.zip (the Lagasafn edition 136a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/136a/1974017.html>
-- Date: 2009-01-01 (Lagasafn útgáfa 136a, 'Íslensk lög 1. janúar 2009' (1 January 2009): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320013632 of https://www.althingi.is/lagasafn/zip/151b/allt.zip (the Lagasafn edition 151b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/151b/1974017.html>
+- Date: 2021-04-13 (Lagasafn útgáfa 151b, 'Íslensk lög 13. apríl 2021' (13 April 2021): the edition's own currency date; the act is printed there as repealed: Felld úr gildi skv.)
 - Text layer: html
 - Units: full text (no article headings found)
