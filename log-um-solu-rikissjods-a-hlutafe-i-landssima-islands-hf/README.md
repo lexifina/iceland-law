@@ -1,6 +1,6 @@
 # Lög um sölu ríkissjóðs á hlutafé í Landssíma Íslands hf, nr. 75/2001
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029045008 of http://www.althingi.is/lagasafn/zip/141a/allt.zip (the Lagasafn edition 141a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/141a/2001075.html>
-- Date: 2013-01-14 (Lagasafn útgáfa 141a, 'Íslensk lög 14. janúar 2013' (14 January 2013): the edition's own currency date; the act itself took effect 15. júní 2001)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320013632 of https://www.althingi.is/lagasafn/zip/151b/allt.zip (the Lagasafn edition 151b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/151b/2001075.html>
+- Date: 2021-04-13 (Lagasafn útgáfa 151b, 'Íslensk lög 13. apríl 2021' (13 April 2021): the edition's own currency date; the act is printed there as repealed: Felld úr gildi skv.)
 - Text layer: html
 - Units: 3
