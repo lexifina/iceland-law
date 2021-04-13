@@ -10,7 +10,8 @@ L. 91/2019 (tóku gildi 1. jan. 2020 nema 133. gr. sem tók gildi 16. júlí 201
 L. 163/2019 (tóku gildi 4. jan. 2020 nema 6.–9. gr. sem tóku gildi
 1. mars 2020 og 3. gr. sem tekur gildi 1. júní 2020, sbr. l. 8/2020, 3. gr.).
 L. 45/2020 (tóku gildi 4. júní 2020; EES-samningurinn: IX. viðauki tilskipun 2011/61/ESB, 2013/14/ESB).
-L. 96/2020 (tóku gildi 23. júlí 2020; koma til framkvæmda skv. fyrirmælum í 15. gr.; EES-samningurinn: IX. viðauki tilskipun 2018/843, 2018/1108, 2019/758 (gerðirnar hafa ekki verið teknar formlega upp í EES-samninginn)).
+L. 96/2020 (tóku gildi 23. júlí 2020; komu til framkvæmda skv. fyrirmælum í 15. gr.; EES-samningurinn: IX. viðauki tilskipun 2018/843, 2018/1108, 2019/758).
+L. 10/2021 (tóku gildi 5. mars 2021).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
