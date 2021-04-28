@@ -1,6 +1,6 @@
-# Reglugerð um Jafnréttisráð – samráðsvettvang um jafnrétti kynjanna, nr. 460/2021
+# REGLUGERÐ um Jafnréttisráð – samráðsvettvang um jafnrétti kynjanna.
 
-- Source: Forsætisráðuneyti, <https://island.is/reglugerdir/nr/0460-2021/d/2024-02-22>
-- Date: 2024-02-22 (date of the change in the Reglugerðasafn timeline for nr. 460/2021 (amend by reglugerð nr. 198/2024: Reglugerð um breytingu á reglugerð um Jafnréttisráð – samráðsvettvang um jafnrétti kynjanna, nr. 460/2021.))
-- Text layer: html
-- Units: 7
+Stjórnartíðindi, B deild, nr. 460/2021, útgefið 2021-04-28. Í gildi frá 2021-04-28.
+
+Heimild: https://island.is/stjornartidindi/nr/b918fcc7-92a9-4165-9c3f-e87078580a96
+PDF: https://adverts.stjornartidindi.is/B_nr_460_2021.pdf
