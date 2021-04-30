@@ -1,6 +1,6 @@
-# Reglugerð um viðmiðunarmörk vegna niðurgreiðslna dreifingarkostnaðar rafmagns í dreifbýli til almennra notenda, nr. 470/2021
+# REGLUGERÐ um viðmiðunarmörk vegna niðurgreiðslna dreifingarkostnaðar rafmagns í dreifbýli til almennra notenda.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0470-2021/d/2022-06-24>
-- Date: 2022-06-24 (date of the change in the Reglugerðasafn timeline for nr. 470/2021 (amend by reglugerð nr. 745/2022: Reglugerð um (1.) breytingu á reglugerð um viðmiðunarmörk vegna niðurgreiðslna dreifingarkostnaðar rafmagns í dreifbýli til almennra notenda, nr. 470/2021.))
-- Text layer: html
-- Units: 5
+Stjórnartíðindi, B deild, nr. 470/2021, útgefið 2021-04-30. Í gildi frá 2021-04-30.
+
+Heimild: https://island.is/stjornartidindi/nr/1eef9c74-e4a6-4b2a-98b6-e1485729f6f5
+PDF: https://adverts.stjornartidindi.is/B_nr_470_2021.pdf
