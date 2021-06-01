@@ -1,6 +1,6 @@
-# Reglugerð um veiðar á makríl, nr. 640/2021
+# REGLUGERÐ um veiðar á makríl.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0640-2021/d/2022-06-03>
-- Date: 2022-06-03 (date of the change in the Reglugerðasafn timeline for nr. 640/2021 (repeal by reglugerð nr. 650/2022: Reglugerð um veiðar á makríl.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 640/2021, útgefið 2021-06-01. Í gildi frá 2021-06-01.
+
+Heimild: https://island.is/stjornartidindi/nr/71d37120-fa6c-44ac-933e-4dbfef423495
+PDF: https://adverts.stjornartidindi.is/B_nr_640_2021.pdf
