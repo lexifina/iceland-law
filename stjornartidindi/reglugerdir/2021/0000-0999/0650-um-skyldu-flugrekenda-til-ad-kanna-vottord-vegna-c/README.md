@@ -1,6 +1,6 @@
-# Reglugerð um skyldu flugrekenda til að kanna vottorð vegna COVID-19 í millilandaflugi, nr. 650/2021
+# REGLUGERÐ um skyldu flugrekenda til að kanna vottorð vegna COVID-19 í millilandaflugi.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0650-2021/d/2022-01-01>
-- Date: 2022-01-01 (date of the change in the Reglugerðasafn timeline for nr. 650/2021 (repeal by reglugerð nr. 1669/2021: Reglugerð um skyldu flugrekenda til að kanna vottorð vegna COVID-19 í millilandaflugi.) (1 January))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 650/2021, útgefið 2021-06-02. Í gildi frá 2021-06-05.
+
+Heimild: https://island.is/stjornartidindi/nr/bd03bfe8-a66a-4808-a5ea-5a8a5b639a53
+PDF: https://adverts.stjornartidindi.is/B_nr_650_2021.pdf
