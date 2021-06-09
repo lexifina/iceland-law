@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2020-10-09 (breytt með reglugerð nr. 977/2020).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2021-06-09 (breytt með reglugerð nr. 667/2021).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -2591,9 +2591,9 @@ Sorpgeymslur skulu þannig frágengnar að auðvelt sé að þrífa þær. Í in
 
 Sorpgeymslur skal loftræsa með ólokanlegri loftrist að útilofti. Loftristin skal vera staðsett á vegg eða hurð og vera músa- og rottuheld. Á lokuðum sorpgeymslum skal einnig vera loftræsirör upp úr þaki eða hún loftræst á annan fullnægjandi hátt.
 
-6.12.8. gr. Sorpgerði, sorpskýli og neðanjarðar sorplausnir.
+6.12.8. gr. Sorpgerði og sorpskýli.
 
-Sorpgerði, sorpskýli og neðanjarðar sorplausnir skulu ekki vera fjær inngangi byggingar en sem svarar 25 m.
+Sorpgerði og sorpskýli skulu ekki vera fjær inngangi byggingar en sem svarar 25 m.
 
 Gólf ísorpgerði og sorpskýli skal vera úr efni sem auðvelt er að þrífa og með niðurfalli sé það 6 m² eða stærra.
 
@@ -2945,7 +2945,7 @@ Sement, steinsteypa og steinsteypuvirki skulu uppfylla ákvæði laga um bygging
 
 Sement, steinefni, íblendiefni, íaukar og önnur hlutefni í steinsteypu skulu uppfylla viðeigandi tækniákvæði, sbr. 8.3.1. gr. Steinefni á markaði til steypugerðar skal jafnframt uppfylla aðrar kröfur sem fram koma í þessum kafla. Steinefni framleitt til eigin nota til steypugerðar skal uppfylla sömu efniskröfur, þó ekki sé þar gerð krafa um CE-merkingu.
 
-Gæðamat steinsteypu skv. 8.3. kafla skal unnið af faggiltri rannsóknastofu á viðkomandi sviði eða óháðri rannsóknastofu með sérþekkingu á viðkomandi sviði sem hefur hlotið viðurkenningu umhverfis- og auðlindaráðherra skv. ákvæðum 2. mgr. 12. gr. laga um byggingarvörur.
+Gæðamat steinsteypu skv. 8.3. kafla skal unnið af faggiltri rannsóknastofu á viðkomandi sviði eða óháðri rannsóknastofu með sérþekkingu á viðkomandi sviði sem hefur hlotið viðurkenningu ráðherra skv. ákvæðum 2. mgr. 12. gr. laga um byggingarvörur.
 
 8.3.3. gr. Virkni steinefna.
 
