@@ -1,6 +1,6 @@
-# Reglugerð um meðferð plöntuverndarvara og útrýmingarefna, nr. 677/2021
+# REGLUGERÐ um meðferð plöntuverndarvara og útrýmingarefna.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0677-2021/d/2022-06-01>
-- Date: 2022-06-01 (date of the change in the Reglugerðasafn timeline for nr. 677/2021 (amend by reglugerð nr. 634/2022: Reglugerð um (1.) breytingu á reglugerð nr. 677/2021 um meðferð plöntuverndarvara og útrýmingarefna.))
-- Text layer: html
-- Units: 32
+Stjórnartíðindi, B deild, nr. 677/2021, útgefið 2021-06-09. Í gildi frá 2021-06-09.
+
+Heimild: https://island.is/stjornartidindi/nr/ace5bfd0-94a7-4639-bc30-4f6f94b5605a
+PDF: https://adverts.stjornartidindi.is/B_nr_677_2021.pdf
