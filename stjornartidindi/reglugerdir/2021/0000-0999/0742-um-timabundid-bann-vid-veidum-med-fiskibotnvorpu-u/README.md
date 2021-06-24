@@ -1,6 +1,6 @@
-# Reglugerð um tímabundið bann við veiðum með fiskibotnvörpu út af Glettinganesi, nr. 742/2021
+# REGLUGERÐ um tímabundið bann við veiðum með fiskibotnvörpu út af Glettinganesi.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0742-2021/d/2021-10-13>
-- Date: 2021-10-13 (date of the change in the Reglugerðasafn timeline for nr. 742/2021 (amend by reglugerð nr. 1153/2021: Reglugerð um breytingu á ýmsum reglugerðum er varða sjávarútveg (viðurlagaákvæði).))
-- Text layer: html
-- Units: 3
+Stjórnartíðindi, B deild, nr. 742/2021, útgefið 2021-06-24. Í gildi frá 2021-06-24.
+
+Heimild: https://island.is/stjornartidindi/nr/fbb617e0-c070-4ea8-97f5-d29bd32c658c
+PDF: https://adverts.stjornartidindi.is/B_nr_742_2021.pdf
