@@ -1,6 +1,6 @@
-# Reglugerð um styrki vegna hjálpartækja, nr. 760/2021
+# REGLUGERÐ um styrki vegna hjálpartækja.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0760-2021/d/2024-08-03>
-- Date: 2024-08-03 (date of the change in the Reglugerðasafn timeline for nr. 760/2021 (amend by reglugerð nr. 924/2024: Reglugerð um (7.) breytingu á reglugerð nr. 760/2021, um styrki vegna hjálpartækja.))
-- Text layer: html
-- Units: 13
+Stjórnartíðindi, B deild, nr. 760/2021, útgefið 2021-06-29. Í gildi frá 2021-07-01.
+
+Heimild: https://island.is/stjornartidindi/nr/39628d9f-4154-446c-a197-801abb317852
+PDF: https://adverts.stjornartidindi.is/B_nr_760_2021.pdf
