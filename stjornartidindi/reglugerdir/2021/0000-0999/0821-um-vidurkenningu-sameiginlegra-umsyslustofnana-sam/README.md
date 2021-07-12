@@ -1,6 +1,6 @@
-# Reglugerð um viðurkenningu sameiginlegra umsýslustofnana samkvæmt höfundalögum, nr. 821/2021
+# REGLUGERÐ um viðurkenningu sameiginlegra umsýslustofnana samkvæmt höfundalögum.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/0821-2021/d/2022-10-13>
-- Date: 2022-10-13 (date of the change in the Reglugerðasafn timeline for nr. 821/2021 (amend by reglugerð nr. 1132/2022: Reglugerð um breytingu á reglugerð nr. 821/2021 um viðurkenningu sameiginlegra umsýslustofnana samkvæmt höfundalögum.))
-- Text layer: html
-- Units: 5
+Stjórnartíðindi, B deild, nr. 821/2021, útgefið 2021-07-12. Í gildi frá 2021-07-12.
+
+Heimild: https://island.is/stjornartidindi/nr/b6dcf2ea-be28-4a41-9b04-828c3f15d11b
+PDF: https://adverts.stjornartidindi.is/B_nr_821_2021.pdf
