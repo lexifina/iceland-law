@@ -1,6 +1,6 @@
-# Reglugerð um Vatnajökulsþjóðgarð.
+# Reglugerð um Vatnajökulsþjóðgarð, nr. 300/2020
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0300-2020/original>
-- Date: 2020-04-04 (effectiveDate 2020-04-04 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2020-04-03))
+- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0300-2020/d/2021-07-16>
+- Date: 2021-07-16 (date of the change in the Reglugerðasafn timeline for nr. 300/2020 (amend by reglugerð nr. 840/2021: Reglugerð um breytingu á reglugerð nr. 300/2020 um Vatnajökulsþjóðgarð.))
 - Text layer: html
 - Units: 44
