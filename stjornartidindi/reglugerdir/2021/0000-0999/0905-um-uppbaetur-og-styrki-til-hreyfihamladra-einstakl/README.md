@@ -1,6 +1,6 @@
-# Reglugerð um uppbætur og styrki til hreyfihamlaðra einstaklinga vegna bifreiða, nr. 905/2021
+# REGLUGERÐ um uppbætur og styrki til hreyfihamlaðra einstaklinga vegna bifreiða.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/0905-2021/d/2024-01-01>
-- Date: 2024-01-01 (date of the change in the Reglugerðasafn timeline for nr. 905/2021 (amend by reglugerð nr. 1419/2023: Reglugerð um breytingu á reglugerð nr. 905/2021, um uppbætur og styrki til hreyfihamlaðra einstaklinga vegna bifreiða.) (1 January))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 905/2021, útgefið 2021-08-04. Í gildi frá 2021-09-01.
+
+Heimild: https://island.is/stjornartidindi/nr/5dc709c9-f60e-48b5-8bdc-d58de590f45b
+PDF: https://adverts.stjornartidindi.is/B_nr_905_2021.pdf
