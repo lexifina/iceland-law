@@ -1,6 +1,6 @@
-# Reglugerð um úthlutun byggðakvóta til byggðarlaga á fiskveiðiárinu 2021/2022, nr. 919/2021
+# REGLUGERÐ um úthlutun byggðakvóta til byggðarlaga á fiskveiðiárinu 2021/2022.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0919-2021/d/2022-09-10>
-- Date: 2022-09-10 (date of the change in the Reglugerðasafn timeline for nr. 919/2021 (repeal by reglugerð nr. 1018/2022: Reglugerð um úthlutun byggðakvóta til byggðarlaga á fiskveiðiárinu 2022/2023.))
-- Text layer: html
-- Units: 6
+Stjórnartíðindi, B deild, nr. 919/2021, útgefið 2021-08-11. Í gildi frá 2021-09-01.
+
+Heimild: https://island.is/stjornartidindi/nr/5e8d8a94-8155-49f6-a934-741a48d53849
+PDF: https://adverts.stjornartidindi.is/B_nr_919_2021.pdf
