@@ -1,6 +1,6 @@
-# Reglugerð um Ask – mannvirkjarannsóknarsjóð, nr. 1025/2021
+# REGLUGERÐ um Ask – mannvirkjarannsóknarsjóð.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1025-2021/d/2022-09-24>
-- Date: 2022-09-24 (date of the change in the Reglugerðasafn timeline for nr. 1025/2021 (amend by reglugerð nr. 1081/2022: Reglugerð um breytingu á reglugerð nr. 1025/2021 um Ask – mannvirkjarannsóknarsjóð.))
-- Text layer: html
-- Units: 13
+Stjórnartíðindi, B deild, nr. 1025/2021, útgefið 2021-09-13. Í gildi frá 2021-09-13.
+
+Heimild: https://island.is/stjornartidindi/nr/a68f1704-619e-4456-a7f4-627a60b173e8
+PDF: https://adverts.stjornartidindi.is/B_nr_1025_2021.pdf
