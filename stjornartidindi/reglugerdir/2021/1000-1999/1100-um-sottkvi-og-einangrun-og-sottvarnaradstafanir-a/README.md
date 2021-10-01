@@ -1,6 +1,6 @@
-# Reglugerð um sóttkví og einangrun og sóttvarnaráðstafanir á landamærum Íslands vegna COVID-19, nr. 1100/2021
+# REGLUGERÐ um sóttkví og einangrun og sóttvarnaráðstafanir á landamærum Íslands vegna COVID-19.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1100-2021/d/2021-11-05>
-- Date: 2021-11-05 (date of the change in the Reglugerðasafn timeline for nr. 1100/2021 (repeal by reglugerð nr. 1240/2021: Reglugerð um sóttkví og einangrun og sóttvarnaráðstafanir á landamærum Íslands vegna COVID-19.))
-- Text layer: html
-- Units: 15
+Stjórnartíðindi, B deild, nr. 1100/2021, útgefið 2021-09-30. Í gildi frá 2021-10-01.
+
+Heimild: https://island.is/stjornartidindi/nr/a3047f45-c192-41b3-98a1-b5f2a5a87b16
+PDF: https://adverts.stjornartidindi.is/B_nr_1100_2021.pdf
