@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um endurgreiðslu kostnaðar vegna sýnatöku til greiningar á SARS-CoV-2 veirunni með hraðprófum.
+# Reglugerð um endurgreiðslu kostnaðar vegna sýnatöku til greiningar á SARS-CoV-2 veirunni með hraðprófum
 
-Stjórnartíðindi B, nr. 1040/2021, útgefið 2021-09-17.
+Stjórnartíðindi B, nr. 1040/2021. Texti í gildi frá 2021-10-05 (breytt með reglugerð nr. 1117/2021).
