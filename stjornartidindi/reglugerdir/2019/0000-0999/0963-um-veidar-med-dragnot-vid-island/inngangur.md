@@ -2,6 +2,6 @@
 
 # Reglugerð um veiðar með dragnót við Ísland
 
-Stjórnartíðindi B, nr. 963/2019. Texti í gildi frá 2020-09-19 (breytt með reglugerð nr. 909/2020).
+Stjórnartíðindi B, nr. 963/2019. Texti í gildi frá 2021-10-13 (breytt með reglugerð nr. 1153/2021).
 
 I. KAFLI Útgáfa leyfa.
