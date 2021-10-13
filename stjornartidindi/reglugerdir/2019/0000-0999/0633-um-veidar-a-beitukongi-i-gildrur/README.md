@@ -1,6 +1,6 @@
-# Reglugerð um veiðar á beitukóngi í gildrur.
+# Reglugerð um veiðar á beitukóngi í gildrur, nr. 633/2019
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0633-2019/original>
-- Date: 2019-07-05 (effectiveDate 2019-07-05 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2019-07-04))
+- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0633-2019/d/2021-10-13>
+- Date: 2021-10-13 (date of the change in the Reglugerðasafn timeline for nr. 633/2019 (amend by reglugerð nr. 1153/2021: Reglugerð um breytingu á ýmsum reglugerðum er varða sjávarútveg (viðurlagaákvæði).))
 - Text layer: html
 - Units: 10
