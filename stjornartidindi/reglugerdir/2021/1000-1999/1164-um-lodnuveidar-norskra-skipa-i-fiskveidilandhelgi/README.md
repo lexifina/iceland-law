@@ -1,6 +1,6 @@
-# Reglugerð um loðnuveiðar norskra skipa í fiskveiðilandhelgi Íslands fiskveiðiárið 2021/2022, nr. 1164/2021
+# REGLUGERÐ um loðnuveiðar norskra skipa í fiskveiðilandhelgi Íslands fiskveiðiárið 2021/2022.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/1164-2021/d/2022-11-05>
-- Date: 2022-11-05 (date of the change in the Reglugerðasafn timeline for nr. 1164/2021 (repeal by reglugerð nr. 1203/2022: Reglugerð um loðnuveiðar norskra skipa í fiskveiðilandhelgi Íslands fiskveiðiárið 2022/2023.))
-- Text layer: html
-- Units: 12
+Stjórnartíðindi, B deild, nr. 1164/2021, útgefið 2021-10-14. Í gildi frá 2021-10-14.
+
+Heimild: https://island.is/stjornartidindi/nr/6becd27d-72ef-484a-999c-ea29d5263fa6
+PDF: https://adverts.stjornartidindi.is/B_nr_1164_2021.pdf
