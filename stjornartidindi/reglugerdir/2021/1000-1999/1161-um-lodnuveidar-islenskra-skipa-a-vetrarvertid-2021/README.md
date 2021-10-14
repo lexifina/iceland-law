@@ -1,6 +1,6 @@
-# Reglugerð um loðnuveiðar íslenskra skipa á vetrarvertíð 2021/2022, nr. 1161/2021
+# REGLUGERÐ um loðnuveiðar íslenskra skipa á vetrarvertíð 2021/2022.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/1161-2021/d/2022-11-05>
-- Date: 2022-11-05 (date of the change in the Reglugerðasafn timeline for nr. 1161/2021 (repeal by reglugerð nr. 1200/2022: Reglugerð um loðnuveiðar íslenskra skipa á vetrarvertíð 2022/2023.))
-- Text layer: html
-- Units: 7
+Stjórnartíðindi, B deild, nr. 1161/2021, útgefið 2021-10-14. Í gildi frá 2021-10-14.
+
+Heimild: https://island.is/stjornartidindi/nr/f02df978-97a7-48d6-a599-e55c55a084ce
+PDF: https://adverts.stjornartidindi.is/B_nr_1161_2021.pdf
