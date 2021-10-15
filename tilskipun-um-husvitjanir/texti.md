@@ -1,5 +1,7 @@
 # Tilskipun um húsvitjanir, nr. 275/1746
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1746 nr. 275 27. maí
 
 1)
