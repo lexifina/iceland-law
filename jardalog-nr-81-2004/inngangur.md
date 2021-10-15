@@ -17,6 +17,7 @@ L. 22/2015 (tóku gildi 17. mars 2015).
 L. 29/2015 (tóku gildi 13. júní 2015).
 L. 155/2018 (tóku gildi 10. jan. 2019).
 L. 85/2020 (tóku gildi 21. júlí 2020).
+L. 53/2021 (tóku gildi 1. júlí 2021).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
