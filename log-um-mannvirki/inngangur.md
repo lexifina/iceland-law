@@ -21,6 +21,7 @@ L. 88/2018 (tóku gildi 29. júní 2018).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 137/2019 (tóku gildi 31. des. 2019).
 L. 134/2020 (tóku gildi 18. des. 2020).
+L. 25/2021 (tóku gildi 1. júlí 2021).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
