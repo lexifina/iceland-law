@@ -2,6 +2,8 @@
 
 # Lög um kauphallir, nr. 110/2007
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 2007 nr. 110 26. júní
 
 Tóku gildi 1. nóvember 2007. EES-samningurinn: IX. viðauki tilskipun 2004/39/EB. Breytt með:
