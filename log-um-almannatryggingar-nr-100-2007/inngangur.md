@@ -89,12 +89,15 @@ L. 48/2019 (tóku gildi 26. júní 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 97/2019 (tóku gildi 16. júlí 2019 nema d-liður 1. gr. og 2. gr. sem tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 3. gr.).
 L. 135/2019 (tóku gildi 1. jan. 2020 nema 16. gr. sem tók gildi 24. des. 2019; komu til framkvæmda skv. fyrirmælum í 42. gr.).
-L. 140/2019 (tóku gildi 1. jan. 2020 nema 2. málsl. 3. mgr. 11. gr. og 2. og 4. mgr. 12. gr. sem taka gildi 1. jan. 2021 og 14. gr. sem tekur gildi 1. jan. 2022).
+L. 140/2019 (tóku gildi 1. jan. 2020 nema 2. málsl. 3. mgr. 11. gr. sem tók gildi 1. maí 2021, 2. mgr. 12. gr. sem tekur gildi 1. júní 2022, 4. mgr. 12. gr. sem tók gildi 1. jan. 2021 og 14. gr. sem tekur gildi 1. jan. 2022.
 L. 25/2020 (tóku gildi 1. apríl 2020).
 L. 37/2020 (tóku gildi 23. maí 2020).
 L. 75/2020 (tóku gildi 1. sept. 2020).
 L. 127/2020 (tóku gildi 11. des. 2020 nema 1. gr. sem tók gildi 1. jan. 2021).
 L. 133/2020 (tóku gildi 1. jan. 2021 nema 37. og 38. gr. sem tóku gildi 17. des. 2020; komu til framkvæmda skv. fyrirmælum í 40. gr.).
+L. 49/2021 (tóku gildi 8. júní 2021).
+L. 107/2021 (taka gildi 1. jan. 2022; koma til framkvæmda skv. fyrirmælum í 43. gr.).
+L. 108/2021 (taka gildi 1. jan. 2022).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
@@ -120,7 +123,8 @@ Með bótum og greiðslum skv. 1. mgr., ásamt þjónustu og aðstoð sem kveði
 8. Tekjur: Tekjur skv. II. kafla laga um tekjuskatt, að teknu tilliti til ákvæða 28. gr. sömu laga um hvað telst ekki til tekna og frádráttarliða skv. 1., 3., 4. og 5. tölul. A-liðar 1. mgr. 30. gr. og 31. gr. sömu laga eða undantekninga og takmarkana samkvæmt öðrum sérlögum; einnig sams konar tekjur sem aflað er erlendis og ekki eru taldar fram hér á landi.
 9. Atvinnutekjur: Endurgjald fyrir hvers konar vinnu, starf eða þjónustu skv. 1. tölul. A-liðar og B-lið 7. gr. laga um tekjuskatt sem og greiðslur sem koma í stað slíks endurgjalds.
 10. Lífeyrissjóðstekjur: Greiðslur úr skyldubundnum atvinnutengdum lífeyrissjóðum.
-11. Fjármagnstekjur: Tekjur skv. C-lið 7. gr. laga um tekjuskatt.]
+11. Fjármagnstekjur: Tekjur skv. C-lið 7. gr. laga um tekjuskatt.
+[12. Móðir: Kona sem elur barn.]]
 
 [3. gr. Gildissvið.
 
