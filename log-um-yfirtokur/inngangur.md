@@ -1,6 +1,6 @@
 # Inngangur
 
-# Lög um verðbréfaviðskipti, nr. 108/2007
+# [Lög um yfirtökur], nr. 108/2007
 
 2007 nr. 108 26. júní
 
@@ -16,9 +16,13 @@ L. 28/2014 (tóku gildi 8. apríl 2014).
 L. 58/2015 (tóku gildi 17. júlí 2015).
 L. 68/2019 (tóku gildi 4. júlí 2019).
 L. 91/2019 (tóku gildi 1. jan. 2020 nema 133. gr. sem tók gildi 16. júlí 2019).
-L. 121/2019 (tóku gildi 24. okt. 2019 nema 3. gr. og 1.–3. tölul. 5. gr. sem tóku gildi 1. febr. 2020, sbr. augl. A 6/2020, og 4., 5. og 7. tölul. 5. gr. sem taka gildi eins og kveðið er á um í 4. gr.; koma til framkvæmda skv. fyrirmælum í 4. gr.).
+L. 121/2019 (tóku gildi 24. okt. 2019 nema 3. gr. og 1.–3. tölul. 5. gr. sem tóku gildi 1. febr. 2020, sbr. augl. A 6/2020, og 4., 5. og 7. tölul. 5. gr. sem tóku ekki gildi; komu til framkvæmda skv. fyrirmælum í 4. gr.).
 L. 14/2020 (tóku gildi 1. apríl 2020; um lagaskil sjá nánar brbákv. í s.l.; EES-samningurinn: IX. viðauki reglugerð 2017/1129).
 L. 45/2020 (tóku gildi 4. júní 2020; EES-samningurinn: IX. viðauki tilskipun 2011/61/ESB, 2013/14/ESB).
+L. 20/2021 (tóku gildi 1. maí 2021; EES-samningurinn: IX. viðauki tilskipun 2004/109/EB, 2010/78/ESB, 2013/50/ESB).
+L. 30/2021 (tóku gildi 1. sept. 2021; EES-samningurinn: IX. viðauki reglugerð 596/2014).
+L. 60/2021 (tóku gildi 1. sept. 2021; EES-samningurinn: IX. viðauki reglugerð 596/2014).
+L. 115/2021 (tóku gildi 1. sept. 2021 nema 39. gr. sem tekur gildi 1. nóv. 2021 og 5. mgr. 48. gr. sem tekur gildi 28. febr. 2023; um lagaskil sjá 147. gr.; EES-samningurinn: IX. viðauki tilskipun 2014/65/ESB, 2016/1034, reglugerð 600/2014, 2016/1033, 2017/565, 2017/567).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
