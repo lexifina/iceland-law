@@ -2,6 +2,8 @@
 
 # Lög um eftirlit með skipum, nr. 47/2003
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 2003 nr. 47 20. mars
 
 Tóku gildi 1. janúar 2004. EES-samningurinn: VIII. viðauki tilskipun 97/70/EB, 98/18/EB og 1999/35/EB. Breytt með:
