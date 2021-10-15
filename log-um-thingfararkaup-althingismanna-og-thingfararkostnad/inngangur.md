@@ -17,5 +17,6 @@ L. 85/2012 (tóku gildi 11. sept. 2012 nema 2. málsl. b-liðar 12. gr. sem tók
 L. 135/2018 (tóku gildi 1. jan. 2019).
 L. 79/2019 (tóku gildi 6. júlí 2019; koma til framkvæmda skv. fyrirmælum í brbákv., sbr. einnig l. 25/2020, 20. gr.).
 L. 144/2020 (tóku gildi 1. jan. 2021).
+L. 94/2021 (tóku gildi 9. júlí 2021).
 
 ## I. kafli. Þingfararkaup.
