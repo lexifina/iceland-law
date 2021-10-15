@@ -1,5 +1,7 @@
 # Tilskipun um fardaga presta á Íslandi og um réttindi þau, er prestur sá, sem frá brauði fer, eður erfingjar hans og einkum ekkjan eiga heimting á, nr. 61/1847
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1847 nr. 61 6. janúar
 
 1)
