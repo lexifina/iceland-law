@@ -2,6 +2,8 @@
 
 # Lög um lækningatæki, nr. 16/2001
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 2001 nr. 16 30. apríl
 
 Tóku gildi 16. maí 2001. EES-samningurinn: II. viðauki tilskipun 93/42/EBE og 98/79/EB. Breytt með:
