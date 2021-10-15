@@ -4,7 +4,10 @@
 
 2019 nr. 78 25. júní
 
-Taka gildi 1. september 2020.
+Tóku gildi 1. september 2020. Breytt með:
+L. 75/2021 (tóku gildi 1. júlí 2021).
+L. 115/2021 (tóku gildi 1. sept. 2021 nema 39. gr. sem tekur gildi 1. nóv. 2021 og 5. mgr. 48. gr. sem tekur gildi 28. febr. 2023; um lagaskil sjá 147. gr.; EES-samningurinn: IX. viðauki tilskipun 2014/65/ESB, 2016/1034, reglugerð 600/2014, 2016/1033, 2017/565, 2017/567).
+
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við samgöngu- og sveitarstjórnarráðherra eða samgöngu- og sveitarstjórnarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði.
