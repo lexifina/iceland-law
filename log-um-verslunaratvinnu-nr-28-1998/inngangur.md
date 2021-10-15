@@ -2,6 +2,8 @@
 
 # Lög um verslunaratvinnu, nr. 28/1998
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1998 nr. 28 8. apríl
 
 Tóku gildi 1. janúar 1999. Breytt með:
