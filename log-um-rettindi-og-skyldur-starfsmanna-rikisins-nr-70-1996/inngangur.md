@@ -33,6 +33,9 @@ L. 79/2019 (tóku gildi 6. júlí 2019; koma til framkvæmda skv. fyrirmælum í
 L. 141/2019 (tóku gildi 1. jan. 2020).
 L. 153/2019 (tóku gildi 1. jan. 2020).
 L. 150/2020 (tóku gildi 6. jan. 2021).
+L. 29/2021 (tóku gildi 1. maí 2021; um lagaskil sjá 42. gr. og brbákv.).
+L. 69/2021 (tóku gildi 26. júní 2021; komu til framkvæmda skv. fyrirmælum í 19. gr.).
+L. 80/2021 (tóku gildi 2. júlí 2021).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
