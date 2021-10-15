@@ -1,5 +1,7 @@
 # Tilskipun um vald biskupa til að veita undanþágur frá fermingartilskipunum, nr. 233/1827
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1827 nr. 233 23. mars
 
 Breytt með
