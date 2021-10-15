@@ -2,6 +2,8 @@
 
 # [Lög um verðbréfasjóði], nr. 128/2011
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 2011 nr. 128 27. september
 
 Tóku gildi 1. nóvember 2011. EES-samningurinn: IX. viðauki tilskipun 2007/16/EB. Breytt með:
