@@ -1,5 +1,7 @@
 # Tilskipun um ferminguna, nr. 255/1759
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1759 nr. 255 25. maí
 
 1.
