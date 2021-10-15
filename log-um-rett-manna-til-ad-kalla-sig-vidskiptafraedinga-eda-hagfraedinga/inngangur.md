@@ -2,6 +2,8 @@
 
 # Lög um rétt manna til að kalla sig viðskiptafræðinga eða hagfræðinga, nr. 27/1981
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1981 nr. 27 25. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
