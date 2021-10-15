@@ -2,6 +2,8 @@
 
 # Lög um umhverfismat áætlana, nr. 105/2006
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 2006 nr. 105 14. júní
 
 Tóku gildi 30. júní 2006. EES-samningurinn: XX. viðauki tilskipun 2001/42/EB. Breytt með:
