@@ -2,6 +2,8 @@
 
 # Lög um samstarfsnefnd Alþingis og þjóðkirkjunnar, nr. 12/1982
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1982 nr. 12 11. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
