@@ -1,5 +1,7 @@
 # Tilskipun um ráðstafanir til viðurhalds á eignum kirkna og prestakalla á Íslandi, og því, sem þeim fylgir, nr. 247/1789
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1789 nr. 247 24. júlí
 
 Breytt með l. 91/1991 (tóku gildi 1. júlí 1992) og l. 92/1991 (tóku gildi 1. júlí 1992 nema 103. gr. sem tók gildi 9. jan. 1992).
