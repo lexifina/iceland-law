@@ -34,6 +34,9 @@ L. 18/2018 (tóku gildi 13. apríl 2018).
 L. 113/2018 (tóku gildi 17. nóv. 2018; komu til framkvæmda skv. fyrirmælum í 4. gr.).
 L. 68/2020 (tóku gildi 3. júlí 2020).
 L. 102/2020 (tóku gildi 23. júlí 2020 nema 1., 6. og 7. gr. sem tóku gildi 1. jan. 2021; komu til framkvæmda skv. fyrirmælum í 8. gr.).
+L. 20/2021 (tóku gildi 1. maí 2021; EES-samningurinn: IX. viðauki tilskipun 2004/109/EB, 2010/78/ESB, 2013/50/ESB).
+L. 29/2021 (tóku gildi 1. maí 2021; um lagaskil sjá 42. gr. og brbákv.).
+L. 115/2021 (tóku gildi 1. sept. 2021 nema 39. gr. sem tekur gildi 1. nóv. 2021 og 5. mgr. 48. gr. sem tekur gildi 28. febr. 2023; um lagaskil sjá 147. gr.; EES-samningurinn: IX. viðauki tilskipun 2014/65/ESB, 2016/1034, reglugerð 600/2014, 2016/1033, 2017/565, 2017/567).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
