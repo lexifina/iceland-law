@@ -35,6 +35,8 @@ L. 144/2018 (tóku gildi 29. des. 2018).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 75/2019 (tóku gildi 5. júlí 2019).
 L. 141/2019 (tóku gildi 1. jan. 2020).
+L. 50/2021 (tóku gildi 8. júní 2021).
+L. 112/2021 (taka gildi 1. jan. 2022).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
