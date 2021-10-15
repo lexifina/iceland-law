@@ -1,6 +1,6 @@
 # Lög um uppboðsmarkaði sjávarafla, nr. 79/2005
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029045008 of http://www.althingi.is/lagasafn/zip/141a/allt.zip (the Lagasafn edition 141a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/141a/2005079.html>
-- Date: 2013-01-14 (Lagasafn útgáfa 141a, 'Íslensk lög 14. janúar 2013' (14 January 2013): the edition's own currency date; the act itself took effect 9. júní 2005)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045810 of http://www.althingi.is/lagasafn/zip/151c/allt.zip (the Lagasafn edition 151c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/151c/2005079.html>
+- Date: 2021-10-15 (Lagasafn útgáfa 151c, 'Íslensk lög 15. október 2021' (15 October 2021): the edition's own currency date; the act itself took effect 9. júní 2005)
 - Text layer: html
 - Units: 10
