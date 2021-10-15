@@ -2,6 +2,8 @@
 
 # Lög um skráningu skipa, nr. 115/1985
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1985 nr. 115 31. desember
 
 Tóku gildi 1. janúar 1986. Breytt með
