@@ -1,5 +1,7 @@
 # Tilskipun, er nákvæmar tiltekur það sem fyrir er mælt í reglugerð fyrir Ísland 17. júlí 1782, um tekjur presta og kirkna o.fl, nr. 271/1847
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1847 nr. 271 27. janúar
 
 Breytt með l. 36/1931 (tóku gildi 1. jan. 1932, sbr. og augl. 7/1932).
