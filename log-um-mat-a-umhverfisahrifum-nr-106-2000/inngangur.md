@@ -2,6 +2,8 @@
 
 # Lög um mat á umhverfisáhrifum, nr. 106/2000
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 2000 nr. 106 25. maí
 
 Tóku gildi 6. júní 2000. EES-samningurinn: XX. viðauki tilskipun 85/337/EBE. Breytt með:
