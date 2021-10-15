@@ -2,6 +2,8 @@
 
 # Lög um meðferð krónueigna sem háðar eru sérstökum takmörkunum, nr. 37/2016
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 2016 nr. 37 23. maí
 
 Tóku gildi 23. maí 2016. Breytt með:
