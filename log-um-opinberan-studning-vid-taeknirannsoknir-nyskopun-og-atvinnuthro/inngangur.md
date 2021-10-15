@@ -2,6 +2,8 @@
 
 # Lög um opinberan stuðning við tæknirannsóknir, nýsköpun og atvinnuþróun, nr. 75/2007
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 2007 nr. 75 29. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
