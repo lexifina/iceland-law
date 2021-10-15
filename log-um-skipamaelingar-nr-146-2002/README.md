@@ -1,6 +1,6 @@
 # Lög um skipamælingar, nr. 146/2002
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316215213 of http://althingi.is/lagasafn/zip/142/allt.zip (the Lagasafn edition 142 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/142/2002146.html>
-- Date: 2013-10-01 (Lagasafn útgáfa 142, 'Íslensk lög 1. október 2013' (1 October 2013): the edition's own currency date; the act itself took effect 30. desember 2002)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045810 of http://www.althingi.is/lagasafn/zip/151c/allt.zip (the Lagasafn edition 151c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/151c/2002146.html>
+- Date: 2021-10-15 (Lagasafn útgáfa 151c, 'Íslensk lög 15. október 2021' (15 October 2021): the edition's own currency date; the act is printed there as repealed: Felld úr gildi skv.)
 - Text layer: html
 - Units: 11
