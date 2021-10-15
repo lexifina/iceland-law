@@ -1,5 +1,7 @@
 # Forordning áhrærandi uppvaxandi ungdómsins confirmation og staðfesting í hans skírnarnáð, nr. 131/1736
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1736 nr. 131 13. janúar
 
 ...
