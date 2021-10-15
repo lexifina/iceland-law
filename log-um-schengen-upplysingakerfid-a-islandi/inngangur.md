@@ -2,6 +2,8 @@
 
 # Lög um Schengen-upplýsingakerfið á Íslandi, nr. 16/2000
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 2000 nr. 16 14. apríl
 
 Tóku gildi 28. apríl 2000. Breytt með
