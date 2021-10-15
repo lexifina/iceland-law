@@ -14,6 +14,7 @@ L. 77/2015 (tóku gildi 22. júlí 2015; EES-samningurinn: II. viðauki tilskipu
 L. 33/2017 (tóku gildi 16. júní 2017; EES-samningurinn: II. viðauki reglugerð 98/2013).
 L. 137/2019 (tóku gildi 31. des. 2019).
 L. 141/2019 (tóku gildi 1. jan. 2020).
+L. 18/2021 (tóku gildi 1. okt. 2021).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
