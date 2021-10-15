@@ -2,6 +2,8 @@
 
 # Lög um gjaldeyrismál, nr. 87/1992
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1992 nr. 87 17. nóvember
 
 Tóku gildi 23. nóvember 1992. EES-samningurinn: XII. viðauki tilskipun 88/361/EBE. Breytt með:
