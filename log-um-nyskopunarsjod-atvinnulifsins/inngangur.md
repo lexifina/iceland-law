@@ -19,6 +19,7 @@ L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 130/2016 (tóku gildi 1. júlí 2017).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 83/2020 (tóku gildi 21. júlí 2020).
+L. 27/2021 (tóku gildi 30. apríl 2021).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
