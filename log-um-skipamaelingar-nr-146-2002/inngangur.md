@@ -2,6 +2,8 @@
 
 # Lög um skipamælingar, nr. 146/2002
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 2002 nr. 146 19. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
