@@ -2,6 +2,8 @@
 
 # Lög um stöðu, stjórn og starfshætti þjóðkirkjunnar, nr. 78/1997
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1997 nr. 78 26. maí
 
 Tóku gildi 1. janúar 1998. Breytt með:
