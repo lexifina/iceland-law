@@ -1,5 +1,7 @@
 # Prestastefnusamþykkt um sjúkravitjanir presta og aukatekjur, 1764
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 151c, Íslensk lög 15. október 2021)
+
 1764 júlí
 
 Í hverju fylgd og föruneyti presta, þá þeir vitja sjúkra, bestanda skuli, og hvað þeir með réttu upp bera eigi fyrir ein og önnur extra embættisverk?
