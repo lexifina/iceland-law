@@ -1,6 +1,6 @@
-# Reglugerð um málsmeðferð vegna skipta á búi félaga samkvæmt lögum um ársreikninga, nr. 1175/2021
+# REGLUGERÐ um framkvæmd ársreikningaskrár við gerð kröfu um slit félaga.
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/1175-2021/d/2026-03-05>
-- Date: 2026-03-05 (date of the change in the Reglugerðasafn timeline for nr. 1175/2021 (amend by reglugerð nr. 216/2026: Reglugerð um breytingu á reglugerð nr. 1175/2021 um framkvæmd ársreikningaskrár við gerð kröfu um slit félaga.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 1175/2021, útgefið 2021-10-18. Í gildi frá 2021-10-18.
+
+Heimild: https://island.is/stjornartidindi/nr/fbd683d9-5c6d-400d-9241-14fcb75e3203
+PDF: https://adverts.stjornartidindi.is/B_nr_1175_2021.pdf
