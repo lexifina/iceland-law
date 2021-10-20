@@ -1,6 +1,6 @@
-# Reglugerð um lyfjaávísanir og afhendingu lyfja.
+# Reglugerð um lyfjaávísanir og afhendingu lyfja, nr. 740/2020
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0740-2020/original>
-- Date: 2020-08-11 (effectiveDate 2020-08-11 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2020-07-24))
+- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0740-2020/d/2021-10-20>
+- Date: 2021-10-20 (date of the change in the Reglugerðasafn timeline for nr. 740/2020 (amend by reglugerð nr. 1179/2021: Reglugerð um (1.) breytingu á reglugerð nr. 740/2020 um lyfjaávísanir og afhendingu lyfja.))
 - Text layer: html
 - Units: 34
