@@ -1,6 +1,6 @@
-# Reglugerð um lánaflokka Húsnæðis- og mannvirkjastofnunar, nr. 1350/2021
+# REGLUGERÐ um lánaflokka Húsnæðis- og mannvirkjastofnunar.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1350-2021/d/2026-01-01>
-- Date: 2026-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1350/2021 (amend by reglugerð nr. 1512/2025: Reglugerð um breytingu á reglugerð nr. 1350/2021, um lánaflokka húsnæðis- og mannvirkjastofnunar.) (1 January))
-- Text layer: html
-- Units: 39
+Stjórnartíðindi, B deild, nr. 1350/2021, útgefið 2021-11-30. Í gildi frá 2021-11-30.
+
+Heimild: https://island.is/stjornartidindi/nr/baef0d5c-5a83-4f64-b2db-ebc01767b635
+PDF: https://adverts.stjornartidindi.is/B_nr_1350_2021.pdf
