@@ -1,6 +1,6 @@
-# Reglugerð um gildistöku tiltekinnar gerðar Evrópusambandsins um efni og hluti sem ætlað er að komast í snertingu við matvæli.
+# Reglugerð um gildistöku tiltekinnar gerðar Evrópusambandsins um efni og hluti sem ætlað er að komast í snertingu við matvæli, nr. 398/2008
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0398-2008/original>
-- Date: 2008-05-01 (effectiveDate 2008-05-01 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2008-04-30))
+- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0398-2008/d/2021-12-01>
+- Date: 2021-12-01 (date of the change in the Reglugerðasafn timeline for nr. 398/2008 (amend by reglugerð nr. 1362/2021: Reglugerð um (1.) breytingu á reglugerð nr. 398/2008 um gildistöku tiltekinnar gerðar Evrópusambandsins um efni og hluti sem ætlað er að komast í snertingu við ))
 - Text layer: html
 - Units: 5
