@@ -1,6 +1,6 @@
-# Reglugerð um togveiðar á kolmunna árið 2022, nr. 1661/2021
+# REGLUGERÐ um togveiðar á kolmunna árið 2022.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/1661-2021/d/2023-01-01>
-- Date: 2023-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1661/2021 (repeal by reglugerð nr. 1444/2022: Reglugerð um togveiðar á kolmunna árið 2023.) (1 January))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 1661/2021, útgefið 2021-12-30. Í gildi frá 2022-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/51026698-96c6-4d43-b163-cf0bb6c98330
+PDF: https://adverts.stjornartidindi.is/B_nr_1661_2021.pdf
