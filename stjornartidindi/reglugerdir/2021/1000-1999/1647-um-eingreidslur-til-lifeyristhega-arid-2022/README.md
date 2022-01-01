@@ -1,6 +1,6 @@
-# Reglugerð um eingreiðslur til lífeyrisþega árið 2022, nr. 1647/2021
+# REGLUGERÐ um eingreiðslur til lífeyrisþega árið 2022.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/1647-2021/d/2023-01-01>
-- Date: 2023-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1647/2021 (repeal by reglugerð nr. 1440/2022: Reglugerð um eingreiðslur til lífeyrisþega árið 2023.) (1 January))
-- Text layer: html
-- Units: 4
+Stjórnartíðindi, B deild, nr. 1647/2021, útgefið 2021-12-30. Í gildi frá 2022-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/21d4a6d6-9fbd-44a5-9fd8-4cc2f1616f04
+PDF: https://adverts.stjornartidindi.is/B_nr_1647_2021.pdf
