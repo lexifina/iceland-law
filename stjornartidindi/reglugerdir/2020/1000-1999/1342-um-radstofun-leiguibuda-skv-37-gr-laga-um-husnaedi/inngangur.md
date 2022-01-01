@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um ráðstöfun leiguíbúða skv. 37. gr. laga um húsnæðismál, nr. 44/1998, með síðari breytingum.
+# Reglugerð um ráðstöfun leiguíbúða skv. 37. gr. laga um húsnæðismál, nr. 44/1998, með síðari breytingum
 
-Stjórnartíðindi B, nr. 1342/2020, útgefið 2020-12-23.
+Stjórnartíðindi B, nr. 1342/2020. Texti í gildi frá 2022-01-01 (breytt með reglugerð nr. 118/2022).

@@ -1,6 +1,6 @@
-# Reglugerð um ráðstöfun leiguíbúða skv. 37. gr. laga um húsnæðismál, nr. 44/1998, með síðari breytingum.
+# Reglugerð um ráðstöfun leiguíbúða skv. 37. gr. laga um húsnæðismál, nr. 44/1998, með síðari breytingum, nr. 1342/2020
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1342-2020/original>
-- Date: 2021-01-01 (effectiveDate 2021-01-01 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2020-12-23) (1 January))
+- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1342-2020/d/2022-01-01>
+- Date: 2022-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1342/2020 (amend by reglugerð nr. 118/2022: Reglugerð um breytingu á reglugerð nr. 1342/2020, um ráðstöfun leiguíbúða skv. 37. gr. laga um húsnæðismál, nr. 44/1998, með síðari breytingum.) (1 January))
 - Text layer: html
 - Units: 4
