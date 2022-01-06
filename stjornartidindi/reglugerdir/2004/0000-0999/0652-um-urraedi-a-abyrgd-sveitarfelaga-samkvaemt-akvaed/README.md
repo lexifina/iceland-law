@@ -1,6 +1,6 @@
-# Reglugerð um úrræði á ábyrgð sveitarfélaga samkvæmt ákvæðum barnaverndarlaga.
+# Reglugerð um úrræði á ábyrgð sveitarfélaga samkvæmt ákvæðum barnaverndarlaga, nr. 652/2004
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/0652-2004/original>
-- Date: 2004-08-10 (effectiveDate 2004-08-10 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2004-08-10))
+- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/0652-2004/d/2022-01-06>
+- Date: 2022-01-06 (date of the change in the Reglugerðasafn timeline for nr. 652/2004 (amend by reglugerð nr. 1666/2022: Reglugerð um breytingu á reglugerð um úrræði á ábyrgð sveitarfélaga samkvæmt ákvæðum barnaverndarlaga, nr. 652/2004.))
 - Text layer: html
-- Units: 49
+- Units: 57

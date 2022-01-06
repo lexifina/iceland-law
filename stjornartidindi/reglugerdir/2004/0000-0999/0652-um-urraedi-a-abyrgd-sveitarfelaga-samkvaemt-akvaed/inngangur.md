@@ -1,7 +1,7 @@
 # Inngangur
 
-# Reglugerð um úrræði á ábyrgð sveitarfélaga samkvæmt ákvæðum barnaverndarlaga.
+# Reglugerð um úrræði á ábyrgð sveitarfélaga samkvæmt ákvæðum barnaverndarlaga
 
-Stjórnartíðindi B, nr. 652/2004, útgefið 2004-08-10.
+Stjórnartíðindi B, nr. 652/2004. Texti í gildi frá 2022-01-06 (breytt með reglugerð nr. 1666/2022).
 
 I. KAFLI Gildissvið.
