@@ -1,6 +1,6 @@
-# Reglugerð um sóttkví og einangrun og sóttvarnaráðstafanir á landamærum Íslands vegna COVID-19, nr. 38/2022
+# REGLUGERÐ um sóttkví og einangrun og sóttvarnaráðstafanir á landamærum Íslands vegna COVID-19.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0038-2022/d/2022-02-12>
-- Date: 2022-02-12 (date of the change in the Reglugerðasafn timeline for nr. 38/2022 (repeal by reglugerð nr. 176/2022: Reglugerð um einangrun og sóttvarnaráðstafanir á landamærum Íslands vegna COVID-19.))
-- Text layer: html
-- Units: 17
+Stjórnartíðindi, B deild, nr. 38/2022, útgefið 2022-01-19. Í gildi frá 2022-01-19.
+
+Heimild: https://island.is/stjornartidindi/nr/561ff713-26e8-443f-b90f-dc5f5d28d8bd
+PDF: https://adverts.stjornartidindi.is/B_nr_38_2022.pdf
