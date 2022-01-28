@@ -1,6 +1,6 @@
-# Reglugerð um velferð alifugla, nr. 88/2022
+# REGLUGERÐ um velferð alifugla.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0088-2022/d/2022-12-08>
-- Date: 2022-12-08 (date of the change in the Reglugerðasafn timeline for nr. 88/2022 (amend by reglugerð nr. 1359/2022: Reglugerð um (1.) breytingu á reglugerð um velferð alifugla nr. 88/2022.))
-- Text layer: html
-- Units: 34
+Stjórnartíðindi, B deild, nr. 88/2022, útgefið 2022-01-28. Í gildi frá 2022-01-28.
+
+Heimild: https://island.is/stjornartidindi/nr/eab098a5-9a5a-45c8-a548-0f3207d73bd6
+PDF: https://adverts.stjornartidindi.is/B_nr_88_2022.pdf
