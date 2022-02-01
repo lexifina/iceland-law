@@ -1,6 +1,6 @@
 # Barnaverndarlög, nr. 80/2002
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045917 of http://www.althingi.is/lagasafn/zip/149c/allt.zip (the Lagasafn edition 149c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/149c/2002080.html>
-- Date: 2019-09-20 (Lagasafn útgáfa 149c, 'Íslensk lög 20. september 2019' (20 September 2019): the edition's own currency date; the act itself took effect 1. júní 2002, sjá þó 101. gr)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045811 of http://www.althingi.is/lagasafn/zip/152a/allt.zip (the Lagasafn edition 152a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/152a/2002080.html>
+- Date: 2022-02-01 (Lagasafn útgáfa 152a, 'Íslensk lög 1. febrúar 2022' (1 February 2022): the edition's own currency date; the act itself took effect 1. júní 2002, sjá þó 101. gr)
 - Text layer: html
 - Units: 101

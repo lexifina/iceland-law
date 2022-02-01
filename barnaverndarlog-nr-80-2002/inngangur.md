@@ -20,7 +20,11 @@ L. 80/2016 (tóku gildi 1. jan. 2017 nema 114. og 115. gr. sem tóku gildi 1. j�
 L. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 76/2019 (tóku gildi 5. júlí 2019).
+L. 28/2021 (tóku gildi 1. jan. 2022 nema b-liður 31. gr. sem tók gildi 30. apríl 2021).
+L. 87/2021 (tóku gildi 1. jan. 2022).
+L. 88/2021 (tóku gildi 1. jan. 2022).
+L. 107/2021 (tóku gildi 1. jan. 2022; koma til framkvæmda skv. fyrirmælum í 43. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við mennta- og barnamálaráðherra eða mennta- og barnamálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Markmið barnaverndarlaga o.fl.
