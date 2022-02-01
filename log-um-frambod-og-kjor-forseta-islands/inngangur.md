@@ -2,6 +2,8 @@
 
 # Lög um framboð og kjör forseta Íslands, nr. 36/1945
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 152a, Íslensk lög 1. febrúar 2022)
+
 1945 nr. 36 12. febrúar
 
 Tóku gildi 12. febrúar 1945. Breytt með:
