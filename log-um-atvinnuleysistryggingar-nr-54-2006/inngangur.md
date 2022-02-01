@@ -32,7 +32,8 @@ L. 94/2020 (tóku gildi 22. júlí 2020).
 L. 112/2020 (tóku gildi 17. sept. 2020; um lagaskil sjá 11. gr.).
 L. 145/2020 (tóku gildi 31. des. 2020).
 L. 73/2021 (tóku gildi 30. júní 2021).
+L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; koma til framkvæmda skv. fyrirmælum í 61. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Gildissvið, markmið og orðskýringar.
