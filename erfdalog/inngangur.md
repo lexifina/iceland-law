@@ -19,6 +19,7 @@ L. 145/2013 (tóku gildi 1. febr. 2014 nema 2.–4. mgr. 24. gr. sem tóku gildi
 L. 32/2020 (tóku gildi 9. maí 2020).
 L. 121/2020 (tóku gildi 19. nóv. 2020).
 L. 153/2020 (tóku gildi 6. jan. 2021).
+L. 136/2021 (tóku gildi 31. des. 2021).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
