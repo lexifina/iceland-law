@@ -2,6 +2,8 @@
 
 # Lög um flokkun og mat á gærum og ull, nr. 57/1990
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 152a, Íslensk lög 1. febrúar 2022)
+
 1990 nr. 57 16. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
