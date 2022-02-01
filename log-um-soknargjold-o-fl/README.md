@@ -1,6 +1,6 @@
 # Lög um sóknargjöld o.fl, nr. 91/1987
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320075205 of https://www.althingi.is/lagasafn/zip/151a/allt.zip (the Lagasafn edition 151a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/151a/1987091.html>
-- Date: 2021-01-20 (Lagasafn útgáfa 151a, 'Íslensk lög 20. janúar 2021' (20 January 2021): the edition's own currency date; the act itself took effect 1. janúar 1988)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045811 of http://www.althingi.is/lagasafn/zip/152a/allt.zip (the Lagasafn edition 152a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/152a/1987091.html>
+- Date: 2022-02-01 (Lagasafn útgáfa 152a, 'Íslensk lög 1. febrúar 2022' (1 February 2022): the edition's own currency date; the act itself took effect 1. janúar 1988)
 - Text layer: html
 - Units: 6
