@@ -36,7 +36,8 @@ L. 150/2018 (tóku gildi 8. jan. 2019).
 L. 74/2019 (tóku gildi 1. okt. 2020 skv. augl. A 79/2020 nema 1. gr. og 1. og 2. tölul. 12. gr. sem tóku gildi 5. júlí 2019).
 L. 21/2020 (tóku gildi 21. mars 2020).
 L. 41/2021 (tóku gildi 2. júní 2021).
+L. 135/2021 (tóku gildi 31. des. 2021).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við samgöngu- og sveitarstjórnarráðherra eða samgöngu- og sveitarstjórnarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi að undanskildum ákvæðum um flutning hergagna og annars varnings með loftförum skv. 1. og 5. mgr. 78. gr. sem heyra undir utanríkisráðherra. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði.
