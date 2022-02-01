@@ -193,16 +193,19 @@ L. 87/2020 (tóku gildi 22. júlí 2020).
 L. 133/2020 (tóku gildi 1. jan. 2021 nema 37. og 38. gr. sem tóku gildi 17. des. 2020; komu til framkvæmda skv. fyrirmælum í 40. gr.).
 L. 140/2020 (tóku gildi 1. jan. 2021 nema 5. gr. sem gildir frá og með 1. sept. 2020; komu til framkvæmda skv. fyrirmælum í 21. gr.).
 L. 142/2020 (tóku gildi 31. des. 2020; komu til framkvæmda skv. fyrirmælum í 4. gr.).
-L. 28/2021 (taka gildi 1. jan. 2022 nema b-liður 31. gr. sem tók gildi 30. apríl 2021).
+L. 28/2021 (tóku gildi 1. jan. 2022 nema b-liður 31. gr. sem tók gildi 30. apríl 2021).
 L. 29/2021 (tóku gildi 1. maí 2021; um lagaskil sjá 42. gr. og brbákv.).
-L. 32/2021 (taka gildi 1. nóv. 2021 nema 7. og 8. gr. sem taka gildi 1. jan. 2022).
+L. 32/2021 (tóku gildi 1. nóv. 2021 nema 7. og 8. gr. sem tóku gildi 1. jan. 2022).
 L. 33/2021 (tóku gildi 11. maí 2021; koma til framkvæmda skv. fyrirmælum í 2. gr.).
 L. 37/2021 (tóku gildi 19. maí 2021 nema 1. og 7. gr. sem giltu afturvirkt frá 1. febr. 2021 og b- og c-liður 4. gr. og 5. gr. sem giltu afturvirkt frá 6. jan. 2021).
 L. 61/2021 (tóku gildi 16. júní 2021).
 L. 65/2021 (tóku gildi 17. júní 2021).
 L. 69/2021 (tóku gildi 26. júní 2021; komu til framkvæmda skv. fyrirmælum í 19. gr.).
 L. 70/2021 (tóku gildi 29. júní 2021).
-L. 115/2021 (tóku gildi 1. sept. 2021 nema 39. gr. sem tekur gildi 1. nóv. 2021 og 5. mgr. 48. gr. sem tekur gildi 28. febr. 2023; um lagaskil sjá 147. gr.; EES-samningurinn: IX. viðauki tilskipun 2014/65/ESB, 2016/1034, reglugerð 600/2014, 2016/1033, 2017/565, 2017/567).
+L. 115/2021 (tóku gildi 1. sept. 2021 nema 39. gr. sem tók gildi 1. nóv. 2021 og 5. mgr. 48. gr. sem tekur gildi 28. febr. 2023; um lagaskil sjá 147. gr.; EES-samningurinn: IX. viðauki tilskipun 2014/65/ESB, 2016/1034, reglugerð 600/2014, 2016/1033, 2017/565, 2017/567).
+L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; koma til framkvæmda skv. fyrirmælum í 61. gr.).
+L. 132/2021 (tóku gildi 1. jan. 2022; komu til framkvæmda skv. fyrirmælum í 2. gr.).
+L. 133/2021 (tóku gildi 31. des. 2021 nema 3. gr. og 9.–19. gr. sem tóku gildi 1. jan. 2022; um lagaskil sjá 26. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
