@@ -23,7 +23,9 @@ L. 37/2018 (tóku gildi 1. okt. 2018).
 L. 80/2018 (tóku gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem tóku gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018).
 L. 48/2019 (tóku gildi 26. júní 2019).
 L. 148/2019 (tóku gildi 1. jan. 2020).
+L. 88/2021 (tóku gildi 1. jan. 2022).
+L. 107/2021 (tóku gildi 1. jan. 2022; koma til framkvæmda skv. fyrirmælum í 43. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi að undanskildum ákvæðum um málefni barna og ungmenna skv. VIII. kafla sem heyra undir mennta- og barnamálaráðherra. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Markmið laganna.
