@@ -64,6 +64,7 @@ L. 152/2019 (tóku gildi 1. jan. 2020).
 L. 25/2020 (tóku gildi 1. apríl 2020).
 L. 58/2020 (tóku gildi 1. júlí 2020).
 L. 153/2020 (tóku gildi 6. jan. 2021).
+L. 107/2021 (tóku gildi 1. jan. 2022; koma til framkvæmda skv. fyrirmælum í 43. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
