@@ -18,6 +18,7 @@ L. 145/2013 (tóku gildi 1. febr. 2014 nema 2.–4. mgr. 24. gr. sem tóku gildi
 L. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016).
 L. 80/2018 (tóku gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem tóku gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018).
 L. 153/2020 (tóku gildi 6. jan. 2021).
+L. 28/2021 (tóku gildi 1. jan. 2022 nema b-liður 31. gr. sem tók gildi 30. apríl 2021).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
