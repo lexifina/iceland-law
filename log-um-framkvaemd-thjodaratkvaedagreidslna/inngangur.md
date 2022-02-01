@@ -2,6 +2,8 @@
 
 # Lög um framkvæmd þjóðaratkvæðagreiðslna, nr. 91/2010
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 152a, Íslensk lög 1. febrúar 2022)
+
 2010 nr. 91 25. júní
 
 Tóku gildi 2. júlí 2010. Breytt með
