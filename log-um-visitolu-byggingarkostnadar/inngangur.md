@@ -2,6 +2,8 @@
 
 # Lög um vísitölu byggingarkostnaðar, nr. 42/1987
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 152a, Íslensk lög 1. febrúar 2022)
+
 1987 nr. 42 30. mars
 
 Tóku gildi 1. júlí 1987. Breytt með:
