@@ -60,6 +60,7 @@ L. 27/2021 (tóku gildi 30. apríl 2021).
 L. 69/2021 (tóku gildi 26. júní 2021; komu til framkvæmda skv. fyrirmælum í 19. gr.).
 L. 90/2021 (tóku gildi 8. júlí 2021).
 L. 116/2021 (tóku gildi 1. sept. 2021; um lagaskil sjá 136. gr.; EES-samningurinn: IX. viðauki tilskipun 2007/16/EB, 2009/65/EB, 2013/14/ESB, 2014/91/ESB, 2010/78/ESB).
+L. 133/2021 (tóku gildi 31. des. 2021 nema 3. gr. og 9.–19. gr. sem tóku gildi 1. jan. 2022; um lagaskil sjá 26. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
