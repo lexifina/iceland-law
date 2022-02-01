@@ -2,6 +2,8 @@
 
 # Lög um greiðsluþjónustu, nr. 120/2011
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 152a, Íslensk lög 1. febrúar 2022)
+
 2011 nr. 120 27. september
 
 Tóku gildi 1. desember 2011. EES-samningurinn: IX. viðauki tilskipun 2007/64/EB. Breytt með:
