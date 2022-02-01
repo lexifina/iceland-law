@@ -20,9 +20,9 @@ L. 25/2020 (tóku gildi 1. apríl 2020).
 L. 29/2020 (tóku gildi 3. apríl 2020).
 L. 22/2021 (tóku gildi 31. mars 2021).
 L. 96/2021 (tóku gildi 10. júlí 2021).
-L. 107/2021 (taka gildi 1. jan. 2022; koma til framkvæmda skv. fyrirmælum í 43. gr.).
-L. 112/2021 (taka gildi 1. jan. 2022).
+L. 107/2021 (tóku gildi 1. jan. 2022; koma til framkvæmda skv. fyrirmælum í 43. gr.).
+L. 112/2021 (tóku gildi 1. jan. 2022).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við samgöngu- og sveitarstjórnarráðherra eða samgöngu- og sveitarstjórnarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði um sveitarfélög.
