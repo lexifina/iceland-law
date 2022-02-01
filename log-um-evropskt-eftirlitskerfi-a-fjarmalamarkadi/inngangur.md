@@ -9,5 +9,6 @@ L. 91/2019 (tóku gildi 1. jan. 2020 nema 133. gr. sem tók gildi 16. júlí 201
 L. 45/2020 (tóku gildi 4. júní 2020; EES-samningurinn: IX. viðauki tilskipun 2011/61/ESB, 2013/14/ESB).
 L. 62/2020 (tóku gildi 30. júní 2020; EES-samningurinn: IX. og XIX. viðauki tilskipun 2014/17/ESB).
 L. 70/2020 (tóku gildi 1. sept. 2020).
+L. 114/2021 (tóku gildi 1. nóv. 2021; EES-samningurinn: IX. viðauki tilskipun 2015/2366).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
