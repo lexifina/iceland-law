@@ -1,6 +1,6 @@
-# Reglugerð um kostnaðarvigtir og einingarverð í tengslum við samninga um þjónustutengda fjármögnun í heilbrigðisþjónustu, nr. 190/2022
+# REGLUGERÐ um kostnaðarvigtir og einingarverð í tengslum við samninga um þjónustutengda fjármögnun í heilbrigðisþjónustu.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0190-2022/d/2024-07-20>
-- Date: 2024-07-20 (date of the change in the Reglugerðasafn timeline for nr. 190/2022 (repeal by reglugerð nr. 880/2024: Reglugerð um kostnaðarvigtir og einingarverð í tengslum við samninga um þjónustutengda fjármögnun í heilbrigðisþjónustu.))
-- Text layer: html
-- Units: 3
+Stjórnartíðindi, B deild, nr. 190/2022, útgefið 2022-02-15. Í gildi frá 2022-02-15.
+
+Heimild: https://island.is/stjornartidindi/nr/5b3b477b-de93-4cdc-a03f-b2489c53a6e8
+PDF: https://adverts.stjornartidindi.is/B_nr_190_2022.pdf
