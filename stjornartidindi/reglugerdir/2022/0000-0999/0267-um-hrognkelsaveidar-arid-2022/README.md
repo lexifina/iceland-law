@@ -1,6 +1,6 @@
-# Reglugerð um hrognkelsaveiðar árið 2022, nr. 267/2022
+# REGLUGERÐ um hrognkelsaveiðar árið 2022.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0267-2022/d/2023-03-09>
-- Date: 2023-03-09 (date of the change in the Reglugerðasafn timeline for nr. 267/2022 (repeal by reglugerð nr. 228/2023: Reglugerð um hrognkelsaveiðar árið 2023.))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 267/2022, útgefið 2022-03-04. Í gildi frá 2022-03-04.
+
+Heimild: https://island.is/stjornartidindi/nr/c3de416d-3723-4016-9db1-049bfae2e017
+PDF: https://adverts.stjornartidindi.is/B_nr_267_2022.pdf
