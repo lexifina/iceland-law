@@ -2,4 +2,4 @@
 
 # Reglugerð um fyrirkomulag og framkvæmd samræmdra könnunarprófa í grunnskóla
 
-Stjórnartíðindi B, nr. 173/2017. Texti í gildi frá 2021-03-18 (breytt með reglugerð nr. 301/2021).
+Stjórnartíðindi B, nr. 173/2017. Texti í gildi frá 2022-03-16 (breytt með reglugerð nr. 312/2022).
