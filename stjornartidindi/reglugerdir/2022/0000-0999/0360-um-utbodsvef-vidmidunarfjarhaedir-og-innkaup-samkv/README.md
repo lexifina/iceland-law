@@ -1,6 +1,6 @@
-# Reglugerð um útboðsvef, viðmiðunarfjárhæðir og innkaup samkvæmt samningi Alþjóðaviðskiptastofnunarinnar (WTO) vegna opinberra innkaupa, nr. 360/2022
+# REGLUGERÐ um útboðsvef, viðmiðunarfjárhæðir og innkaup samkvæmt samningi Alþjóðaviðskiptastofnunarinnar (WTO) vegna opinberra innkaupa.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0360-2022/d/2025-01-04>
-- Date: 2025-01-04 (date of the change in the Reglugerðasafn timeline for nr. 360/2022 (amend by reglugerð nr. 1700/2024: Reglugerð um breytingu á reglugerð nr. 360/2022, um útboðsvef, viðmiðunarfjárhæðir og innkaup samkvæmt samningi Alþjóðaviðskiptastofnunarinnar (WTO) vegna opinb))
-- Text layer: html
-- Units: 8
+Stjórnartíðindi, B deild, nr. 360/2022, útgefið 2022-03-28. Í gildi frá 2022-03-28.
+
+Heimild: https://island.is/stjornartidindi/nr/2385d9ef-cf4d-44bb-aa07-ed05a706a968
+PDF: https://adverts.stjornartidindi.is/B_nr_360_2022.pdf
