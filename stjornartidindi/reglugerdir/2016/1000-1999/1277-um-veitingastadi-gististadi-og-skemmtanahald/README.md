@@ -1,6 +1,6 @@
 # Reglugerð um veitingastaði, gististaði og skemmtanahald, nr. 1277/2016
 
-- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/1277-2016/d/2022-02-16>
-- Date: 2022-02-16 (date of the change in the Reglugerðasafn timeline for nr. 1277/2016 (amend by reglugerð nr. 187/2022: Reglugerð um breytingu á reglugerð um veitingastaði, gististaði og skemmtanahald, nr. 1277/2016.))
+- Source: Menningar- og viðskiptaráðuneyti, <https://island.is/reglugerdir/nr/1277-2016/d/2022-04-06>
+- Date: 2022-04-06 (date of the change in the Reglugerðasafn timeline for nr. 1277/2016 (amend by reglugerð nr. 402/2022: Reglugerð um breytingu á reglugerð um veitingastaði, gististaði og skemmtanahald, nr. 1277/2016.))
 - Text layer: html
 - Units: 45
