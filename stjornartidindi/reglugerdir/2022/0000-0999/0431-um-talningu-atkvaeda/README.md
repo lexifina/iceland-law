@@ -1,6 +1,6 @@
-# Reglugerð um talningu atkvæða, nr. 431/2022
+# REGLUGERÐ um talningu atkvæða.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0431-2022/d/2024-04-13>
-- Date: 2024-04-13 (date of the change in the Reglugerðasafn timeline for nr. 431/2022 (repeal by reglugerð nr. 447/2024: Reglugerð um talningu atkvæða.))
-- Text layer: html
-- Units: 30
+Stjórnartíðindi, B deild, nr. 431/2022, útgefið 2022-04-13. Í gildi frá 2022-04-13.
+
+Heimild: https://island.is/stjornartidindi/nr/ec691a32-f9f6-47ad-bb83-cc90ad54232c
+PDF: https://adverts.stjornartidindi.is/B_nr_431_2022.pdf
