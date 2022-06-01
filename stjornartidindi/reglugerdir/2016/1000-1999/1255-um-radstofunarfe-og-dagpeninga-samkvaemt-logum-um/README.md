@@ -1,6 +1,6 @@
 # Reglugerð um ráðstöfunarfé og dagpeninga samkvæmt lögum um almannatryggingar, nr. 1255/2016
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/1255-2016/d/2022-01-01>
-- Date: 2022-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1255/2016 (amend by reglugerð nr. 1653/2021: Reglugerð um breytingu á reglugerð nr. 1255/2016, um ráðstöfunarfé og dagpeninga samkvæmt lögum um almannatryggingar.) (1 January))
+- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/1255-2016/d/2022-06-01>
+- Date: 2022-06-01 (date of the change in the Reglugerðasafn timeline for nr. 1255/2016 (amend by reglugerð nr. 622/2022: Reglugerð um breytingu á reglugerð nr. 1255/2016, um ráðstöfunarfé og dagpeninga samkvæmt lögum um almannatryggingar.))
 - Text layer: html
 - Units: 7
