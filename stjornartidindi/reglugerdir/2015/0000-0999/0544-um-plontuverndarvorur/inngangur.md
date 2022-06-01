@@ -2,4 +2,4 @@
 
 # Reglugerð um plöntuverndarvörur
 
-Stjórnartíðindi B, nr. 544/2015. Texti í gildi frá 2021-11-30 (breytt með reglugerð nr. 1334/2021).
+Stjórnartíðindi B, nr. 544/2015. Texti í gildi frá 2022-06-01 (breytt með reglugerð nr. 636/2022).
