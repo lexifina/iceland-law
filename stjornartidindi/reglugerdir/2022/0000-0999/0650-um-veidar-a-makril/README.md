@@ -1,6 +1,6 @@
-# Reglugerð um veiðar á makríl, nr. 650/2022
+# REGLUGERÐ um veiðar á makríl.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0650-2022/d/2023-05-18>
-- Date: 2023-05-18 (date of the change in the Reglugerðasafn timeline for nr. 650/2022 (repeal by reglugerð nr. 480/2023: Reglugerð um veiðar á makríl.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 650/2022, útgefið 2022-06-02. Í gildi frá 2022-06-02.
+
+Heimild: https://island.is/stjornartidindi/nr/393c6cf5-85a0-4428-bf16-46c5a64daa9a
+PDF: https://adverts.stjornartidindi.is/B_nr_650_2022.pdf
