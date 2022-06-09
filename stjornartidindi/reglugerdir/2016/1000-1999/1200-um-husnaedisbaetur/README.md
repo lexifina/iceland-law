@@ -1,6 +1,6 @@
 # Reglugerð um húsnæðisbætur, nr. 1200/2016
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1200-2016/d/2022-01-01>
-- Date: 2022-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1200/2016 (amend by reglugerð nr. 11/2022: Reglugerð um breytingu á reglugerð nr. 1200/2016, um húsnæðisbætur, með síðari breytingum.) (1 January))
+- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1200-2016/d/2022-06-09>
+- Date: 2022-06-09 (date of the change in the Reglugerðasafn timeline for nr. 1200/2016 (amend by reglugerð nr. 674/2022: Reglugerð um breytingu á reglugerð nr. 1200/2016, um húsnæðisbætur, með síðari breytingum.))
 - Text layer: html
 - Units: 23
