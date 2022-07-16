@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2021-11-26 (breytt með reglugerð nr. 1321/2021).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2022-07-16 (breytt með reglugerð nr. 859/2022).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -416,6 +416,8 @@ Eftirfarandi mannvirkjagerð er undanþegin byggingarheimild og -leyfi en skal t
 - Lítilsháttar breyting á brunahólfun sem nemur minna en 5% af hjúpfleti brunahólfandi hluta, þó aldrei meira en 5 m².
 
 - Breytingar á lögnum.
+
+- Rannsóknarmastur ætlað til mælinga, sett upp tímabundið og ekki lengur en til tveggja ára.
 
 Byggingarfulltrúi staðfestir móttöku tilkynningar, að mannvirkjagerð falli undir 1. mgr. og að hún samræmist skipulagi. Með tilkynningum skulu fylgja aðaluppdrættir og greinargerð löggilds hönnuðar. Sé tilkynnt um breytingar á þegar byggðu mannvirki, þar sem aðaluppdrættir eru til staðar, þarf ekki að skila aðaluppdráttum í heild heldur aðeins þeim hluta aðaluppdrátta sem sýna breytingarnar.
 
@@ -3004,95 +3006,141 @@ Hönnuði ber að tryggja að hegðun bygginga og burðarhluta vegna titrings s�
 
 Glerjaðir gluggar skulu slagregnsprófaðir samkvæmt ÍST EN 1027. Gluggi skal standast prófunarálag sem er að lágmarki 1100 Pa.
 
-8.3. KAFLI Sement og steinsteypa.
+8.3. KAFLI Steinsteypa.
 
-8.3.1. gr. Almennt.
+8.3.1. gr. Framsetning krafna.
 
-Sement, steinsteypa og steinsteypuvirki skulu uppfylla ákvæði laga um byggingarvörur, íslenskra þolhönnunarstaðla, sbr. 8.2.1. gr. og staðlanna ÍST EN 197-1, ÍST EN 12620, ÍST EN 206 og ÍST EN 13670.
+Um þau ákvæði þessa hluta reglugerðarinnar sem skipast í meginreglur og viðmiðunarreglur gildir að meginreglur eru ávallt ófrávíkjanlegar en viðmiðunarreglur eru frávíkjanlegar ef sýnt er fram á að gæði og öryggi sé tryggt með jafngildum hætti og meginregla viðkomandi ákvæðis uppfyllt. Í slíkum tilvikum skal hönnuður skila með hönnunargögnum greinargerð þar sem gerð er grein fyrir því og rökstutt með hvaða hætti meginregla ákvæðisins er uppfyllt og gæði og öryggi tryggt. Önnur ákvæði þessa hluta reglugerðarinnar eru ófrávíkjanleg nema annað sé sérstaklega tekið fram í viðkomandi ákvæði.
 
-8.3.2. gr. Gæðamat.
+8.3.2. gr. Kröfur til steinsteypu.
 
-Sement, steinefni, íblendiefni, íaukar og önnur hlutefni í steinsteypu skulu uppfylla viðeigandi tækniákvæði, sbr. 8.3.1. gr. Steinefni á markaði til steypugerðar skal jafnframt uppfylla aðrar kröfur sem fram koma í þessum kafla. Steinefni framleitt til eigin nota til steypugerðar skal uppfylla sömu efniskröfur, þó ekki sé þar gerð krafa um CE-merkingu.
+Við val á hlutefnum steinsteypu og samsetningu hennar skal miða að því að tryggja endingu steypunnar og lágmarka umhverfisáhrif hennar á líftíma mannvirkisins. Steypan og hlutefni hennar skulu uppfylla ákvæði laga um byggingarvörur, íslenska þolhönnunarstaðla og staðlana ÍST EN 206, ÍST EN 13670 og ÍST 76.
 
-Gæðamat steinsteypu skv. 8.3. kafla skal unnið af faggiltri rannsóknastofu á viðkomandi sviði eða óháðri rannsóknastofu með sérþekkingu á viðkomandi sviði sem hefur hlotið viðurkenningu ráðherra skv. ákvæðum 2. mgr. 12. gr. laga um byggingarvörur.
+8.3.3. gr. Hlutefni steinsteypu.
 
-8.3.3. gr. Virkni steinefna.
+Meginregla: Sement, steinefni, íblendiefni, íaukar og önnur hlutefni í steinsteypu skulu ekki innihalda skaðleg efni fyrir endingu steypunnar. Skal steypan vera hæf fyrir ætlaða notkun hennar.
 
-Steinefni til steinsteypugerðar skal vera prófað með tilliti til alkalívirkni. Það telst óvirkt ef þensla múrstrendinga, sem steyptir eru úr því og háalkalísementi, t.d. hreinu íslensku Portlandsementi, er minni en:
+Viðmiðunarreglur:
 
-- 0,05% eftir 6 mánuði eða 0,1% eftir 12 mánuði samkvæmt prófunaraðferð ASTM-C 227 eða
+- Samsetning steinefna skal vera þannig að steypa með steinefninu uppfylli þær kröfur sem gerðar eru til viðkomandi áreitisflokks.
 
-- 0,20% eftir 14 daga samkvæmt prófunaraðferð RILEM AAR-2.
+- Um notkun endurunninna steinefna er vísað til staðalsins ÍST EN 206. Steypa með endurunnum steinefnum skal uppfylla þær kröfur sem gerðar eru til viðkomandi áreitisflokks auk þess að hafa ekki skaðleg áhrif á alkalívirkni, rýrnun eða aðra eiginleika.
 
-8.3.4. gr. Virk steinefni.
+8.3.4. gr. Alkalívirkni steinefna.
 
-Ef steinefni reynist virkt eftir prófun er heimilt að leyfa notkun þess ef annað eftirfarandi skilyrða er uppfyllt:
+Steinefni til steinsteypugerðar skal vera prófað með tilliti til alkalívirkni hvort sem það er náttúrulegt, unnið, endurheimt eða endurunnið. Það telst óvirkt ef þensla er minni en:
 
-- Þensla múrstrendinga, sem steyptir eru úr því með þeirri sementstegund, sem nota skal, er minni en 0,05% eftir 6 mánuði eða 0,1% eftir 12 mánuði samkvæmt prófunaraðferð ASTM-C 227. Þó skal miða við 0,08% eftir 12 mánuði ef um kísilryksblandað sement er að ræða (kísilryk yfir 5%).
+- 0,200% eftir 14 daga samkvæmt prófunaraðferð RILEM AAR-2 með CEM I sementi eða
 
-- Þensla steypustrendinga, sem steyptir eru úr því með þeirri blöndu af steinefni og sementi, sem nota skal, er minni en 0,05% eftir 12 mánuði samkvæmt prófunaraðferð RILEM AAR-3.
+- 0,040% eftir 12 mánuði samkvæmt prófunaraðferð RILEM AAR-3.1 þegar steypt er með CEM I sementi og alkalíinnihald (Na2Oeq) prófaðrar blöndu sem samsvarar 1,2 til 1,5% af þyngd sements.
 
-8.3.5. gr. Prófanir steinefna.
+Ef steinefni stenst samkvæmt aðferð b telst það óvirkt þótt það standist ekki samkvæmt aðferð a.
 
-Efnissali steinefna og eftir atvikum steinsteypu skal reglulega láta óháða og viðurkennda rannsóknastofu prófa steinefni og geta lagt fram skriflegt vottorð um:
+Þótt steinefni reynist virkt er heimilt að leyfa að notkun þess uppfylli það skilyrði 8.3.5. gr.
 
-- Hvort viðkomandi steinefni sé virkt eða óvirkt skv. 8.3.3. gr.
+Húsnæðis- og mannvirkjastofnun setur leiðbeiningar um framkvæmd þessa ákvæðis.
 
-- Ef steinefni reynist virkt þá þarf steypuframleiðandi að sanna að sú blanda af steinefni og sementi sem nota skal sé innan leyfilegra marka skv. 8.3.4. gr.
+8.3.5. gr. Notkun alkalívirkra steinefna.
 
-Tíðni prófana á steinefnum skal ákvörðuð í samráði við viðkomandi rannsóknarstofu, sbr. 1. mgr.
+Notkun virkra steinefna og blöndu virkra steinefna er heimil ef steypustrendingar, sem steyptir eru með þeirri blöndu af steinefnum, íaukum og sementi sem nota skal, þenjast minna en 0,040% eftir 12 mánuði samkvæmt prófunaraðferð RILEM AAR-3.2 ef alkalíinnihald (Na2Oeq) steypunnar er aukið um 40%.
 
-8.3.6. gr. Saltinnihald og gæði steinefna.
+Sé steypa þurr á líftíma sínum og þornar út t.d., innanhúss í upphituðu rými, er leyfilegt að nota virk fylliefni þótt þau standist ekki kröfur þessarar greinar.
 
-Vegna hættu á alkalívirkni og tæringarhættu bendistáls eða annarra málma skal steinefni til notkunar í benta steinsteypu hafa minna saltinnihald í hverju kg af þurrum sandi (kornastærð < 4 mm) en 0,036% af klóríði og minna en 0,012% af klóríði í hverju kg af þurrum sandi til notkunar í steypu með spenntu bendistáli.
+Þrátt fyrir orðalag 1. og 2. mgr. er notkun virkra steinefna samkvæmt 8.3.4. gr. ekki heimil ef steypa verður á notkunartíma fyrir háu hita- og rakastigi og/eða beinum saltáhrifum.
 
-Samsetning fylliefna skal vera þannig að hámark 10% lendi í flokki 3 þegar flokkað er eftir berggreiningakerfi skv. ÍST EN 932-3 og Rb-blaði um berggreiningu í samræmi við þann staðal, nema prófanir sýni fram á að veðrunarþol sé í lagi.
+8.3.6. gr. Áreitisflokkar og kröfur til steypu.
 
-8.3.7. gr. Útisteypa sem er að mestu laus við saltáhrif.
+Meginregla: Velja skal steypusamsetningu með það að markmiði að tryggja endingu steypunnar og að lágmarka umhverfisáhrif hennar á líftíma mannvirkisins.
 
-Í útisteypu, sem verður fyrir veðrunaráhrifum en er að mestu laus við saltáhrif, skal sementsmagn vera a.m.k. 300 kg í hverjum rúmmetra af steinsteypu. Vatnssementstala (v/s) skal vera minni en 0,55. Blendiloft skal vera a.m.k. 5% mælt rétt fyrir niðurlögn.
+Viðmiðunarregla: Í eftirfarandi töflum og lýsingum er viðmið um kröfur til steypu eftir áreitisflokki. Samhliða kröfum um steypusamsetningu skal hönnuður leggja fram áætlað kolefnisspor fyrirhugaðrar steypublöndu.
 
-Ef steypu er dælt á byggingarstað skal mæla loftinnihald eftir dælingu. Að öðrum kosti skal loftinnihald vera 2% hærra, þ.e. a.m.k. 7%.
+Húsnæðis- og mannvirkjastofnun setur leiðbeiningar um framkvæmd þessa ákvæðis.
 
-Steypuframleiðandi skal auk þess sem greinir í 1. mgr. sýna fram á að steypan uppfylli kröfur um frostþol samkvæmt 7. gr. í staðlinum SS 13 72 44. Meðalflögnun sýna skal vera minni en 1,00 kg/m² eftir 56 frostþýðusveiflur (m56) jafnframt því sem hlutfallið m56/m28 skal vera minna en 2.
+Ryðgun vegna kolsýringar Frost-þíðu áhrif
 
-8.3.8. gr. Útisteypa sem verður fyrir saltáhrifum.
+Áreitisflokkur XC1 XC2 XC3 XC4 XÚ1 XÚ2 XÚ3 XÚ4
 
-Í útisteypu, sem verður fyrir miklum veðrunaráhrifum og verulegum saltáhrifum, skal sementsmagn vera a.m.k. 350 kg í hverjum rúmmetra af steinsteypu. Vatnssementstala (v/s) skal vera minni en 0,45. Blendiloft skal vera a.m.k. 5% mælt rétt fyrir niðurlögn.
+Lýsing á umhverfi Ójárnbentinnisteypa og járnbent steypa þar sem er mjög lágt rakastig Þurrt með lágu rakastigi lofts
+30 - 65%. Blautt og sjaldan þurrt. Rakastig lofts yfir 85% eða stöðugt mettað Meðal-rakastig lofts: 65 - 85% Þar sem steypa blotnar og þornar á víxl Án saltáhrifa Að mestu laus við saltáhrif
+Loftborið salt Mikil veðrunaráhrif án salts Mikil veðrunar- og saltáhrif
 
-Ef steypu er dælt á byggingarstað skal mæla loftinnihald eftir dælingu. Að öðrum kosti skal loftinnihald vera 2% hærra, þ.e. 7%.
+Dæmi um hvar umhverfisflokkur gæti verið Upphitað innanhúss, og útveggir með vindheldri einangrun og vatnsheldri klæðningu Steypa varanlega á kafi í vatni Inni í þvottahúsum og baðstöðum. Útisteypa sem er vernduð frá regni Þar sem steypa fær langan tíma til að þorna en blotnar svo Útveggir húsa Lóðréttir, óvarðir fletir nálægt sjó Hallandi og láréttir fletir t.d. útiplön og gangstéttar Hafnar-mannvirki og plötur í bílastæðahúsum
 
-Steypuframleiðandi skal auk þess sem greinir í 1. mgr. sýna fram á að steypan uppfylli kröfur um frostþol samkvæmt 7. gr. í staðlinum SS 13 72 44. Meðalflögnun sýna skal vera minni en 1,00 kg/m² eftir 56 frostþýðusveiflur (m56) jafnframt því sem hlutfallið m56/m28 skal vera minna en 2.
+Umhverfisflokkar EN 206 X0 XC1 XC2 XC3 XC4 XF1 XS1, XD1, XF2 XF3 XD2, XD3, XS2, XS3, XF4
 
-8.3.9. gr. Útreikningur á vatnssementstölu.
+Hámarks v/s tala (*) - 0,90 0,60 0,55 0,50 0,55 0,50 0,45 0,40
 
-Við útreikning á vatnssementstölu (v/s) er ekki heimilt að beita hvatastuðli á kísilryk.
+Lágmarks styrkleikaflokkur - C12/15 C25/30 C25/30 C30/37 C25/30 C30/37 C35/45 C35/45
+
+Lágmarks bindiefnis innihald (kg/m³) - - 200 200 200 200 200 225 300 (***)
+
+Lágmarks loft innihald eftir dælingu (%) 5,0(**) 5,0(**) 5,0(**) 5,0(**)
+
+Mesta frostflögnun
+
+56 umf. (kg/m²)
+
+- - - - - 2,0 1,5 1,0 1,0
+
+(*) v/s tala er skilgreind í 8.3.9. gr.
+
+(**) Mælingar á loftinnihaldi miða við meðalþétt steinefni (mettivatn steinefnis um 3%) og Dmax > 16 mm. Ef ekki er frostáraun þá þarf ekki að taka tillit til lágmarks loft innihalds eftir dælingu.
+
+(***) Bindiefnið í flokki XÚ4 skal innihalda minnst 6% kísilryk.
+
+Steinsteypa sem verður fyrir efnaáraun skal fylgja áreitisflokkum XA2 eða XA3 eins og lýst er í töflu 1 og töflu F.1 í ÍST EN 206. Hönnuðir skulu sérstaklega taka tillit til þess við mat á kröfum til samsetningar hennar.
+
+Slaka má á kröfum til steypu frá gildum í töflu í flokkum XC, XD og XS ef hula á járnum er aukin eða ef notuð er ryðfrí bending eða önnur ótæranleg efni sem beranleg bending.
+
+8.3.7. gr. Samræmiskröfur og tíðni mælinga.
+
+Samræmiskröfur og tíðni mælinga skulu vera í samræmi við staðalinn ÍST EN 206. Kröfur til steypu miðast við mælingar á byggingarstað rétt fyrir niðurlögn.
+
+Steypuframleiðanda er heimilt að hafa meginþunga framleiðslueftirlits í steypustöð en hann skal þó ávallt fylgjast með og reikna inn hugsanlegar breytingar sem gætu orðið á steypunni frá blöndunarstað að byggingarstað.
+
+Frostþol steypu skal mælt með aðferð í 5. kafla staðalsins ÍST CEN/TS 12390-9 með salti. Heimilt er að nota bæði 150 mm teninga og 150/300 mm sívalninga við mælingarnar.
+
+Í þeim áreitisflokkum þar sem er gerð krafa um frostþol skal frostþolsmæling steypu vera hluti af framleiðslueftirliti. Frostþol steypu skal annað hvort mælt fyrir hverja 2500 m³ af framleiddri frostþolinni steypu eða skal tekið eitt sýni á mánuði, þá mánuði sem frostþolin steypa er framleidd, og skal velja þá aðferð sem skilar fleiri sýnum. Ef frostþol er ekki skilgreint öðruvísi skal mæla það eftir 28 daga hörðnun. Af umhverfisástæðum er hægt að skilgreina frostþol eftir lengri hörðnunartíma, t.d. 90 daga, einkum þegar notað er bindiefni með íaukum, þar sem aukning frostþols er meiri eftir 28 daga hörðnunartíma en með CEM I sementi.
+
+Loftinnihald steinsteypu skal að jafnaði mælt fyrir hvert steypusýni og tíðni mælinga skal vera eins og fyrir þrýstistyrk. Loft skal skilgreint sem lágmarksgildi með þeim fráviksmörkum sem gefin eru í staðlinum ÍST EN 206. Leiðrétta þarf loftmælingu fyrir loftinnihaldi opinna og mjög þéttra steinefna.
+
+Vatnssementstölu má mæla með útþurrkun í örbylgjuofni. Tíðni mælinga er þá að jafnaði eins og fyrir þrýstistyrk.
+
+8.3.8. gr. Útreikningur á vatnssementstölu og k-gildi.
+
+Við útreikning á vatnssementstölu (v/s) og bindiefnamagni skal beita hvatastuðli (k-gildi) á íauka samkvæmt kafla 5.2.5 í staðlinum ÍST EN 206. Vatnssementstala er = vatn/(sement + k × íauki).
+
+Við mat á hæfni og k-gildi nýrra íauka skal bera þá saman við hreint CEM I sement er varðar eiginleika sem skipta máli í þeim áreitisflokki sem steypan verður í, eins og frostþol, styrk, klórleiðni og kolsýringarhraða.
+
+8.3.9. gr. Mælingar á þrýstistyrk og fjaðurstuðli.
+
+Þrýstistyrkur steypu skal ákvarðaður með annað hvort sívalningum 150/300 mm eða 150 mm teningum en einnig er heimilt að nota 100/200 mm sívalninga eða 100 mm teninga, en þá skal mælt gildi lækkað um 4%.
+
+Sé þrýstistyrkur ekki skilgreindur öðruvísi skal mæla hann eftir 28 daga við 20°C. Við sérstakar aðstæður er hægt að skilgreina þrýstistyrk eftir lengri eða skemmri hörðnunartíma og t.d. taka tillit til sementsgerðar og íauka. Sé sýnt fram á að styrkur steypu hafi aukist um 20% frá mælingu til eins árs er heimilt að mæla þrýstistyrk eftir annað hvort 56 eða 90, í stað 28 daga. Þá skal vera staðlaður hluti af framleiðslueftirliti að fylgjast með því að styrkleikaaukningin standist og skal það aldrei gert án samráðs við hönnuð og viðskiptavini.
+
+Við mælingar á fjaðurstuðli er heimilt að nota 100/200 mm sívalninga í stað 150/300 mm, en mælt gildi skal þá breytt skv. eftirfarandi jöfnu:
+
+Ec150=0,83Ec100+4,125
+
+þar sem Ec150 stendur fyrir fjaðurstuðul í GPa mældum með 150/300 mm sívalningum og Ec100 fyrir fjaðurstul mældum með 100/200 mm sívalningum.
 
 8.3.10. gr. Heimild steypustöðvar til framleiðslu.
 
-Heimild steypustöðvar til að framleiða steinsteypu til notkunar í mannvirkjum skv. reglugerð þessari er háð því að viðkomandi rekstraraðili hafi gefið út yfirlýsingu um nothæfi steinsteypunnar samkvæmt ákvæðum III. kafla laga um um byggingarvörur á grundvelli jákvæðrar umsagnar óháðrar rannsóknarstofu sem umhverfis- og auðlindaráðherra viðurkennir í samræmi við ákvæði 2. mgr. 12. gr. laga um byggingarvörur. Leyfisveitandi skal gæta þess að yfirlýsing um nothæfi og jákvæð umsögn um steypustöð liggi fyrir vegna mannvirkjagerðar í hans umdæmi.
+Heimild steypustöðvar til að framleiða steinsteypu til notkunar í mannvirkjum samkvæmt reglugerð þessari er háð því að viðkomandi steinsteypa uppfylli viðeigandi skilyrði III. kafla laga um byggingarvörur. Yfirlýsing framleiðanda skal gerð á grundvelli umsagnar ytri eftirlitsaðila sem hefur yfirfarið framleiðsluna samkvæmt staðlinum ÍST EN 206. Ytri eftirlitsaðili skal vera viðurkenndur af ráðherra.
 
-Ef steinsteypa uppfyllir ekki kröfur gæðamats sbr. 8.3.1. til 8.3.9. gr. skal leyfisveitandi banna notkun hennar uns úr hefur verið bætt og tilkynna það til Húsnæðis- og mannvirkjastofnunar.
+8.3.11. gr. Framleiðslueftirlit.
 
-8.3.11. gr. Framleiðsla steinsteypu þar sem ekki er steypustöð.
+Við framleiðslu steypu er skylt að hafa innra og ytra eftirlit með framleiðslunni í samræmi við Annex C í staðlinum ÍST EN 206.
 
-Byggingarfulltrúi getur í þeim tilvikum þar sem ekki er fyrir steypustöð sem uppfyllir ákvæði 8.3.10. gr. heimilað öðrum framleiðslu á steinsteypu vegna einstaks tiltekins mannvirkis, sbr. 1. og 2. tölul. 2. mgr. 9. gr. laga um byggingarvörur, að því tilskildu að öllum eftirfarandi skilyrðum sé fullnægt:
+Prófunarstofa, sem sér um samanburðarprófanir ytra eftirlits, skal hafa kvörðuð tæki, hæft starfsfólk og framkvæma reglulega samanburðarpróf til að tryggja öryggi mælinga.
 
-- Viðkomandi mannvirkjagerð er ekki umfangsmikil.
+Þegar steypa er framleidd fyrir afmarkað verkefni getur verkkaupi ákveðið annað form ytra eftirlits með samþykki leyfisveitanda.
 
-- Við hönnun burðarvirkis sé ekki gengið út frá hærri styrkleikaflokki steypu en C20/25 skv. íslensku þolhönnunarstöðlunum, sbr. 8.2.1. gr.
+8.3.12. gr. Framleiðsla steinsteypu án framleiðslueftirlits.
 
-- Einungis viðurkennd steypuefni séu notuð, sbr. 8.3.2. gr.
+Leyfisveitandi getur heimilað framleiðslu á steinsteypu vegna einstaks tiltekins mannvirkis sbr. 2. tölul. 2. mgr. 9. gr. laga um byggingarvörur, ef ekki er til staðar steypustöð sem uppfyllir ákvæði 8.3.11. gr. Þetta er aðeins heimilt sé viðkomandi mannvirkjagerð í umfangsflokki 1 og sementsmagn sé að lágmarki 350 kg í hvern m³ af steinsteypu.
 
-- Sementsmagn sé a.m.k. 350 kg í hvern rúmmetra af steinsteypu.
-
-- Vatnssementstala (v/s) sé ekki hærri en 0,45.
-
-- Blendiloft steypunnar við niðurlögn sé a.m.k. 5%.
-
-Ef steypu sem gerð er skv. þessari grein er dælt á byggingarstað skal mæla loftinnihald eftir dælingu. Að öðrum kosti skal loftinnihald vera 2% hærra, þ.e. a.m.k. 7%.
-
-Heimild til steypugerðar skv. þessari grein skal vera skrifleg og bundin við einstaka tilgreinda framkvæmd, enda séu einnig uppfyllt önnur skilyrði 1. eða 2. tölul. 2. mgr. 9. gr. laga um byggingarvörur.
+Heimild til steypugerðar skv 1. mgr. skal vera skrifleg og bundin við einstaka tilgreinda framkvæmd.
 
 8.4. KAFLI Stál og ál.
 
