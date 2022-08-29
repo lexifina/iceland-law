@@ -1,6 +1,6 @@
-# Reglugerð um leyfilegan heildarafla á fiskveiðiárinu 2022/2023, nr. 971/2022
+# REGLUGERÐ um leyfilegan heildarafla á fiskveiðiárinu 2022/2023.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0971-2022/d/2023-07-22>
-- Date: 2023-07-22 (date of the change in the Reglugerðasafn timeline for nr. 971/2022 (amend by reglugerð nr. 800/2023: Reglugerð um (2.) breytingu á reglugerð nr. 971/2022, um leyfilegan heildarafla á fiskveiðiárinu 2022/2023.))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 971/2022, útgefið 2022-08-29. Í gildi frá 2022-08-29.
+
+Heimild: https://island.is/stjornartidindi/nr/1f6e55da-7640-43e4-8f40-7e52d0dba7f6
+PDF: https://adverts.stjornartidindi.is/B_nr_971_2022.pdf
