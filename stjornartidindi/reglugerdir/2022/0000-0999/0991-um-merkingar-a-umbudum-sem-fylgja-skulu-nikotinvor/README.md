@@ -1,6 +1,6 @@
-# Reglugerð um merkingar á umbúðum sem fylgja skulu nikótínvörum, rafrettum og áfyllingum fyrir þær, nr. 991/2022
+# REGLUGERÐ um merkingar á umbúðum sem fylgja skulu nikótínvörum, rafrettum og áfyllingum fyrir þær.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0991-2022/d/2022-12-01>
-- Date: 2022-12-01 (date of the change in the Reglugerðasafn timeline for nr. 991/2022 (amend by reglugerð nr. 1319/2022: Reglugerð um (2.) breytingu á reglugerð nr. 991/2022, um merkingar á umbúðum sem fylgja skulu nikótínvörum, rafrettum og áfyllingum fyrir þær.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 991/2022, útgefið 2022-08-31. Í gildi frá 2022-08-31.
+
+Heimild: https://island.is/stjornartidindi/nr/fe85e3a0-b834-40fc-bd25-94b19dc12289
+PDF: https://adverts.stjornartidindi.is/B_nr_991_2022.pdf
