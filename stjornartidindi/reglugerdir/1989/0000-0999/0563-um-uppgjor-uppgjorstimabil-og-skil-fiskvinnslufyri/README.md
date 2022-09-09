@@ -1,6 +1,6 @@
-# Reglugerð um uppgjör, uppgjörstímabil og skil fiskvinnslufyrirtækja.
+# Reglugerð um uppgjör, uppgjörstímabil og skil fiskvinnslufyrirtækja, nr. 563/1989
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0563-1989/original>
-- Date: 1990-01-01 (effectiveDate 1990-01-01 in the official Reglugerðasafn record (published in Stjórnartíðindi B 1989-12-04) (1 January))
+- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0563-1989/d/2022-09-09>
+- Date: 2022-09-09 (date of the change in the Reglugerðasafn timeline for nr. 563/1989 (amend by reglugerð nr. 1010/2022: Reglugerð um breytingu á ýmsum reglugerðum er varða virðisaukaskatt.))
 - Text layer: html
 - Units: 6
