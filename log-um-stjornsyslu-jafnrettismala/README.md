@@ -1,6 +1,6 @@
 # Lög um stjórnsýslu jafnréttismála, nr. 151/2020
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320075205 of https://www.althingi.is/lagasafn/zip/151a/allt.zip (the Lagasafn edition 151a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/151a/2020151.html>
-- Date: 2021-01-20 (Lagasafn útgáfa 151a, 'Íslensk lög 20. janúar 2021' (20 January 2021): the edition's own currency date; the act itself took effect 6. janúar 2021)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20260521170036 of https://www.althingi.is/lagasafn/zip/152c/allt.zip (the Lagasafn edition 152c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/152c/2020151.html>
+- Date: 2022-09-13 (Lagasafn útgáfa 152c, 'Íslensk lög 13. september 2022' (13 September 2022): the edition's own currency date; the act itself took effect 6. janúar 2021)
 - Text layer: html
 - Units: 17
