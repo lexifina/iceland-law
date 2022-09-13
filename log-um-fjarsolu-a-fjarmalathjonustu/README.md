@@ -1,6 +1,6 @@
 # Lög um fjarsölu á fjármálaþjónustu, nr. 33/2005
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303233416 of http://www.althingi.is/lagasafn/zip/150b/allt.zip (the Lagasafn edition 150b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/150b/2005033.html>
-- Date: 2020-05-01 (Lagasafn útgáfa 150b, 'Íslensk lög 1. maí 2020' (1 May 2020): the edition's own currency date; the act itself took effect 1. júní 2005)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20260521170036 of https://www.althingi.is/lagasafn/zip/152c/allt.zip (the Lagasafn edition 152c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/152c/2005033.html>
+- Date: 2022-09-13 (Lagasafn útgáfa 152c, 'Íslensk lög 13. september 2022' (13 September 2022): the edition's own currency date; the act itself took effect 1. júní 2005)
 - Text layer: html
 - Units: 24
