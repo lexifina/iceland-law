@@ -89,7 +89,7 @@ L. 48/2019 (tóku gildi 26. júní 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 97/2019 (tóku gildi 16. júlí 2019 nema d-liður 1. gr. og 2. gr. sem tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 3. gr.).
 L. 135/2019 (tóku gildi 1. jan. 2020 nema 16. gr. sem tók gildi 24. des. 2019; komu til framkvæmda skv. fyrirmælum í 42. gr.).
-L. 140/2019 (tóku gildi 1. jan. 2020 nema 2. málsl. 3. mgr. 11. gr. sem tók gildi 1. maí 2021, 2. mgr. 12. gr. sem tekur gildi 1. júní 2022, 4. mgr. 12. gr. sem tók gildi 1. jan. 2021 og 14. gr. sem tók gildi 1. jan. 2022.
+L. 140/2019 (tóku gildi 1. jan. 2020 nema 2. málsl. 3. mgr. 11. gr. sem tók gildi 1. maí 2021, 2. mgr. 12. gr. sem tók gildi 1. júní 2022, 4. mgr. 12. gr. sem tók gildi 1. jan. 2021 og 14. gr. sem tók gildi 1. jan. 2022).
 L. 25/2020 (tóku gildi 1. apríl 2020).
 L. 37/2020 (tóku gildi 23. maí 2020).
 L. 75/2020 (tóku gildi 1. sept. 2020).
@@ -99,6 +99,8 @@ L. 49/2021 (tóku gildi 8. júní 2021).
 L. 107/2021 (tóku gildi 1. jan. 2022; koma til framkvæmda skv. fyrirmælum í 43. gr.).
 L. 108/2021 (tóku gildi 1. jan. 2022).
 L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; koma til framkvæmda skv. fyrirmælum í 61. gr.).
+L. 27/2022 (tóku gildi 26. maí 2022).
+L. 55/2022 (taka gildi 1. jan. 2023).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
