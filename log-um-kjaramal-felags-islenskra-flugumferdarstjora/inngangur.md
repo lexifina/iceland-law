@@ -2,6 +2,8 @@
 
 # Lög um kjaramál Félags íslenskra flugumferðarstjóra, nr. 45/2016
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 152c, Íslensk lög 13. september 2022)
+
 2016 nr. 45 8. júní
 
 Tóku gildi 9. júní 2016.
