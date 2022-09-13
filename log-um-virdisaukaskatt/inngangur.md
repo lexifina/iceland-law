@@ -116,6 +116,9 @@ L. 32/2021 (tóku gildi 1. nóv. 2021 nema 7. og 8. gr. sem tóku gildi 1. jan. 
 L. 69/2021 (tóku gildi 26. júní 2021; komu til framkvæmda skv. fyrirmælum í 19. gr.).
 L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; koma til framkvæmda skv. fyrirmælum í 61. gr.).
 L. 133/2021 (tóku gildi 31. des. 2021 nema 3. gr. og 9.–19. gr. sem tóku gildi 1. jan. 2022; um lagaskil sjá 26. gr.).
+L. 9/2022 (tóku gildi 24. febr. 2022).
+L. 33/2022 (tóku gildi 30. júní 2022).
+L. 69/2022 (tóku gildi 13. júlí 2022; um lagaskil sjá nánar brbákv. í s.l.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
