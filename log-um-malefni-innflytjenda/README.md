@@ -1,6 +1,6 @@
 # Lög um málefni innflytjenda, nr. 116/2012
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316233547 of http://althingi.is/lagasafn/zip/143b/allt.zip (the Lagasafn edition 143b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/143b/2012116.html>
-- Date: 2014-09-01 (Lagasafn útgáfa 143b, 'Íslensk lög 1. september 2014' (1 September 2014): the edition's own currency date; the act itself took effect 28. nóvember 2012)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20260521170036 of https://www.althingi.is/lagasafn/zip/152c/allt.zip (the Lagasafn edition 152c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/152c/2012116.html>
+- Date: 2022-09-13 (Lagasafn útgáfa 152c, 'Íslensk lög 13. september 2022' (13 September 2022): the edition's own currency date; the act itself took effect 28. nóvember 2012)
 - Text layer: html
 - Units: 10
