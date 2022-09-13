@@ -65,6 +65,8 @@ L. 25/2020 (tóku gildi 1. apríl 2020).
 L. 58/2020 (tóku gildi 1. júlí 2020).
 L. 153/2020 (tóku gildi 6. jan. 2021).
 L. 107/2021 (tóku gildi 1. jan. 2022; koma til framkvæmda skv. fyrirmælum í 43. gr.).
+L. 54/2022 (tóku gildi 12. júlí 2022).
+L. 80/2022 (tóku gildi 14. júlí 2022 nema b-liður 2. mgr. 170. gr., b-liður 1. mgr. 171. gr. hvað varðar samevrópska u-rýmisþjónustu og c-liður 1. mgr. 171. gr. sem taka gildi 26. jan. 2023 og d-liður 258. gr. sem tekur gildi 1. jan. 2023; EES-samningurinn: XIII. viðauki reglugerð 2027/97, 889/2002, tilskipun 2000/79/EB, 2009/12/EB).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
