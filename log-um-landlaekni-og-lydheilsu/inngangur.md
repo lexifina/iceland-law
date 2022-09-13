@@ -18,6 +18,7 @@ L. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki regluger
 L. 153/2018 (tóku gildi 10. jan. 2019).
 L. 145/2019 (tóku gildi 28. des. 2019).
 L. 99/2020 (tóku gildi 23. júlí 2020).
+L. 43/2022 (tóku gildi 7. júlí 2022).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
