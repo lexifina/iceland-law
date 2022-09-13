@@ -2,6 +2,8 @@
 
 # Lög um kosningar til Alþingis, nr. 24/2000
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 152c, Íslensk lög 13. september 2022)
+
 2000 nr. 24 16. maí
 
 Tóku gildi 19. maí 2000. Breytt með:
