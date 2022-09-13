@@ -2,6 +2,8 @@
 
 # Lög um lífræna landbúnaðarframleiðslu, nr. 162/1994
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 152c, Íslensk lög 13. september 2022)
+
 1994 nr. 162 31. desember
 
 Tóku gildi 10. janúar 1995. EES-samningurinn: II. viðauki reglugerð 2092/91. Breytt með:
