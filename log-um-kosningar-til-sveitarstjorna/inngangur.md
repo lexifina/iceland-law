@@ -2,6 +2,8 @@
 
 # Lög um kosningar til sveitarstjórna, nr. 5/1998
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 152c, Íslensk lög 13. september 2022)
+
 1998 nr. 5 6. mars
 
 Tóku gildi 13. mars 1998, sjá þó 106. gr. Breytt með:
