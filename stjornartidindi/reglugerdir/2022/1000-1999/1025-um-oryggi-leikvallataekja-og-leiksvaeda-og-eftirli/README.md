@@ -1,6 +1,6 @@
-# Reglugerð um öryggi leikvallatækja og leiksvæða og eftirlit með þeim, nr. 1025/2022
+# REGLUGERÐ um öryggi leikvallatækja og leiksvæða og eftirlit með þeim.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/1025-2022/d/2025-10-14>
-- Date: 2025-10-14 (date of the change in the Reglugerðasafn timeline for nr. 1025/2022 (amend by reglugerð nr. 1061/2025: Reglugerð um (1.) breytingu á reglugerð nr. 1025/2022 um öryggi leikvallatækja og leiksvæða og eftirlit með þeim.))
-- Text layer: html
-- Units: 17
+Stjórnartíðindi, B deild, nr. 1025/2022, útgefið 2022-09-13. Í gildi frá 2022-09-13.
+
+Heimild: https://island.is/stjornartidindi/nr/c75c88a5-9ce6-4630-937d-270b72834555
+PDF: https://adverts.stjornartidindi.is/B_nr_1025_2022.pdf
