@@ -2,6 +2,8 @@
 
 # Lög um loftferðir, nr. 60/1998
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 152c, Íslensk lög 13. september 2022)
+
 1998 nr. 60 10. júní
 
 Tóku gildi 18. júní 1998. EES-samningurinn: II. viðauki tilskipun 80/51/EBE, 80/1266/EBE og 89/629/EBE og XIII. viðauki reglugerð 2407/92 (EBE), 2408/92 (EBE) og 2027/97 (EB), tilskipun 91/670/EBE. Breytt með:
