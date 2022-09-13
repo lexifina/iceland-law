@@ -14,7 +14,8 @@ L. 114/2012 (tóku gildi 2. nóv. 2012).
 L. 75/2018 (tóku gildi 27. júní 2018 nema 9., 10., 11. og 14. gr., 34. og 35. gr., 59. gr. og 63. gr. sem tóku gildi 1. ágúst 2018 að því er varðar þau fyrirtæki og aðila sem nánar eru tilgreindir í 70. gr. s.l.).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 144/2020 (tóku gildi 1. jan. 2021).
+L. 80/2022 (tóku gildi 14. júlí 2022 nema b-liður 2. mgr. 170. gr., b-liður 1. mgr. 171. gr. hvað varðar samevrópska u-rýmisþjónustu og c-liður 1. mgr. 171. gr. sem taka gildi 26. jan. 2023 og d-liður 258. gr. sem tekur gildi 1. jan. 2023; EES-samningurinn: XIII. viðauki reglugerð 2027/97, 889/2002, tilskipun 2000/79/EB, 2009/12/EB).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 [I. kafli. Gildissvið, markmið, stjórnsýsla og orðskýringar.]
