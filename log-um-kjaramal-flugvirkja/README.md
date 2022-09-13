@@ -1,6 +1,6 @@
 # Lög um kjaramál flugvirkja, nr. 17/2010
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20151029045008 of http://www.althingi.is/lagasafn/zip/141a/allt.zip (the Lagasafn edition 141a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/141a/2010017.html>
-- Date: 2013-01-14 (Lagasafn útgáfa 141a, 'Íslensk lög 14. janúar 2013' (14 January 2013): the edition's own currency date; the act itself took effect 23. mars 2010)
+- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20260521170036 of https://www.althingi.is/lagasafn/zip/152c/allt.zip (the Lagasafn edition 152c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/152c/2010017.html>
+- Date: 2022-09-13 (Lagasafn útgáfa 152c, 'Íslensk lög 13. september 2022' (13 September 2022): the edition's own currency date; the act is printed there as repealed: Felld úr gildi skv.)
 - Text layer: html
 - Units: 4
