@@ -4,10 +4,11 @@
 
 2012 nr. 80 29. júní
 
-Tóku gildi 1. janúar 2013. Breytt með
-l. 74/2018 (tóku gildi 27. júní 2018).
+Tóku gildi 1. janúar 2013. Breytt með:
+L. 74/2018 (tóku gildi 27. júní 2018).
+L. 74/2022 (tóku gildi 14. júlí 2022 nema III. kafli, 3. mgr. 14. gr. og 15. gr. sem taka gildi 1. jan. 2024; um lagaskil sjá nánar 2. mgr. 14. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við mennta- og menningarmálaráðherra eða mennta- og menningarmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 1. þáttur. Almenn ákvæði.
 
