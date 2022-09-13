@@ -23,8 +23,9 @@ L. 157/2012 (tóku gildi 3. jan. 2013).
 L. 67/2015 (tóku gildi 1. jan. 2016).
 L. 48/2017 (tóku gildi 20. júní 2017).
 L. 49/2017 (tóku gildi 1. jan. 2018).
-L. 88/2020 (tóku gildi 22. júlí 2020 nema 14. gr. sem tekur gildi 1. jan. 2021).
+L. 88/2020 (tóku gildi 22. júlí 2020 nema 14. gr. sem tók gildi 1. jan. 2021).
+L. 85/2022 (tóku gildi 14. júlí 2022).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við matvælaráðherra eða matvælaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði.
