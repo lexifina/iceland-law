@@ -12,6 +12,7 @@ L. 126/2014 (tóku gildi 1. jan. 2015).
 L. 79/2016 (tóku gildi 1. júlí 2016 nema 3. og 5. gr. sem taka gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 9. gr.).
 L. 134/2018 (tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 4. gr.).
 L. 37/2020 (tóku gildi 23. maí 2020).
+L. 49/2022 (tóku gildi 8. júlí 2022).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
