@@ -16,6 +16,7 @@ L. 106/2014 (tóku gildi 7. nóv. 2014).
 L. 126/2018 (tóku gildi 28. des. 2018).
 L. 91/2020 (tóku gildi 22. júlí 2020).
 L. 99/2020 (tóku gildi 23. júlí 2020).
+L. 44/2022 (tóku gildi 7. júlí 2022).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
