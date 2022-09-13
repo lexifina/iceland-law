@@ -17,5 +17,8 @@ L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 57/2014 (tóku gildi 4. júní 2014).
 L. 80/2018 (tóku gildi 1. jan. 2019 nema 3. mgr. 2. gr. og 7. gr. sem tóku gildi 1. jan. 2020 og brbákv. I sem tók gildi 28. júní 2018).
 L. 138/2019 (tóku gildi 24. des. 2019).
+L. 17/2022 (tóku gildi 3. mars 2022; um lagaskil sjá 6. gr.).
+L. 66/2022 (tóku gildi 13. júlí 2022).
+L. 80/2022 (tóku gildi 14. júlí 2022 nema b-liður 2. mgr. 170. gr., b-liður 1. mgr. 171. gr. hvað varðar samevrópska u-rýmisþjónustu og c-liður 1. mgr. 171. gr. sem taka gildi 26. jan. 2023 og d-liður 258. gr. sem tekur gildi 1. jan. 2023; EES-samningurinn: XIII. viðauki reglugerð 2027/97, 889/2002, tilskipun 2000/79/EB, 2009/12/EB).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar- og viðskiptaráðherra eða menningar- og viðskiptaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
