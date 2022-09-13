@@ -41,7 +41,7 @@ L. 140/2013 (tóku gildi 31. des. 2013 nema 1.–2., 4.–12., 16.–18., 23.–
 L. 43/2014 (tóku gildi 1. júlí 2014).
 L. 40/2015 (tóku gildi 10. júlí 2015).
 L. 67/2016 (tóku gildi 1. jan. 2017).
-L. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016).
+L. 117/2016 (tóku gildi 1. jan. 2018 nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016).
 L. 126/2016 (tóku gildi 1. jan. 2017 nema 1., 2., c-liður 8., 9., 18., r-liður 19., 20., 22.–24., 28., 29., 41., 58., 60. og 61. gr. sem tóku gildi 31. des. 2016, s-liður 19. gr. sem tók gildi 1. apríl 2017 og 10. gr. sem tók gildi 1. sept. 2017; komu til framkvæmda skv. fyrirmælum í 62. gr.).
 L. 96/2017 (tóku gildi 31. des. 2017 nema 1., 11., 13., 14., 17.–27., 31.–35. og 38.–46. gr. sem tóku gildi 1. jan. 2018; komu til framkvæmda skv. fyrirmælum í 49. gr.).
 L. 69/2018 (tóku gildi 26. júní 2018).
@@ -61,6 +61,9 @@ L. 69/2021 (tóku gildi 26. júní 2021; komu til framkvæmda skv. fyrirmælum �
 L. 90/2021 (tóku gildi 8. júlí 2021).
 L. 116/2021 (tóku gildi 1. sept. 2021; um lagaskil sjá 136. gr.; EES-samningurinn: IX. viðauki tilskipun 2007/16/EB, 2009/65/EB, 2013/14/ESB, 2014/91/ESB, 2010/78/ESB).
 L. 133/2021 (tóku gildi 31. des. 2021 nema 3. gr. og 9.–19. gr. sem tóku gildi 1. jan. 2022; um lagaskil sjá 26. gr.).
+L. 35/2022 (tóku gildi 1. júlí 2022).
+L. 38/2022 (tóku gildi 1. júlí 2022 nema 76. gr., a-liður 82. gr., d-liður 177. gr., d-liður 206. gr. og 65. gr. sem taka gildi skv. fyrirmælum í 215. gr. EES-samningurinn: IX. viðauki reglugerð 575/2013, 2015/62, 2016/1014, 2017/2188, 2017/2395, 2019/630, 2019/876, 2020/873).
+L. 74/2022 (tóku gildi 14. júlí 2022 nema III. kafli, 3. mgr. 14. gr. og 15. gr. sem taka gildi 1. jan. 2024; um lagaskil sjá nánar 2. mgr. 14. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
