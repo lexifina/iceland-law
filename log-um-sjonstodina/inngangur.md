@@ -13,6 +13,7 @@ L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 87/2021 (tóku gildi 1. jan. 2022).
 L. 88/2021 (tóku gildi 1. jan. 2022).
 L. 106/2021 (tóku gildi 14. júlí 2021).
+L. 78/2022 (tóku gildi 14. júlí 2022).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
