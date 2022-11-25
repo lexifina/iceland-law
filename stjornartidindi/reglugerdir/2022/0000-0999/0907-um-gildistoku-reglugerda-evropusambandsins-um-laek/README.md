@@ -1,6 +1,6 @@
-# Reglugerð um gildistöku reglugerða Evrópusambandsins um lækningatæki.
+# Reglugerð um gildistöku reglugerða Evrópusambandsins um lækningatæki, nr. 907/2022
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0907-2022/original>
-- Date: 2022-08-06 (effectiveDate 2022-08-06 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2022-08-05))
+- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0907-2022/d/2022-11-25>
+- Date: 2022-11-25 (date of the change in the Reglugerðasafn timeline for nr. 907/2022 (amend by reglugerð nr. 1275/2022: Reglugerð um (1.) breytingu á reglugerð nr. 907/2022 um gildistöku reglugerða Evrópusambandsins um lækningatæki.))
 - Text layer: html
 - Units: 2
