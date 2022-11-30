@@ -1,6 +1,6 @@
-# Reglugerð um heilbrigðisþjónustu, lyf og lækningatæki um borð í íslenskum skipum, nr. 1300/2022
+# REGLUGERÐ um heilbrigðisþjónustu, lyf og lækningatæki um borð í íslenskum skipum.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/1300-2022/d/2023-05-13>
-- Date: 2023-05-13 (date of the change in the Reglugerðasafn timeline for nr. 1300/2022 (amend by reglugerð nr. 465/2023: Reglugerð um breytingu á reglugerð nr. 1300/2022, um heilbrigðisþjónustu, lyf og lækningatæki um borð í íslenskum skipum.))
-- Text layer: html
-- Units: 19
+Stjórnartíðindi, B deild, nr. 1300/2022, útgefið 2022-11-30. Í gildi frá 2022-11-30.
+
+Heimild: https://island.is/stjornartidindi/nr/d31901c2-d126-4822-9bbd-4b711e034caf
+PDF: https://adverts.stjornartidindi.is/B_nr_1300_2022.pdf
