@@ -1,6 +1,6 @@
-# Reglugerð um lyfsöluleyfi og lyfjabúðir, nr. 1340/2022
+# REGLUGERÐ um lyfsöluleyfi og lyfjabúðir.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1340-2022/d/2025-01-24>
-- Date: 2025-01-24 (date of the change in the Reglugerðasafn timeline for nr. 1340/2022 (amend by reglugerð nr. 43/2025: Reglugerð um (1.) breytingu á reglugerð nr. 1340/2022 um lyfsöluleyfi og lyfjabúðir.))
-- Text layer: html
-- Units: 50
+Stjórnartíðindi, B deild, nr. 1340/2022, útgefið 2022-12-05. Í gildi frá 2023-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/8ef39cc2-cb18-4470-9679-e3a06e0a4fe9
+PDF: https://adverts.stjornartidindi.is/B_nr_1340_2022.pdf
