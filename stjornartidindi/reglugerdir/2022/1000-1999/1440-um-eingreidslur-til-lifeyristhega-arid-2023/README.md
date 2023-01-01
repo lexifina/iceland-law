@@ -1,6 +1,6 @@
-# Reglugerð um eingreiðslur til lífeyrisþega árið 2023, nr. 1440/2022
+# REGLUGERÐ um eingreiðslur til lífeyrisþega árið 2023.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/1440-2022/d/2024-01-01>
-- Date: 2024-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1440/2022 (repeal by reglugerð nr. 1414/2023: Reglugerð um eingreiðslur til lífeyrisþega árið 2024.) (1 January))
-- Text layer: html
-- Units: 4
+Stjórnartíðindi, B deild, nr. 1440/2022, útgefið 2022-12-21. Í gildi frá 2023-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/ac482e12-af41-4ff7-938b-9918bc1ff0d5
+PDF: https://adverts.stjornartidindi.is/B_nr_1440_2022.pdf
