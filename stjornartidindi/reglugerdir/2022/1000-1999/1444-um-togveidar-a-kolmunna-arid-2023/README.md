@@ -1,6 +1,6 @@
-# Reglugerð um togveiðar á kolmunna árið 2023, nr. 1444/2022
+# REGLUGERÐ um togveiðar á kolmunna árið 2023.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/1444-2022/d/2024-01-01>
-- Date: 2024-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1444/2022 (repeal by reglugerð nr. 1617/2023: Reglugerð um stjórn veiða íslenskra skipa á kolmunna.) (1 January))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 1444/2022, útgefið 2022-12-21. Í gildi frá 2023-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/74dd9e87-ddd2-4bf4-9db8-7f1a2b1afa71
+PDF: https://adverts.stjornartidindi.is/B_nr_1444_2022.pdf
