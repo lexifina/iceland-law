@@ -1,6 +1,6 @@
 # Reglugerð um skilyrði gjafsóknar og starfshætti gjafsóknarnefndar, nr. 45/2008
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0045-2008/d/2020-05-13>
-- Date: 2020-05-13 (date of the change in the Reglugerðasafn timeline for nr. 45/2008 (amend by reglugerð nr. 434/2020: Reglugerð um breytingu á reglugerð um skilyrði gjafsóknar og starfshætti gjafsóknarnefndar, nr. 45/2008 með síðari breytingum.))
+- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0045-2008/d/2023-02-03>
+- Date: 2023-02-03 (date of the change in the Reglugerðasafn timeline for nr. 45/2008 (amend by reglugerð nr. 91/2023: Reglugerð um breytingu á reglugerð um skilyrði gjafsóknar og starfshætti gjafsóknarnefndar nr. 45/2008.))
 - Text layer: html
-- Units: 16
+- Units: 17
