@@ -1,6 +1,6 @@
-# Reglugerð um veiðar á Austur-Atlantshafs bláuggatúnfiski, nr. 200/2023
+# REGLUGERÐ um veiðar á Austur-Atlantshafs bláuggatúnfiski.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0200-2023/d/2026-01-08>
-- Date: 2026-01-08 (date of the change in the Reglugerðasafn timeline for nr. 200/2023 (amend by reglugerð nr. 1634/2025: Reglugerð um (4.) breytingu á reglugerð nr. 200/2023 um veiðar á austur-atlantshafs bláuggatúnfiski.))
-- Text layer: html
-- Units: 18
+Stjórnartíðindi, B deild, nr. 200/2023, útgefið 2023-03-01. Í gildi frá 2023-03-01.
+
+Heimild: https://island.is/stjornartidindi/nr/a0e9515a-3bd7-4066-b638-0b9d14dcdc04
+PDF: https://adverts.stjornartidindi.is/B_nr_200_2023.pdf
