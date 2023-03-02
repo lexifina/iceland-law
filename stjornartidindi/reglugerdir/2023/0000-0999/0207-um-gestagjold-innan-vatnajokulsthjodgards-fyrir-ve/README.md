@@ -1,6 +1,6 @@
-# Reglugerð um gestagjöld innan Vatnajökulsþjóðgarðs fyrir veitta þjónustu og aðgang að svæðinu, nr. 207/2023
+# REGLUGERÐ um gestagjöld innan Vatnajökulsþjóðgarðs fyrir veitta þjónustu og aðgang að svæðinu.
 
-- Source: Umhverfis-, orku- og loftslagsráðuneyti, <https://island.is/reglugerdir/nr/0207-2023/d/2024-01-01>
-- Date: 2024-01-01 (date of the change in the Reglugerðasafn timeline for nr. 207/2023 (repeal by reglugerð nr. 1580/2023: Reglugerð um gestagjöld innan Vatnajökulsþjóðgarðs fyrir veitta þjónustu og aðgang að svæðinu.) (1 January))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 207/2023, útgefið 2023-03-02. Í gildi frá 2023-03-02.
+
+Heimild: https://island.is/stjornartidindi/nr/8ee8c2f3-0b7d-4f0c-9437-af029220cd80
+PDF: https://adverts.stjornartidindi.is/B_nr_207_2023.pdf
