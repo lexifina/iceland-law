@@ -2,4 +2,4 @@
 
 # Reglugerð um endurgreiðslu kostnaðar vegna þjónustu sjálfstætt starfandi sjúkraþjálfara sem starfa án samnings við Sjúkratryggingar Íslands
 
-Stjórnartíðindi B, nr. 1364/2019. Texti í gildi frá 2023-01-28 (breytt með reglugerð nr. 48/2023).
+Stjórnartíðindi B, nr. 1364/2019. Texti í gildi frá 2023-05-11 (breytt með reglugerð nr. 452/2023).
