@@ -2,4 +2,4 @@
 
 # Reglugerð um snyrtivörur
 
-Stjórnartíðindi B, nr. 577/2013. Texti í gildi frá 2022-06-01 (breytt með reglugerð nr. 639/2022).
+Stjórnartíðindi B, nr. 577/2013. Texti í gildi frá 2023-05-31 (breytt með reglugerð nr. 514/2023).
