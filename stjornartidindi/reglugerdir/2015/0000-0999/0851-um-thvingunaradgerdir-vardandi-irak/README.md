@@ -1,6 +1,6 @@
-# Reglugerð um þvingunaraðgerðir varðandi Írak.
+# Reglugerð um þvingunaraðgerðir varðandi Írak, nr. 851/2015
 
-- Source: Utanríkisráðuneyti, <https://island.is/reglugerdir/nr/0851-2015/original>
-- Date: 2015-09-26 (effectiveDate 2015-09-26 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2015-09-25))
+- Source: Utanríkisráðuneyti, <https://island.is/reglugerdir/nr/0851-2015/d/2023-06-14>
+- Date: 2023-06-14 (date of the change in the Reglugerðasafn timeline for nr. 851/2015 (amend by reglugerð nr. 577/2023: Reglugerð um breytingar á reglugerðum sem varða þvingunaraðgerðir gagnvart Sómalíu, Mið-Afríkulýðveldinu, Jemen, Haítí, Írak, Líbanon og Sýrlandi.))
 - Text layer: html
 - Units: 7
