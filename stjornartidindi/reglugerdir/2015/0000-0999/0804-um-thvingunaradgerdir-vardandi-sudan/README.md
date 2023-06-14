@@ -1,6 +1,6 @@
-# Reglugerð um þvingunaraðgerðir varðandi Súdan.
+# Reglugerð um þvingunaraðgerðir varðandi Súdan, nr. 804/2015
 
-- Source: Utanríkisráðuneyti, <https://island.is/reglugerdir/nr/0804-2015/original>
-- Date: 2015-09-15 (effectiveDate 2015-09-15 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2015-09-10))
+- Source: Utanríkisráðuneyti, <https://island.is/reglugerdir/nr/0804-2015/d/2023-06-14>
+- Date: 2023-06-14 (date of the change in the Reglugerðasafn timeline for nr. 804/2015 (amend by reglugerð nr. 578/2023: Reglugerð um breytingar á reglugerðum sem varða þvingunaraðgerðir gagnvart Alþýðulýðveldinu Kóreu, Lýðstjórnarlýðveldinu Kongó, Íran, hryðjuverkastarfsemi, Líbí))
 - Text layer: html
 - Units: 7
