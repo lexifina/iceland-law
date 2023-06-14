@@ -1,6 +1,6 @@
 # Reglugerð um þvingunaraðgerðir varðandi Suður-Súdan, nr. 900/2015
 
-- Source: Utanríkisráðuneyti, <https://island.is/reglugerdir/nr/0900-2015/d/2019-06-20>
-- Date: 2019-06-20 (date of the change in the Reglugerðasafn timeline for nr. 900/2015 (amend by reglugerð nr. 569/2019: Reglugerð um breytingu á reglugerð um þvingunaraðgerðir varðandi Suður-Súdan nr. 900/2015, ásamt síðari breytingum.))
+- Source: Utanríkisráðuneyti, <https://island.is/reglugerdir/nr/0900-2015/d/2023-06-14>
+- Date: 2023-06-14 (date of the change in the Reglugerðasafn timeline for nr. 900/2015 (amend by reglugerð nr. 578/2023: Reglugerð um breytingar á reglugerðum sem varða þvingunaraðgerðir gagnvart Alþýðulýðveldinu Kóreu, Lýðstjórnarlýðveldinu Kongó, Íran, hryðjuverkastarfsemi, Líbí))
 - Text layer: html
 - Units: 7
