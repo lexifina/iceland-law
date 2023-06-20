@@ -1,6 +1,6 @@
-# Reglugerð um gildistöku framkvæmdarreglugerð framkvæmdastjórnarinnar (ESB) nr. 307/2012 um framkvæmdarreglur vegna beitingar 8. gr. reglugerðar Evrópuþingsins og ráðsins (EB) nr. 1925/2006 um að bæta vítamínum og steinefnum og tilteknum öðrum efnum við í matvæli.
+# Reglugerð um gildistöku framkvæmdarreglugerð framkvæmdastjórnarinnar (ESB) nr. 307/2012 um framkvæmdarreglur vegna beitingar 8. gr. reglugerðar Evrópuþingsins og ráðsins (EB) nr. 1925/2006 um að bæta vítamínum og steinefnum og tilteknum öðrum efnum við í matvæli, nr. 407/2013
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0407-2013/original>
-- Date: 2013-05-01 (effectiveDate 2013-05-01 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2013-04-30))
+- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0407-2013/d/2023-06-20>
+- Date: 2023-06-20 (date of the change in the Reglugerðasafn timeline for nr. 407/2013 (amend by reglugerð nr. 610/2023: Reglugerð um (1.) breytingu á reglugerð nr. 407/2013 um gildistöku framkvæmdarreglugerðar framkvæmdastjórnarinnar (ESB) nr. 307/2012 um framkvæmdarreglur vegna ))
 - Text layer: html
 - Units: 4
