@@ -1,6 +1,6 @@
-# Reglugerð um meðferð og nýtingu þjóðlendna, nr. 630/2023
+# REGLUGERÐ um meðferð og nýtingu þjóðlendna.
 
-- Source: Forsætisráðuneyti, <https://island.is/reglugerdir/nr/0630-2023/d/2024-08-09>
-- Date: 2024-08-09 (date of the change in the Reglugerðasafn timeline for nr. 630/2023 (amend by reglugerð nr. 926/2024: Reglugerð um breytingu á reglugerð nr. 630/2023 um meðferð og nýtingu þjóðlendna.))
-- Text layer: html
-- Units: 13
+Stjórnartíðindi, B deild, nr. 630/2023, útgefið 2023-06-20. Í gildi frá 2023-06-20.
+
+Heimild: https://island.is/stjornartidindi/nr/f2e3b4a4-ab94-41db-aa47-8a8ff7c925ec
+PDF: https://adverts.stjornartidindi.is/B_nr_630_2023.pdf
