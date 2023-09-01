@@ -13,6 +13,7 @@ L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 85/2015 (tóku gildi 1. jan. 2016 nema 2. gr. og brbákv. I sem tóku gildi 24. júlí 2015).
 L. 156/2020 (tóku gildi 6. jan. 2021).
 L. 15/2021 (tóku gildi 27. mars 2021).
+L. 114/2022 (tóku gildi 8. des. 2022).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
