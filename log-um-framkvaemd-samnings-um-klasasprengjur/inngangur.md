@@ -2,6 +2,8 @@
 
 # Lög um framkvæmd samnings um klasasprengjur, nr. 83/2015
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2015 nr. 83 10. júlí
 
 Tóku gildi 23. júlí 2015.
