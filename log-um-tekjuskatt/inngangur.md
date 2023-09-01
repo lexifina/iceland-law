@@ -175,7 +175,7 @@ L. 142/2018 (tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 
 L. 38/2019 (tóku gildi 25. maí 2019).
 L. 60/2019 (tóku gildi 2. júlí 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
-L. 111/2019 (tóku gildi 1. jan. 2020; koma til framkvæmda skv. fyrirmælum í 3. gr.).
+L. 111/2019 (tóku gildi 1. jan. 2020; komu til framkvæmda skv. fyrirmælum í 3. gr.).
 L. 132/2019 (tóku gildi 1. jan. 2020 nema 2. gr. sem tók gildi 21. des. 2019; komu til framkvæmda skv. fyrirmælum í 8. gr.).
 L. 135/2019 (tóku gildi 1. jan. 2020 nema 16. gr. sem tók gildi 24. des. 2019; komu til framkvæmda skv. fyrirmælum í 42. gr.).
 L. 137/2019 (tóku gildi 31. des. 2019).
@@ -196,22 +196,28 @@ L. 142/2020 (tóku gildi 31. des. 2020; komu til framkvæmda skv. fyrirmælum í
 L. 28/2021 (tóku gildi 1. jan. 2022 nema b-liður 31. gr. sem tók gildi 30. apríl 2021).
 L. 29/2021 (tóku gildi 1. maí 2021; um lagaskil sjá 42. gr. og brbákv.).
 L. 32/2021 (tóku gildi 1. nóv. 2021 nema 7. og 8. gr. sem tóku gildi 1. jan. 2022).
-L. 33/2021 (tóku gildi 11. maí 2021; koma til framkvæmda skv. fyrirmælum í 2. gr.).
+L. 33/2021 (tóku gildi 11. maí 2021; komu til framkvæmda skv. fyrirmælum í 2. gr.).
 L. 37/2021 (tóku gildi 19. maí 2021 nema 1. og 7. gr. sem giltu afturvirkt frá 1. febr. 2021 og b- og c-liður 4. gr. og 5. gr. sem giltu afturvirkt frá 6. jan. 2021).
 L. 61/2021 (tóku gildi 16. júní 2021).
 L. 65/2021 (tóku gildi 17. júní 2021).
 L. 69/2021 (tóku gildi 26. júní 2021; komu til framkvæmda skv. fyrirmælum í 19. gr.).
 L. 70/2021 (tóku gildi 29. júní 2021).
-L. 115/2021 (tóku gildi 1. sept. 2021 nema 39. gr. sem tók gildi 1. nóv. 2021 og 5. mgr. 48. gr. sem tekur gildi 28. febr. 2023; um lagaskil sjá 147. gr.; EES-samningurinn: IX. viðauki tilskipun 2014/65/ESB, 2016/1034, reglugerð 600/2014, 2016/1033, 2017/565, 2017/567).
-L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; koma til framkvæmda skv. fyrirmælum í 61. gr.).
+L. 115/2021 (tóku gildi 1. sept. 2021 nema 39. gr. sem tók gildi 1. nóv. 2021 og 5. mgr. 48. gr. sem tók gildi 28. febr. 2023; um lagaskil sjá 147. gr.; EES-samningurinn: IX. viðauki tilskipun 2014/65/ESB, 2016/1034, reglugerð 600/2014, 2016/1033, 2017/565, 2017/567).
+L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; komu til framkvæmda skv. fyrirmælum í 61. gr.).
 L. 132/2021 (tóku gildi 1. jan. 2022; komu til framkvæmda skv. fyrirmælum í 2. gr.).
 L. 133/2021 (tóku gildi 31. des. 2021 nema 3. gr. og 9.–19. gr. sem tóku gildi 1. jan. 2022; um lagaskil sjá 26. gr.).
 L. 27/2022 (tóku gildi 26. maí 2022).
 L. 38/2022 (tóku gildi 1. júlí 2022 nema 76. gr., a-liður 82. gr., d-liður 177. gr., d-liður 206. gr. og 65. gr. sem taka gildi skv. fyrirmælum í 215. gr. EES-samningurinn: IX. viðauki reglugerð 575/2013, 2015/62, 2016/1014, 2017/2188, 2017/2395, 2019/630, 2019/876, 2020/873).
-L. 55/2022 (taka gildi 1. jan. 2023).
+L. 55/2022 (tóku gildi 1. jan. 2023).
 L. 69/2022 (tóku gildi 13. júlí 2022; um lagaskil sjá nánar brbákv. í s.l.).
 L. 73/2022 (tóku gildi 14. júlí 2022).
-L. 80/2022 (tóku gildi 14. júlí 2022 nema b-liður 2. mgr. 170. gr., b-liður 1. mgr. 171. gr. hvað varðar samevrópska u-rýmisþjónustu og c-liður 1. mgr. 171. gr. sem taka gildi 26. jan. 2023 og d-liður 258. gr. sem tekur gildi 1. jan. 2023; EES-samningurinn: XIII. viðauki reglugerð 2027/97, 889/2002, tilskipun 2000/79/EB, 2009/12/EB).
+L. 80/2022 (tóku gildi 14. júlí 2022 nema b-liður 2. mgr. 170. gr., b-liður 1. mgr. 171. gr. hvað varðar samevrópska u-rýmisþjónustu og c-liður 1. mgr. 171. gr. sem tóku gildi 26. jan. 2023 og d-liður 258. gr. sem tók gildi 1. jan. 2023; EES-samningurinn: XIII. viðauki reglugerð 2027/97, 889/2002, tilskipun 2000/79/EB, 2009/12/EB).
+L. 121/2022 (tóku gildi 1. jan. 2023 nema 2. málsl. 1. mgr. og 2. málsl. 4. mgr. 3. gr., 4. gr. og 3. málsl. 3. mgr. b-liðar 6. gr. sem taka gildi 1. jan. 2024; um lagaskil og framkvæmd sjá nánar 10. gr.).
+L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tók gildi 1. mars 2023 og 37. og 60. gr. sem tóku gildi 31. des. 2022; koma til framkvæmda skv. fyrirmælum í 68. gr., sbr. einnig brbákv. í s.l.).
+L. 18/2023 (tóku gildi 12. apríl 2023).
+L. 42/2023 (tóku gildi 20. júní 2023; 2. gr. kemur til framkvæmda skv. fyrirmælum í 17. gr. s.l.).
+L. 45/2023 (taka gildi 1. jan. 2024 nema 8. gr. og b-liður 9. gr. sem tóku gildi 21. júní 2023; um lagaskil sjá nánar 11. gr.).
+L. 51/2023 (tóku gildi 28. júní 2023 nema 5. gr. sem tók gildi 1. júlí 2023).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
