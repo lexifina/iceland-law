@@ -2,6 +2,8 @@
 
 # Lög um réttindi eftirlitsmanna vegna samnings um hefðbundinn herafla í Evrópu og samnings um opna lofthelgi, nr. 90/1994
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 1994 nr. 90 9. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
