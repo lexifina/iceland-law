@@ -12,4 +12,4 @@ L. 7/2015 (tóku gildi 7. febr. 2015; EES-samningurinn: II. viðauki tilskipun 2
 L. 137/2019 (tóku gildi 31. des. 2019).
 L. 130/2020 (tóku gildi 16. des. 2020; EES-samningurinn: II. og IV. viðauki reglugerð 2017/1369).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
