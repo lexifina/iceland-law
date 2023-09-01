@@ -18,5 +18,6 @@ L. 82/2013 (tóku gildi 4. júlí 2013).
 L. 48/2014 (tóku gildi 29. maí 2014; komu til framkvæmda skv. fyrirmælum í 14. gr.).
 L. 88/2020 (tóku gildi 22. júlí 2020 nema 14. gr. sem tók gildi 1. jan. 2021).
 L. 66/2022 (tóku gildi 13. júlí 2022).
+L. 47/2023 (tóku gildi 22. júní 2023).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við matvælaráðherra eða matvælaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
