@@ -1,6 +1,6 @@
 # Lög um stofnun hlutafélags um Orkubú Vestfjarða, nr. 40/2001
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316230503 of http://althingi.is/lagasafn/zip/133a/allt.zip (the Lagasafn edition 133a archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/133a/2001040.html>
-- Date: 2007-01-01 (Lagasafn útgáfa 133a, 'Íslensk lög 1. janúar 2007' (1 January 2007): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 153c: data/original/153c/2001040.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/153c/2001040.html>
+- Date: 2023-09-01 (Lagasafn útgáfa 153c, consolidated to 'Íslensk lög 1. september 2023' (1 September 2023): the edition's own currency date; the act itself took effect 31. maí 2001)
 - Text layer: html
 - Units: full text (no article headings found)
