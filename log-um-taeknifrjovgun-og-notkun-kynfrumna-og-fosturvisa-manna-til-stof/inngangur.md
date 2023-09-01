@@ -11,7 +11,8 @@ L. 54/2008 (tóku gildi 7. júní 2008).
 L. 55/2010 (tóku gildi 12. júní 2010).
 L. 65/2010 (tóku gildi 27. júní 2010).
 L. 153/2020 (tóku gildi 6. jan. 2021).
-L. 107/2021 (tóku gildi 1. jan. 2022; koma til framkvæmda skv. fyrirmælum í 43. gr.).
+L. 107/2021 (tóku gildi 1. jan. 2022; komu til framkvæmda skv. fyrirmælum í 43. gr.).
+L. 69/2023 (taka gildi 1. jan. 2024; um lagaskil sjá 4. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
