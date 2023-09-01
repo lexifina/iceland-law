@@ -4,6 +4,4 @@
 
 2007 nr. 112 21. júní
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 3. júlí 2007.
