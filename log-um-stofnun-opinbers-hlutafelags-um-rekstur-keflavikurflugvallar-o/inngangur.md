@@ -2,6 +2,8 @@
 
 # Lög um stofnun opinbers hlutafélags um rekstur Keflavíkurflugvallar o.fl, nr. 76/2008
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2008 nr. 76 11. júní
 
 Tóku gildi 19. júní 2008. Breytt með:
