@@ -15,6 +15,6 @@ L. 34/2013 (tóku gildi 5. apríl 2013; EES-samningurinn: XVIII. viðauki tilski
 L. 75/2018 (tóku gildi 27. júní 2018 nema 9., 10., 11. og 14. gr., 34. og 35. gr., 59. gr. og 63. gr. sem tóku gildi 1. ágúst 2018 að því er varðar þau fyrirtæki og aðila sem nánar eru tilgreindir í 70. gr. s.l.).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. [Gildissvið, markmið, stjórnsýsla og orðskýringar.]
