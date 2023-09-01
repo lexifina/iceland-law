@@ -2,6 +2,8 @@
 
 # Lög um eftirlit með þjónustu og hlutum sem geta haft hernaðarlega þýðingu, nr. 58/2010
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2010 nr. 58 14. júní
 
 Tóku gildi 17. júní 2010. Breytt með:
