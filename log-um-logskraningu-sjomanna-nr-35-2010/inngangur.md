@@ -2,6 +2,8 @@
 
 # Lög um lögskráningu sjómanna, nr. 35/2010
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2010 nr. 35 5. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
