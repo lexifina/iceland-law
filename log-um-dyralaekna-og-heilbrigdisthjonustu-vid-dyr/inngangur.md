@@ -14,11 +14,11 @@ L. 173/2008 (tóku gildi 1. jan. 2009; komu til framkvæmda skv. fyrirmælum í 
 L. 143/2009 (tóku gildi 1. mars 2010 nema II.–IV. kafli sem tóku gildi 1. nóv. 2011 (utan 43. gr. í IV. kafla sem tók gildi 1. mars 2010) og 54. og 55. gr. og 9. efnismgr. 63. gr. sem tóku gildi 1. mars 2011; EES-samningurinn: I. og II. viðauki reglugerð 178/2002).
 L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 55/2013 (tóku gildi 1. jan. 2014).
-L. 33/2018 (tóku gildi 1. jan. 2019 nema a-liður 2. gr. sem tekur gildi 1. jan. 2022).
+L. 33/2018 (tóku gildi 1. jan. 2019 nema a-liður 2. gr. sem tók gildi 1. jan. 2022).
 L. 129/2018 (tóku gildi 28. des. 2018).
 L. 100/2020 (tóku gildi 1. jan. 2021 nema 5. mgr. 53. gr. og 79. gr. sem tóku gildi 23. júlí 2020; EES-samningurinn: sjá 110. gr.).
 L. 101/2020 (tóku gildi 23. júlí 2020).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við matvælaráðherra eða matvælaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði.
