@@ -2,6 +2,8 @@
 
 # Lög um Vísinda- og tækniráð, nr. 2/2003
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2003 nr. 2 3. febrúar
 
 Ferill málsins á Alþingi. Frumvarp til laga.
