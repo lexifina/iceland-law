@@ -2,6 +2,8 @@
 
 # Lög um frystingu fjármuna og skráningu aðila á lista yfir þvingunaraðgerðir í tengslum við fjármögnun hryðjuverka og útbreiðslu gereyðingarvopna, nr. 64/2019
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2019 nr. 64 24. júní
 
 Tóku gildi 3. júlí 2019. Breytt með:
