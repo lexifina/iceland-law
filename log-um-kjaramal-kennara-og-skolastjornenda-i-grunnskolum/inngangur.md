@@ -4,6 +4,4 @@
 
 2004 nr. 117 13. nóvember
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 13. nóvember 2004.
