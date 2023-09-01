@@ -4,6 +4,4 @@
 
 2002 nr. 35 16. apríl
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 7. maí 2002.
