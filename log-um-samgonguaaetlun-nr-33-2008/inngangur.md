@@ -2,6 +2,8 @@
 
 # Lög um samgönguáætlun, nr. 33/2008
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2008 nr. 33 23. apríl
 
 Tóku gildi 30. apríl 2008. Breytt með
