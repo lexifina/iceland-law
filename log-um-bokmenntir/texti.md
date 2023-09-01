@@ -2,11 +2,11 @@
 
 2007 nr. 91 28. mars
 
-Ferill málsins á Alþingi. Frumvarp til laga.
+Tóku gildi 3. maí 2007. Breytt með:
+L. 126/2011 (tóku gildi 30. sept. 2011).
+L. 137/2012 (tóku gildi 1. jan. 2013).
 
-Tóku gildi 3. maí 2007. Breytt með l. 126/2011 (tóku gildi 30. sept. 2011) og l. 137/2012 (tóku gildi 1. jan. 2013).
-
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við mennta- og menningarmálaráðherra eða mennta- og menningarmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar- og viðskiptaráðherra eða menningar- og viðskiptaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Markmið og yfirstjórn.
 
@@ -58,7 +58,9 @@ Tekjur Miðstöðvar íslenskra bókmennta og bókmenntasjóðs eru árlegt fram
 
 ## III. kafli. Greiðslur fyrir afnot á bókasöfnum.
 
-[7. gr.] Höfundar sem eru ríkisborgarar eða búsettir í landi innan Evrópska efnahagssvæðisins eiga rétt á greiðslum fyrir notkun bóka þeirra á bókasöfnum, sem eru rekin á kostnað ríkissjóðs eða sveitarfélaga, af árlegri fjárveitingu Alþingis fyrir afnot á bókasöfnum. Hér er bæði átt við útlán og afnot bóka á lestrarsölum bókasafna.
+[7. gr.]
+
+Höfundar sem eru ríkisborgarar eða búsettir í landi innan Evrópska efnahagssvæðisins eiga rétt á greiðslum fyrir notkun bóka þeirra á bókasöfnum, sem eru rekin á kostnað ríkissjóðs eða sveitarfélaga, af árlegri fjárveitingu Alþingis fyrir afnot á bókasöfnum. Hér er bæði átt við útlán og afnot bóka á lestrarsölum bókasafna.
 
 Rétt til úthlutunar samkvæmt þessari grein eiga rithöfundar, þýðendur, myndhöfundar og tónskáld, auk annarra einstaklinga sem átt hafa þátt í ritun bóka, enda hafi bækur þeirra verið gefnar út á íslensku, nema um sé að ræða þýðingu eða endursamið verk, endursögn eða staðfærslu á texta úr erlendu máli, og framlag þeirra sé skráð hjá Landskerfi bókasafna eða á annan sannanlegan hátt. Fyrir afnot hljóðrita og stafræns útgefins efnis er úthlutað á sama hátt. Þýðendur og þeir sem enduryrkja, endursegja eða staðfæra erlendar bækur á íslensku eiga þó rétt til úthlutunar samkvæmt þessari grein sem nemur tveimur þriðju af fullri úthlutun. Aðrir rétthafar eiga rétt á óskertri úthlutun. Réttur til úthlutunar samkvæmt þessari grein er persónulegur réttur sem er bundinn við framangreinda rétthafa og fellur niður við framsal höfundaréttar, hvort sem um er að ræða framsal að hluta eða að öllu leyti.
 
@@ -66,7 +68,9 @@ Rétt til úthlutunar skv. 2. mgr. eftir andlát rétthafa eiga eftirlifandi mak
 
 Greiðslur fyrir útlán bóka skulu byggðar á upplýsingum frá Landskerfi bókasafna. Við úthlutun á greiðslum fyrir afnot bóka á lestrarsölum bókasafna er heimilt að meta fjölda titla og eintaka bóka hvers höfundar, sem eru til afnota á lestrarsölum bókasafna, sem jafngildi tiltekins fjölda útlána á grundvelli stigagjafar þar sem tekið er tillit til tegundar, umfjöllunarefnis eða lengdar bóka.
 
-[8. gr.] Úthlutunarnefnd annast úthlutun skv. [7. gr.] Í nefndinni eiga sæti fimm menn skipaðir til þriggja ára af [ráðherra]. Af þeim skulu Hagþenkir – félag höfunda fræðirita og kennslugagna, Rithöfundasamband Íslands og Myndstef tilnefna einn fulltrúa hvert. Tveir nefndarmenn skulu skipaðir án tilnefningar og skal annar þeirra vera formaður. Varamenn skulu skipaðir með sama hætti. Sömu menn skulu ekki skipaðir oftar en tvö samfelld tímabil í úthlutunarnefnd.
+[8. gr.]
+
+Úthlutunarnefnd annast úthlutun skv. [7. gr.] Í nefndinni eiga sæti fimm menn skipaðir til þriggja ára af [ráðherra]. Af þeim skulu Hagþenkir – félag höfunda fræðirita og kennslugagna, Rithöfundasamband Íslands og Myndstef tilnefna einn fulltrúa hvert. Tveir nefndarmenn skulu skipaðir án tilnefningar og skal annar þeirra vera formaður. Varamenn skulu skipaðir með sama hætti. Sömu menn skulu ekki skipaðir oftar en tvö samfelld tímabil í úthlutunarnefnd.
 
 [Ráðherra] setur sérstakar reglur um umsóknir og úthlutun skv. [7. gr.] Heimilt er í þeim reglum að setja lágmark á greiðslur úr sjóðnum þannig að eingöngu þeir höfundar sem ávinna sér greiðslur umfram tilskilið lágmark eigi rétt til greiðslna úr sjóðnum.
 
@@ -76,9 +80,13 @@ Greiðslur fyrir útlán bóka skulu byggðar á upplýsingum frá Landskerfi b�
 
 ## IV. kafli. Önnur ákvæði.
 
-[9. gr.] [Ráðherra] er heimilt að setja í reglugerð nánari ákvæði um framkvæmd laga þessara.
+[9. gr.]
 
-[10. gr.] Lög þessi öðlast þegar gildi …
+[Ráðherra] er heimilt að setja í reglugerð nánari ákvæði um framkvæmd laga þessara.
+
+[10. gr.]
+
+Lög þessi öðlast þegar gildi …
 
 [Ákvæði til bráðabirgða.
 
