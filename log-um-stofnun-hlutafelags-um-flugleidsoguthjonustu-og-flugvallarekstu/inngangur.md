@@ -2,6 +2,8 @@
 
 # Lög um stofnun hlutafélags um flugleiðsöguþjónustu og flugvallarekstur Flugmálastjórnar Íslands, nr. 102/2006
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2006 nr. 102 13. júní
 
 Ferill málsins á Alþingi. Frumvarp til laga.
