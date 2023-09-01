@@ -12,6 +12,6 @@ L. 47/2016 (tóku gildi 11. júní 2016).
 L. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016).
 L. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
 L. 71/2019 (tóku gildi 5. júlí 2019).
-L. 72/2019 (tóku gildi 5. júlí 2019 nema 9. gr. sem tekur gildi 1. jan. 2021; EES-samningurinn: XX. viðauki tilskipun 2003/4/EB).
+L. 72/2019 (tóku gildi 5. júlí 2019 nema 9. gr. sem tók gildi 1. jan. 2021; EES-samningurinn: XX. viðauki tilskipun 2003/4/EB).
 
 Skipun rannsóknarnefndar.
