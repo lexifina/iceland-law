@@ -13,6 +13,6 @@ L. 162/2010 (tóku gildi 1. jan. 2011).
 L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 74/2019 (tóku gildi 1. okt. 2020 skv. augl. A 79/2020 nema 1. gr. og 1. og 2. tölul. 12. gr. sem tóku gildi 5. júlí 2019).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við samgöngu- og sveitarstjórnarráðherra eða samgöngu- og sveitarstjórnarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli.
