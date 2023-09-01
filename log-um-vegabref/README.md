@@ -1,6 +1,6 @@
 # Lög um vegabréf, nr. 136/1998
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220320013538 of https://www.althingi.is/lagasafn/zip/146b/allt.zip (the Lagasafn edition 146b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/146b/1998136.html>
-- Date: 2017-09-01 (Lagasafn útgáfa 146b, 'Íslensk lög 1. september 2017' (1 September 2017): the edition's own currency date; the act itself took effect 1. júní 1999)
+- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 153c: data/original/153c/1998136.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/153c/1998136.html>
+- Date: 2023-09-01 (Lagasafn útgáfa 153c, consolidated to 'Íslensk lög 1. september 2023' (1 September 2023): the edition's own currency date; the act itself took effect 1. júní 1999)
 - Text layer: html
 - Units: 12
