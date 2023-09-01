@@ -20,6 +20,7 @@ L. 32/2020 (tóku gildi 9. maí 2020).
 L. 121/2020 (tóku gildi 19. nóv. 2020).
 L. 153/2020 (tóku gildi 6. jan. 2021).
 L. 136/2021 (tóku gildi 31. des. 2021).
+L. 69/2023 (taka gildi 1. jan. 2024; um lagaskil sjá 4. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
