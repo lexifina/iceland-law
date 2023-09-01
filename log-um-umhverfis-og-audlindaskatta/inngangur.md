@@ -22,8 +22,9 @@ L. 135/2019 (tóku gildi 1. jan. 2020 nema 16. gr. sem tók gildi 24. des. 2019;
 L. 141/2019 (tóku gildi 1. jan. 2020).
 L. 33/2020 (tóku gildi 15. maí 2020; komu til framkvæmda skv. fyrirmælum í 35. gr.).
 L. 133/2020 (tóku gildi 1. jan. 2021 nema 37. og 38. gr. sem tóku gildi 17. des. 2020; komu til framkvæmda skv. fyrirmælum í 40. gr.).
-L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; koma til framkvæmda skv. fyrirmælum í 61. gr.).
+L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; komu til framkvæmda skv. fyrirmælum í 61. gr.).
 L. 133/2021 (tóku gildi 31. des. 2021 nema 3. gr. og 9.–19. gr. sem tóku gildi 1. jan. 2022; um lagaskil sjá 26. gr.).
+L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tekur gildi 1. mars 2023 og 37. og 60. gr. sem tóku gildi 31. des. 2022; koma til framkvæmda skv. fyrirmælum í 68. gr., sbr. einnig brbákv. í s.l.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
