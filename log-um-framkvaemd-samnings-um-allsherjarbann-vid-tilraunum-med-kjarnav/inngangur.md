@@ -2,6 +2,8 @@
 
 # Lög um framkvæmd samnings um allsherjarbann við tilraunum með kjarnavopn, nr. 25/2001
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2001 nr. 25 7. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
