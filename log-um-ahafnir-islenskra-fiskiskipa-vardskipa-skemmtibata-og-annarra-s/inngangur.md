@@ -2,6 +2,8 @@
 
 # Lög um áhafnir íslenskra fiskiskipa, varðskipa, skemmtibáta og annarra skipa, nr. 30/2007
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2007 nr. 30 23. mars
 
 Tóku gildi 1. janúar 2008. Breytt með:
