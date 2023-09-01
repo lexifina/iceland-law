@@ -2,6 +2,8 @@
 
 # Lög um Sinfóníuhljómsveit Íslands, nr. 36/1982
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 1982 nr. 36 7. maí
 
 Ferill málsins á Alþingi. Frumvarp til laga.
