@@ -2,8 +2,6 @@
 
 1966 nr. 39 4. maí
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 18. maí 1966.
 
 # 1. gr.
