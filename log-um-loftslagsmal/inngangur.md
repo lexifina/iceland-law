@@ -30,9 +30,10 @@ L. 133/2020 (tóku gildi 1. jan. 2021 nema 37. og 38. gr. sem tóku gildi 17. de
 L. 12/2021 (tóku gildi 25. mars 2021; EES-samningurinn: XX. viðauki tilskipun 2009/31/EB).
 L. 35/2021 (tóku gildi 11. maí 2021; EES-samningurinn: XX. viðauki tilskipun 2018/410, ákvörðun 2020/1071).
 L. 95/2021 (tóku gildi 10. júlí 2021).
-L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; koma til framkvæmda skv. fyrirmælum í 61. gr.).
+L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; komu til framkvæmda skv. fyrirmælum í 61. gr.).
 L. 47/2022 (tóku gildi 7. júlí 2022; EES-samningurinn: XX. viðauki reglugerð 2021/1406).
 L. 67/2022 (tóku gildi 13. júlí 2022).
+L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tók gildi 1. mars 2023 og 37. og 60. gr. sem tóku gildi 31. des. 2022; koma til framkvæmda skv. fyrirmælum í 68. gr., sbr. einnig brbákv. í s.l.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
