@@ -4,6 +4,4 @@
 
 2010 nr. 4 11. janúar
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 12. janúar 2010.
