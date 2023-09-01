@@ -4,6 +4,4 @@
 
 1996 nr. 66 5. júní
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 11. júní 1996.
