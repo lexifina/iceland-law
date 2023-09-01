@@ -20,9 +20,11 @@ L. 25/2020 (tóku gildi 1. apríl 2020).
 L. 29/2020 (tóku gildi 3. apríl 2020).
 L. 22/2021 (tóku gildi 31. mars 2021).
 L. 96/2021 (tóku gildi 10. júlí 2021).
-L. 107/2021 (tóku gildi 1. jan. 2022; koma til framkvæmda skv. fyrirmælum í 43. gr.).
+L. 107/2021 (tóku gildi 1. jan. 2022; komu til framkvæmda skv. fyrirmælum í 43. gr.).
 L. 112/2021 (tóku gildi 1. jan. 2022).
 L. 83/2022 (tóku gildi 14. júlí 2022).
+L. 30/2023 (tóku gildi 7. júní 2023).
+L. 62/2023 (tóku gildi 8. júlí 2023 nema III. kafli sem tók gildi 1. sept. 2023).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
