@@ -2,6 +2,8 @@
 
 # Lög um samruna opinberu hlutafélaganna Flugstoða og Keflavíkurflugvallar, nr. 153/2009
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2009 nr. 153 29. desember
 
 Ferill málsins á Alþingi. Frumvarp til laga.
