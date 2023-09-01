@@ -2,6 +2,8 @@
 
 # Lög um áhafnir íslenskra farþegaskipa og flutningaskipa, nr. 76/2001
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2001 nr. 76 31. maí
 
 Tóku gildi 1. júlí 2001. EES-samningurinn: VII. viðauki tilskipun 92/51/EBE og XII. viðauki tilskipun 94/58/EB. Breytt með
