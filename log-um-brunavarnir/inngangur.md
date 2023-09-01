@@ -18,6 +18,6 @@ L. 114/2014 (tóku gildi 4. des. 2014 nema 2. mgr. 6. gr. sem tók gildi 1. jan.
 L. 65/2016 (tóku gildi 23. júní 2016; EES-samningurinn: tilskipun 2014/34/ESB).
 L. 137/2019 (tóku gildi 31. des. 2019).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
