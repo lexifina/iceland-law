@@ -76,9 +76,12 @@ L. 22/2019 (tóku gildi 25. apríl 2019).
 L. 46/2019 (tóku gildi 21. júní 2019).
 L. 88/2020 (tóku gildi 22. júlí 2020 nema 14. gr. sem tók gildi 1. jan. 2021).
 L. 64/2022 (tóku gildi 13. júlí 2022).
-L. 65/2022 (taka gildi 1. jan. 2023).
+L. 65/2022 (tóku gildi 1. jan. 2023; um lagaskil sjá 8. gr.).
 L. 66/2022 (tóku gildi 13. júlí 2022).
 L. 85/2022 (tóku gildi 14. júlí 2022).
+L. 26/2023 (tóku gildi 7. júní 2023).
+L. 27/2023 (tóku gildi 7. júní 2023).
+L. 40/2023 (tóku gildi 1. sept. 2023).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við matvælaráðherra eða matvælaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
