@@ -4,4 +4,4 @@
 
 2021 nr. 3 8. febrúar
 
-Taka gildi 1. júlí 2021.
+Tóku gildi 1. júlí 2021.
