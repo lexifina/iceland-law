@@ -38,7 +38,8 @@ L. 137/2019 (tóku gildi 31. des. 2019).
 L. 41/2020 (tóku gildi 28. maí 2020).
 L. 45/2020 (tóku gildi 4. júní 2020; EES-samningurinn: IX. viðauki tilskipun 2011/61/ESB, 2013/14/ESB).
 L. 133/2020 (tóku gildi 1. jan. 2021 nema 37. og 38. gr. sem tóku gildi 17. des. 2020; komu til framkvæmda skv. fyrirmælum í 40. gr.).
-L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; koma til framkvæmda skv. fyrirmælum í 61. gr.).
-L. 48/2022 (tóku gildi 8. júlí 2022 nema a-liður 6. gr. sem tekur gildi 1. jan. 2023; EES-samningurinn: IX. viðauki reglugerð 2015/63, 2016/1434).
+L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; komu til framkvæmda skv. fyrirmælum í 61. gr.).
+L. 48/2022 (tóku gildi 8. júlí 2022 nema a-liður 6. gr. sem tók gildi 1. jan. 2023; EES-samningurinn: IX. viðauki reglugerð 2015/63, 2016/1434).
+L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tók gildi 1. mars 2023 og 37. og 60. gr. sem tóku gildi 31. des. 2022; koma til framkvæmda skv. fyrirmælum í 68. gr., sbr. einnig brbákv. í s.l.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
