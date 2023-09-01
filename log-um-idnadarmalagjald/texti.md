@@ -1,0 +1,5 @@
+# Lög um iðnaðarmálagjald, nr. 134/1993
+
+1993 nr. 134 31. desember
+
+Felld úr gildi skv. l. 124/2010, 3. gr. Lögin skulu þó halda gildi sínu vegna álagningar 2010 á einstaklinga og lögaðila vegna rekstrarársins 2009 og endurákvarðana vegna eldri gjaldára.
