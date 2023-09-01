@@ -1,6 +1,6 @@
 # Áfengislög, nr. 75/1998
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20260521170036 of https://www.althingi.is/lagasafn/zip/152c/allt.zip (the Lagasafn edition 152c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/152c/1998075.html>
-- Date: 2022-09-13 (Lagasafn útgáfa 152c, 'Íslensk lög 13. september 2022' (13 September 2022): the edition's own currency date; the act itself took effect 1. júlí 1998, sjá þó 32. gr)
+- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 153c: data/original/153c/1998075.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/153c/1998075.html>
+- Date: 2023-09-01 (Lagasafn útgáfa 153c, consolidated to 'Íslensk lög 1. september 2023' (1 September 2023): the edition's own currency date; the act itself took effect 1. júlí 1998, sjá þó 32. gr)
 - Text layer: html
 - Units: 24
