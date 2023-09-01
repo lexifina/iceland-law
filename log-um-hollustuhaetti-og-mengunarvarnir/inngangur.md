@@ -32,13 +32,14 @@ L. 89/2018 (tóku gildi 29. júní 2018).
 L. 34/2019 (tóku gildi 1. júlí 2019 nema b-liður 4. gr. sem tók gildi 1. sept. 2019 og c-liður 4. gr. sem tók gildi 1. jan. 2021; EES-samningurinn: II. viðauki tilskipun 2015/720).
 L. 58/2019 (tóku gildi 1. júlí 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
-L. 101/2019 (tóku gildi 19. júlí 2019 nema 15. gr., b- og c-liður 17. gr. og 18., 19. og 22. gr. sem taka gildi 1. jan. 2020).
+L. 101/2019 (tóku gildi 19. júlí 2019 nema 15. gr., b- og c-liður 17. gr. og 18., 19. og 22. gr. sem tóku gildi 1. jan. 2020).
 L. 66/2020 (tóku gildi 1. júlí 2020).
 L. 90/2020 (tóku gildi 3. júlí 2021).
 L. 12/2021 (tóku gildi 25. mars 2021; EES-samningurinn: XX. viðauki tilskipun 2009/31/EB).
-L. 103/2021 (taka gildi 1. jan. 2023 nema 28. gr. og b-, c- og d-liður 38. gr. sem tóku gildi 13. júlí 2021).
+L. 103/2021 (tóku gildi 1. jan. 2023 nema 28. gr. og b-, c- og d-liður 38. gr. sem tóku gildi 13. júlí 2021).
 L. 46/2022 (tóku gildi 7. júlí 2022).
 L. 67/2022 (tóku gildi 13. júlí 2022).
+L. 28/2023 (tóku gildi 1. júlí 2023).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
