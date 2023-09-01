@@ -18,7 +18,7 @@ L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 123/2014 (tóku gildi 1. jan. 2015).
 L. 125/2015 (tóku gildi 1. jan. 2016 nema 2., 4.–5., 8., 24., 31., 37., 45., 48.–52., 54.–55. og 57.–58. gr. sem tóku gildi 31. des. 2015 og a–d-liður 1. gr., 6.–7., 13. og 15. gr. sem tóku gildi 1. jan. 2017; komu til framkvæmda skv. fyrirmælum í 59. gr.).
 L. 71/2019 (tóku gildi 5. júlí 2019).
-L. 79/2019 (tóku gildi 6. júlí 2019; koma til framkvæmda skv. fyrirmælum í brbákv.).
+L. 79/2019 (tóku gildi 6. júlí 2019; komu til framkvæmda skv. fyrirmælum í brbákv.).
 L. 141/2019 (tóku gildi 1. jan. 2020).
 L. 29/2021 (tóku gildi 1. maí 2021; um lagaskil sjá 42. gr. og brbákv.).
 L. 69/2021 (tóku gildi 26. júní 2021; komu til framkvæmda skv. fyrirmælum í 19. gr.).
