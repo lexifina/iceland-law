@@ -4,6 +4,4 @@
 
 1996 nr. 162 31. desember
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 2. janúar 1997.
