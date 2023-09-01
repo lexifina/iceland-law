@@ -2,7 +2,7 @@
 
 1885 nr. 29 16. desember
 
-Breytt með l. 31/1915 (tóku gildi 22. jan. 1916), l. 19/1931 (tóku gildi 1. júlí 1931), l. 108/1950 (tóku gildi 31. des. 1950), l. 32/1967 (tóku gildi 18. maí 1967), l. 73/1978 (tóku gildi 1. jan. 1979), l. 21/1979 (tóku gildi 28. maí 1979) og l. 90/1989 (tóku gildi 1. júlí 1992).
+Breytt með: L. 31/1915 (tóku gildi 22. jan. 1916). L. 19/1931 (tóku gildi 1. júlí 1931). L. 108/1950 (tóku gildi 31. des. 1950). L. 32/1967 (tóku gildi 18. maí 1967). L. 73/1978 (tóku gildi 1. jan. 1979). L. 21/1979 (tóku gildi 28. maí 1979). L. 90/1989 (tóku gildi 1. júlí 1992).
 
 I. Um lögtak.
 
