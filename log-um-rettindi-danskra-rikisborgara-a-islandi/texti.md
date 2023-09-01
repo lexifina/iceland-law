@@ -2,7 +2,7 @@
 
 1944 nr. 18 24. mars
 
-Tóku gildi 16. júní 1944. Breytt með l. 85/1946 (tóku gildi 11. okt. 1946).
+Tóku gildi 16. júní 1944. Breytt með: L. 85/1946 (tóku gildi 11. okt. 1946).
 
 # 1. gr.
 
