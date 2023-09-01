@@ -4,6 +4,5 @@
 
 1996 nr. 74 5. júní
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
-Tóku gildi 19. júní 1996. Breytt með l. 135/2011 (tóku gildi 1. okt. 2011).
+Tóku gildi 19. júní 1996. Breytt með:
+L. 135/2011 (tóku gildi 1. okt. 2011).
