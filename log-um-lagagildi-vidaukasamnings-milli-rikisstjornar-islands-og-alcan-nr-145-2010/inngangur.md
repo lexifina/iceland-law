@@ -4,6 +4,4 @@
 
 2010 nr. 145 22. desember
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 29. desember 2010.
