@@ -2,6 +2,8 @@
 
 # Lög um bryta og matreiðslumenn á farskipum og fiskiskipum, nr. 50/1961
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 1961 nr. 50 29. mars
 
 Ferill málsins á Alþingi. Frumvarp til laga.
