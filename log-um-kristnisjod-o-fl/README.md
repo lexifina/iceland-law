@@ -1,6 +1,6 @@
 # Lög um Kristnisjóð o.fl, nr. 35/1970
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20220303045906 of http://www.althingi.is/lagasafn/zip/150c/allt.zip (the Lagasafn edition 150c archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/150c/1970035.html>
-- Date: 2020-10-01 (Lagasafn útgáfa 150c, 'Íslensk lög 1. október 2020' (1 October 2020): the edition's own currency date; the act itself took effect 1. júlí 1970)
+- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 153c: data/original/153c/1970035.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/153c/1970035.html>
+- Date: 2023-09-01 (Lagasafn útgáfa 153c, consolidated to 'Íslensk lög 1. september 2023' (1 September 2023): the edition's own currency date; the act itself took effect 1. júlí 1970)
 - Text layer: html
 - Units: full text (no article headings found)
