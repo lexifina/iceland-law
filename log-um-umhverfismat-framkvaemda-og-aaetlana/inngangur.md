@@ -6,6 +6,7 @@
 
 Tóku gildi 1. september 2021; komu til framkvæmda skv. fyrirmælum í 37. gr.; EES-samningurinn: XX. viðauki tilskipun 2001/42/EB, 2011/92/ESB, 2014/52/ESB. Breytt með:
 L. 67/2022 (tóku gildi 13. júlí 2022).
+L. 28/2023 (tóku gildi 1. júlí 2023).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
