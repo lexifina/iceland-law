@@ -41,7 +41,7 @@ L. 46/2016 (tóku gildi 1. jan. 2017).
 L. 127/2016 (tóku gildi 1. júní 2017 nema a-liður, 1. mgr. b-liðar, 1. mgr. c-liðar og f-liður 7. gr. og 9. gr. sem tóku gildi 31. des. 2016).
 L. 130/2016 (tóku gildi 1. júlí 2017).
 L. 28/2018 (tóku gildi 1. sept. 2018).
-L. 79/2019 (tóku gildi 6. júlí 2019; koma til framkvæmda skv. fyrirmælum í brbákv.).
+L. 79/2019 (tóku gildi 6. júlí 2019; komu til framkvæmda skv. fyrirmælum í brbákv.).
 L. 153/2019 (tóku gildi 1. jan. 2020).
 L. 153/2020 (tóku gildi 6. jan. 2021).
 
