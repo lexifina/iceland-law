@@ -2,6 +2,8 @@
 
 # Lög um leigubifreiðar, nr. 134/2001
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2001 nr. 134 21. desember
 
 Tóku gildi 15. mars 2002. Breytt með:
