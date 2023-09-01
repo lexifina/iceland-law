@@ -1,6 +1,6 @@
 # Lög um þriðju kynslóð farsíma, nr. 8/2005
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20170701163331 of http://www.althingi.is/lagasafn/zip/145b/allt.zip (the Lagasafn edition 145b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/145b/2005008.html>
-- Date: 2016-11-01 (Lagasafn útgáfa 145b, 'Íslensk lög 1. nóvember 2016' (1 November 2016): the edition's own currency date; the act is printed there as repealed: Felld úr gildi skv.)
+- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 153c: data/original/153c/2005008.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/153c/2005008.html>
+- Date: 2023-09-01 (Lagasafn útgáfa 153c, consolidated to 'Íslensk lög 1. september 2023' (1 September 2023): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
-- Units: 7
+- Units: full text (no article headings found)
