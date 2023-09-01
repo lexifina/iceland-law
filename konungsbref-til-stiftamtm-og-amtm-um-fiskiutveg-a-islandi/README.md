@@ -1,6 +1,6 @@
 # Konungsbréf (til stiftamtm. og amtm.) um fiskiútveg á Íslandi, nr. 282/1758
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150317000318 of http://althingi.is/lagasafn/zip/119/allt.zip (the Lagasafn edition 119 archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/119/1758282.html>
-- Date: 1995-10-01 (Lagasafn útgáfa 119, 'Uppfært til 1. október 1995' (1 October 1995): the edition's own currency date; the act itself took effect as stated in its header)
+- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 153c: data/original/153c/1758282.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/153c/1758282.html>
+- Date: 2023-09-01 (Lagasafn útgáfa 153c, consolidated to 'Íslensk lög 1. september 2023' (1 September 2023): the edition's own currency date; the act itself took effect as stated in its header)
 - Text layer: html
 - Units: full text (no article headings found)
