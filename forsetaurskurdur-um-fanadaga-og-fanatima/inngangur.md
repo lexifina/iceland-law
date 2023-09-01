@@ -4,4 +4,5 @@
 
 1991 nr. 5 23. janúar
 
-Tók gildi 13. mars 1991. Breytt með augl. 141/2008 (tók gildi 18. des. 2008).
+Tók gildi 13. mars 1991. Breytt með:
+Augl. 141/2008 (tók gildi 18. des. 2008).
