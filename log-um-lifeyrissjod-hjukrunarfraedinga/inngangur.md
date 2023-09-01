@@ -2,6 +2,8 @@
 
 # Lög um Lífeyrissjóð hjúkrunarfræðinga, nr. 2/1997
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 1997 nr. 2 10. janúar
 
 Upphaflega l. 16/1965. Tóku gildi 24. apríl 1965. Breytt með
