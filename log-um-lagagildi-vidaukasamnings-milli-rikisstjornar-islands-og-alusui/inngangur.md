@@ -4,6 +4,4 @@
 
 1995 nr. 155 29. desember
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 29. desember 1995.
