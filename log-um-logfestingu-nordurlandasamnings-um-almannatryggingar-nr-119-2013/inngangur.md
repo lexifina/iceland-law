@@ -4,6 +4,4 @@
 
 2013 nr. 119 21. nóvember
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 26. nóvember 2013.
