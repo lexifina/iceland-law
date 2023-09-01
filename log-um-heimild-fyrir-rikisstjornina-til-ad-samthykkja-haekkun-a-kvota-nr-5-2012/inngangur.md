@@ -4,6 +4,4 @@
 
 2012 nr. 5 1. febrúar
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 7. febúar 2012.
