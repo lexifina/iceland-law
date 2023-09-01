@@ -1,0 +1,25 @@
+# Inngangur
+
+# [Lög um landlækni og lýðheilsu], nr. 41/2007
+
+2007 nr. 41 27. mars
+
+Tóku gildi 1. september 2007. Breytt með:
+L. 12/2008 (tóku gildi 1. apríl 2008).
+L. 112/2008 (tóku gildi 1. okt. 2008 nema 12. tölul. 59. gr. sem tók gildi 25. sept. 2008; komu til framkvæmda skv. fyrirmælum í 2. mgr. 56. gr.).
+L. 162/2010 (tóku gildi 1. jan. 2011).
+L. 28/2011 (tóku gildi 1. maí 2011).
+L. 126/2011 (tóku gildi 30. sept. 2011).
+L. 44/2014 (tóku gildi 1. jan. 2015 nema brbákv. I sem tók gildi 29. maí 2014).
+L. 45/2014 (tóku gildi 1. jan. 2015 nema 3. tölul. 20. gr. sem tók gildi 29. maí 2014).
+L. 92/2016 (tóku gildi 17. sept. 2016).
+L. 47/2018 (tóku gildi 26. maí 2018).
+L. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
+L. 153/2018 (tóku gildi 10. jan. 2019).
+L. 145/2019 (tóku gildi 28. des. 2019).
+L. 99/2020 (tóku gildi 23. júlí 2020).
+L. 43/2022 (tóku gildi 7. júlí 2022).
+
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+
+## I. kafli. [Markmið, skipun landlæknis, skilgreiningar og hlutverk.]
