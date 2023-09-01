@@ -4,6 +4,4 @@
 
 1990 nr. 126 31. desember
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 14. janúar 1991.
