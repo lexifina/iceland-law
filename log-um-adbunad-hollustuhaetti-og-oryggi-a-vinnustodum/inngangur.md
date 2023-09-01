@@ -32,6 +32,7 @@ L. 97/2020 (tóku gildi 23. júlí 2020).
 L. 62/2021 (tóku gildi 16. júní 2021).
 L. 108/2021 (tóku gildi 1. jan. 2022).
 L. 41/2022 (tóku gildi 7. júlí 2022).
+L. 58/2023 (tóku gildi 7. júlí 2023).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
