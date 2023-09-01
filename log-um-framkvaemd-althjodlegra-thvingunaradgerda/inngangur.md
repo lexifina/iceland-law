@@ -2,6 +2,8 @@
 
 # Lög um framkvæmd alþjóðlegra þvingunaraðgerða, nr. 93/2008
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 153c, Íslensk lög 1. september 2023)
+
 2008 nr. 93 12. júní
 
 Tóku gildi 24. júní 2008. Breytt með
