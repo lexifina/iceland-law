@@ -1,6 +1,6 @@
 # Lög um Þjóðminjasafn Íslands, nr. 140/2011
 
-- Source: Alþingi (Lagasafn), copy (copy: Internet Archive capture 20150316224216 of http://althingi.is/lagasafn/zip/141b/allt.zip (the Lagasafn edition 141b archive); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/141b/2011140.html>
-- Date: 2013-05-01 (Lagasafn útgáfa 141b, 'Íslensk lög 1. maí 2013' (1 May 2013): the edition's own currency date; the act itself took effect 1. janúar 2013)
+- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 153c: data/original/153c/2011140.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/153c/2011140.html>
+- Date: 2023-09-01 (Lagasafn útgáfa 153c, consolidated to 'Íslensk lög 1. september 2023' (1 September 2023): the edition's own currency date; the act itself took effect 1. janúar 2013)
 - Text layer: html
 - Units: 11
