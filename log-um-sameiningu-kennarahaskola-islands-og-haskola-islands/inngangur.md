@@ -4,6 +4,4 @@
 
 2007 nr. 37 27. mars
 
-Ferill málsins á Alþingi. Frumvarp til laga.
-
 Tóku gildi 1. júlí 2008.
