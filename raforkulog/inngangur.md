@@ -28,8 +28,10 @@ L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 112/2019 (tóku gildi 19. sept. 2019 nema a- og b-liður 6. gr. sem tóku gildi 1. jan. 2020).
 L. 113/2019 (tóku gildi 19. sept. 2019).
 L. 103/2020 (tóku gildi 23. júlí 2020 nema 4. og 16. gr. sem tóku gildi 1. jan. 2021).
-L. 74/2021 (tóku gildi 1. júlí 2021; koma til framkvæmda skv. fyrirmælum í 20. gr.).
+L. 74/2021 (tóku gildi 1. júlí 2021; komu til framkvæmda skv. fyrirmælum í 20. gr., sbr. l. 37/2022, 1. gr.).
+L. 39/2023 (tóku gildi 17. júní 2023).
+L. 66/2023 (taka gildi 1. jan. 2024; um lagaskil sjá 6. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Markmið og gildissvið.
