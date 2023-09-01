@@ -33,7 +33,7 @@ L. 112/2016 (tóku gildi 25. okt. 2016 nema 1.–5., 8., 13.–15. og 18.–19. 
 L. 96/2017 (tóku gildi 31. des. 2017 nema 1., 11., 13., 14., 17.–27., 31.–35. og 38.–46. gr. sem tóku gildi 1. jan. 2018; komu til framkvæmda skv. fyrirmælum í 49. gr.).
 L. 50/2018 (tóku gildi 1. júní 2018).
 L. 142/2018 (tóku gildi 1. jan. 2019; komu til framkvæmda skv. fyrirmælum í 48. gr., sbr. einnig brbákv. í s.l.).
-L. 111/2019 (tóku gildi 1. jan. 2020; koma til framkvæmda skv. fyrirmælum í 3. gr.).
+L. 111/2019 (tóku gildi 1. jan. 2020; komu til framkvæmda skv. fyrirmælum í 3. gr.).
 L. 137/2019 (tóku gildi 31. des. 2019).
 L. 150/2019 (tóku gildi 31. des. 2019).
 L. 31/2020 (tóku gildi 7. maí 2020).
