@@ -14,7 +14,9 @@ L. 88/2015 (tóku gildi 1. jan. 2016).
 L. 128/2018 (tóku gildi 1. jan. 2019).
 L. 150/2019 (tóku gildi 31. des. 2019).
 L. 144/2020 (tóku gildi 1. jan. 2021).
+L. 77/2022 (tóku gildi 1. jan. 2023; um lagaskil sjá nánar 37. gr. og brbákv.).
+L. 45/2023 (taka gildi 1. jan. 2024 nema 8. gr. og b-liður 9. gr. sem tóku gildi 21. júní 2023; um lagaskil sjá nánar 11. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og barnamálaráðherra eða félagsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Gildissvið og markmið.
