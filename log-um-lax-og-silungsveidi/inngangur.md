@@ -21,7 +21,8 @@ L. 29/2018 (tóku gildi 15. maí 2018).
 L. 36/2019 (tóku gildi 24. maí 2019).
 L. 88/2020 (tóku gildi 22. júlí 2020 nema 14. gr. sem tók gildi 1. jan. 2021).
 L. 52/2021 (tóku gildi 11. júní 2021; um lagaskil sjá 7. gr.).
+L. 46/2023 (tóku gildi 22. júní 2023).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við sjávarútvegs- og landbúnaðarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við matvælaráðherra eða matvælaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Markmið og gildissvið.
