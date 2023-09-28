@@ -1,6 +1,6 @@
-# Reglugerð um miðlægan gagnagrunn lyfjakorta, nr. 1020/2023
+# REGLUGERÐ um miðlægan gagnagrunn lyfjakorta.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1020-2023/d/2025-12-02>
-- Date: 2025-12-02 (date of the change in the Reglugerðasafn timeline for nr. 1020/2023 (amend by reglugerð nr. 1282/2025: Reglugerð um (1.) breytingu á reglugerð nr. 1020/2023 um miðlægan gagnagrunn lyfjakorta.))
-- Text layer: html
-- Units: 15
+Stjórnartíðindi, B deild, nr. 1020/2023, útgefið 2023-09-28. Í gildi frá 2023-09-28.
+
+Heimild: https://island.is/stjornartidindi/nr/ec6df31e-f601-4ec9-9c68-bd02dea49674
+PDF: https://adverts.stjornartidindi.is/B_nr_1020_2023.pdf
