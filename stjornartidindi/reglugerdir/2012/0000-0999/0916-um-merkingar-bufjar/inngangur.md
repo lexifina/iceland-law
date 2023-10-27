@@ -2,4 +2,4 @@
 
 # Reglugerð um merkingar búfjár
 
-Stjórnartíðindi B, nr. 916/2012. Texti í gildi frá 2016-09-03 (breytt með reglugerð nr. 748/2016).
+Stjórnartíðindi B, nr. 916/2012. Texti í gildi frá 2023-10-27 (breytt með reglugerð nr. 1122/2023).
