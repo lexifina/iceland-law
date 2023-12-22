@@ -1,6 +1,6 @@
-# Reglugerð um innheimtu þinggjalda á árinu 2024, nr. 1470/2023
+# REGLUGERÐ um innheimtu þinggjalda á árinu 2024.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/1470-2023/d/2024-01-20>
-- Date: 2024-01-20 (date of the change in the Reglugerðasafn timeline for nr. 1470/2023 (amend by reglugerð nr. 35/2024: Reglugerð um breytingu á reglugerð nr. 1470/2023, um innheimtu þinggjalda á árinu 2024.))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 1470/2023, útgefið 2023-12-22. Í gildi frá 2023-12-22.
+
+Heimild: https://island.is/stjornartidindi/nr/4bb2a5e9-d57d-43f6-bc9c-d62a106f1e23
+PDF: https://adverts.stjornartidindi.is/B_nr_1470_2023.pdf
