@@ -1,6 +1,6 @@
-# Reglugerð um greiðsluþátttöku sjúkratryggðra í kostnaði vegna heilbrigðisþjónustu, nr. 1551/2023
+# REGLUGERÐ um greiðsluþátttöku sjúkratryggðra í kostnaði vegna heilbrigðisþjónustu.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1551-2023/d/2025-01-01>
-- Date: 2025-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1551/2023 (repeal by reglugerð nr. 1582/2024: Reglugerð um greiðsluþátttöku sjúkratryggðra í kostnaði vegna heilbrigðisþjónustu.) (1 January))
-- Text layer: html
-- Units: 34
+Stjórnartíðindi, B deild, nr. 1551/2023, útgefið 2023-12-28. Í gildi frá 2024-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/82ce8352-4416-4ac5-9d39-0038b10000b2
+PDF: https://adverts.stjornartidindi.is/B_nr_1551_2023.pdf
