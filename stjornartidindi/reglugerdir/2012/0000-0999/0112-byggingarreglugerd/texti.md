@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2022-07-16 (breytt með reglugerð nr. 859/2022).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2024-01-10 (breytt með reglugerð nr. 1677/2023).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -401,7 +401,7 @@ Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þe
 
 2.3.6. gr. Tilkynningarskyld mannvirkjagerð undanþegin byggingarheimild og -leyfi.
 
-Eftirfarandi mannvirkjagerð er undanþegin byggingarheimild og -leyfi en skal tilkynnt leyfisveitanda. Hún skal vera í samræmi við deiliskipulag og önnur ákvæði reglugerðar þessarar eins og við á hverju sinni.
+Eftirfarandi mannvirkjagerð er undanþegin byggingarheimild og -leyfi en skal tilkynnt leyfisveitanda. Hún skal ekki vera í ósamræmi við deiliskipulag og önnur ákvæði reglugerðar þessarar eins og við á hverju sinni.
 
 - Nýklæðning þegar byggðra mannvirkja.
 
@@ -418,6 +418,8 @@ Eftirfarandi mannvirkjagerð er undanþegin byggingarheimild og -leyfi en skal t
 - Breytingar á lögnum.
 
 - Rannsóknarmastur ætlað til mælinga, sett upp tímabundið og ekki lengur en til tveggja ára.
+
+- Smádreifistöðvar fyrir raforkudreifingu, dæluhús hita-, vatns- og fráveitu og önnur lítil hús veitukerfa sem eru að hámarki 15 m² og mesta hæð þaks er 2,5 m mælt frá yfirborði jarðvegs.
 
 Byggingarfulltrúi staðfestir móttöku tilkynningar, að mannvirkjagerð falli undir 1. mgr. og að hún samræmist skipulagi. Með tilkynningum skulu fylgja aðaluppdrættir og greinargerð löggilds hönnuðar. Sé tilkynnt um breytingar á þegar byggðu mannvirki, þar sem aðaluppdrættir eru til staðar, þarf ekki að skila aðaluppdráttum í heild heldur aðeins þeim hluta aðaluppdrátta sem sýna breytingarnar.
 
@@ -2286,27 +2288,19 @@ Hönnuði ber að gera sérstaka grein fyrir því að ekki sé rakaþrýstingur
 
 Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-6.7.5. gr. Svalir og svalaskýli.
+6.7.5. gr. Votrými
+
+Gólf í votrými skal vera vatnshelt með niðurfalli og halla að niðurfalli. Ekki er heimilt að hafa niðurfall í gólfi votrýmis aflokað, t.d. inni í sökkli innréttingar. Gólf skal þannig frágengið að ekki sé hætta á hálku í bleytu.
+
+Baðherbergi, snyrtingar og þvottaherbergi/-aðstaða íbúða skulu uppfylla kröfur til votrýma og skulu þau loftræst skv. ákvæðum 10.2. kafla.
+
+Loft og veggir í votrýmum skulu þannig gerðir að þeir þoli gufu og þann raka sem vænta má að myndist í votrýminu.
+
+6.7.6. gr. Svalir og svalaskýli.
 
 Svalir skulu vera öruggar og henta til fyrirhugaðra nota.
 
 Við hönnun svalaskýla skal gera grein fyrir því hvernig fullnægjandi loftræsing er tryggð í þeim rýmum sem lokast af vegna svalaskýlisins. Jafnframt skal hönnuður gera grein fyrir opnunarbúnaði glugga svalaskýlisins.
-
-6.7.6. gr. Lofthæð og birtuskilyrði.
-
-Lofthæð í íbúðarherbergjum og eldhúsi skal vera a.m.k. 2,50 m að innanmáli mælt frá fullfrágengnu gólfi að fullfrágengnu lofti.
-
-Í þakherbergjum og kvistherbergjum íbúða má meðalhæð minnst vera 2,20 m, enda sé lofthæðin minnst 2,50 m í að minnsta kosti þriðjungi herbergis.
-
-Geymslur skulu vera manngengar.
-
-Samanlagt ljósop glugga hvers íbúðarherbergis skal ekki vera minna en sem svarar til 1/10 af gólffleti þess, þó aldrei minna en 1 m².
-
-Íbúðir í fjölbýlishúsum skulu njóta fullnægjandi birtuskilyrða og loftskipta. Þær skulu hafa að öllu jöfnu a.m.k. tvær gluggahliðar, nema íbúðir minni en 55 m², sbr. einnig 6.7.4. gr.
-
-Í breiðum (djúpum) byggingum ber að huga sérstaklega að aukinni lofthæð og því að dagsbirtu gæti innan íbúðar.
-
-Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
 6.8. KAFLI Byggingar til annarra nota en íbúðar.
 
