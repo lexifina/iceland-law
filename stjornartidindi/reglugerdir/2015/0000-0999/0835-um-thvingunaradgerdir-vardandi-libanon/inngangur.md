@@ -2,4 +2,4 @@
 
 # Reglugerð um þvingunaraðgerðir varðandi Líbanon
 
-Stjórnartíðindi B, nr. 835/2015. Texti í gildi frá 2023-06-14 (breytt með reglugerð nr. 577/2023).
+Stjórnartíðindi B, nr. 835/2015. Texti í gildi frá 2024-01-17 (breytt með reglugerð nr. 1712/2023).
