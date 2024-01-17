@@ -1,6 +1,6 @@
-# Reglugerð um flokkunarkerfi fyrir sjálfbærar fjárfestingar, nr. 10/2024
+# REGLUGERÐ um flokkunarkerfi fyrir sjálfbærar fjárfestingar.
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/0010-2024/d/2025-01-01>
-- Date: 2025-01-01 (date of the change in the Reglugerðasafn timeline for nr. 10/2024 (amend by reglugerð nr. 1207/2024: Reglugerð um breytingu á reglugerð um flokkunarkerfi fyrir sjálfbærar fjárfestingar, nr. 10/2024.) (1 January))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 10/2024, útgefið 2024-01-17. Í gildi frá 2024-01-17.
+
+Heimild: https://island.is/stjornartidindi/nr/33f48f17-707b-470a-8288-538611f20a28
+PDF: https://adverts.stjornartidindi.is/B_nr_10_2024.pdf
