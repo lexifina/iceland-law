@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um þvingunaraðgerðir gegn netárásum.
+# Reglugerð um þvingunaraðgerðir gegn netárásum
 
-Stjórnartíðindi B, nr. 795/2019, útgefið 2019-09-11.
+Stjórnartíðindi B, nr. 795/2019. Texti í gildi frá 2024-01-17 (breytt með reglugerð nr. 1712/2023).
