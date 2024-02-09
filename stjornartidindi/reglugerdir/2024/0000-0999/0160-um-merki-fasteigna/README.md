@@ -1,6 +1,6 @@
-# Reglugerð um merki fasteigna, nr. 160/2024
+# REGLUGERÐ um merki fasteigna.
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0160-2024/d/2025-04-04>
-- Date: 2025-04-04 (date of the change in the Reglugerðasafn timeline for nr. 160/2024 (amend by reglugerð nr. 369/2025: Reglugerð um breytingu á reglugerð nr. 160/2024 um merki fasteigna.))
-- Text layer: html
-- Units: 18
+Stjórnartíðindi, B deild, nr. 160/2024, útgefið 2024-02-09. Í gildi frá 2024-02-09.
+
+Heimild: https://island.is/stjornartidindi/nr/ed499932-c1d3-4663-aad2-9a44007acffa
+PDF: https://adverts.stjornartidindi.is/B_nr_160_2024.pdf
