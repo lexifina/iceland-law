@@ -1,6 +1,6 @@
 # Inngangur
 
-# Lög um skráningu og mat fasteigna, nr. 6/2001
+# [Lög um skráningu, merki og mat fasteigna], nr. 6/2001
 
 2001 nr. 6 6. febrúar
 
@@ -26,7 +26,7 @@ L. 137/2019 (tóku gildi 31. des. 2019).
 L. 161/2019 (tóku gildi 4. jan. 2020).
 L. 85/2020 (tóku gildi 21. júlí 2020).
 L. 36/2022 (tóku gildi 1. júlí 2022).
-L. 74/2022 (tóku gildi 14. júlí 2022 nema III. kafli, 3. mgr. 14. gr. og 15. gr. sem taka gildi 1. jan. 2024; um lagaskil sjá nánar 2. mgr. 14. gr.).
+L. 74/2022 (tóku gildi 14. júlí 2022 nema III. kafli, 3. mgr. 14. gr. og 15. gr. sem tóku gildi 1. jan. 2024; um lagaskil sjá nánar 2. mgr. 14. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
