@@ -23,7 +23,8 @@ L. 131/2011 (tóku gildi 1. jan. 2012).
 L. 59/2013 (tóku gildi 1. júlí 2013).
 L. 47/2018 (tóku gildi 26. maí 2018).
 L. 80/2022 (tóku gildi 14. júlí 2022 nema b-liður 2. mgr. 170. gr., b-liður 1. mgr. 171. gr. hvað varðar samevrópska u-rýmisþjónustu og c-liður 1. mgr. 171. gr. sem tóku gildi 26. jan. 2023 og d-liður 258. gr. sem tók gildi 1. jan. 2023; EES-samningurinn: XIII. viðauki reglugerð 2027/97, 889/2002, tilskipun 2000/79/EB, 2009/12/EB).
+L. 110/2023 (tóku gildi 11. jan. 2024 nema c-liður 6. gr. sem tekur gildi 11. jan. 2028, d-liður 6. gr. sem tekur gildi 11. jan. 2025 og e-, f- og g-liður 6. gr. sem taka gildi 11. maí 2025; um lagaskil sjá 18. gr.; EES-samningurinn: II. viðauki tilskipun 2014/40/ESB, framseld tilskipun 2014/109/ESB).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
-## I. kafli. Markmið, gildissvið og stjórn.
+## I. kafli. [Markmið, orðskýringar og gildissvið.]
