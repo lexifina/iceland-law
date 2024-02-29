@@ -25,6 +25,7 @@ L. 87/2021 (tóku gildi 1. jan. 2022).
 L. 88/2021 (tóku gildi 1. jan. 2022).
 L. 107/2021 (tóku gildi 1. jan. 2022; komu til framkvæmda skv. fyrirmælum í 43. gr.).
 L. 20/2022 (tóku gildi 14. maí 2022).
+L. 10/2024 (tóku gildi 24. febr. 2024).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við mennta- og barnamálaráðherra eða mennta- og barnamálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
