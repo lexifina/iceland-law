@@ -17,6 +17,6 @@ L. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006).
 L. 24/2007 (tóku gildi 29. mars 2007).
 L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 19/2020 (tóku gildi 19. mars 2020).
-L. 48/2023 (taka gildi 1. jan. 2024; um lagaskil sjá 3. gr.).
+L. 48/2023 (tóku gildi 1. jan. 2024; um lagaskil sjá 3. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við háskóla-, iðnaðar- og nýsköpunarráðherra eða háskóla-, iðnaðar- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
