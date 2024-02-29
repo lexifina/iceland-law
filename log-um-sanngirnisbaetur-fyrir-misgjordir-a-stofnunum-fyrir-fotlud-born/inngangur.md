@@ -2,6 +2,8 @@
 
 # [Lög um sanngirnisbætur fyrir misgjörðir á stofnunum fyrir fötluð börn], nr. 47/2010
 
+**Felld úr gildi skv. 14. gr., sbr.** (Lagasafn útgáfa 154a, Íslensk lög 29. febrúar 2024)
+
 2010 nr. 47 28. maí
 
 Tóku gildi 2. júní 2010. Breytt með:
