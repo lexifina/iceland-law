@@ -122,6 +122,7 @@ L. 69/2022 (tóku gildi 13. júlí 2022; um lagaskil sjá nánar brbákv. í s.l
 L. 128/2022 (tóku gildi 1. jan. 2023 nema 1., 2., 6. og 9. gr. sem tóku gildi 31. des. 2022).
 L. 42/2023 (tóku gildi 20. júní 2023; 2. gr. kemur til framkvæmda skv. fyrirmælum í 17. gr. s.l.).
 L. 51/2023 (tóku gildi 28. júní 2023 nema 5. gr. sem tók gildi 1. júlí 2023).
+L. 102/2023 (tóku gildi 1. jan. 2024 nema 8. gr. sem tekur gildi 1. jan. 2034, a-liður 11. gr. og 22. gr. sem taka gildi 1. jan. 2025 og 1. mgr. 27. gr. og 28. gr. sem tóku gildi 30. des. 2023; um lagaskil sjá 36. gr).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
