@@ -17,6 +17,7 @@ L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 114/2014 (tóku gildi 4. des. 2014 nema 2. mgr. 6. gr. sem tók gildi 1. jan. 2016; EES-samningurinn: II. viðauki reglugerð 305/2011).
 L. 65/2016 (tóku gildi 23. júní 2016; EES-samningurinn: tilskipun 2014/34/ESB).
 L. 137/2019 (tóku gildi 31. des. 2019).
+L. 113/2023 (tóku gildi 11. jan. 2024 nema b-liður 3. gr. sem tekur gildi 1. febr. 2025).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
