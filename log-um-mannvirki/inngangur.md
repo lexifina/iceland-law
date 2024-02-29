@@ -23,7 +23,8 @@ L. 137/2019 (tóku gildi 31. des. 2019).
 L. 134/2020 (tóku gildi 18. des. 2020).
 L. 25/2021 (tóku gildi 1. júlí 2021).
 L. 36/2022 (tóku gildi 1. júlí 2022).
-L. 35/2023 (taka gildi 1. nóv. 2023).
+L. 35/2023 (tóku gildi 1. nóv. 2023).
+L. 113/2023 (tóku gildi 11. jan. 2024 nema b-liður 3. gr. sem tekur gildi 1. febr. 2025).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
