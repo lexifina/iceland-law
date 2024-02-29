@@ -15,9 +15,9 @@ L. 43/2020 (tóku gildi 29. maí 2020).
 L. 6/2021 (tóku gildi 17. febr. 2021; um lagaskil sjá brbákv.).
 L. 71/2021 (tóku gildi 29. júní 2021 nema 29. gr. sem tók gildi 1. júlí 2021).
 L. 111/2021 (tóku gildi 1. sept. 2021; komu til framkvæmda skv. fyrirmælum í 37. gr.; EES-samningurinn: XX. viðauki tilskipun 2001/42/EB, 2011/92/ESB, 2014/52/ESB).
-L. 35/2023 (taka gildi 1. nóv. 2023).
+L. 35/2023 (tóku gildi 1. nóv. 2023).
 L. 38/2023 (tóku gildi 17. júní 2023).
-L. 66/2023 (taka gildi 1. jan. 2024; um lagaskil sjá 6. gr. og brbákv.).
+L. 66/2023 (tóku gildi 1. jan. 2024; um lagaskil sjá 6. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
