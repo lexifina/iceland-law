@@ -26,7 +26,7 @@ L. 28/2021 (tóku gildi 1. jan. 2022 nema b-liður 31. gr. sem tók gildi 30. ap
 L. 49/2021 (tóku gildi 8. júní 2021).
 L. 107/2021 (tóku gildi 1. jan. 2022; komu til framkvæmda skv. fyrirmælum í 43. gr.).
 L. 40/2022 (tóku gildi 7. júlí 2022 nema 4. og 5. gr. sem tóku gildi 1. sept. 2022).
-L. 69/2023 (taka gildi 1. jan. 2024; um lagaskil sjá 4. gr.).
+L. 69/2023 (tóku gildi 1. jan. 2024; um lagaskil sjá 4. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
@@ -44,6 +44,6 @@ Barn á rétt á að láta skoðanir sínar í ljós í öllum málum sem það 
 
 [1. gr. a.] Réttur barns til að þekkja foreldra sína.
 
-Barn á rétt á að þekkja báða foreldra sína. [Móður er skylt að feðra barn sitt þegar feðrunarreglur 2. gr. eiga ekki við, sbr. þó 2.–4. mgr. 6. gr. Sama á við eftir atvikum ef sá sem elur barn og/eða hitt foreldrið hefur breytt skráningu kyns og feðrunar- eða foreldrareglur 2. eða 3. mgr. 5. gr. eiga ekki við, sbr. þó 4. mgr. 6. gr. a.]
+Barn á rétt á að þekkja báða foreldra sína. [Móður er skylt að feðra barn sitt þegar feðrunarreglur 2. gr. eiga ekki við, sbr. þó [2.–5. mgr.] 6. gr. Sama á við eftir atvikum ef sá sem elur barn og/eða hitt foreldrið hefur breytt skráningu kyns og feðrunar- eða foreldrareglur 2. eða 3. mgr. 5. gr. eiga ekki við, sbr. þó [5. mgr.] 6. gr. a.]
 
 [Barn á rétt á tiltækum upplýsingum í þjóðskrá um skráningu á foreldrastöðu foreldra sinna svo og upplýsingum um breytingar á kynskráningu þeirra.]
