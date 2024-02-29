@@ -16,6 +16,7 @@ L. 137/2019 (tóku gildi 31. des. 2019).
 L. 141/2019 (tóku gildi 1. jan. 2020).
 L. 18/2021 (tóku gildi 1. okt. 2021).
 L. 67/2023 (tóku gildi 8. júlí 2023).
+L. 11/2024 (tóku gildi 24. febr. 2024 nema 1.–4. og 6. mgr. 20. gr. sem taka gildi 24. júní 2024; um lagaskil sjá 31. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
