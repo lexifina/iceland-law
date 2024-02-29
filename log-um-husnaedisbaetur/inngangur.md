@@ -14,6 +14,7 @@ L. 28/2021 (tóku gildi 1. jan. 2022 nema b-liður 31. gr. sem tók gildi 30. ap
 L. 27/2022 (tóku gildi 26. maí 2022).
 L. 121/2022 (tóku gildi 1. jan. 2023 nema 2. málsl. 1. mgr. og 2. málsl. 4. mgr. 3. gr., 4. gr. og 3. málsl. 3. mgr. b-liðar 6. gr. sem taka gildi 1. jan. 2024; um lagaskil og framkvæmd sjá nánar 10. gr.).
 L. 54/2023 (tóku gildi 29. júní 2023).
+L. 94/2023 (tóku gildi 20. des. 2023).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
