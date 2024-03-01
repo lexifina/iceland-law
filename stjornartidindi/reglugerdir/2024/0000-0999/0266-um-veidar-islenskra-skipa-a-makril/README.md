@@ -1,6 +1,6 @@
-# Reglugerð um veiðar íslenskra skipa á makríl, nr. 266/2024
+# REGLUGERÐ um veiðar íslenskra skipa á makríl.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0266-2024/d/2026-07-24>
-- Date: 2026-07-24 (date of the change in the Reglugerðasafn timeline for nr. 266/2024 (repeal by reglugerð nr. 842/2026: Reglugerð um veiðar íslenskra skipa á makríl.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 266/2024, útgefið 2024-03-01. Í gildi frá 2024-03-01.
+
+Heimild: https://island.is/stjornartidindi/nr/19b60122-d31c-4945-98fe-5cb980f2b7b5
+PDF: https://adverts.stjornartidindi.is/B_nr_266_2024.pdf
