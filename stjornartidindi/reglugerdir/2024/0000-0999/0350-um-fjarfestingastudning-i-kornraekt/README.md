@@ -1,6 +1,6 @@
-# Reglugerð um stuðning við kornrækt, nr. 350/2024
+# REGLUGERÐ um fjárfestingastuðning í kornrækt.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0350-2024/d/2025-08-27>
-- Date: 2025-08-27 (date of the change in the Reglugerðasafn timeline for nr. 350/2024 (amend by reglugerð nr. 915/2025: Reglugerð um (2.) breytingu á reglugerð nr. 350/2024 um fjárfestingastuðning í kornrækt.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 350/2024, útgefið 2024-03-21. Í gildi frá 2024-03-21.
+
+Heimild: https://island.is/stjornartidindi/nr/1a1d8c11-2b7e-426b-8536-5d87bc8a0c80
+PDF: https://adverts.stjornartidindi.is/B_nr_350_2024.pdf
