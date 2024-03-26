@@ -2,4 +2,4 @@
 
 # Reglugerð um nýtingu afla og aukaafurða
 
-Stjórnartíðindi B, nr. 468/2013. Texti í gildi frá 2023-03-28 (breytt með reglugerð nr. 306/2023).
+Stjórnartíðindi B, nr. 468/2013. Texti í gildi frá 2024-03-26 (breytt með reglugerð nr. 378/2024).
