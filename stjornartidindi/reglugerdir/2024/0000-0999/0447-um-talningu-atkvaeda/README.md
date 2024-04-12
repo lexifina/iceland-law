@@ -1,6 +1,6 @@
-# Reglugerð um talningu atkvæða, nr. 447/2024
+# REGLUGERÐ um talningu atkvæða.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0447-2024/d/2026-04-23>
-- Date: 2026-04-23 (date of the change in the Reglugerðasafn timeline for nr. 447/2024 (amend by reglugerð nr. 390/2026: Reglugerð um breytingu á reglugerð um talningu atkvæða, nr. 447/2024.))
-- Text layer: html
-- Units: 27
+Stjórnartíðindi, B deild, nr. 447/2024, útgefið 2024-04-12. Í gildi frá 2024-04-12.
+
+Heimild: https://island.is/stjornartidindi/nr/034f2bfc-fe5b-41a0-b31f-131eb3433667
+PDF: https://adverts.stjornartidindi.is/B_nr_447_2024.pdf
