@@ -1,6 +1,6 @@
-# Reglugerð um skráningu, móttöku og meðferð utankjörfundaratkvæða, nr. 480/2024
+# REGLUGERÐ um skráningu, móttöku og meðferð utankjörfundaratkvæða.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0480-2024/d/2026-03-27>
-- Date: 2026-03-27 (date of the change in the Reglugerðasafn timeline for nr. 480/2024 (amend by reglugerð nr. 293/2026: Reglugerð um breytingu á reglugerð um skráningu, móttöku og meðferð utankjörfundaratkvæða, nr. 480/2024.))
-- Text layer: html
-- Units: 11
+Stjórnartíðindi, B deild, nr. 480/2024, útgefið 2024-04-22. Í gildi frá 2024-04-22.
+
+Heimild: https://island.is/stjornartidindi/nr/1bc97bfc-985e-4173-b37e-4c8d71648ecb
+PDF: https://adverts.stjornartidindi.is/B_nr_480_2024.pdf
