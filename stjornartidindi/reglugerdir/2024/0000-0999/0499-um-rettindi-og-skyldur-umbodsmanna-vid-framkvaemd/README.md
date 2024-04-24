@@ -1,6 +1,6 @@
-# Reglugerð um réttindi og skyldur umboðsmanna við framkvæmd kosninga, nr. 499/2024
+# REGLUGERÐ um réttindi og skyldur umboðsmanna við framkvæmd kosninga.
 
-- Source: Dómsmálaráðuneyti, <https://island.is/reglugerdir/nr/0499-2024/d/2026-03-27>
-- Date: 2026-03-27 (date of the change in the Reglugerðasafn timeline for nr. 499/2024 (amend by reglugerð nr. 295/2026: Reglugerð um breytingu á reglugerð um réttindi og skyldur umboðsmanna við framkvæmd kosninga, nr. 499/2024.))
-- Text layer: html
-- Units: 31
+Stjórnartíðindi, B deild, nr. 499/2024, útgefið 2024-04-24. Í gildi frá 2024-04-24.
+
+Heimild: https://island.is/stjornartidindi/nr/8b2e62f4-d140-48aa-9063-70beccfe3693
+PDF: https://adverts.stjornartidindi.is/B_nr_499_2024.pdf
