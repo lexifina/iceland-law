@@ -1,6 +1,6 @@
-# Reglugerð um þvingunaraðgerðir gegn alvarlegum mannréttindabrotum.
+# Reglugerð um þvingunaraðgerðir gegn alvarlegum mannréttindabrotum, nr. 466/2021
 
-- Source: Utanríkisráðuneyti, <https://island.is/reglugerdir/nr/0466-2021/original>
-- Date: 2021-04-30 (effectiveDate 2021-04-30 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2021-04-29))
+- Source: Utanríkisráðuneyti, <https://island.is/reglugerdir/nr/0466-2021/d/2024-05-11>
+- Date: 2024-05-11 (date of the change in the Reglugerðasafn timeline for nr. 466/2021 (amend by reglugerð nr. 550/2024: Reglugerð um breytingu á reglugerð um þvingunaraðgerðir gegn alvarlegum mannréttindabrotum, nr. 466/2021.))
 - Text layer: html
 - Units: 14

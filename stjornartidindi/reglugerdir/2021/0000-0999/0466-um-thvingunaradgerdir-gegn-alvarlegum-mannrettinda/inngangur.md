@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um þvingunaraðgerðir gegn alvarlegum mannréttindabrotum.
+# Reglugerð um þvingunaraðgerðir gegn alvarlegum mannréttindabrotum
 
-Stjórnartíðindi B, nr. 466/2021, útgefið 2021-04-29.
+Stjórnartíðindi B, nr. 466/2021. Texti í gildi frá 2024-05-11 (breytt með reglugerð nr. 550/2024).
