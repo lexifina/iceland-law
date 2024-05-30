@@ -2,4 +2,4 @@
 
 # Reglugerð um gildistöku reglugerðar Evrópuþingsins og ráðsins (EB) nr. 1831/2003 um aukefni í fóðri, auk áorðinna breytinga á reglum um notkun aukefna í fóðri
 
-Stjórnartíðindi B, nr. 1205/2021. Texti í gildi frá 2024-04-25 (breytt með reglugerð nr. 508/2024).
+Stjórnartíðindi B, nr. 1205/2021. Texti í gildi frá 2024-05-30 (breytt með reglugerð nr. 622/2024).
