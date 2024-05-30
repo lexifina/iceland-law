@@ -1,0 +1,6 @@
+# Reglugerð um gildistöku framkvæmdarreglugerðar framkvæmdastjórnarinnar (ESB) 2023/2783 um aðferðir við sýnatöku og greiningu vegna eftirlits með innihaldi plöntueiturs í matvælum og um niðurfellingu á reglugerð (ESB) 2015/705.
+
+- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0621-2024/original>
+- Date: 2024-05-30 (effectiveDate 2024-05-30 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2024-05-29))
+- Text layer: html
+- Units: 4
