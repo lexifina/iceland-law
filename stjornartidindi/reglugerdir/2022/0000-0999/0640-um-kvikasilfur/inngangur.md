@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um kvikasilfur.
+# Reglugerð um kvikasilfur
 
-Stjórnartíðindi B, nr. 640/2022, útgefið 2022-05-31.
+Stjórnartíðindi B, nr. 640/2022. Texti í gildi frá 2024-05-31 (breytt með reglugerð nr. 637/2024).
