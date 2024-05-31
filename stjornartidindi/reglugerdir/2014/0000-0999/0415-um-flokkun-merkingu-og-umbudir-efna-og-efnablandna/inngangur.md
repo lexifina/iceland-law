@@ -2,4 +2,4 @@
 
 # Reglugerð um flokkun, merkingu og umbúðir efna og efnablandna
 
-Stjórnartíðindi B, nr. 415/2014. Texti í gildi frá 2023-11-30 (breytt með reglugerð nr. 1294/2023).
+Stjórnartíðindi B, nr. 415/2014. Texti í gildi frá 2024-05-31 (breytt með reglugerð nr. 636/2024).
