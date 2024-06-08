@@ -2,4 +2,4 @@
 
 # Reglugerð um heilbrigðisreglur að því er varðar aukaafurðir úr dýrum og afleiddar afurðir sem ekki eru ætlaðar til manneldis
 
-Stjórnartíðindi B, nr. 674/2017. Texti í gildi frá 2023-12-28 (breytt með reglugerð nr. 1506/2023).
+Stjórnartíðindi B, nr. 674/2017. Texti í gildi frá 2024-06-08 (breytt með reglugerð nr. 683/2024).
