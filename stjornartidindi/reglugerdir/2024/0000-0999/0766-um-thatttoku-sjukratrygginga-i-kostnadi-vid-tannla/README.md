@@ -1,6 +1,6 @@
-# Reglugerð um þátttöku sjúkratrygginga í kostnaði við tannlækningar og tannréttingar, nr. 766/2024
+# REGLUGERÐ um þátttöku sjúkratrygginga í kostnaði við tannlækningar og tannréttingar.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/0766-2024/d/2025-01-01>
-- Date: 2025-01-01 (date of the change in the Reglugerðasafn timeline for nr. 766/2024 (amend by reglugerð nr. 1567/2024: Reglugerð um (2.) breytingu á reglugerð nr. 766/2024 um þátttöku sjúkratrygginga í kostnaði við tannlækningar og tannréttingar.) (1 January))
-- Text layer: html
-- Units: 20
+Stjórnartíðindi, B deild, nr. 766/2024, útgefið 2024-06-28. Í gildi frá 2024-07-01.
+
+Heimild: https://island.is/stjornartidindi/nr/045dca83-9102-4c9a-aa47-c929ccb65aa5
+PDF: https://adverts.stjornartidindi.is/B_nr_766_2024.pdf
