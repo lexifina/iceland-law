@@ -1,6 +1,6 @@
-# Reglugerð um leyfilegan heildarafla á fiskveiðiárinu 2024/2025, nr. 816/2024
+# REGLUGERÐ um leyfilegan heildarafla á fiskveiðiárinu 2024/2025.
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0816-2024/d/2025-05-28>
-- Date: 2025-05-28 (date of the change in the Reglugerðasafn timeline for nr. 816/2024 (amend by reglugerð nr. 554/2025: Reglugerð um (7.) breytingu á reglugerð nr. 816/2024, um leyfilegan heildarafla á fiskveiðiárinu 2024/2025.))
-- Text layer: html
-- Units: 2
+Stjórnartíðindi, B deild, nr. 816/2024, útgefið 2024-07-10. Í gildi frá 2024-07-10.
+
+Heimild: https://island.is/stjornartidindi/nr/196ef944-b4f0-4572-bb74-cc8934d260e8
+PDF: https://adverts.stjornartidindi.is/B_nr_816_2024.pdf
