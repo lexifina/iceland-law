@@ -1,6 +1,6 @@
 # Skipulagsreglugerð
 
-Stjórnartíðindi B, nr. 90/2013. Texti í gildi frá 2016-11-03 (breytt með reglugerð nr. 903/2016).
+Stjórnartíðindi B, nr. 90/2013. Texti í gildi frá 2024-07-13 (breytt með reglugerð nr. 836/2024).
 
 1. KAFLI Almenn ákvæði.
 
@@ -44,7 +44,7 @@ Búsetumynstur: Dreifing og þéttleiki byggðar og búsetu, í þéttbýli og d
 
 Byggðamynstur: Lögun og yfirbragð byggðar þar með talið fyrirkomulag byggðar og landnotkunar, svo sem hæð og þéttleiki, tegund landnotkunar, gatnakerfi, gerð og uppröðun bygginga.
 
-Byggingarleyfi: Skriflegt leyfi byggingarfulltrúa eða Mannvirkjastofnunar til að byggja, breyta eða rífa hús eða önnur mannvirki eða breyta notkun þeirra, sbr. ákvæði laga um mannvirki.
+Byggingarleyfi: Skriflegt leyfi byggingarfulltrúa eða Húsnæðis- og mannvirkjastofnunar til að byggja, breyta eða rífa hús eða önnur mannvirki eða breyta notkun þeirra, sbr. ákvæði laga um mannvirki.
 
 Byggðarþróun: Framvinda atvinnulífs, búsetu og þjónustu.
 
@@ -55,6 +55,8 @@ Dreifbýli: Svæði á láglendi utan svæða sem skilgreind eru sem þéttbýli
 Dvalarsvæði á lóð: Leiksvæði og önnur svæði á lóðum íbúðarhúsa, þjónustustofnana og fyrirtækja sem sérstaklega eru hugsuð til að njóta útiveru.
 
 Fitja: Staðtengdur hlutur sem skráður er á kort eða í gagnasafn.
+
+Flutningskerfi raforku: Raflínur og mannvirki þeim tengd sem eru nauðsynleg til að flytja raforku frá virkjunum til stórnotenda og til dreifiveitna, sbr. og nánari skilgreiningu á flutningskerfi í raforkulögum.
 
 Framkvæmdaleyfi: Leyfi til framkvæmda í samræmi við skipulag sem ekki eru háðar ákvæðum laga um mannvirki.
 
@@ -84,13 +86,17 @@ Nýtingarhlutfall: Hlutfall milli brúttóflatarmáls bygginga á lóð eða rei
 
 Mæliblöð og hæðarblöð: Hönnunargögn sem unnin eru í kjölfar deiliskipulags og lýsa með nákvæmum hætti stærðum lóða, hæðarkótum lands og bygginga, staðsetningu lagna, kvöðum og öðru er þurfa þykir. Einnig nefnd lóðablöð.
 
+Raflínunefnd: Stjórnsýslunefnd skipuð af ráðherra til að annast gerð raflínuskipulags, veita framkvæmdaleyfi vegna framkvæmda í flutningskerfi raforku sem byggjast á samþykktri kerfisáætlun og hafa eftirlit með þeim framkvæmdum og framkvæmd raflínuskipulagsins.
+
+Raflínuskipulag: Sérstök skipulagsáætlun fyrir flutningskerfi raforku sem nær til tveggja eða fleiri sveitarfélaga og er unnin og samþykkt af raflínunefnd.
+
 Rammahluti aðalskipulags: Sá hluti aðalskipulags þar sem útfærð eru ákveðin afmörkuð svæði sveitarfélagsins með það að markmiði að ákvarða nánar landnotkun, svo sem um meginþætti þjónustukerfa og að afmarka byggingarsvæði eða áfanga deiliskipulagsáætlana.
 
 Sjálfbær þróun: Þróun sem mætir þörfum samtímans án þess að draga úr möguleikum kynslóða til að mæta þörfum sínum. Í þessu felst að sókn eftir efnahagslegum gæðum verður að haldast í hendur við vernd umhverfisins og grunngæða jarðar.
 
 Skipulagsákvæði: Fyrirmæli eða boð sem fullnægja ber við framfylgd svæðis- eða aðalskipulags, svo og við gerð deiliskipulags eða við útgáfu leyfa til framkvæmda.
 
-Skipulagsáætlun: Áætlun um markmið og ákvarðanir viðkomandi stjórnvalda um framtíðarnotkun lands. Þar er gerð grein fyrir því að hvers konar framkvæmdum er stefnt og hvernig þær falla að landnotkun á tilteknu svæði. Forsendum ákvarðana er einnig lýst. Skipulagsáætlanir sveitarfélaga skiptast í þrjá flokka, svæðisskipulag, aðalskipulag og deiliskipulag. Skipulagsáætlun er sett fram í skipulagsgreinargerð og á skipulagsuppdrætti þar sem það á við.
+Skipulagsáætlun: Áætlun um markmið og ákvarðanir viðkomandi stjórnvalda um framtíðarnotkun lands. Þar er gerð grein fyrir því að hvers konar framkvæmdum er stefnt og hvernig þær falla að landnotkun á tilteknu svæði. Forsendum ákvarðana er einnig lýst. Skipulagsáætlanir sveitarfélaga skiptast í þrjá flokka, svæðisskipulag, aðalskipulag og deiliskipulag. Skipulagsáætlun er sett fram í skipulagsgreinargerð og á skipulagsuppdrætti þar sem það á við. Raflínuskipulag er skipulagsáætlun sem unnin er og samþykkt af raflínunefnd.
 
 Skipulagsgagnagrunnur: Gagnagrunnur á vegum stjórnvalda sem hýsir gögn um stafrænt skipulag.
 
@@ -120,7 +126,9 @@ Ráðherra fer með yfirstjórn skipulagsmála samkvæmt skipulagslögum. Ráðh
 
 Ráðherra er fer með málefni varnar- og öryggissvæða fer með yfirstjórn skipulagsmála á varnar- og öryggissvæðum eins og þau eru skilgreind í varnarmálalögum, nr. 34/2008, með síðari breytingum. Sveitarstjórnir annast gerð svæðis-, aðal- og deiliskipulagsáætlana. Þær fjalla um leyfisumsóknir og veita framkvæmdaleyfi og hafa eftirlit með framkvæmd skipulagsáætlana og framkvæmdaleyfisskyldum framkvæmdum.
 
-Skipulagsnefnd Keflavíkurflugvallar fer með skipulagsmál á flugvallarsvæðinu í samræmi við ákvæði laga nr. 76/2008 um stofnun opinbers hlutafélags um rekstur Keflavíkurflugvallar o.fl.
+Skipulagsnefnd Keflavíkurflugvallar fer með skipulagsmál á flugvallarsvæðinu í samræmi við ákvæði laga nr. 65/2023 um uppbyggingu og rekstur flugvalla og þjónustu við flugumferð.
+
+Raflínunefndir annast gerð raflínuskipulags fyrir framkvæmdir í flutningskerfi raforku sem byggjast á samþykktri kerfisáætlun. Þær fjalla um leyfisumsóknir vegna framkvæmda sem byggjast á skipulaginu, veita framkvæmdaleyfi vegna þeirra og hafa eftirlit með framkvæmd raflínuskipulagsins og þeim framkvæmdum sem nefndirnar veita leyfi fyrir.
 
 2.2. gr. Skipulagsstofnun.
 
@@ -136,13 +144,19 @@ Ríkið starfrækir Skipulagsstofnun. Hlutverk stofnunarinnar er:
 
 - að láta í té umsagnir um ágreiningsmál á sviði skipulagsmála,
 
-- að sjá um að upplýsingar um áætlanir um landnotkun á landsvísu séu fyrir hendi og gera tillögu að landsskipulagsstefnu,
+- að sjá um að upplýsingar um áætlanir um landnotkun á landsvísu séu fyrir hendi og vinna að undirbúningi tillögu að landsskipulagsstefnu,
 
 - að stuðla að og standa fyrir rannsóknum á sviði skipulagsmála í samvinnu við hlutaðeigandi stofnanir og hagsmunaaðila, svo og að annast eða stuðla að útgáfu upplýsinga um þau mál,
 
 - að annast umsýslu Skipulagssjóðs,
 
-- að framfylgja ákvæðum laga um mat á umhverfisáhrifum.
+- að framfylgja ákvæðum laga um umhverfismat framkvæmda og áætlana.
+
+- að taka á móti skipulagsáætlunum og gera þær aðgengilegri öllum með stafrænum hætti,
+
+- að vera raflínunefnd til ráðgjafar og annast gerð raflínuskipulags í þeirra umboði,
+
+- að starfrækja landfræðilega gagna- og samráðsgátt í samræmi við ákvæði skipulagslaga.
 
 2.3. gr. Skipulagsnefndir.
 
@@ -165,6 +179,8 @@ Með hverri skipulagsnefnd skal starfa skipulagsfulltrúi ráðinn af sveitarstj
 Sveitarstjórn getur falið byggingarfulltrúa að annast einnig skipulagsmál og nefnist hann þá skipulags- og byggingarfulltrúi og skal hann þá uppfylla bæði kröfur um menntun og reynslu skipulagsfulltrúa samkvæmt reglugerð þessari og byggingarfulltrúa samkvæmt lögum um mannvirki.
 
 Skipulagsfulltrúi hefur umsjón með skipulagsgerð fyrir hönd skipulagsnefndar, svo sem að sjá um undirbúning skipulagsgerðar, annast kynningu og auglýsingu á lýsingu, grenndarkynningu og skipulagstillögum, sjá um að skipulagsgögn og málsmeðferð uppfylli ákvæði reglugerðar þessarar og að unnt sé að framfylgja ákvæðum annarra laga og reglugerða sem við geta átt. Skipulagsfulltrúi, hefur eftirlit með framkvæmdaleyfisskyldum framkvæmdum og annast að öðru leyti þau verkefni sem honum eru falin af sveitarstjórn.
+
+Um aðkomu skipulagsfulltrúa að vinnu við raflínuskipulag og eftirlit með framkvæmdum sem raflínunefnd veitir leyfi fyrir fer samkvæmt ákvæðum 7. kafla þessarar reglugerðar.
 
 Skipulagsfulltrúi skal sjá um að öll gögn sem ákvarðanir skipulagsnefndar eru byggðar á séu tryggilega varðveitt.
 
@@ -204,11 +220,11 @@ Skipulagsskylda nær til lands og hafs innan marka sveitarfélaga. Bygging húsa
 
 Við gerð skipulagsáætlana skal eftir föngum leita eftir sjónarmiðum og tillögum íbúa, viðkomandi stjórnvalda og annarra þeirra sem hagsmuna eiga að gæta um mörkun stefnu.
 
-Við gerð skipulagsáætlana skal gera grein fyrir áhrifum áætlunar og einstakra stefnumiða hennar á umhverfið, m.a. með samanburði þeirra kosta sem til greina koma, og umhverfismati áætlunarinnar, ef við á. Þá skal jafnframt við gerð skipulagsáætlana hafa sjálfbæra þróun að leiðarljósi og skal í greinargerð gerð grein fyrir hvernig tillagan styður það markmið.
+Við gerð skipulagsáætlana skal gera grein fyrir umhverfisáhrifum áætlunar og einstakra stefnumiða hennar, m.a. með samanburði þeirra valkosta sem til greina koma, og umhverfismati áætlunarinnar. Þegar framkvæmd sem fellur undir málsmeðferð IV. kafla laga um umhverfismat framkvæmda og áætlana kallar jafnframt á skipulagsgerð á grundvelli skipulagslaga er sveitarstjórn heimilt, í samráði við framkvæmdaraðila og Skipulagsstofnun, að sameina skýrslugerð um skipulagstillöguna og umhverfismat hennar og skýrslugerð um umhverfisáhrif framkvæmdarinnar samkvæmt lögum um umhverfismat framkvæmda og áætlana. Sama gildir um kynningu fyrir almenningi og umsagnaraðilum samkvæmt skipulagslögum og lögum um umhverfismat framkvæmda og áætlana. Skal þá skipulagstillaga kynnt með þeim valkostum sem gerð er grein fyrir í umhverfismati framkvæmdar. Þegar skýrslugerð er sameinuð samkvæmt þessari málsgrein getur sveitarstjórn veitt framkvæmdaraðila heimild til að vinna að umhverfismati skipulagstillögunnar.
 
-Ef talin er þörf á að vernda sérkenni eldri byggðar eða annarra menningarsögulegra minja, náttúruminjar, náttúrufar eða gróður vegna sögulegs, náttúrulegs eða menningarlegs gildis við gerð skipulagsáætlunar, án þess að um friðun sé að ræða samkvæmt öðrum lögum, skal setja í viðkomandi skipulagsáætlun ákvæði um hverfisvernd.
+Ef talin er þörf á að vernda sérkenni eldri byggðar eða annarra menningarsögulegra minja, náttúruminjar, náttúrufar eða gróður vegna sögulegs, náttúrulegs eða menningarlegs gildis við gerð skipulagsáætlunar, án þess að um friðun sé að ræða samkvæmt öðrum lögum, skal setja í viðkomandi skipulagsáætlun ákvæði um hverfisvernd. Jafnframt skal setja í viðkomandi skipulagsáætlun ákvæði um verndarsvæði í byggð samkvæmt lögum um verndarsvæði í byggð.
 
-Gildandi skipulagsáætlanir skulu vera í innbyrðis samræmi. Svæðisskipulag er rétthærra en aðalskipulag og aðalskipulag rétthærra en deiliskipulag. Við gerð nýrra skipulagsáætlana eða breytinga á skipulagsáætlunum skulu sveitarstjórnir taka mið af gildandi landsskipulagsstefnu.
+Gildandi skipulagsáætlanir skulu vera í innbyrðis samræmi. Svæðisskipulag er rétthærra en aðalskipulag og aðalskipulag rétthærra en deiliskipulag. Raflínuskipulag er rétthærra en svæðisskipulag, aðalskipulag og deiliskipulag fyrir þá framkvæmd sem það tekur til. Þegar raflínuskipulag hefur verið samþykkt skal hver sveitarstjórn sjá til þess að framkvæmdin sé tekin upp í aðalskipulag sveitarfélagsins við næstu endurskoðun þess, þó eigi síðar en fjórum árum frá samþykkt raflínuskipulagsins í samræmi við ákvæði þess. Við gerð nýrra skipulagsáætlana eða breytinga á skipulagsáætlunum skulu sveitarstjórnir taka mið af gildandi landsskipulagsstefnu.
 
 Landgræðslu- og skógræktaráætlanir skulu vera í samræmi við gildandi skipulagsáætlanir.
 
@@ -256,7 +272,7 @@ Við gerð svæðisskipulags skal haft samráð við þá aðila sem fjalla um e
 
 Þegar vinna við gerð svæðisskipulagstillögu hefst skal svæðisskipulagsnefnd taka saman lýsingu á skipulagsverkefninu þar sem gerð skal grein fyrir hvaða áherslur nefndin hafi við gerð svæðisskipulagsins, forsendum þess og fyrirliggjandi stefnu og hvernig samráði og kynningu verði háttað gagnvart íbúum og öðrum hagsmunaaðilum.
 
-Sameina skal gerð lýsingar svæðisskipulagsverkefnis og gerð matslýsingar vegna samráðs við Skipulagsstofnun um umfang og áherslur í umhverfismati skipulagsverkefnisins, sbr. 2. mgr. 6. gr. laga um umhverfismat áætlana.
+Sameina skal gerð lýsingar svæðisskipulagsverkefnis og gerð matslýsingar vegna samráðs við Skipulagsstofnun um umfang og áherslur í umhverfismati skipulagsverkefnisins.
 
 3.2.3. gr. Efni lýsingar.
 
@@ -270,7 +286,7 @@ Setja skal lýsingu fram í greinargerð ásamt yfirlitsmynd yfir skipulagssvæ�
 
 - áhrif landsskipulagsstefnu á skipulagssvæðið og hvernig tekið verður mið af henni við skipulagsgerðina,
 
-- tengsl svæðisskipulagstillögunnar við aðra áætlanagerð á svæðinu og aðliggjandi svæðum svo sem hagrænar áætlanir, áætlanir um landnotkun á landsvísu svo sem um samgöngur og orkuvinnslu og aðra stefnumótun sem tengist viðfangsefninu. Lýsa skal áhrifum tengdra áætlana á skipulagsgerðina,
+- tengslum við aðra áætlanagerð á svæðinu og aðliggjandi svæðum svo sem strandsvæðisskipulag og raflínuskipulag ef það liggur fyrir, hagrænar áætlanir, landsskipulagsstefnu og aðrar áætlanir um landnotkun á landsvísu, svo sem um loftslagsmál, samgöngur, orkuvinnslu, landbúnað og umhverfisvernd, verndar- og orkunýtingaráætlun, kerfisáætlun sem unnin er á grundvelli raforkulaga og aðra stefnumótun sem tengist viðfangsefninu. Lýsa þarf áhrifum þessara áætlana á skipulagsgerðina,
 
 - frekari upplýsingum sem ráðgert er að afla og hvernig þær tengjast stefnumörkun áætlunarinnar og umhverfismati hennar,
 
@@ -278,7 +294,7 @@ Setja skal lýsingu fram í greinargerð ásamt yfirlitsmynd yfir skipulagssvæ�
 
 - hverjir fari með þá málaflokka sem skipulagsáætlunin tekur til og eru umsagnaraðilar um tillöguna ásamt hvenær í vinnuferlinu haft verður samráð við þá,
 
-- hvernig staðið verði að umhverfismati áætlunarinnar, sbr. 3.4. gr. og lög um umhverfismat áætlana, þegar það á við.
+- hvernig staðið verði að umhverfismati áætlunarinnar, sbr. 3.4. gr. og lög um umhverfismat framkvæmda og áætlana.
 
 3.2.4. gr. Kynning lýsingar.
 
@@ -302,7 +318,7 @@ Kynning fyrir almenningi skal vera með áberandi hætti, svo sem með birtingu 
 
 - hvernig samræmis er gætt við landsskipulagsstefnu,
 
-- hvernig svæðisskipulagið snertir aðrar skipulagsáætlanir eða áætlanagerð sveitarfélaganna,
+- hvernig svæðisskipulagið snertir aðrar skipulagsáætlanir eða áætlanagerð sveitarfélaganna, sem og aðra opinbera áætlanagerð, sbr. e-lið 3.2.3. gr.,
 
 - áfangar og tímasetningar við framfylgd stefnunnar.
 
@@ -314,7 +330,7 @@ Feli svæðisskipulagið í sér stefnu um landnotkun skal hún rökstudd með v
 
 3.4. gr. Umhverfismat við gerð svæðisskipulags.
 
-Í umhverfismati svæðisskipulags skulu eftirfarandi meginatriði koma fram:
+Um umhverfismat svæðisskipulags fer eftir ákvæðum laga um umhverfismat framkvæmda og áætlana. Í umhverfismati svæðisskipulags skulu jafnframt eftirfarandi meginatriði koma fram.
 
 - lýsing og samanburður á kostum sem til greina koma um viðfangsefni svæðisskipulagsins, m.t.t. áhrifa á umhverfið, svo sem með tilliti til sérkenna einstakra svæða og/eða verndargildis. Þetta getur t.d. átt við um landnotkun, byggðarþróun, þéttleika byggðar eða stefnu um samgöngur,
 
@@ -322,11 +338,9 @@ Feli svæðisskipulagið í sér stefnu um landnotkun skal hún rökstudd með v
 
 - hvort setja þurfi í svæðisskipulag skilyrði fyrir skipulagsgerð og framkvæmdum á síðari stigum, til að koma í veg fyrir neikvæð áhrif á umhverfið.
 
-Að öðru leyti gilda lög um umhverfismat áætlana falli gerð svæðisskipulags og breyting á því undir ákvæði þeirra laga.
-
 Ef óvissa er um áhrif eða að mat á áhrifum kalli á frekari rannsóknir og nánari athugun á síðari stigum skipulagsgerðar, svo sem við gerð aðalskipulags, deiliskipulags og/eða mat á umhverfisáhrifum framkvæmda, skal gerð grein fyrir því í tillögu að svæðisskipulagi.
 
-Geri svæðisskipulagstillaga ráð fyrir framkvæmdum sem falla undir mat á umhverfisáhrifum, skal gerð grein fyrir þeim.
+Geri svæðisskipulagstillaga ráð fyrir framkvæmdum sem falla undir lög um umhverfismat framkvæmda og áætlana skal gerð grein fyrir þeim.
 
 3.5. gr. Framsetning svæðisskipulags.
 
@@ -462,7 +476,7 @@ Við gerð aðalskipulags skal haft samráð við þá aðila sem fjalla um eða
 
 Þegar vinna við gerð aðalskipulagstillögu hefst skal sveitarstjórn taka saman lýsingu á skipulagsverkefninu þar sem fram kemur hvaða áherslur sveitarstjórn hafi við aðalskipulagsgerðina og upplýsingar um forsendur og fyrirliggjandi stefnu og fyrirhugað skipulagsferli, svo sem um kynningu og samráð við skipulagsgerðina gagnvart íbúum sveitarfélagsins og öðrum hagsmunaaðilum. Leita skal umsagnar um hana hjá Skipulagsstofnun og umsagnaraðilum og kynna hana fyrir almenningi.
 
-Sameina skal gerð lýsingar aðalskipulagsverkefnis og gerð matslýsingar vegna samráðs við Skipulagsstofnun um umfang og áherslur í umhverfismati skipulagsverkefnisins, sbr. 2. mgr. 6. gr. laga um umhverfismat áætlana.
+Sameina skal gerð lýsingar aðalskipulagsverkefnis og gerð matslýsingar vegna samráðs við Skipulagsstofnun um umfang og áherslur í umhverfismati skipulagsverkefnisins.
 
 4.2.3. gr. Efni lýsingar.
 
@@ -476,7 +490,7 @@ Setja skal lýsingu fram í greinargerð ásamt yfirlitsmynd yfir skipulagssvæ�
 
 - áhrifum landsskipulagsstefnu á mótun og forsendur skipulagsins,
 
-- tengslum aðalskipulagstillögunnar við aðra áætlanagerð á svæðinu og aðliggjandi svæðum svo sem svæðisskipulag ef það liggur fyrir, landsskipulagsstefnu, áætlanir um landnotkun á landsvísu, svo sem um samgöngur, orkuvinnslu og landbúnað, skipulagsáætlanir aðliggjandi sveitarfélaga, verndar- og orkunýtingaráætlun samkvæmt lögum um verndar- og orkunýtingaráætlun nr. 48/2011, verndaráætlanir friðlýstra svæða og aðra stefnumótun sem tengist viðfangsefninu. Lýsa þarf áhrifum þessara áætlana á skipulagsgerðina,
+- tengslum við aðra áætlanagerð á svæðinu og aðliggjandi svæðum svo sem svæðisskipulag, strandsvæðaskipulag og raflínuskipulag, landsskipulagsstefnu og aðrar áætlanir um landnotkun á landsvísu, svo sem um loftslagsmál, samgöngur, orkuvinnslu, landbúnað og umhverfisvernd, skipulagsáætlanir aðliggjandi sveitarfélaga, verndar- og orkunýtingaráætlun, kerfisáætlun sem unnin er á grundvelli raforkulaga og aðra stefnumótun sem tengist viðfangsefninu. Lýsa þarf áhrifum þessara áætlana á skipulagsgerðina,
 
 - frekari upplýsingum sem ráðgert er að afla og hvernig þær tengjast stefnumörkun áætlunarinnar og umhverfismati hennar,
 
@@ -484,7 +498,7 @@ Setja skal lýsingu fram í greinargerð ásamt yfirlitsmynd yfir skipulagssvæ�
 
 - hverjir fari með þá málaflokka sem áætlunin taki til og eru umsagnaraðilar og hvenær í vinnuferlinu verði haft samráð við þá,
 
-- hvernig staðið verði að umhverfismati áætlunarinnar, sbr. 4.4. gr. og lög um umhverfismat áætlana nr. 105/2006, þegar það á við.
+- hvernig staðið verði að umhverfismati áætlunar sbr. 4.4. gr. og lög um umhverfismat framkvæmda og áætlana.
 
 4.2.4. gr. Kynning lýsingar.
 
@@ -576,7 +590,7 @@ Að auki getur sveitarstjórn sett fram stefnu í aðalskipulagi um önnur mále
 
 4.4.1. gr. Umhverfismat.
 
-Í umhverfismati aðalskipulags skulu eftirfarandi meginatriði koma fram:
+Um umhverfismat aðalskipulags fer eftir ákvæðum laga um umhverfismat framkvæmda og áætlana. Í umhverfismati aðalskipulags skulu jafnframt eftirfarandi meginatriði koma fram.
 
 - lýsing og samanburður á kostum sem til greina koma um þróun byggðar, staðsetningu og útfærslu hennar og einstakra framkvæmda, m.t.t. áhrifa á umhverfið, svo sem með tilliti til sérkenna einstakra svæða og/eða verndargildis. Þetta getur t.d. átt við um tegund landnotkunar, þéttleika byggðar eða stefnu um samgöngur,
 
@@ -584,11 +598,9 @@ Að auki getur sveitarstjórn sett fram stefnu í aðalskipulagi um önnur mále
 
 - hvort setja þurfi í aðalskipulagi skilyrði fyrir deiliskipulagsgerð og framkvæmdum á síðari stigum, til að koma í veg fyrir neikvæð áhrif á umhverfið.
 
-Að öðru leyti gilda lög um umhverfismat áætlana falli gerð aðalskipulags og breyting á því undir ákvæði þeirra laga.
-
 Ef óvissa er um áhrif á umhverfið, eða mat á áhrifum kallar á frekari rannsóknir og nánari athugun á síðari stigum, svo sem við gerð deiliskipulags og/eða mat á umhverfisáhrifum framkvæmda, skal gerð grein fyrir því í aðalskipulagstillögunni.
 
-Geri aðalskipulagstillaga ráð fyrir framkvæmdum sem falla undir lög nr. 106/2000 um mat á umhverfisáhrifum, skal gerð grein fyrir þeim í skipulagstillögunni.
+Geri aðalskipulagstillaga ráð fyrir framkvæmdum sem falla undir lög um umhverfismat framkvæmda og áætlana skal gerð grein fyrir þeim í skipulagstillögunni.
 
 4.5. gr. Framsetning aðalskipulags.
 
@@ -760,7 +772,7 @@ Ef tillaga að deiliskipulagi eða tillaga að breytingu á því tekur til svæ
 
 Sveitarstjórn er heimilt að falla frá gerð slíkrar lýsingar ef allar meginforsendur liggja fyrir í aðalskipulagi. Með meginforsendum er átt við stefnu um áherslur og uppbyggingu landnotkunarreita svo sem varðandi nánari notkun á einstökum reitum, þéttleika og byggðamynstur eða umfang auðlindanýtingar. Ekki er skylt að taka saman lýsingu vegna breytinga á deiliskipulagi.
 
-Sameina skal gerð lýsingar deiliskipulagsverkefnis og gerð matslýsingar vegna samráðs við Skipulagsstofnun um umfang og áherslur í umhverfismati skipulagsverkefnisins sbr. 2. mgr. 6. gr. laga um umhverfismat áætlana.
+Sameina skal gerð lýsingar deiliskipulagsverkefnis og gerð matslýsingar vegna samráðs við Skipulagsstofnun um umfang og áherslur í umhverfismati skipulagsverkefnisins.
 
 5.2.3. gr. Efni lýsingar.
 
@@ -946,7 +958,7 @@ Ekki skal staðsetja byggingarreiti á svæðum þar sem vitað er að tjón haf
 
 Óheimilt er að byggja á þekktum jarðsprungum, misgengi eða nálægt hverum. Á svæðum þar sem grunur leikur á að sprungur séu án þess að hægt sé að kanna það við gerð deiliskipulagsins, skal setja fyrirvara í deiliskipulagið um að komi sprungur í ljós við framkvæmdir geti þurft að gera breytingar á deiliskipulaginu.
 
-5.3.2.19. gr. Framkvæmdir sem falla undir lög um mat á umhverfisáhrifum.
+5.3.2.19. gr. Framkvæmdir sem falla undir lög um umhverfismat framkvæmda og áætlana
 
 Ef innan skipulagssvæðisins er gert ráð fyrir framkvæmd sem fellur undir lög um mat á umhverfisáhrifum, skal setja fyrirvara um þær leyfisveitingar sem háðar eru því að málsmeðferð skv. lögum um mat á umhverfisáhrifum hafi farið fram. Þegar álit Skipulagsstofnunar skv. framangreindum lögum liggur fyrir skal taka afstöðu til þess hvort skilyrði sem kunna að liggja fyrir í álitinu skuli tekin inn í deiliskipulagið sem skipulagsskilmálar.
 
@@ -978,6 +990,8 @@ Hverfisskipulag skal ná til svæðis sem myndar heildstæða hverfaeiningu með
 
 5.4.1. gr. Umhverfismat.
 
+Um umhverfismat deiliskipulags fer eftir ákvæðum laga um umhverfismat framkvæmda og áætlana. Í umhverfismati deiliskipulags skulu jafnframt koma fram þau meginatriði sem tilgreind eru í 2.-5. mgr.
+
 Við gerð deiliskipulags skal meta líkleg áhrif af fyrirhuguðum framkvæmdum og starfsemi á aðliggjandi svæði og einstaka þætti áætlunarinnar sjálfrar svo sem á vistkerfi, auðlindir, landslag, ásýnd, útsýni, hljóðvist, loftgæði, hagkvæmni, veðurfar, varðveislugildi og svipmót byggðar og einstakra bygginga o.fl. umhverfisþætti eftir því sem efni skipulagsins gefur tilefni til.
 
 Áætla skal áhrif af landmótun, skógrækt, umferð, hávaða, umfangsmiklum mannvirkjum, svo sem háhýsum og hafnar- og samgöngumannvirkjum, lýsingu t.d. frá gróðurhúsum og ljóskösturum á íþróttasvæðum, mengun og lykt t.d. frá iðnaði og þauleldi, o.fl. eftir atvikum. Einnig skal lagt mat á hvort hætta geti verið á stórslysi, svo sem vegna geymslu hættulegra efna eða notkunar á hættulegum efnum.
@@ -985,8 +999,6 @@ Við gerð deiliskipulags skal meta líkleg áhrif af fyrirhuguðum framkvæmdum
 Gera skal grein fyrir matinu og niðurstöðu þess í greinargerð deiliskipulagsins. Jafnframt skal því lýst hvernig skipulagið samræmist markmiðum skipulagsreglugerðar, sbr. 1.1. gr. og markmiðum deiliskipulags, sbr. 5.1.1. gr.
 
 Ef í ljós kemur að fyrirhugaðar framkvæmdir eða starfsemi geta haft neikvæð áhrif á umhverfið skal gera breytingar á deiliskipulagstillögunni til að draga úr hinum neikvæðu áhrifum eða rökstyðja af hverju það er ekki gert. Setja skal skilmála um vöktun áhrifa og um hvernig bregðast eigi við umhverfisvandamálum eftir því sem þörf er á.
-
-Þegar deiliskipulag fellur undir lög um umhverfismat áætlana skal umhverfismatið gert á grundvelli þeirra laga.
 
 5.5. gr. Framsetning deiliskipulags.
 
@@ -1366,9 +1378,135 @@ Svæði þar sem langtímamarkmið um ástand vatns hefur verið skilgreint samk
 
 Svæði þar sem sveitarstjórn hefur sett ákvæði um hverfisvernd til að vernda sérkenni eldri byggðar eða annarra menningarsögulegra minja, náttúruminjar, landslag eða gróður vegna sögulegs, náttúrulegs eða menningarlegs gildis, án þess að um friðun sé að ræða samkvæmt öðrum lögum.
 
-7. KAFLI Framsetning uppdrátta.
+7. KAFLI Raflínuskipulag.
 
-7.1. gr. Framsetning skipulagsuppdrátta.
+7.1. gr. Raflínuskipulag og raflínunefnd.
+
+7.1.1. gr. Gildissvið.
+
+Ákvæði þessa kafla gilda um málsmeðferð við gerð raflínuskipulags og störf raflínunefnda sem skipaðar eru af ráðherra skv. 9. gr. a. í skipulagslögum.
+
+7.1.2. gr. Raflínunefnd.
+
+Um skipan raflínunefndar fer eftir ákvæðum 9. gr. a skipulagslaga.
+
+Fulltrúar í raflínunefnd starfa í umboði þeirra sveitarfélaga og ráðherra sem tilnefna þá og ber þeim að upplýsa tilnefningaraðila um vinnu raflínunefndar og ákvarðanatöku. Formaður raflínunefndar er í forsvari fyrir nefndina.
+
+Raflínunefnd vinnur tillögu að raflínuskipulagi í samræmi við ákvæði skipulagslaga og reglugerð þessa.
+
+Valdsvið og verkefni raflínunefndar skal nánar afmarka í skipunarbréfi ráðherra.
+
+7.1.3. gr. Hlutverk Skipulagsstofnunar við gerð raflínuskipulags.
+
+Skipulagsstofnun veitir raflínunefnd ráðgjöf og annast gerð skipulagslýsingar og tillögu að raflínuskipulagi í umboði nefndarinnar samkvæmt þeirri málsmeðferð sem kveðið er á um í skipulagslögum.
+
+Skipulagsstofnun annast framkvæmd ákvarðana raflínunefndar og umsýslu vegna starfsemi hennar, svo sem gerð og framkvæmd verkefnisáætlunar, gagnaöflun, skipulag samráðs, auglýsingar, kynningar og undirbúning funda í samvinnu við formann. Stofnunin leggur nefndinni til fundaraðstöðu.
+
+Skipulagsstofnun gerir kostnaðaráætlun um undirbúning og gerð raflínuskipulags og kynnir raflínunefnd og framkvæmdaraðila reglulega stöðu fjármála. Stofnunin innheimtir fyrir hönd raflínunefndar kostnað vegna skipulagsvinnunnar af framkvæmdaraðila í samræmi við gjaldskrá, sbr. 7.1.5. gr.
+
+Skipulagsstofnun annast rekstur vefs fyrir kynningu raflínuskipulags og umhverfismats þess, auk þess sem þar skal birta upplýsingar um starfandi raflínunefndir, yfirstandandi vinnu við gerð raflínuskipulags og gildandi raflínuskipulag. Þar skal jafnframt birta fundargerðir raflínunefnda.
+
+7.1.4. gr. Hlutverk skipulagsfulltrúa.
+
+Skipulagsfulltrúi annast í umboði raflínunefndar eftirlit með framkvæmdum í flutningskerfi raforku í sveitarfélaginu sem nefndin hefur veitt framkvæmdaleyfi fyrir.
+
+Raflínunefnd greiðir af innheimtu framkvæmdaleyfisgjaldi fyrir vinnu skipulagsfulltrúa við eftirlit.
+
+Kveðið skal nánar á um hlutverk skipulagsfulltrúa, greiðslu kostnaðar og nánara fyrirkomulag eftirlitsins með framkvæmdum í flutningskerfi raforku í samstarfssamningi raflínunefndarinnar og viðkomandi sveitarstjórnar. Kostnaður við slíkt eftirlit skal greiddur af leyfishafa sem hluti framkvæmdaleyfisgjalds, sbr. 20. gr. skipulagslaga.
+
+7.1.5. gr. Gjaldskrá vegna kostnaðar við gerð raflínuskipulags.
+
+Ráðherra setur að fenginni tillögu Skipulagsstofnunar gjaldskrá vegna kostnaðar við gerð raflínuskipulags, sbr. 4. mgr. 20. gr. skipulagslaga. Þeir kostnaðarþættir sem falla þar undir eru m.a. vinna sérfræðinga og aðkeypt sérfræðiþjónusta, yfirferð á gögnum máls, vettvangsferðir, auglýsingar og kynningar, starfsemi raflínunefndar og utanumhald Skipulagsstofnunar um vinnu nefndarinnar og vinna við gerð skipulagstillögu og umhverfismatsskýrslu.
+
+Við undirbúning tillögu að gjaldskrá skv. 1. mgr. skal Skipulagsstofnun hafa samráð við Samband íslenskra sveitarfélaga og framkvæmdaraðila.
+
+7.2. gr. Starfshættir raflínunefnda.
+
+7.2.1. gr. Boðun og dagskrá funda.
+
+Formaður raflínunefndar boðar til fundar með rafrænu fundarboði eða öðrum sannanlegum hætti með viku fyrirvara hið minnsta og ákveður dagskrá í samráði við Skipulagsstofnun. Dagskrá fundar skal fylgja fundarboði og þau gögn sem eru nauðsynleg til að fulltrúar í raflínunefnd geti tekið upplýsta afstöðu til mála sem þar eru tilgreind. Jafnframt skal koma fram hvort gestir eru boðaðir á fundinn.
+
+Fulltrúar í raflínunefnd eiga rétt á að tekið verði á dagskrá fundar raflínunefndar hvert það málefni sem varðar gerð raflínuskipulagsins.
+
+Að jafnaði skal gefa fulltrúum í raflínunefnd kost á þátttöku í gegnum fjarfundarbúnað á fundum nefndarinnar. Formaður stýrir fundum samkvæmt dagskrá. Fundargerðir skulu jafnan lagðar fram til samþykktar í lok fundar.
+
+Halda skal fund í raflínunefnd ef að minnsta kosti tveir fulltrúar í nefndinni óska þess eða telji formaður þess þörf. Skal þá boðað til hans eins fljótt og kostur er.
+
+Skipulagsstofnun veitir raflínunefnd aðstoð og sitja starfsmenn stofnunarinnar fundi raflínunefndar eftir þörfum.
+
+7.2.2. gr. Afgreiðsla mála í raflínunefnd.
+
+Fundur raflínunefndar er ályktunarhæfur ef meiri hluti nefndarinnar tekur þátt í fundi. Samþykki meiri hluta raflínunefndar þarf til að afgreiða einstök mál, sbr. þó 2. mgr. Falli atkvæði jafnt skal slíkum ágreiningi vísað til ráðherra, sbr. 3. mgr. 9. gr. a. í skipulagslögum.
+
+Einróma samþykki þarf vegna afgreiðslu endanlegrar tillögu að raflínuskipulagi, sbr. 3. mgr. 11. gr. d. í skipulagslögum.
+
+7.3. gr. Undirbúningur raflínuskipulags, kynning og samráð.
+
+7.3.1. gr. Skipulagslýsing og kynning hennar.
+
+Þegar vinna við gerð tillögu að raflínuskipulagi hefst tekur raflínunefnd saman lýsingu á skipulagsverkefninu þar sem fram kemur hvaða áherslur verði við skipulagsgerðina og upplýsingar um forsendur, valkosti, fyrirliggjandi stefnu stjórnvalda og fyrirhugað skipulagsferli, svo sem um kynningu og samráð við skipulagsgerðina gagnvart stjórnvöldum, almenningi og öðrum hagsmunaaðilum og hvernig staðið verður að umhverfismati skipulagsáætlunar.
+
+Lýsingin skal hljóta samþykki raflínunefndar áður en hún er send til umsagnar og kynnt. Leita skal umsagnar um lýsinguna hjá framkvæmdaraðila, hlutaðeigandi sveitarfélögum og umsagnaraðilum og kynna hana fyrir almenningi. Umsagnarfrestur skal vera eigi skemmri en fjórar vikur frá birtingu auglýsingar.
+
+Kynna skal lýsingu fyrir almenningi í skipulagsgátt, á vef um raflínuskipulag og með öðrum áberandi hætti, svo sem með birtingu auglýsingar í víðlesnu dagblaði, með dreifibréfi eða á auglýstum íbúafundi. Þá skal kynna lýsingu á vefsíðu hlutaðeigandi sveitarfélaga. Í kynningu á lýsingu skal upplýst hvert skila megi ábendingum um efni lýsingarinnar og innan hvaða tímafrests.
+
+Raflínunefnd skal birta yfirlit yfir framkomnar umsagnir við lýsinguna á vef um raflínuskipulag og hafa þær til hliðsjónar við gerð tillögu að raflínuskipulagi, en ekki er skylt að svara þeim með formlegum hætti.
+
+7.3.2. gr. Gerð tillögu að raflínuskipulagi.
+
+Við gerð tillögu að raflínuskipulagi skal taka mið af landsskipulagsstefnu, ákvæðum raforkulaga, gildandi stefnu um flutningskerfi raforku og samþykktri kerfisáætlun. Jafnframt skal hafa hliðsjón af skipulagsáætlunum sveitarfélaga sem framkvæmdin varðar og gæta samræmis við aðrar opinberar áætlanir. Einnig ber að taka mið af stjórnvaldsfyrirmælum, öðrum lögum og lögbundnum ákvörðunum um landnotkun eftir því sem við á.
+
+Framkvæmdaraðili skal veita raflínunefnd þær upplýsingar sem nefndin óskar eftir um fyrirhugaða raflínuframkvæmd, svo sem um leiðarval og þær rannsóknir sem liggja þar að baki, tæknileg atriði framkvæmdar og það samráð sem framkvæmdaraðili hefur átt við hagsmunaaðila.
+
+Um breytingu á raflínuskipulagi fer eins og um nýtt raflínuskipulag væri að ræða. Ekki er þó skylt að taka saman lýsingu skv. 7.3.1. gr.
+
+7.3.3. gr. Framsetning tillögu að raflínuskipulagi.
+
+Tillaga að raflínuskipulagi skal sett fram í skipulagsgreinargerð og á skipulagsuppdrætti. Í greinargerð raflínuskipulags er forsendum þess lýst og samræmi þess við aðra stefnumótun stjórnvalda sem nær til viðkomandi framkvæmdar.
+
+Um gerð og framsetningu raflínuskipulags gilda að öðru leyti ákvæði 12. gr. skipulagslaga ásamt ákvæðum 4.5. gr. og 8.1. gr. reglugerðar þessarar um framsetningu aðalskipulags og uppdrátta.
+
+Í titli raflínuskipulags skal koma fram að um raflínuskipulag sé að ræða og skal titillinn vera lýsandi fyrir skipulagssvæði og eftir atvikum skipulagstímabil. Þar til raflínuskipulag hefur verið endanlega samþykkt skulu skipulagsgögn merkt sem tillaga.
+
+Nákvæmni skipulagsuppdráttar skal að jafnaði vera í mælikvarða á bilinu 1:20.000 til 1:50.000. Á uppdráttum skal samhengi við næsta nágrenni koma skýrt fram.
+
+Raflínuskipulag skal unnið á samræmdu stafrænu formi og skal Skipulagsstofnun gera það aðgengilegt með stafrænum hætti.
+
+7.3.4. gr. Auglýsing tillögu að raflínuskipulagi.
+
+Tillaga að raflínuskipulagi skal gerð og kynnt ásamt umhverfismatsskýrslu í samræmi við 14. og 15. gr. laga um umhverfismat framkvæmda og áætlana, nr. 111/2021, þar sem gefin er lýsing og mat á valkostum sem raflínunefnd hafði til skoðunar við undirbúning raflínuskipulags. Ef álit Skipulagsstofnunar liggur fyrir um mat á umhverfisáhrifum framkvæmdar skal kynna alla kosti sem voru til umfjöllunar í umhverfismatsskýrslu, þar með talinn aðalvalkost framkvæmdaraðila.
+
+Raflínunefnd skal auglýsa tillögu að raflínuskipulagi með áberandi hætti, svo sem í dagblaði sem gefið er út á landsvísu. Tillagan skal einnig auglýst í skipulagsgátt og á vef fyrir raflínuskipulag, sem og í Lögbirtingablaðinu.
+
+Í auglýsingu skal tilgreina hvar tillagan er til sýnis og hve lengi og skal sá tími ekki vera skemmri en athugasemdafrestur. Í auglýsingu skal hverjum þeim aðila sem telur sig eiga hagsmuna að gæta gefinn kostur á að gera athugasemdir við tillöguna innan ákveðins frests sem eigi skal vera skemmri en sex vikur frá birtingu auglýsingar. Tekið skal fram að athugasemdir skuli berast í skipulagsgátt.
+
+Leita skal umsagnar um tillögu að raflínuskipulagi hjá framkvæmdaraðila, hlutaðeigandi sveitarfélögum og umsagnaraðilum.
+
+7.4. gr. Afgreiðsla og gildistaka raflínuskipulags.
+
+7.4.1. gr. Afgreiðsla raflínuskipulags.
+
+Þegar frestur til athugasemda er liðinn skal raflínunefnd fjalla um tillögu að raflínuskipulagi á nýjan leik. Við afgreiðslu tillögunnar skal hafa hliðsjón af umhverfismatsskýrslu og athugasemdum sem borist hafa við tillöguna og umhverfismatsskýrslu. Í þeirri umfjöllun skal taka afstöðu til athugasemda sem borist hafa og þess hvort gera skuli breytingar á tillögunni. Ákveði nefndin að breyta tillögunni í grundvallaratriðum skal hin breytta tillaga auglýst á nýjan leik skv. 7.3.4. gr.
+
+Endanleg tillaga raflínunefndar ásamt athugasemdum og umsögn nefndarinnar um þær skal send hlutaðeigandi sveitarstjórnum til umsagnar. Afstaða sveitarstjórnar til tillögunnar skal send raflínunefnd innan fjögurra vikna frá því að sveitarstjórn barst tillagan. Sé sveitarstjórn mótfallin tillögunni skal sú niðurstaða rökstudd.
+
+Tillaga að raflínuskipulagi skal tekin aftur til umfjöllunar í raflínunefnd þegar afstaða þeirra sveitarfélaga sem hún nær til liggur fyrir. Komist nefndin að sameiginlegri niðurstöðu skal tillagan send ráðherra til staðfestingar, ásamt athugasemdum sem bárust á kynningartíma, umsögnum hlutaðeigandi sveitarstjórna og afstöðu nefndarinnar til þeirra, innan átta vikna frá því að umsögn sveitarstjórna lá fyrir. Jafnframt skal nefndin senda tillögu sína ásamt umsögn til þeirra aðila sem gerðu athugasemdir á fyrri stigum tillögugerðar og auglýsa niðurstöðu nefndarinnar.
+
+Komist raflínunefnd ekki að sameiginlegri niðurstöðu um samþykkt tillögunnar innan átta vikna frá því að afstaða sveitarfélaganna lá fyrir skal auglýstri tillögu vísað til ráðherra sem tekur ákvörðun um val á valkosti og hvaða skilyrðum framkvæmdin skuli háð í skilmálum skipulagsins. Ráðherra skal við ákvörðunina hafa hliðsjón af umhverfismatsskýrslu og athugasemdum við tillöguna og umhverfismatsskýrsluna og taka mið af gildandi landsskipulagsstefnu. Ráðherra skal einnig taka mið af ákvæðum raforkulaga, gildandi stefnu stjórnvalda um flutningskerfi raforku og samþykktri kerfisáætlun. Þegar niðurstaða ráðherra liggur fyrir skal nefndin samræma skipulagstillöguna ákvörðun ráðherra og senda hana ráðherra til staðfestingar innan fjögurra vikna frá því að niðurstaða ráðherra lá fyrir. Náist ekki samkomulag um einstakar afgreiðslur nefndarinnar skal slíkum ágreiningi einnig vísað til ráðherra, sbr. 7.2.2. gr.
+
+7.4.2. gr. Gildistaka raflínuskipulags.
+
+Ráðherra hafnar raflínuskipulagi eða staðfestir það skv. 7.4.1. gr. Við yfirferð tillögunnar metur ráðherra hvort á henni séu form- eða efnisgallar. Ef ráðherra telur að á tillögunni sé form- eða efnisgalli skal hann gefa raflínunefnd færi á að koma að athugasemdum áður en hann tekur ákvörðun um afgreiðslu tillögunnar. Staðfest raflínuskipulag skal auglýst í B-deild Stjórnartíðinda og tekur gildi við birtingu auglýsingarinnar.
+
+7.4.3. gr. Réttaráhrif raflínuskipulags.
+
+Raflínuskipulag er rétthærra en svæðisskipulag, aðalskipulag og deiliskipulag fyrir þá framkvæmd sem það tekur til. Þá er stefna samkvæmt raflínuskipulagi bindandi við gerð svæðisskipulags, aðalskipulags og deiliskipulags og við útgáfu byggingar- og framkvæmdaleyfa.
+
+Þegar raflínuskipulag hefur verið samþykkt skal hver sveitarstjórn sjá til þess að framkvæmdin sé tekin upp í aðalskipulag sveitarfélagsins við næstu endurskoðun þess, þó eigi síðar en fjórum árum frá samþykkt raflínuskipulagsins í samræmi við ákvæði þess.
+
+8. KAFLI Framsetning uppdrátta.
+
+8.1. gr. Framsetning skipulagsuppdrátta.
 
 Á skipulagsuppdrætti skal sýna skipulagsskilmála og skipulagsákvæði eftir því sem við á. Skýr skil skulu vera á milli almennra landupplýsinga og skipulagsákvæða- og skilmála.
 
@@ -1388,7 +1526,7 @@ Ef skipta þarf skipulagsuppdrætti á fleiri blöð skal gerð skýr grein fyri
 
 Þegar skipulagsgreinargerð er í sér hefti skal vísa til hennar á öllum uppdráttum með heiti og dagsetningu og í greinargerð skal vísa í viðeigandi uppdrætti. Með sama hætti skal koma fram tilvísun í skýringargögn sem eru hluti skipulagsgagna.
 
-7.2. gr. Högun stafrænna gagna.
+8.2. gr. Högun stafrænna gagna.
 
 Við högun stafrænna gagna sem birt eru á skipulagsuppdráttum gildir eftirfarandi:
 
@@ -1404,17 +1542,17 @@ Við högun stafrænna gagna sem birt eru á skipulagsuppdráttum gildir eftirfa
 
 - skrá skal auðkenni hverrar fitju sem eigind.
 
-7.3. gr. Skil á gögnum.
+8.3. gr. Skil á gögnum.
 
 Skila skal skipulagsgögnum útprentuðum á haldgóðan pappír til varðveislu Skipulagsstofnunar. Skipulagsstofnun er heimilt að óska eftir að fá afhent stafræn gögn skipulagsáætlunar.
 
-7.4. gr. Tákn, línur og litir.
+8.4. gr. Tákn, línur og litir.
 
 Nota skal þá liti og tákn sem sýnd eru í töflum 7.1. til 7.3 um ákvæði aðalskipulags og þegar það á við, stefnu um landnotkun í svæðisskipulagi. Velja skal liti og tákn fyrir kortagrunn, t.d. hæðarlínur og vatnafar, þannig að samhengi skipulagsákvæða við staðhætti komi skýrt fram án þess að draga úr skýrleika skipulagsákvæða.
 
 Þar sem ekki verður öðru við komið er heimilt að staðgreina landnotkun með punkti og skal þá nota hringlaga tákn sem fyllt er með lit landnotkunarflokksins. Sýna skal jaðar allra landnotkunarreita með svartri línu.
 
-7.4.1. gr. Stefna um landnotkun.
+8.4.1. gr. Stefna um landnotkun.
 
 Litur landnotkunarflokka er tilgreindur með RGB kóða í tugakerfi (0-255) og í sextándakerfi (hexadecimal). Nota skal þá liti sem sýndir eru í töflu 7.1:
 
@@ -1472,7 +1610,7 @@ Skipulagi frestað 255-255-255 (#FFFFFF)
 
 Tafla 7.1: Litir fyrir stefnu um landnotkun.
 
-7.4.2. gr. Takmarkanir á landnotkun.
+8.4.2. gr. Takmarkanir á landnotkun.
 
 Takmarkanir á landnotkun skulu sýndar með strikum ofan á litafleti sem tákna stefnu um landnotkun.
 
@@ -1502,7 +1640,7 @@ Hindranaflötur flugvallar (HF ) Afmörkun án fyllingar.
 
 Tafla 7.2: Tákn fyrir takmarkanir á landnotkun.
 
-7.4.3. gr. Önnur tákn.
+8.4.3. gr. Önnur tákn.
 
 Merking Tákn Nánari skilgreining
 
@@ -1534,11 +1672,11 @@ Veitur Heil svört lína, breidd 0,35 mm, með hringtákni á u.þ.b. 5 sm milli
 
 Tafla 7.3: Önnur tákn.
 
-8. KAFLI Gildistaka.
+9. KAFLI Gildistaka.
 
 Reglugerð þessi, sem sett er samkvæmt 45. gr. skipulagslaga nr. 123/2010, öðlast þegar gildi. Frá sama tíma fellur úr gildi skipulagsreglugerð nr. 400/1998 með síðari breytingum og ákvæði annarra reglugerða og samþykkta er brjóta í bága við reglugerð þessa.
 
-9. KAFLI
+10. KAFLI
 
 Ákvæði til bráðabirgða.
 
