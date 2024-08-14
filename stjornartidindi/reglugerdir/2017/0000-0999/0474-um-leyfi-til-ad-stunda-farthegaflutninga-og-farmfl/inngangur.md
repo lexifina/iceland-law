@@ -2,4 +2,4 @@
 
 # Reglugerð um leyfi til að stunda farþegaflutninga og farmflutninga á landi
 
-Stjórnartíðindi B, nr. 474/2017. Texti í gildi frá 2024-05-31 (breytt með reglugerð nr. 642/2024).
+Stjórnartíðindi B, nr. 474/2017. Texti í gildi frá 2024-08-14 (breytt með reglugerð nr. 930/2024).
