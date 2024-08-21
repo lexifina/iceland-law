@@ -2,4 +2,4 @@
 
 # Reglugerð um bólusetningar á Íslandi
 
-Stjórnartíðindi B, nr. 221/2001. Texti í gildi frá 2024-01-01 (breytt með reglugerð nr. 1553/2023).
+Stjórnartíðindi B, nr. 221/2001. Texti í gildi frá 2024-08-21 (breytt með reglugerð nr. 948/2024).
