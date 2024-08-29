@@ -1,6 +1,6 @@
-# Reglugerð um starfsemi og skipulag þróunarsjóðs innflytjendamála, nr. 976/2024
+# REGLUGERÐ um starfsemi og skipulag þróunarsjóðs innflytjendamála.
 
-- Source: Félags- og vinnumarkaðsráðuneyti, <https://island.is/reglugerdir/nr/0976-2024/d/2026-03-11>
-- Date: 2026-03-11 (date of the change in the Reglugerðasafn timeline for nr. 976/2024 (amend by reglugerð nr. 235/2026: Reglugerð um breytingu á reglugerð nr. 976/2024, um starfsemi og skipulag þróunarsjóðs innflytjendamála.))
-- Text layer: html
-- Units: 10
+Stjórnartíðindi, B deild, nr. 976/2024, útgefið 2024-08-29. Í gildi frá 2024-08-29.
+
+Heimild: https://island.is/stjornartidindi/nr/ecb7847c-121e-4c0d-9d4e-77241fbca89d
+PDF: https://adverts.stjornartidindi.is/B_nr_976_2024.pdf
