@@ -24,7 +24,8 @@ L. 38/2021 (tóku gildi 21. maí 2021; EES-samningurinn: XXII. viðauki tilskipu
 L. 115/2021 (tóku gildi 1. sept. 2021 nema 39. gr. sem tók gildi 1. nóv. 2021 og 5. mgr. 48. gr. sem tók gildi 28. febr. 2023; um lagaskil sjá 147. gr.; EES-samningurinn: IX. viðauki tilskipun 2014/65/ESB, 2016/1034, reglugerð 600/2014, 2016/1033, 2017/565, 2017/567).
 L. 48/2022 (tóku gildi 8. júlí 2022 nema a-liður 6. gr. sem tók gildi 1. jan. 2023; EES-samningurinn: IX. viðauki reglugerð 2015/63, 2016/1434).
 L. 50/2022 (tóku gildi 8. júlí 2022; EES-samningurinn: IX. viðauki reglugerð 2017/2294, 2019/1011, 2021/527, 2019/2115, 2018/1717, tilskipun 2014/51/ESB, XXII. viðauki tilskipun 2004/25/EB).
+L. 62/2024 (tóku gildi 29. júní 2024).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Markmið og skipulag.
