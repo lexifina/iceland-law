@@ -82,7 +82,9 @@ L. 85/2022 (tóku gildi 14. júlí 2022).
 L. 26/2023 (tóku gildi 7. júní 2023).
 L. 27/2023 (tóku gildi 7. júní 2023).
 L. 40/2023 (tóku gildi 1. sept. 2023).
+L. 54/2024 (tóku gildi 1. júlí 2024; um lagaskil sjá 11. gr. og brbákv.).
+L. 102/2024 (tóku gildi 1. sept. 2024).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við matvælaráðherra eða matvælaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við matvælaráðherra eða matvælaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Almenn ákvæði.
