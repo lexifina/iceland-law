@@ -2,6 +2,8 @@
 
 # Lög um stöðugleikaskatt, nr. 60/2015
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 154c, Íslensk lög 1. september 2024)
+
 2015 nr. 60 9. júlí
 
 Tóku gildi 17. júlí 2015. Breytt með:
