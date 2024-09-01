@@ -2,6 +2,8 @@
 
 # Lög um leiðréttingu verðtryggðra fasteignaveðlána, nr. 35/2014
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 154c, Íslensk lög 1. september 2024)
+
 2014 nr. 35 17. maí
 
 Tóku gildi 18. maí 2014. Breytt með:
