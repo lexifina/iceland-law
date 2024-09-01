@@ -13,3 +13,4 @@ L. 106/2007 (tóku gildi 27. júní 2007).
 L. 159/2010 (tóku gildi 30. des. 2010).
 L. 26/2014 (tóku gildi 5. apríl 2014).
 L. 81/2016 (tóku gildi 1. júlí 2016).
+L. 103/2024 (tóku gildi 1. okt. 2024, sbr. augl. A 117/2024).
