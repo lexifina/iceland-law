@@ -12,5 +12,6 @@ L. 130/2016 (tóku gildi 1. júlí 2017).
 L. 79/2019 (tóku gildi 6. júlí 2019; komu til framkvæmda skv. fyrirmælum í brbákv., sbr. einnig l. 25/2020, 20. gr.).
 L. 137/2022 (tóku gildi 1. apríl 2023).
 L. 52/2023 (tóku gildi 28. júní 2023).
+L. 60/2024 (tóku gildi 28. júní 2024).
 
 ## I. kafli. Um Stjórnarráð Íslands.
