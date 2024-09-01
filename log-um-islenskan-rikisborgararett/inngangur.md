@@ -24,6 +24,6 @@ L. 72/2019 (tóku gildi 5. júlí 2019 nema 9. gr. sem tók gildi 1. jan. 2021; 
 L. 11/2020 (tóku gildi 1. apríl 2020; um lagaskil sjá 6. gr. s.l.).
 L. 91/2023 (tóku gildi 1. apríl 2024 nema brbákv. I, 3. mgr. brbákv. II og brbákv. IV sem tóku gildi 16. des. 2023).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 [I. kafli. Ríkisborgararéttur við fæðingu o.fl.]
