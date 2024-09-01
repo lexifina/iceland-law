@@ -107,8 +107,9 @@ L. 45/2023 (tóku gildi 1. jan. 2024 nema 8. gr. og b-liður 9. gr. sem tóku gi
 L. 54/2023 (tóku gildi 29. júní 2023).
 L. 100/2023 (tóku gildi 1. jan. 2024 nema 31., 32. og 38. gr. sem tóku gildi 30. des. 2023; koma til framkvæmda skv. fyrirmælum í 39. gr.).
 L. 109/2023 (tóku gildi 11. jan. 2024).
+L. 104/2024 (taka gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 [I. kafli. Markmið, skilgreiningar og gildissvið.]
 
@@ -680,4 +681,11 @@ Skerðing örorkugreiðslna skv. 26. eða 27. gr. vegna eingreiðslu vegna slysa
 9. Þeir sem eiga rétt á greiðslu örorkulífeyris skv. 24., sbr. 26. gr., eða endurhæfingarlífeyris skv. 7. gr. laga um félagslega aðstoð, nr. 99/2007, á árinu 2022 skulu fá eingreiðslu að fjárhæð 60.300 kr. Hafi lífeyrisþegi fengið greiddar bætur hluta úr ári skal eingreiðslan vera í hlutfalli við greiðsluréttindi hans á árinu. Eingreiðsla þessi, sem skal innt af hendi eigi síðar en 31. desember 2022, skal ekki teljast til tekna greiðsluþega og ekki leiða til skerðingar annarra greiðslna.
 10. Þrátt fyrir ákvæði 1. og 2. mgr. 22. gr. og 1. og 2. mgr. 30. gr. skal séreign, sem myndast hefur af iðgjaldsstofni til lífeyrissjóðs skv. 1. mgr. 2. gr. laga um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða hjá einstaklingi sem hefur hafið töku lífeyris samkvæmt lögum þessum fyrir 1. janúar 2023, ekki koma til lækkunar við ákvörðun um ellilífeyri, tekjutryggingu og ráðstöfunarfé.
 [11. Þrátt fyrir ákvæði 62. gr. skulu bætur samkvæmt lögum þessum, sbr. einnig 1. mgr. 14. gr. laga um félagslega aðstoð, nr. 99/2007, hækka um 2,5% frá 1. júlí 2023.]
-[12. Þeir sem eiga rétt á greiðslu örorkulífeyris skv. 24. gr., sbr. 26. gr., eða endurhæfingarlífeyris skv. 7. gr. laga um félagslega aðstoð, nr. 99/2007, á árinu 2023 skulu fá eingreiðslu að fjárhæð 66.381 kr. Hafi lífeyrisþegi fengið greiddar bætur hluta úr ári skal eingreiðslan vera í hlutfalli við greiðsluréttindi hans á árinu. Eingreiðsla þessi, sem skal innt af hendi eigi síðar en 31. desember 2023, skal ekki teljast til tekna greiðsluþega og ekki leiða til skerðingar annarra greiðslna.]]
+[12. Þeir sem eiga rétt á greiðslu örorkulífeyris skv. 24. gr., sbr. 26. gr., eða endurhæfingarlífeyris skv. 7. gr. laga um félagslega aðstoð, nr. 99/2007, á árinu 2023 skulu fá eingreiðslu að fjárhæð 66.381 kr. Hafi lífeyrisþegi fengið greiddar bætur hluta úr ári skal eingreiðslan vera í hlutfalli við greiðsluréttindi hans á árinu. Eingreiðsla þessi, sem skal innt af hendi eigi síðar en 31. desember 2023, skal ekki teljast til tekna greiðsluþega og ekki leiða til skerðingar annarra greiðslna.]
+[13.
+14.
+15.
+16.
+17.
+18.
+19. Ráðherra skal eigi síðar en 1. maí 2025 flytja Alþingi skýrslu um undirbúning innleiðingar samþætts sérfræðimats. Skýrslu ráðherra skal vísa til velferðarnefndar til umfjöllunar.]]
