@@ -10,3 +10,4 @@ L. 141/2003 (tóku gildi 30. des. 2003).
 L. 47/2006 (tóku gildi 1. júlí 2006).
 L. 79/2019 (tóku gildi 6. júlí 2019; komu til framkvæmda skv. fyrirmælum í brbákv.).
 L. 52/2023 (tóku gildi 28. júní 2023).
+L. 60/2024 (tóku gildi 28. júní 2024).
