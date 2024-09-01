@@ -15,8 +15,9 @@ L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 34/2012 (tóku gildi 1. jan. 2013).
 L. 44/2014 (tóku gildi 1. jan. 2015 nema brbákv. I sem tók gildi 29. maí 2014).
 L. 50/2019 (tóku gildi 26. júní 2019).
+L. 103/2023 (tóku gildi 1. sept. 2024 nema brbákv. sem tók gildi 1. jan. 2024).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Inngangur.
 
