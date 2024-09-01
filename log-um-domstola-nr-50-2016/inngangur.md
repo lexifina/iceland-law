@@ -18,7 +18,8 @@ L. 136/2021 (tóku gildi 31. des. 2021).
 L. 134/2022 (tóku gildi 7. jan. 2023; um lagaskil sjá 24. gr.).
 L. 23/2023 (tóku gildi 27. maí 2023).
 L. 52/2023 (tóku gildi 28. júní 2023).
+L. 60/2024 (tóku gildi 28. júní 2024).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Dómstólaskipanin.
