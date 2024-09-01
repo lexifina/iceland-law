@@ -19,5 +19,6 @@ L. 79/2019 (tóku gildi 6. júlí 2019; komu til framkvæmda skv. fyrirmælum í
 L. 144/2020 (tóku gildi 1. jan. 2021).
 L. 94/2021 (tóku gildi 9. júlí 2021).
 L. 52/2023 (tóku gildi 28. júní 2023).
+L. 60/2024 (tóku gildi 28. júní 2024).
 
 ## I. kafli. Þingfararkaup.
