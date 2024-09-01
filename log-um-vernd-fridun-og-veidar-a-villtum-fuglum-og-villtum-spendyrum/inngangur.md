@@ -26,7 +26,9 @@ L. 63/2011 (tóku gildi 15. júní 2011 nema 2.–5. málsl. 1. mgr. 1. gr. sem 
 L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 60/2013 (tóku gildi 15. nóv. 2015).
 L. 47/2018 (tóku gildi 26. maí 2018).
+L. 54/2024 (tóku gildi 1. júlí 2024; um lagaskil sjá 11. gr. og brbákv.).
+L. 111/2024 (taka gildi 1. jan. 2025; um lagaskil sjá 5. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Orðskýringar.
