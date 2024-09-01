@@ -38,7 +38,8 @@ L. 141/2019 (tóku gildi 1. jan. 2020).
 L. 50/2021 (tóku gildi 8. júní 2021).
 L. 112/2021 (tóku gildi 1. jan. 2022).
 L. 14/2023 (tóku gildi 6. apríl 2023; komu til framkvæmda skv. fyrirmælum í 23. gr.; um lagaskil sjá 23. gr.).
+L. 95/2024 (tóku gildi 11. júlí 2024 nema 7. gr. sem tekur gildi 1. jan. 2025; um endurskoðun ákvæða og skipun nefndar sjá 9. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Hlutverk lögreglu o.fl.
