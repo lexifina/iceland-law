@@ -2,6 +2,8 @@
 
 # Lög um brottfall laga um Lífeyrissjóð bænda, nr. 12/1999, með síðari breytingum, nr. 42/2018
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 154c, Íslensk lög 1. september 2024)
+
 2018 nr. 42 23. maí
 
 Tóku gildi 26. maí 2018.
