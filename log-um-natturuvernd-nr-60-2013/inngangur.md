@@ -18,7 +18,10 @@ L. 111/2021 (tóku gildi 1. sept. 2021; komu til framkvæmda skv. fyrirmælum í
 L. 35/2023 (tóku gildi 1. nóv. 2023).
 L. 38/2023 (tóku gildi 17. júní 2023).
 L. 66/2023 (tóku gildi 1. jan. 2024; um lagaskil sjá 6. gr. og brbákv.).
+L. 54/2024 (tóku gildi 1. júlí 2024; um lagaskil sjá 11. gr. og brbákv.).
+L. 87/2024 (tóku gildi 11. júlí 2024 nema 6.–11. og 13. gr. sem taka gildi 1. jan. 2026).
+L. 111/2024 (taka gildi 1. jan. 2025; um lagaskil sjá 5. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
