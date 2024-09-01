@@ -17,7 +17,10 @@ L. 119/2014 (tóku gildi 16. des. 2014).
 L. 53/2018 (tóku gildi 22. júní 2018).
 L. 88/2018 (tóku gildi 29. júní 2018).
 L. 31/2023 (tóku gildi 7. júní 2023; EES-samningurinn: XIII. viðauki reglugerð (ESB) 2017/352).
+L. 93/2024 (tóku gildi 11. júlí 2024 nema 9. gr. sem tekur gildi 1. jan. 2026).
+L. 94/2024 (tóku gildi 11. júlí 2024).
+L. 110/2024 (taka gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Almenn ákvæði.
