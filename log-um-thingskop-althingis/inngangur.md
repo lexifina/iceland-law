@@ -22,5 +22,6 @@ L. 42/2021 (tóku gildi 4. júní 2021).
 L. 80/2021 (tóku gildi 2. júlí 2021).
 L. 104/2021 (tóku gildi 14. júlí 2021).
 L. 112/2021 (tóku gildi 1. jan. 2022).
+L. 88/2024 (taka gildi 1. jan. 2025 nema brbákv. I og III sem tóku gildi 11. júlí 2024).
 
 I. Þingskipun.
