@@ -69,7 +69,9 @@ L. 42/2023 (tóku gildi 20. júní 2023; 2. gr. kemur til framkvæmda skv. fyrir
 L. 65/2023 (tóku gildi 8. júlí 2023 nema 10. gr. sem tók gildi 1. nóv. 2023).
 L. 67/2023 (tóku gildi 8. júlí 2023).
 L. 102/2023 (tóku gildi 1. jan. 2024 nema 8. gr. sem tekur gildi 1. jan. 2034, a-liður 11. gr. og 22. gr. sem taka gildi 1. jan. 2025 og 1. mgr. 27. gr. og 28. gr. sem tóku gildi 30. des. 2023; um lagaskil sjá 36. gr).
+L. 63/2024 (tóku gildi 29. júní 2024).
+L. 79/2024 (tóku gildi 9. júlí 2024).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Dómsmálagjöld.
