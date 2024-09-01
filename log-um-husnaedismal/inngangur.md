@@ -46,8 +46,9 @@ L. 113/2020 (tóku gildi 1. nóv. 2020).
 L. 121/2022 (tóku gildi 1. jan. 2023 nema 2. málsl. 1. mgr. og 2. málsl. 4. mgr. 3. gr., 4. gr. og 3. málsl. 3. mgr. b-liðar 6. gr. sem taka gildi 1. jan. 2024; um lagaskil og framkvæmd sjá nánar 10. gr.).
 L. 30/2023 (tóku gildi 7. júní 2023).
 L. 114/2023 (tóku gildi 11. jan. 2024).
+L. 106/2024 (tóku gildi 1. sept. 2024; um lagaskil sjá 20. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 1. þáttur. Almenn ákvæði.
 
