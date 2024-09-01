@@ -1,6 +1,6 @@
 # Lög um landmælingar og grunnkortagerð, nr. 103/2006
 
-- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 154a: data/original/154a/2006103.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/154a/2006103.html>
-- Date: 2024-02-29 (Lagasafn útgáfa 154a, consolidated to 'Íslensk lög 29. febrúar 2024' (29 February 2024): the edition's own currency date; the act itself took effect 1. janúar 2007)
+- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 154c: data/original/154c/2006103.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/154c/2006103.html>
+- Date: 2024-09-01 (Lagasafn útgáfa 154c, consolidated to 'Íslensk lög 1. september 2024' (1 September 2024): the edition's own currency date; the act itself took effect 1. janúar 2007)
 - Text layer: html
-- Units: 10
+- Units: full text (no article headings found)
