@@ -1,6 +1,6 @@
-# Reglugerð um áburðarvörur.
+# Reglugerð um áburðarvörur, nr. 543/2024
 
-- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0543-2024/original>
-- Date: 2024-05-09 (effectiveDate 2024-05-09 in the official Reglugerðasafn record (published in Stjórnartíðindi B 2024-05-08))
+- Source: Matvælaráðuneyti, <https://island.is/reglugerdir/nr/0543-2024/d/2024-12-31>
+- Date: 2024-12-31 (date of the change in the Reglugerðasafn timeline for nr. 543/2024 (amend by reglugerð nr. 1670/2024: Reglugerð um (1.) breytingu á reglugerð nr. 543/2024 um áburðarvörur.))
 - Text layer: html
 - Units: 7
