@@ -1,6 +1,6 @@
-# Reglugerð um iðgjald vegna sjúklingatryggingar, nr. 1690/2024
+# REGLUGERÐ um iðgjald vegna sjúklingatryggingar.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1690-2024/d/2026-01-01>
-- Date: 2026-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1690/2024 (amend by reglugerð nr. 1496/2025: Reglugerð um (3.) breytingu á reglugerð nr. 1690/2024, um iðgjald vegna sjúklingatryggingar.) (1 January))
-- Text layer: html
-- Units: 15
+Stjórnartíðindi, B deild, nr. 1690/2024, útgefið 2024-12-30. Í gildi frá 2025-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/2f69176a-2699-4e0d-a81c-807fee1eea6b
+PDF: https://adverts.stjornartidindi.is/B_nr_1690_2024.pdf
