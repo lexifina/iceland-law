@@ -1,6 +1,6 @@
-# Reglugerð um stofnanaþjónustu fyrir aldraða, nr. 1580/2024
+# REGLUGERÐ um stofnanaþjónustu fyrir aldraða.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1580-2024/d/2026-03-07>
-- Date: 2026-03-07 (date of the change in the Reglugerðasafn timeline for nr. 1580/2024 (amend by reglugerð nr. 231/2026: Reglugerð um (2.) breytingu á reglugerð um stofnanaþjónustu fyrir aldraða, nr. 1580/2024.))
-- Text layer: html
-- Units: 16
+Stjórnartíðindi, B deild, nr. 1580/2024, útgefið 2024-12-23. Í gildi frá 2025-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/1a1e28b5-c2fe-4492-84d9-ea6802fc7eda
+PDF: https://adverts.stjornartidindi.is/B_nr_1580_2024.pdf
