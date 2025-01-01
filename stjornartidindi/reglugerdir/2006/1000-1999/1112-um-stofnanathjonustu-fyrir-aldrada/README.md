@@ -1,6 +1,6 @@
 # Reglugerð um stofnanaþjónustu fyrir aldraða, nr. 1112/2006
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1112-2006/d/2024-01-01>
-- Date: 2024-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1112/2006 (amend by reglugerð nr. 1607/2023: Reglugerð um (18.) breytingu á reglugerð nr. 1112/2006, um stofnanaþjónustu fyrir aldraða.) (1 January))
+- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1112-2006/d/2025-01-01>
+- Date: 2025-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1112/2006 (repeal by reglugerð nr. 1580/2024: Reglugerð um stofnanaþjónustu fyrir aldraða.) (1 January))
 - Text layer: html
 - Units: 16
