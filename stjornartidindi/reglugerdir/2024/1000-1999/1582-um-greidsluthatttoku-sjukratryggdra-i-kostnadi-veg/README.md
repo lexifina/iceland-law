@@ -1,6 +1,6 @@
-# Reglugerð um greiðsluþátttöku sjúkratryggðra í kostnaði vegna heilbrigðisþjónustu, nr. 1582/2024
+# REGLUGERÐ um greiðsluþátttöku sjúkratryggðra í kostnaði vegna heilbrigðisþjónustu.
 
-- Source: Heilbrigðisráðuneyti, <https://island.is/reglugerdir/nr/1582-2024/d/2026-01-01>
-- Date: 2026-01-01 (date of the change in the Reglugerðasafn timeline for nr. 1582/2024 (repeal by reglugerð nr. 1495/2025: Reglugerð um greiðsluþátttöku sjúkratryggðra í kostnaði vegna heilbrigðisþjónustu.) (1 January))
-- Text layer: html
-- Units: 34
+Stjórnartíðindi, B deild, nr. 1582/2024, útgefið 2024-12-23. Í gildi frá 2025-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/e0f9d5d0-365d-4955-9e0a-621d89b5809c
+PDF: https://adverts.stjornartidindi.is/B_nr_1582_2024.pdf
