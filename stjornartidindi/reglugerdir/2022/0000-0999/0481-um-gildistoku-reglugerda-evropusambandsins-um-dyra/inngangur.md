@@ -2,4 +2,4 @@
 
 # Reglugerð um gildistöku reglugerða Evrópusambandsins um dýralyf
 
-Stjórnartíðindi B, nr. 481/2022. Texti í gildi frá 2024-05-25 (breytt með reglugerð nr. 607/2024).
+Stjórnartíðindi B, nr. 481/2022. Texti í gildi frá 2025-01-24 (breytt með reglugerð nr. 42/2025).
