@@ -1,6 +1,6 @@
-# Reglugerð um afrekssjóð í skák, nr. 1325/2024
+# REGLUGERÐ um afrekssjóð í skák.
 
-- Source: Mennta- og barnamálaráðuneyti, <https://island.is/reglugerdir/nr/1325-2024/d/2025-10-03>
-- Date: 2025-10-03 (date of the change in the Reglugerðasafn timeline for nr. 1325/2024 (amend by reglugerð nr. 1035/2025: Reglugerð um breytingu á reglugerð nr. 1325/2024 um afrekssjóð í skák.))
-- Text layer: html
-- Units: 18
+Stjórnartíðindi, B deild, nr. 1325/2024, útgefið 2024-11-26. Í gildi frá 2025-02-01.
+
+Heimild: https://island.is/stjornartidindi/nr/48dd7d1e-6df4-4b9d-8cef-e1911c14c03d
+PDF: https://adverts.stjornartidindi.is/B_nr_1325_2024.pdf
