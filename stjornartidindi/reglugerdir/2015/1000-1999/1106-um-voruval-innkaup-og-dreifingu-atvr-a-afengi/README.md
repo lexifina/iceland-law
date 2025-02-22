@@ -1,6 +1,6 @@
 # Reglugerð um vöruval, innkaup og dreifingu ÁTVR á áfengi, nr. 1106/2015
 
-- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/1106-2015/d/2020-10-15>
-- Date: 2020-10-15 (date of the change in the Reglugerðasafn timeline for nr. 1106/2015 (amend by reglugerð nr. 1000/2020: Reglugerð um breytingu á reglugerð nr. 1106/2015, um vöruval, innkaup og dreifingu ÁTVR á áfengi, með síðari breytingum.))
+- Source: Fjármála- og efnahagsráðuneyti, <https://island.is/reglugerdir/nr/1106-2015/d/2025-02-22>
+- Date: 2025-02-22 (date of the change in the Reglugerðasafn timeline for nr. 1106/2015 (amend by reglugerð nr. 186/2025: Reglugerð um breytingu á reglugerð um vöruval, innkaup og dreifingu ÁTVR á áfengi, nr. 1106/2015.))
 - Text layer: html
-- Units: 54
+- Units: 55
