@@ -27,7 +27,8 @@ L. 136/2022 (tóku gildi 10. janúar 2023; um gildistöku 10. og 11. gr., að un
 L. 14/2023 (tóku gildi 6. apríl 2023; komu til framkvæmda skv. fyrirmælum í 23. gr.; um lagaskil sjá 23. gr.).
 L. 56/2023 (tóku gildi 7. júlí 2023).
 L. 68/2024 (tóku gildi 4. júlí 2024; komu til framkvæmda skv. fyrirmælum í 14. gr.; um lagaskil sjá 14. gr.).
+L. 139/2024 (tóku gildi 6. des. 2024).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi að undanskildum ákvæðum sem varða þjónustu við umsækjendur um alþjóðlega vernd skv. 27. og 33. gr. og setningu reglugerða samkvæmt þeim ákvæðum, sbr. og 10. og 11. tölul. 1. mgr. 120. gr., sem heyra undir félags- og vinnumarkaðsráðherra. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi að undanskildum ákvæðum sem varða þjónustu við umsækjendur um alþjóðlega vernd skv. 33. gr. og setningu reglugerða samkvæmt þeim ákvæðum, sbr. og 11. tölul. 1. mgr. 120. gr., sem heyra undir félags- og húsnæðismálaráðherra. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Almenn ákvæði.
