@@ -2,6 +2,8 @@
 
 # Lög um Umhverfisstofnun, nr. 90/2002
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 155, Íslensk lög 15. mars 2025)
+
 2002 nr. 90 15. maí
 
 Tóku gildi 1. janúar 2003. Breytt með:
