@@ -20,7 +20,8 @@ L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 72/2019 (tóku gildi 5. júlí 2019 nema 9. gr. sem tók gildi 1. jan. 2021; EES-samningurinn: XX. viðauki tilskipun 2003/4/EB).
 L. 90/2020 (tóku gildi 3. júlí 2021).
 L. 103/2021 (tóku gildi 1. jan. 2023 nema 28. gr. og b-, c- og d-liður 38. gr. sem tóku gildi 13. júlí 2021).
+L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
