@@ -11,6 +11,6 @@ L. 28/2021 (tóku gildi 1. jan. 2022 nema b-liður 31. gr. sem tók gildi 30. ap
 L. 107/2021 (tóku gildi 1. jan. 2022; komu til framkvæmda skv. fyrirmælum í 43. gr.).
 L. 36/2022 (tóku gildi 1. júlí 2022).
 L. 94/2023 (tóku gildi 20. des. 2023).
-L. 113/2023 (tóku gildi 11. jan. 2024 nema b-liður 3. gr. sem tekur gildi 1. febr. 2025; 2. gr., a-liður 3. gr. og 4. gr. falla úr gildi 1. maí 2030).
+L. 113/2023 (tóku gildi 11. jan. 2024 nema b-liður 3. gr. sem tók gildi 1. febr. 2025; 2. gr., a-liður 3. gr. og 4. gr. falla úr gildi 1. maí 2030).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
