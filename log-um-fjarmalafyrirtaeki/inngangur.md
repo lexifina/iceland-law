@@ -74,6 +74,7 @@ L. 7/2023 (tóku gildi 1. mars 2023; EES-samningurinn: tilskipun 2019/2162, regl
 L. 10/2023 (tóku gildi 29. mars 2023).
 L. 63/2023 (tóku gildi 8. júlí 2023; EES-samningurinn: IX. viðauki tilskipun 2019/879).
 L. 62/2024 (tóku gildi 29. júní 2024).
+L. 129/2024 (tóku gildi 4. des. 2024).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
