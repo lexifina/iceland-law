@@ -1,6 +1,6 @@
 # Lög um Orkustofnun, nr. 87/2003
 
-- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 154b: data/original/154b/2003087.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/154b/2003087.html>
-- Date: 2024-04-12 (Lagasafn útgáfa 154b, consolidated to 'Íslensk lög 12. apríl 2024' (12 April 2024): the edition's own currency date; the act itself took effect 10. apríl 2003 en komu til framkvæmda 1. júlí sama ár)
+- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 155: data/original/155/2003087.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/155/2003087.html>
+- Date: 2025-03-15 (Lagasafn útgáfa 155, 'Íslensk lög 15. mars 2025' (15 March 2025): the edition's own currency date; the act is printed there as repealed: Felld úr gildi skv)
 - Text layer: html
 - Units: 10
