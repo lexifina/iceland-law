@@ -21,6 +21,6 @@ L. 56/2022 (tóku gildi 12. júlí 2022 nema 5. gr. og d- og e-liður 11. gr. t�
 L. 53/2023 (tóku gildi 29. júní 2023).
 L. 27/2024 (tóku gildi 5. apríl 2024; EES-samningurinn: XI. viðauki tilskipun (ESB) 2018/1808).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar- og viðskiptaráðherra eða menningar- og viðskiptaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar-, nýsköpunar- og háskólaráðherra eða menningar-, nýsköpunar- og háskólaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Markmið og skilgreiningar.
