@@ -2,6 +2,8 @@
 
 # Lög um sjúklingatryggingu, nr. 111/2000
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 155, Íslensk lög 15. mars 2025)
+
 2000 nr. 111 25. maí
 
 Tóku gildi 1. janúar 2001. Breytt með:
