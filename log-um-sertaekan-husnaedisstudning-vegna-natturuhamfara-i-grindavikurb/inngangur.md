@@ -7,7 +7,8 @@
 Tóku gildi 20. desember 2023. Breytt með:
 L. 5/2024 (tóku gildi 15. febr. 2024 nema 2. og 3. gr. sem tóku gildi 1. febr. 2024; um lagaskil sjá 6. gr.).
 L. 65/2024 (tóku gildi 29. júní 2024).
+L. 134/2024 (tóku gildi 4. des. 2024).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Gildissvið, markmið og orðskýringar.
