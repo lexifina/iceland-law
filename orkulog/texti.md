@@ -23,8 +23,9 @@ L. 65/2005 (tóku gildi 31. des. 2005).
 L. 25/2006 (tóku gildi 3. maí 2006).
 L. 58/2008 (tóku gildi 11. júní 2008; komu til framkvæmda skv. fyrirmælum í 12. gr.).
 L. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
+L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. …
 
@@ -50,7 +51,7 @@ Einkaleyfi það, sem um ræðir í 27. gr., getur sveitarfélag, með samþykki
 
 Einkaleyfisumsókn samkvæmt 27. og 28. gr. skulu fylgja fullnægjandi uppdrættir að fyrirhugaðri hitaveitu, kostnaðaráætlun og rekstraráætlun.
 
-Einkaleyfi skal því aðeins veita, að ráðherra telji, að fengnu áliti Orkustofnunar, að uppdrættir og áætlanir séu tæknilega réttar, hitaveitan verði þjóðhagslega hagkvæmt fyrirtæki, fullnægi hitaþörf svæðisins og að tryggður sé eðlilegur og truflanalaus rekstur, eftir því sem aðstæður leyfa.
+Einkaleyfi skal því aðeins veita, að ráðherra telji, að fengnu áliti [Umhverfis- og orkustofnunar], að uppdrættir og áætlanir séu tæknilega réttar, hitaveitan verði þjóðhagslega hagkvæmt fyrirtæki, fullnægi hitaþörf svæðisins og að tryggður sé eðlilegur og truflanalaus rekstur, eftir því sem aðstæður leyfa.
 
 Nú hefur einkaleyfi verið veitt til þess að starfrækja hitaveitu samkvæmt lögum þessum, og skal þá, áður en veitan tekur til starfa, setja henni gjaldskrá, er ráðherra staðfestir.
 
@@ -76,7 +77,7 @@ Nú hefur sveitarfélag notfært sér framangreinda heimild, og mega þá engir 
 
 [36. gr.]
 
-Nú vill sveitarfélag — eða samtök þeirra — koma upp hitaveitu samkvæmt 27. gr. og telur fjárhagslega afkomu fyrirtækisins ekki tryggða, nema öll hús innan veitusvæðisins verði hituð frá veitunni, og getur ráðherra þá, að fenginni umsögn Orkustofnunar, ákveðið, að öll hús innan veitusvæðisins skuli hituð frá hitaveitunni, og einnig heimilað eignarnám á utanhússpípulögnum samhitunarkerfa, sem einkaleyfisheimild skv. 27. gr. náði ekki til. Fer um eignarnám það að lögum. Nauðsynlegar breytingar á innanhússlögnum vegna tengingar við hitaveituna skulu kostaðar af húseigendum.
+Nú vill sveitarfélag — eða samtök þeirra — koma upp hitaveitu samkvæmt 27. gr. og telur fjárhagslega afkomu fyrirtækisins ekki tryggða, nema öll hús innan veitusvæðisins verði hituð frá veitunni, og getur ráðherra þá, að fenginni umsögn [Umhverfis- og orkustofnunar], ákveðið, að öll hús innan veitusvæðisins skuli hituð frá hitaveitunni, og einnig heimilað eignarnám á utanhússpípulögnum samhitunarkerfa, sem einkaleyfisheimild skv. 27. gr. náði ekki til. Fer um eignarnám það að lögum. Nauðsynlegar breytingar á innanhússlögnum vegna tengingar við hitaveituna skulu kostaðar af húseigendum.
 
 [37. gr.]
 
@@ -116,7 +117,7 @@ Brot gegn lögum þessum varða sektum.
 
 [82. gr.]
 
-Nánari ákvæði um framkvæmd þessara laga skal setja í reglugerð, þar á meðal ákvæði um skyldu einstaklinga, fyrirtækja og stofnana til að láta Orkustofnun í té skýrslur um atriði, er orkumál varða og Orkustofnun þarf á að halda til að geta sinnt hlutverki sínu; um skyldu til samningsgerðar um samrekstur orkuvera, þar sem tveir eða fleiri aðilar annast vinnslu raforku inn á samtengt kerfi.
+Nánari ákvæði um framkvæmd þessara laga skal setja í reglugerð, þar á meðal ákvæði um skyldu einstaklinga, fyrirtækja og stofnana til að láta [Umhverfis- og orkustofnun] í té skýrslur um atriði, er orkumál varða og [Umhverfis- og orkustofnun] þarf á að halda til að geta sinnt hlutverki sínu; um skyldu til samningsgerðar um samrekstur orkuvera, þar sem tveir eða fleiri aðilar annast vinnslu raforku inn á samtengt kerfi.
 
 [83. gr.] …
 
