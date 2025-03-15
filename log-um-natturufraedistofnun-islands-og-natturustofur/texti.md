@@ -1,5 +1,7 @@
 # Lög um Náttúrufræðistofnun Íslands og náttúrustofur, nr. 60/1992
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 155, Íslensk lög 15. mars 2025)
+
 1992 nr. 60 1. júní
 
 Tóku gildi 1. janúar 1993. Breytt með:
