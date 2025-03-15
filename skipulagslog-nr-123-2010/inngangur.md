@@ -12,7 +12,7 @@ L. 27/2012 (tóku gildi 3. apríl 2012).
 L. 80/2012 (tóku gildi 1. jan. 2013).
 L. 135/2012 (tóku gildi 1. jan. 2013).
 L. 60/2013 (tóku gildi 15. nóv. 2015).
-L. 59/2014 (tóku gildi 4. júní 2014 nema 2. málsl. efnismálsgreinar a-liðar og b-liður 21. gr. sem tóku gildi 1. jan. 2020 hvað varðar svæðisskipulag og aðalskipulag og taka gildi 1. jan. 2025 hvað varðar deiliskipulag).
+L. 59/2014 (tóku gildi 4. júní 2014 nema 2. málsl. efnismálsgreinar a-liðar og b-liður 21. gr. sem tóku gildi 1. jan. 2020 hvað varðar svæðisskipulag og aðalskipulag og 1. jan. 2025 hvað varðar deiliskipulag).
 L. 22/2015 (tóku gildi 17. mars 2015).
 L. 87/2015 (tóku gildi 24. júlí 2015).
 L. 109/2015 (tóku gildi 14. nóv. 2015).
@@ -30,9 +30,9 @@ L. 30/2023 (tóku gildi 7. júní 2023).
 L. 35/2023 (tóku gildi 1. nóv. 2023).
 L. 111/2023 (tóku gildi 11. jan. 2024).
 L. 41/2024 (tóku gildi 22. maí 2024; um lagaskil sjá 3. gr.).
-L. 110/2024 (taka gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
-L. 111/2024 (taka gildi 1. jan. 2025; um lagaskil sjá 5. gr. og brbákv.).
+L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
+L. 111/2024 (tóku gildi 1. jan. 2025; um lagaskil sjá 5. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Almenn ákvæði.
