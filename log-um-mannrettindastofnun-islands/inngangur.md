@@ -4,4 +4,5 @@
 
 2024 nr. 88 4. júlí
 
-Taka gildi 1. janúar 2025 nema brbákv. I og III sem tóku gildi 11. júlí 2024.
+Taka gildi 1. maí 2025 nema brbákv. I og III sem tóku gildi 11. júlí 2024; i–l-liður 1. tölul. 12. gr. og brbákv. II tóku gildi 1. jan. 2025, sbr. l. 138/2024. Breytt með:
+L. 138/2024 (tóku gildi 6. des. 2024).
