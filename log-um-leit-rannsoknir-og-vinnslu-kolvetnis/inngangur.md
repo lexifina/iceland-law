@@ -19,8 +19,8 @@ L. 88/2018 (tóku gildi 29. júní 2018).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 137/2019 (tóku gildi 31. des. 2019).
 L. 54/2024 (tóku gildi 1. júlí 2024; um lagaskil sjá 11. gr. og brbákv.).
-L. 110/2024 (taka gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
-L. 111/2024 (taka gildi 1. jan. 2025; um lagaskil sjá 5. gr. og brbákv.).
+L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
+L. 111/2024 (tóku gildi 1. jan. 2025; um lagaskil sjá 5. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
