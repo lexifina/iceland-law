@@ -12,6 +12,7 @@ L. 49/2023 (tóku gildi 28. júní 2023).
 L. 52/2023 (tóku gildi 28. júní 2023).
 L. 60/2024 (tóku gildi 28. júní 2024).
 L. 86/2024 (tóku gildi 11. júlí 2024).
+L. 129/2024 (tóku gildi 4. des. 2024).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við forsætisráðherra eða forsætisráðuneyti sem fer með lög þessi að undanskildum málefnum skv. 12. gr., 15. gr., 31. gr., 4. mgr. 37. gr., 40. gr. og ákvæði til bráðabirgða V sem heyra undir fjármála- og efnahagsráðherra. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
