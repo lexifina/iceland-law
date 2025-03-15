@@ -2,6 +2,8 @@
 
 # Lög um Bankasýslu ríkisins, nr. 88/2009
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 155, Íslensk lög 15. mars 2025)
+
 2009 nr. 88 18. ágúst
 
 Tóku gildi 20. ágúst 2009. Breytt með:
