@@ -43,8 +43,10 @@ L. 153/2020 (tóku gildi 6. jan. 2021).
 L. 28/2021 (tóku gildi 1. jan. 2022 nema b-liður 31. gr. sem tók gildi 30. apríl 2021).
 L. 131/2021 (tóku gildi 1. jan. 2022 nema d-liður 20. gr. sem tók gildi 31. des. 2021; komu til framkvæmda skv. fyrirmælum í 61. gr.).
 L. 124/2022 (tóku gildi 1. jan. 2023).
-L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tók gildi 1. mars 2023 og 37. og 60. gr. sem tóku gildi 31. des. 2022; koma til framkvæmda skv. fyrirmælum í 68. gr., sbr. einnig brbákv. í s.l.).
+L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tók gildi 1. mars 2023 og 37. og 60. gr. sem tóku gildi 31. des. 2022; komu til framkvæmda skv. fyrirmælum í 68. gr., sbr. einnig brbákv. í s.l.).
 L. 18/2023 (tóku gildi 12. apríl 2023).
-L. 100/2023 (tóku gildi 1. jan. 2024 nema 31., 32. og 38. gr. sem tóku gildi 30. des. 2023; koma til framkvæmda skv. fyrirmælum í 39. gr.).
+L. 100/2023 (tóku gildi 1. jan. 2024 nema 31., 32. og 38. gr. sem tóku gildi 30. des. 2023; komu til framkvæmda skv. fyrirmælum í 39. gr.).
+L. 104/2024 (taka gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
+L. 127/2024 (tóku gildi 1. jan. 2025 nema 44. gr. sem tók gildi 27. nóv. 2024).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
