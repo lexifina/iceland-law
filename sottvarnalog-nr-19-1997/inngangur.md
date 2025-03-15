@@ -23,7 +23,8 @@ L. 100/2020 (tóku gildi 1. jan. 2021 nema 5. mgr. 53. gr. og 79. gr. sem tóku 
 L. 2/2021 (tóku gildi 10. febr. 2021).
 L. 23/2021 (tóku gildi 24. apríl 2021).
 L. 55/2023 (tóku gildi 1. des. 2023; EES-samningurinn: V. og VIII. viðauki reglugerð 2019/1157).
+L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Skilgreiningar.
