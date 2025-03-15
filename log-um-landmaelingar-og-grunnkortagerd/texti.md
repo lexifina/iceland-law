@@ -1,5 +1,7 @@
 # Lög um landmælingar og grunnkortagerð, nr. 103/2006
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 155, Íslensk lög 15. mars 2025)
+
 2006 nr. 103 14. júní
 
 Tóku gildi 1. janúar 2007. Breytt með:
