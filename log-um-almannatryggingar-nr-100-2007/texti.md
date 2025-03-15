@@ -101,15 +101,17 @@ L. 27/2022 (tóku gildi 26. maí 2022).
 L. 55/2022 (tóku gildi 1. jan. 2023).
 L. 122/2022 (tóku gildi 31. des. 2022).
 L. 123/2022 (tóku gildi 1. jan. 2023).
-L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tók gildi 1. mars 2023 og 37. og 60. gr. sem tóku gildi 31. des. 2022; koma til framkvæmda skv. fyrirmælum í 68. gr., sbr. einnig brbákv. í s.l.).
+L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tók gildi 1. mars 2023 og 37. og 60. gr. sem tóku gildi 31. des. 2022; komu til framkvæmda skv. fyrirmælum í 68. gr., sbr. einnig brbákv. í s.l.).
 L. 18/2023 (tóku gildi 12. apríl 2023).
 L. 45/2023 (tóku gildi 1. jan. 2024 nema 8. gr. og b-liður 9. gr. sem tóku gildi 21. júní 2023; um lagaskil sjá nánar 11. gr.).
 L. 54/2023 (tóku gildi 29. júní 2023).
-L. 100/2023 (tóku gildi 1. jan. 2024 nema 31., 32. og 38. gr. sem tóku gildi 30. des. 2023; koma til framkvæmda skv. fyrirmælum í 39. gr.).
+L. 100/2023 (tóku gildi 1. jan. 2024 nema 31., 32. og 38. gr. sem tóku gildi 30. des. 2023; komu til framkvæmda skv. fyrirmælum í 39. gr.).
 L. 109/2023 (tóku gildi 11. jan. 2024).
 L. 104/2024 (taka gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
+L. 127/2024 (tóku gildi 1. jan. 2025 nema 44. gr. sem tók gildi 27. nóv. 2024). L. 136/2024 (tóku gildi 6. des. 2024).
+L. 137/2024 (tóku gildi 6. des. 2024).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 [I. kafli. Markmið, skilgreiningar og gildissvið.]
 
@@ -288,7 +290,7 @@ Til tekna samkvæmt þessum kafla teljast tekjur skv. II. kafla laga um tekjuska
 3. Greiðslur úr viðbótarlífeyrissparnaði.
 4. Lífeyrir almannatrygginga frá ríkjum sem Ísland hefur gert samninga við, í samræmi við nánari ákvæði samninganna, sbr. 58., 59. og 64. gr.
 
-Við útreikning fulls ellilífeyris skal lífeyrisþegi hafa almennt frítekjumark sem nemur 300.000 kr. á ári. Þá skal lífeyrisþegi hafa sérstakt frítekjumark vegna atvinnutekna sem nemur 2.400.000 kr. á ári.
+Við útreikning fulls ellilífeyris skal lífeyrisþegi hafa almennt frítekjumark sem nemur [438.000 kr.] á ári. Þá skal lífeyrisþegi hafa sérstakt frítekjumark vegna atvinnutekna sem nemur 2.400.000 kr. á ári.
 
 Við útreikning hálfs ellilífeyris skal lífeyrisþegi hafa almennt frítekjumark sem nemur 3.900.000 kr. á ári. Þá skal lífeyrisþegi hafa sérstakt frítekjumark vegna atvinnutekna sem nemur 2.400.000 kr. á ári.
 
@@ -662,9 +664,9 @@ Ráðherra er heimilt að innleiða með reglugerð almannatryggingareglur Evró
 
 ## Ákvæði til bráðabirgða.
 
-[1. Þrátt fyrir ákvæði 1. málsl. 5. mgr. 30. gr. laganna skal örorkulífeyrisþegi á tímabilinu 1. janúar [2024] til og með 31. desember [2024] hafa 2.400.000 kr. frítekjumark vegna atvinnutekna við útreikning tekjutryggingar.
+[1. Þrátt fyrir ákvæði 1. málsl. 5. mgr. 30. gr. laganna skal örorkulífeyrisþegi á tímabilinu 1. janúar [2025 til og með 31. ágúst 2025] hafa 2.400.000 kr. frítekjumark vegna atvinnutekna við útreikning tekjutryggingar.
 2. Þrátt fyrir ákvæði 26., 27., 28., 29. og 30. gr. skulu greiðslur örorkulífeyris, örorkustyrks, aldurstengdrar örorkuuppbótar og tekjutryggingar ekki lækka á tímabilinu 1. janúar 2011 til og með 31. desember 2013 vegna almennra hækkana á örorkulífeyri úr lífeyrissjóðum.
-3. Við útreikning tekjutryggingar þeirra örorku- og endurhæfingarlífeyrisþega sem fá greiðslur úr skyldubundnum atvinnutengdum lífeyrissjóðum skal á tímabilinu 1. janúar [2024] til og með 31. desember [2024] gera samanburð á útreikningi tekjutryggingar annars vegar samkvæmt þeim reglum sem gilda á árinu [2024] og hins vegar þeim reglum sem voru í gildi á árinu 2013 auk [83,83%] hækkunar og að teknu tilliti til þess tekjumarks sem myndast hefur við framkvæmd 2. tölul. ákvæðis þessa. Beita skal þeirri reglu sem leiðir til hærri greiðslna.
+3. Við útreikning tekjutryggingar þeirra örorku- og endurhæfingarlífeyrisþega sem fá greiðslur úr skyldubundnum atvinnutengdum lífeyrissjóðum skal á tímabilinu 1. janúar [2025 til og með 31. ágúst 2025] gera samanburð á útreikningi tekjutryggingar annars vegar samkvæmt þeim reglum sem gilda [1. janúar 2025 til og með 31. ágúst 2025] og hins vegar þeim reglum sem voru í gildi á árinu 2013 auk [93,01%] hækkunar og að teknu tilliti til þess tekjumarks sem myndast hefur við framkvæmd 2. tölul. ákvæðis þessa. Beita skal þeirri reglu sem leiðir til hærri greiðslna.
 4. Þrátt fyrir ákvæði 1. mgr. 19. gr. gildir heimild til að fresta töku ellilífeyris til allt að 80 ára aldurs aðeins um þá sem fæddir eru árið 1952 eða síðar. Þeir sem fæddir eru árið 1951 eða fyrr hafa heimild til að fresta töku ellilífeyris til 72 ára aldurs samkvæmt þeim reglum sem voru í gildi fram að 1. janúar 2017.
 5. Við útreikning ellilífeyris skal Tryggingastofnun gera samanburð á útreikningi greiðslna til þeirra ellilífeyrisþega sem fá greiddan ellilífeyri 31. desember 2016. Skal stofnunin bera saman annars vegar ellilífeyri, tekjutryggingu, heimilisuppbót og sérstaka uppbót á lífeyri vegna framfærslu ellilífeyrisþega, samkvæmt þeim reglum sem voru í gildi á árinu 2016, uppreiknað samkvæmt raungildi hvers ár, og hins vegar ellilífeyri og heimilisuppbót samkvæmt þeim reglum sem gilda frá 1. janúar 2017. Leiði samanburðurinn til hærri bóta samkvæmt eldri ákvæðum laganna skal stofnunin greiða mismuninn með þeim hætti að séu heildartekjur ellilífeyrisþega, sbr. 8. tölul. 2. gr., sbr. einnig 22. gr., 100.000 kr. á mánuði eða lægri skal greiða mismuninn að fullu. Greiðslufjárhæðin skal lækka um 1% fyrir hverjar 1.000 kr. umfram það uns hún fellur niður þegar heildartekjur lífeyrisþega nema 200.000 kr. á mánuði.
 6. Þeir sem eiga rétt á greiðslu örorkulífeyris skv. 24., sbr. 26. gr., slysaörorkulífeyris skv. 12. gr. laga um slysatryggingar almannatrygginga, nr. 45/2015, eða endurhæfingarlífeyris skv. 7. gr. laga um félagslega aðstoð, nr. 99/2007, á árinu 2021 skulu fá eingreiðslu að fjárhæð 53.100 kr. Hafi lífeyrisþegi fengið greiddar bætur hluta úr ári skal eingreiðslan vera í hlutfalli við greiðsluréttindi hans á árinu. Eingreiðsla þessi, sem skal innt af hendi eigi síðar en 31. desember 2021, skal ekki teljast til tekna greiðsluþega og ekki leiða til skerðingar annarra greiðslna.
@@ -689,3 +691,15 @@ Skerðing örorkugreiðslna skv. 26. eða 27. gr. vegna eingreiðslu vegna slysa
 17.
 18.
 19. Ráðherra skal eigi síðar en 1. maí 2025 flytja Alþingi skýrslu um undirbúning innleiðingar samþætts sérfræðimats. Skýrslu ráðherra skal vísa til velferðarnefndar til umfjöllunar.]]
+[20. Þeir sem eiga rétt á fullri greiðslu ellilífeyris skv. 16. eða
+17. gr., sbr. 21. gr., og að teknu tilliti til almenns frítekjumarks
+skv. 1. málsl. 3. mgr. 22. gr. laganna á árinu 2024 skulu fá eingreiðslu að
+fjárhæð 70.364 kr. Hafi lífeyrisþegi fengið greiddan fullan lífeyri hluta úr
+ári skal eingreiðslan vera í hlutfalli við greiðsluréttindi hans á árinu. Við
+ákvörðun eingreiðslunnar skal það ekki hafa áhrif þótt lífeyrisþegi hafi ekki
+áunnið sér rétt til fulls lífeyris með búsetu hér á landi, sbr. 16. gr., og
+skal í þeim tilvikum litið svo á að um fullan lífeyri sé að ræða ef ekki kemur
+til lækkunar hans vegna tekna umfram hið almenna frítekjumark.
+
+Eingreiðsla þessi, sem skal innt af hendi eigi síðar en 31. desember 2024, skal ekki teljast til tekna greiðsluþega og ekki leiða til skerðingar annarra greiðslna. Um endurreikning eingreiðslu þessarar og meðferð of- og vangreiðslna fer skv. 3. og 4. mgr. 33. gr., sbr. 34. gr. laganna.]
+[21. Þeir sem eiga rétt á greiðslu örorkulífeyris skv. 24. gr., sbr. 26. gr., eða endurhæfingarlífeyris skv. 7. gr. laga um félagslega aðstoð, nr. 99/2007, á árinu 2024 skulu fá eingreiðslu að fjárhæð 70.364 kr. Hafi lífeyrisþegi fengið greiddar bætur hluta úr ári skal eingreiðslan vera í hlutfalli við greiðsluréttindi hans á árinu. Eingreiðsla þessi, sem skal innt af hendi eigi síðar en 31. desember 2024, skal ekki teljast til tekna greiðsluþega og ekki leiða til skerðingar annarra greiðslna.]
