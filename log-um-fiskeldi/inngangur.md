@@ -18,10 +18,11 @@ L. 101/2019 (tóku gildi 19. júlí 2019 nema 15. gr., b- og c-liður 17. gr. og
 L. 88/2020 (tóku gildi 22. júlí 2020 nema 14. gr. sem tók gildi 1. jan. 2021).
 L. 59/2021 (tóku gildi 15. júní 2021).
 L. 71/2021 (tóku gildi 29. júní 2021 nema 29. gr. sem tók gildi 1. júlí 2021).
-L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tók gildi 1. mars 2023 og 37. og 60. gr. sem tóku gildi 31. des. 2022; koma til framkvæmda skv. fyrirmælum í 68. gr., sbr. einnig brbákv. í s.l.).
+L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tók gildi 1. mars 2023 og 37. og 60. gr. sem tóku gildi 31. des. 2022; komu til framkvæmda skv. fyrirmælum í 68. gr., sbr. einnig brbákv. í s.l.).
 L. 28/2023 (tóku gildi 1. júlí 2023).
 L. 60/2023 (tóku gildi 7. júlí 2023).
+L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við matvælaráðherra eða matvælaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við atvinnuvegaráðherra eða atvinnuvegaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
