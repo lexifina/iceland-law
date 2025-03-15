@@ -2,6 +2,8 @@
 
 # Lög um fjarskiptasjóð, nr. 132/2005
 
+**Felld úr gildi í árslok 2024 skv. 9. gr., sbr.** (Lagasafn útgáfa 155, Íslensk lög 15. mars 2025)
+
 2005 nr. 132 20. desember
 
 Tóku gildi 30. desember 2005. Breytt með:
