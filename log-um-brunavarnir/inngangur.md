@@ -18,7 +18,8 @@ L. 114/2014 (tóku gildi 4. des. 2014 nema 2. mgr. 6. gr. sem tók gildi 1. jan.
 L. 65/2016 (tóku gildi 23. júní 2016; EES-samningurinn: tilskipun 2014/34/ESB).
 L. 137/2019 (tóku gildi 31. des. 2019).
 L. 113/2023 (tóku gildi 11. jan. 2024 nema b-liður 3. gr. sem tekur gildi 1. febr. 2025).
+L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Markmið, gildissvið og skilgreiningar.
