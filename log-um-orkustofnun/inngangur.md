@@ -2,6 +2,8 @@
 
 # Lög um Orkustofnun, nr. 87/2003
 
+**Felld úr gildi skv** (Lagasafn útgáfa 155, Íslensk lög 15. mars 2025)
+
 2003 nr. 87 26. mars
 
 Tóku gildi 10. apríl 2003 en komu til framkvæmda 1. júlí sama ár. Breytt með:
