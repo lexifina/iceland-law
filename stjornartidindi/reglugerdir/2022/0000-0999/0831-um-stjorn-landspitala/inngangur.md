@@ -2,4 +2,4 @@
 
 # Reglugerð um stjórn Landspítala
 
-Stjórnartíðindi B, nr. 831/2022. Texti í gildi frá 2022-07-16 (breytt með reglugerð nr. 858/2022).
+Stjórnartíðindi B, nr. 831/2022. Texti í gildi frá 2025-04-05 (breytt með reglugerð nr. 371/2025).
