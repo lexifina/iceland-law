@@ -70,7 +70,9 @@ L. 100/2023 (tóku gildi 1. jan. 2024 nema 31., 32. og 38. gr. sem tóku gildi 3
 L. 4/2024 (tóku gildi 15. febr. 2024).
 L. 42/2024 (tóku gildi 22. maí 2024).
 L. 75/2024 (tóku gildi 6. júlí 2024).
-L. 127/2024 (tóku gildi 1. jan. 2025 nema 44. gr. sem tók gildi 27. nóv. 2024).
+L. 127/2024 (tóku gildi 1. jan. 2025 nema 44. gr. sem tók gildi
+27. nóv. 2024).
+L. 17/2025 (tóku gildi 30. apríl 2025).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
