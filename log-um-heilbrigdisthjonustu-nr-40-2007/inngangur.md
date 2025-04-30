@@ -20,6 +20,7 @@ L. 44/2022 (tóku gildi 7. júlí 2022).
 L. 103/2023 (tóku gildi 1. sept. 2024 nema brbákv. sem tók gildi 1. jan. 2024).
 L. 48/2024 (tóku gildi 30. maí 2024).
 L. 104/2024 (taka gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
+L. 12/2025 (tóku gildi 2. apríl 2025).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
