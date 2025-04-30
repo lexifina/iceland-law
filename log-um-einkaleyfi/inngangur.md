@@ -26,7 +26,8 @@ L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 40/2018 (tóku gildi 1. júní 2018; um lagaskil sjá 13. gr.).
 L. 32/2019 (tóku gildi 1. júlí 2019).
 L. 57/2021 (tóku gildi 1. júlí 2021).
+L. 13/2025 (tóku gildi 2. apríl 2025; EES-samningurinn: XVII. viðauki reglugerð (ESB) 2019/933/EB).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við háskóla-, iðnaðar- og nýsköpunarráðherra eða háskóla-, iðnaðar- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar-, nýsköpunar- og háskólaráðherra eða menningar-, nýsköpunar- og háskólaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Almenn ákvæði.
