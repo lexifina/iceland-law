@@ -1,6 +1,6 @@
 # Lög um einkaleyfi, nr. 17/1991
 
-- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 153c: data/original/153c/1991017.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/153c/1991017.html>
-- Date: 2023-09-01 (Lagasafn útgáfa 153c, consolidated to 'Íslensk lög 1. september 2023' (1 September 2023): the edition's own currency date; the act itself took effect 1. janúar 1992, sjá þó 75. gr)
+- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 156a: data/original/156a/1991017.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/156a/1991017.html>
+- Date: 2025-04-30 (Lagasafn útgáfa 156a, consolidated to 'Íslensk lög 30. apríl 2025' (30 April 2025): the edition's own currency date; the act itself took effect 1. janúar 1992, sjá þó 75. gr)
 - Text layer: html
 - Units: 74
