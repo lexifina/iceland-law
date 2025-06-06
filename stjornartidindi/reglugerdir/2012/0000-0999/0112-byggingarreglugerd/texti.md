@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2024-01-10 (breytt með reglugerð nr. 1677/2023).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2025-06-06 (breytt með reglugerð nr. 608/2025).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -1773,7 +1773,7 @@ Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þe
 
 6.2.4. gr. Bílastæði hreyfihamlaðra.
 
-Bílastæði hreyfihamlaðra skulu vera sérstaklega merkt á yfirborði og einnig með lóðréttu skilti. Þar sem því verður við komið skal stæðum fyrir hreyfihamlaða komið fyrir á svæðum sem eru upphækkuð í gangstéttarhæð og tengd gangstéttum.
+Bílastæði hreyfihamlaðra skulu vera sérstaklega merkt á yfirborði og einnig með lóðréttu skilti. Þau skulu vera sem næst aðalinngangi bygginga, ekki fjær en 25 m. Þar sem því verður við komið skal stæðum fyrir hreyfihamlaða komið fyrir á svæðum sem eru upphækkuð í gangstéttarhæð og tengd gangstéttum.
 
 Hindrunarlaus leið skal vera frá bílastæðum hreyfihamlaðra að aðalinngangi byggingar.
 
