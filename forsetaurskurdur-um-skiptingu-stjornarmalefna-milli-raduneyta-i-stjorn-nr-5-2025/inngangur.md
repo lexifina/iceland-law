@@ -4,6 +4,7 @@
 
 2025 nr. 5 14. mars
 
-Tók gildi 15. mars 2025.
+Tók gildi 15. mars 2025. Breytt með:
+Forsetaúrskurði nr. 46/2025 (tók gildi 18. júlí 2025).
 
 Samkvæmt tillögu forsætisráðherra og með skírskotun til 15. gr. stjórnarskrárinnar og laga um Stjórnarráð Íslands ber stjórnarmálefni undir ráðuneyti í Stjórnarráði Íslands sem hér segir:
