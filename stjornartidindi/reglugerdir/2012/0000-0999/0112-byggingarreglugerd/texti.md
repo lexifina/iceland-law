@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2025-06-06 (breytt með reglugerð nr. 608/2025).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2025-09-01 (breytt með reglugerð nr. 383/2024).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -140,7 +140,7 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Leyfisveitandi: Það stjórnvald, þ.e. byggingarfulltrúi viðkomandi sveitarfélags eða Húsnæðis- og mannvirkjastofnun, sem gefur eða á að gefa út byggingarheimild og byggingarleyfi skv. reglugerð þessari.
 
-- Lífsferilsgreining: Aðferð við að meta heildarumhverfisáhrif mannvirkis yfir allan vistferil þess, þ.e. allt frá vinnslu allra hráefna í það til endanlegrar förgunar.
+- Lífsferilsgreining: Aðferð við að meta umhverfisáhrif mannvirkis yfir allan vistferil þess, frá vinnslu hráefna til reksturs og að endingu til endanlegrar förgunar. Kolefnislosun mannvirkis er reiknuð á grundvelli lífsferilsgreiningar og mæld sem kg CO2-íg/m²/ári.
 
 - Ljósmengun: Þau áhrif á umhverfið sem verða af mikilli og óhóflegri lýsingu í næturmyrkri.
 
@@ -498,6 +498,8 @@ Vegna útgáfu byggingarleyfis ber, til viðbótar gögnum skv. 2. mgr., að leg
 - Yfirlit hönnunarstjóra um innra eftirlit við framkvæmd hönnunar.
 
 - Yfirlit hönnunarstjóra um ábyrgðarsvið einstakra hönnuða og áritun hans til staðfestingar á því að um tæmandi yfirlit sé að ræða.
+
+- Staðfestingu Húsnæðis- og mannvirkjastofnunar á að lífsferilsgreining hafi verið gerð fyrir mannvirkið, ef framkvæmdin fellur undir umfangsflokka 2 eða 3 skv. b- og c-lið 1. mgr. 1.3.2. gr.
 
 2.4.2. gr. Samþykkt byggingaráforma.
 
@@ -1020,6 +1022,8 @@ Við lokaúttekt ber byggingarstjóra að tryggja að samþykktir uppdrættir s�
 - Handbók hússins sem leyfisveitandi varðveitir, sbr. 16. hluta þessarar reglugerðar.
 
 - Uppfært yfirlit um innra eftirlit byggingarstjóra.
+
+- Staðfestingu Húsnæðis- og mannvirkjastofnunar á að lífsferilsgreining fyrir mannvirkið hafi verið uppfærð, ef framkvæmdin fellur undir umfangsflokka 2 eða 3 skv. b- og c-lið 1. mgr. 1.3.2. gr.
 
 3.9.3. gr. Niðurstaða lokaúttektar.
 
@@ -5557,15 +5561,17 @@ Við hönnun og undirbúning vegna byggingar mannvirkis skal metið hvort líkur
 
 Sé ástæða til að ætla að mengun finnist í jarðvegi þar sem byggja á mannvirki ber eiganda lóðar að sjá til þess að mengaður jarðvegur sé meðhöndlaður í samræmi við ákvæði laga um meðhöndlun úrgangs og reglugerða settum samkvæmt þeim og að gripið sé til nauðsynlegra ráðstafana til að hindra frekari útbreiðslu mengunarinnar og til að tryggja öryggi þeirra sem koma til með að nýta mannvirkið og umhverfi þess.
 
-15.2. KAFLI Efnisval og úrgangur.
+15.2. KAFLI Lífsferilsgreining, efnisval og úrgangur.
 
 15.2.1. gr. Almennt.
 
-Mannvirki skulu þannig hönnuð og byggð að tryggð sé fullnægjandi ending þeirra sjálfra og einstakra hluta þeirra. Mælst er til að gerð sé lífsferilsgreining vegna nýrra mannvirkja, viðbygginga, endurgerðar mannvirkja og meiriháttar viðhalds þeirra.
+Mannvirki skulu þannig hönnuð og byggð að tryggð sé fullnægjandi ending þeirra og einstakra hluta þeirra.
 
 Til mannvirkjagerðar skal eftir því sem aðstæður leyfa velja endurunnið og endurnýtanlegt byggingarefni.
 
-Úrgangi vegna mannvirkjagerðar skal haldið í lágmarki s.s. afgöngum, ónýttu byggingarefni eða byggingarhlutum.
+Úrgangi og umframefni vegna mannvirkjagerðar skal haldið í lágmarki.
+
+Gera skal lífsferilsgreiningar vegna nýrra byggingarleyfisskyldra mannvirkja sem falla undir umfangsflokka 2 og 3 skv. b- og c-lið 1. mgr. 1.3.2. gr. og skila með rafrænum hætti til Húsnæðis- og mannvirkjastofnunar. Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar til að samræma aðferðafræði við gerð lífsferilsgreininga samkvæmt þessu ákvæði, sbr. einnig 15.2.5. gr. Í leiðbeiningunum skal skilgreina m.a. áhrifaflokka og kerfismörk lífsferilsgreininga, þ.m.t. fasa, byggingarhluta og líftíma greininga.
 
 15.2.2. gr. Áætlun um meðhöndlun.
 
@@ -5616,6 +5622,12 @@ Flytja skal allan úrgang vegna framkvæmda við mannvirki til viðurkenndrar m�
 Eigi síðar en 1. janúar 2015 skal minnst 60% af byggingar- og niðurrifsúrgangi, sbr. 15.2.2. gr., flokkaður með þeim hætti að hann sé hæfur til endurnýtingar áður en honum er skilað á viðurkennda móttökustöð. Frá 1. janúar 2020 skal þetta hlutfall nema minnst 70%.
 
 Gerður skal listi yfir byggingar- og niðurrifsúrgang sem verður til vegna byggingarleyfisskyldra framkvæmda. Efnistegundir og magn þeirra skal skráð.
+
+15.2.5. gr. Forsendur lífsferilsgreininga.
+
+Niðurstaða lífsferilsgreiningar skal vísa í rekjanleg gögn þar sem fram kemur hvaðan þau eru fengin. Húsnæðis- og mannvirkjastofnun getur óskað skýringa eiganda ef þetta skilyrði er ekki uppfyllt og hafnað móttöku lífsferilsgreiningar ef skýringar eru ófullnægjandi.
+
+Umhverfisyfirlýsingar á byggingarvörum og byggingarefnum sem notaðar eru skulu vera viðeigandi og í gildi.
 
 16. HLUTI REKSTUR, VIÐHALD OG NOTKUN – HANDBÆKUR
 
