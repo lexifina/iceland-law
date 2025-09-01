@@ -41,7 +41,10 @@ L. 46/2022 (tóku gildi 7. júlí 2022).
 L. 67/2022 (tóku gildi 13. júlí 2022).
 L. 28/2023 (tóku gildi 1. júlí 2023).
 L. 78/2024 (tóku gildi 9. júlí 2024).
-L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
+L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi
+1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
+L. 14/2025 (tóku gildi 1. júlí 2025; EES-samningurinn:
+II. viðauki tilskipun 2019/904).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
