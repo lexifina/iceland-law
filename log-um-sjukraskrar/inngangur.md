@@ -11,6 +11,7 @@ L. 77/2014 (tóku gildi 12. júní 2014).
 L. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
 L. 96/2024 (tóku gildi 11. júlí 2024).
 L. 97/2024 (tóku gildi 1. sept. 2024).
+L. 34/2025 (tóku gildi 27. júní 2025).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
