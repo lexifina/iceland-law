@@ -1,6 +1,6 @@
 # Inngangur
 
-# [Lög um þjónustu- og þekkingarmiðstöð fyrir blinda, sjónskerta og einstaklinga með samþætta sjón- og heyrnarskerðingu], nr. 160/2008
+# [Lög um Sjónstöðina], nr. 160/2008
 
 2008 nr. 160 23. desember
 
@@ -14,7 +14,8 @@ L. 87/2021 (tóku gildi 1. jan. 2022).
 L. 88/2021 (tóku gildi 1. jan. 2022).
 L. 106/2021 (tóku gildi 14. júlí 2021).
 L. 78/2022 (tóku gildi 14. júlí 2022).
+L. 31/2025 (tóku gildi 21. júní 2025).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Hlutverk, markmið, skipulag, stjórn og orðskýringar.
