@@ -107,7 +107,7 @@ L. 45/2023 (tóku gildi 1. jan. 2024 nema 8. gr. og b-liður 9. gr. sem tóku gi
 L. 54/2023 (tóku gildi 29. júní 2023).
 L. 100/2023 (tóku gildi 1. jan. 2024 nema 31., 32. og 38. gr. sem tóku gildi 30. des. 2023; komu til framkvæmda skv. fyrirmælum í 39. gr.).
 L. 109/2023 (tóku gildi 11. jan. 2024).
-L. 104/2024 (taka gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
+L. 104/2024 (tóku gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
 L. 127/2024 (tóku gildi 1. jan. 2025 nema 44. gr. sem tók gildi 27. nóv. 2024). L. 136/2024 (tóku gildi 6. des. 2024).
 L. 137/2024 (tóku gildi 6. des. 2024).
 
@@ -138,13 +138,14 @@ Með bótum og greiðslum skv. 1. mgr., ásamt þjónustu og aðstoð sem kveði
 11. Fjármagnstekjur: Tekjur skv. C-lið 7. gr. laga um tekjuskatt.
 [12. Móðir: Kona sem elur barn.]
 [13. Viðbótarlífeyrissparnaður: Sparnaður sem takmarkast við 4% framlag rétthafa af iðgjaldsstofni og 2% mótframlag launagreiðanda af iðgjaldsstofni.
-14. Viðbótartryggingavernd: Sú tryggingavernd sem er umfram þá lágmarkstryggingavernd sem lífeyrissjóður skilgreinir og greitt er fyrir með greiðslu iðgjalds samkvæmt sérstökum samningi við þá aðila sem tilgreindir eru í 1.–3. tölul. 3. mgr. 8. gr. laga um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða, nr. 129/1997.]]
+14. [Þjónustuaðili: Tilgreindir fagaðilar sem starfa á grundvelli laga við að veita þjónustu í tengslum við endurhæfingu og mynda kerfisbundna heild á landsvísu eða einn fagaðili sem veitir þjónustu á landsvísu.]]
+[15. Samþætt sérfræðimat: Staðlað mat á getu einstaklinga til virkni á vinnumarkaði þar sem færni, fötlun og heilsa viðkomandi er metin heildrænt.]]
 
 [3. gr. Gildissvið.
 
-Lög þessi gilda um lífeyristryggingar almannatrygginga, ráðstöfunarfé … og fyrirframgreiðslu meðlaga og annarra framfærsluframlaga.
+Lög þessi gilda um lífeyristryggingar almannatrygginga, [sjúkra- og endurhæfingargreiðslur], ráðstöfunarfé … og fyrirframgreiðslu meðlaga og annarra framfærsluframlaga.
 
-[Lífeyristryggingar taka til ellilífeyris, örorkulífeyris, örorkustyrks, barnalífeyris, aldursviðbótar og tekjutryggingar.]]
+[Lífeyristryggingar taka til ellilífeyris, örorkulífeyris, hlutaörorkulífeyris, aldursviðbótar og barnalífeyris.]]
 
 [4. gr. Tryggðir samkvæmt lögunum.
 
@@ -302,78 +303,91 @@ Tryggingastofnun er heimilt, að ósk lífeyrisþega, að dreifa eigin tekjum l�
 
 Ráðherra er heimilt að setja reglugerð um nánari framkvæmd þessa kafla, m.a. um réttindaávinnslu og búsetutíma, sveigjanlega töku lífeyris, breytingar á hlutfalli vegna frestaðrar eða flýttrar töku lífeyris, tekjugrunn, útreikning og framkvæmd greiðslna.]
 
-[IV. kafli. Greiðslur vegna örorku.]
+[IV. kafli. Örorkulífeyrir og sjúkra- og endurhæfingargreiðslur.]
 
-[24. gr. Skilyrði og ávinnsla örorkulífeyris.
+[24. gr. Örorkulífeyrir.
 
-Rétt til örorkulífeyris öðlast þeir sem metnir eru til a.m.k. 75% örorku, sbr. 25. gr., eru 18 ára eða eldri en hafa ekki náð ellilífeyrisaldri eins og hann er ákveðinn skv. 1. mgr. 16. gr., og eru tryggðir hér á landi, sbr. I. kafla. Umsækjendur um örorkulífeyri skulu enn fremur uppfylla a.m.k. eitt eftirfarandi skilyrða:
+Réttur til örorkulífeyris er bundinn því skilyrði að geta umsækjanda til virkni á vinnumarkaði samkvæmt samþættu sérfræðimati sé metin 25% eða minni til langframa vegna langvarandi eða alvarlegs heilsubrests eða fötlunar.
 
-a. hafa verið tryggðir hér á landi samfellt a.m.k. þrjú síðustu árin áður en örorka þeirra var metin a.m.k. 75%,
-b. hafa verið tryggðir hér á landi við 18 ára aldur og metnir til a.m.k. 75% örorku frá 18 ára aldri,
-c. hafa verið tryggðir hér á landi í samfellt síðustu tólf mánuði áður en örorka þeirra var metin a.m.k. 75% og áður annaðhvort verið tryggðir hér á landi í a.m.k. 20 ár eftir 16 ára aldur eða að lágmarki fimm ár eftir 16 ára aldur enda hafi þá búseta erlendis eftir 16 ára aldur ekki staðið lengur en í fimm ár.
+Umsækjendur um örorkulífeyri skulu vera 18 ára eða eldri en ekki hafa náð ellilífeyrisaldri eins og hann er ákveðinn skv. 1. mgr. 16. gr. og vera tryggðir hér á landi, sbr. I. kafla. Umsækjendur um örorkulífeyri skulu enn fremur uppfylla a.m.k. eitt eftirfarandi skilyrða:
+
+a. hafa verið tryggðir hér á landi samfellt a.m.k. þrjú síðustu árin áður en niðurstaða samþætts sérfræðimats skv. 1. mgr. lá fyrir,
+b. hafa verið tryggðir hér á landi við 18 ára aldur og niðurstaða samþætts sérfræðimats skv. 1. mgr. hefur legið fyrir frá 18 ára aldri,
+c. hafa verið tryggðir hér á landi samfellt síðustu 12 mánuði áður en niðurstaða samþætts sérfræðimats skv. 1. mgr. lá fyrir og hafa áður annaðhvort verið tryggðir hér á landi í a.m.k. 20 ár eftir 16 ára aldur eða að lágmarki fimm ár eftir 16 ára aldur enda hafi þá búseta erlendis eftir 16 ára aldur ekki staðið lengur en í fimm ár.
 
 Full réttindi ávinnast nemi tryggingatímabil a.m.k. 40 almanaksárum frá 16 ára aldri til ellilífeyrisaldurs.
 
-Sé ekki um full réttindi að ræða reiknast örorkulífeyrir í hlutfalli við áunnin tryggingatímabil umsækjanda frá 16 ára aldri fram til þess tíma að 75% örorkumat liggur fyrir í fyrsta sinn. Við tryggingatímabilið skal bæta tímabilinu sem reiknast frá þeim tíma sem 75% örorkumat liggur fyrir í fyrsta sinn og fram til ellilífeyrisaldurs, sbr. þó 4. mgr. 56. gr.
+Sé ekki um full réttindi að ræða reiknast örorkulífeyrir í hlutfalli við áunnin tryggingatímabil umsækjanda frá 16 ára aldri fram til þess tíma að niðurstaða samþætts sérfræðimats skv. 1. mgr. liggur fyrir. Við tryggingatímabilið skal bæta tímabilinu sem reiknast frá þeim tíma sem samþætt sérfræðimat liggur fyrir og fram til ellilífeyrisaldurs, sbr. þó 4. mgr. 56. gr.
 
-Tekið skal tillit til tryggingar-, starfs- eða búsetutímabila sem lokið er samkvæmt löggjöf annars samningsríkis, að því marki sem nauðsynlegt er og í samræmi við nánari ákvæði gagnkvæms milliríkjasamnings, sbr. 59. gr., enda hafi umsækjandi verið tryggður samkvæmt lögunum í a.m.k. eitt ár.]
+Tekið skal tillit til trygginga-, starfs- eða búsetutímabila sem lokið er samkvæmt löggjöf annars samningsríkis, að því marki sem nauðsynlegt er og í samræmi við nánari ákvæði gagnkvæms milliríkjasamnings, sbr. 59. gr., enda hafi umsækjandi verið tryggður samkvæmt lögum þessum í a.m.k. eitt ár.
 
-[25. gr. Örorkumat.
+Fullur örorkulífeyrir skal vera 4.560.000 kr. á ári. Fjárhæð örorkulífeyris skal lækka um 45% af eigin tekjum lífeyrisþega umfram frítekjumörk skv. 30. gr. uns greiðslur falla niður. Uppfylli lífeyrisþegi jafnframt skilyrði fyrir greiðslu aldursviðbótar skv. 29. gr. og/eða heimilisuppbótar samkvæmt lögum um félagslega aðstoð skal samanlögð fjárhæð greiðslna lækka um 45% af tekjum lífeyrisþega umfram frítekjumörk skv. 30. gr.
 
-Greiðslur örorkulífeyris eru bundnar því skilyrði að umsækjendur hafi verið metnir til a.m.k. 75% örorku til langframa vegna afleiðinga læknisfræðilega viðurkenndra sjúkdóma eða fötlunar.
-
-Tryggingastofnun metur örorku þeirra sem sækja um örorkulífeyri samkvæmt sérstökum örorkustaðli. Heimilt er að setja það skilyrði að umsækjandi gangist undir sérhæft mat á möguleikum til endurhæfingar og viðeigandi endurhæfingu áður en til örorkumats kemur, sbr. 7. gr. laga um félagslega aðstoð, nr. 99/2007.
-
-Tryggingastofnun er heimilt að semja um kostnað vegna mats á möguleikum til endurhæfingar.
+Fjárhæð örorkulífeyris skv. 6. mgr. reiknast samkvæmt réttindahlutfalli eins og það er ákvarðað skv. 3. og 4. mgr.
 
 Tryggingastofnun gefur út örorkuskírteini til þeirra sem uppfylla skilyrði 1. mgr. og eru jafnframt sjúkratryggðir samkvæmt lögum um sjúkratryggingar.]
 
-[26. gr. Fjárhæð örorkulífeyris.
+[25. gr. Hlutaörorkulífeyrir.
 
-Fullur örorkulífeyrir skal vera 698.664 kr. á ári. Fjárhæð örorkulífeyris skal lækka um 9% af eigin tekjum lífeyrisþega, sbr. 30. gr., uns greiðslur falla niður.
+Réttur til hlutaörorkulífeyris er bundinn því skilyrði að geta umsækjanda til virkni á vinnumarkaði samkvæmt samþættu sérfræðimati sé metin 26–50% vegna langvarandi eða alvarlegs heilsubrests eða fötlunar.
 
-Fjárhæð örorkulífeyris skv. 1. mgr. reiknast samkvæmt réttindahlutfalli eins og það er ákvarðað skv. 24. gr.]
+Umsækjendur um hlutaörorkulífeyri skulu vera 18 ára eða eldri en ekki hafa náð ellilífeyrisaldri eins og hann er ákveðinn skv. 1. mgr. 16. gr. og vera tryggðir hér á landi, sbr. I. kafla. Umsækjendur um hlutaörorkulífeyri skulu enn fremur uppfylla a.m.k. eitt eftirfarandi skilyrða:
 
-[27. gr. Örorkustyrkur.
+a. hafa verið tryggðir hér á landi samfellt a.m.k. þrjú síðustu árin áður en niðurstaða samþætts sérfræðimats skv. 1. mgr. lá fyrir,
+b. hafa verið tryggðir hér á landi við 18 ára aldur og niðurstaða samþætts sérfræðimats skv. 1. mgr. hefur legið fyrir frá 18 ára aldri,
+c. hafa verið tryggðir hér á landi samfellt síðustu 12 mánuði áður en niðurstaða samþætts sérfræðimats skv. 1. mgr. lá fyrir og hafa áður annaðhvort verið tryggðir hér á landi í a.m.k. 20 ár eftir 16 ára aldur eða að lágmarki fimm ár eftir 16 ára aldur enda hafi þá búseta erlendis eftir 16 ára aldur ekki staðið lengur en í fimm ár.
 
-Veita skal einstaklingi á aldrinum 18–62 ára örorkustyrk að upphæð 516.492 kr. á ári ef örorka hans er metin a.m.k. 50% og hann uppfyllir skilyrði 24. gr. um tryggingavernd. Slíkan styrk skal enn fremur veita þeim sem uppfyllir skilyrði 1. málsl. þessarar málsgreinar og stundar fullt starf ef örorkan hefur í för með sér verulegan aukakostnað.
+Full réttindi ávinnast nemi tryggingatímabil a.m.k. 40 almanaksárum frá 16 ára aldri til ellilífeyrisaldurs.
 
-Greiða skal einstaklingi sem náð hefur 62 ára aldri og uppfyllir skilyrði 24. gr. um tryggingavernd og er metinn til a.m.k. 50% örorku örorkustyrk sem skal svara til fulls örorkulífeyris skv. 26. gr.
+Sé ekki um full réttindi að ræða reiknast hlutaörorkulífeyrir í hlutfalli við áunnin tryggingatímabil umsækjanda frá 16 ára aldri fram til þess tíma að niðurstaða samþætts sérfræðimats skv. 1. mgr. liggur fyrir í fyrsta sinn. Við tryggingatímabilið skal bæta tímabilinu sem reiknast frá þeim tíma sem samþætt sérfræðimat liggur fyrir í fyrsta sinn og fram til ellilífeyrisaldurs, sbr. þó 4. mgr. 56. gr.
 
-Fjárhæð örorkustyrks skal lækka vegna tekna samkvæmt sömu reglum og örorkulífeyrir skv. 26. gr. og um tekjur og framkvæmd tekjuútreiknings fer skv. 30. gr.
+Tekið skal tillit til trygginga-, starfs- eða búsetutímabila sem lokið er samkvæmt löggjöf annars samningsríkis, að því marki sem nauðsynlegt er og í samræmi við nánari ákvæði gagnkvæms milliríkjasamnings, sbr. 59. gr., enda hafi umsækjandi verið tryggður samkvæmt lögum þessum í a.m.k. eitt ár.
 
-Greiða skal viðbót við örorkustyrk til þeirra sem hafa börn innan 18 ára á framfæri sínu. Viðbótin skal nema 75% af barnalífeyri, sbr. 40. gr., fyrir hvert barn á framfæri.]
+Fullur hlutaörorkulífeyrir skal vera 3.739.200 kr. á ári. Fjárhæð hlutaörorkulífeyris skal lækka um 45% af eigin tekjum lífeyrisþega umfram frítekjumörk skv. 30. gr. uns greiðslur falla niður. Uppfylli lífeyrisþegi jafnframt skilyrði fyrir greiðslu aldursviðbótar skv. 29. gr. og/eða heimilisuppbótar samkvæmt lögum um félagslega aðstoð skal samanlögð fjárhæð greiðslna lækka um 45% af tekjum lífeyrisþega umfram frítekjumörk skv. 30. gr.
 
-[28. gr. Tekjutrygging.
+Fjárhæð hlutaörorkulífeyris skv. 6. mgr. reiknast samkvæmt réttindahlutfalli eins og það er ákvarðað skv. 3. og 4. mgr.
 
-Þeir sem fá greiddan örorkulífeyri samkvæmt lögum þessum eða endurhæfingarlífeyri samkvæmt lögum um félagslega aðstoð skulu til viðbótar fá greidda tekjutryggingu að uppfylltum öðrum skilyrðum laganna. Um ákvörðun réttindahlutfalls tekjutryggingar örorku- og endurhæfingarlífeyrisþega fer skv. 24. gr.
+Hafi hlutaörorkulífeyrisþegi ekki fengið starf við hæfi með aðstoð Vinnumálastofnunar að lokinni 24 mánaða atvinnuleit frá þeim tíma sem greiðslur hlutaörorkulífeyris hófust getur hann óskað eftir samþættu sérfræðimati að nýju.
 
-Tekjutrygging skv. 1. mgr. skal nema 2.237.328 kr. á ári. Fjárhæð tekjutryggingar skal lækka um 38,35% af eigin tekjum greiðsluþega, sbr. 30. gr., uns greiðslur falla niður.
+Tryggingastofnun gefur út örorkuskírteini til þeirra sem uppfylla skilyrði 1. mgr. og eru jafnframt sjúkratryggðir samkvæmt lögum um sjúkratryggingar.]
 
-Samanlögð lækkun örorku- eða endurhæfingarlífeyris og tekjutryggingar skal aldrei fara umfram 38,35% af tekjum greiðsluþega. Komi samtímis til lækkunar þessara greiðslna skal lífeyrir fyrst lækkaður og samsvarandi dregið úr lækkun tekjutryggingar. Ákvæði þessarar málsgreinar um lækkun gilda ekki um heimilisuppbót skv. 8. gr. laga um félagslega aðstoð, nr. 99/2007.
+[26. gr. Samþætt sérfræðimat.
 
-Sinni einstaklingur ekki lagaskyldu um greiðslu iðgjalda til lífeyrissjóðs samkvæmt lögum um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða er heimilt að áætla honum tekjur sem koma til frádráttar greiðslu tekjutryggingar.]
+Tryggingastofnun ber ábyrgð á gerð samþætts sérfræðimats sem er forsenda fyrir greiðslu örorkulífeyris skv. 24. gr. og hlutaörorkulífeyris skv. 25. gr. Þó er Tryggingastofnun heimilt að víkja frá skilyrði um samþætt sérfræðimat ef slíkt mat er bersýnilega óþarft að mati stofnunarinnar. Í niðurstöðum matsins skal koma fram hver geta viðkomandi einstaklings til virkni á vinnumarkaði er.
+
+Áður en til samþætts sérfræðimats kemur skal endurhæfing eða viðurkennd meðferð sem hefur það að markmiði að stuðla að aukinni færni til atvinnuþátttöku að fullu eða að hluta vera fullreynd. Þó er Tryggingastofnun heimilt að víkja frá því skilyrði ef það er bersýnilega óþarft að mati stofnunarinnar.
+
+Við framkvæmd samþætts sérfræðimats skal Tryggingastofnun byggja á fyrirliggjandi gögnum um færni umsækjanda til atvinnuþátttöku og árangur endurhæfingar eftir því sem við á. Matið skal m.a. byggjast á þáttum sem lúta að færni, aðstæðum (umhverfis- og einstaklingsbundnum þáttum) og heilsu í víðum skilningi. Þá skal stofnunin afla annarra nauðsynlegra gagna og upplýsinga, í samræmi við V. kafla, eftir því sem við á og óska eftir umsögnum sérfræðinga ef þörf er á.]
+
+[27. gr. Sjúkra- og endurhæfingargreiðslur.
+
+Heimilt er að greiða sjúkra- og endurhæfingargreiðslur þegar einstaklingur, sem býr við langvarandi eða alvarlegan heilsubrest, eða fötlun, sem talinn er geta haft áhrif til frambúðar á getu hans til virkni á vinnumarkaði, fær viðurkennda meðferð eða tekur virkan þátt í endurhæfingu með það að markmiði að stuðla að aukinni færni til atvinnuþátttöku að fullu eða að hluta. Forsenda fyrir greiðslum er að heilsubrestur einstaklings sé afleiðing af sjúkdómi, slysi eða áfalli og skal við það miðað að heilsubrestur eða fötlun valdi því að hlutaðeigandi einstaklingur geti hvorki stundað vinnu né nám. Heimilt er þó að líta á þátttöku á vinnumarkaði eða nám sem lið í endurhæfingu eða viðurkenndri meðferð að því tilskildu að atvinnuþátttakan eða námið þjóni markmiði viðurkenndrar meðferðar eða endurhæfingar samkvæmt fyrirliggjandi endurhæfingaráætlun.
+
+Skilyrði greiðslna er að fyrir liggi endurhæfingaráætlun eða staðfesting á viðurkenndri meðferð sem styður við markmið skv. 1. mgr. frá þeim þjónustuaðila sem veitir einstaklingi þjónustu eða sem veitir þjónustu í umboði þjónustuaðilans. Sá þjónustuaðili sem veitir einstaklingi þjónustu skal tryggja að áætlunin taki mið af þörfum einstaklings hverju sinni í tengslum við endurhæfingu hans. Endurhæfingaráætlun getur verið heilbrigðistengd, starfstengd eða samsett af hvoru tveggja.
+
+Þrátt fyrir skilyrði 1. mgr. um þátttöku einstaklings í viðurkenndri meðferð eða endurhæfingu er heimilt að greiða sjúkra- og endurhæfingargreiðslur þegar viðkomandi bíður eftir því að fá meðferð eða að endurhæfing hefjist. Sama á við komi heilsubrestur viðkomandi í veg fyrir að fyrirhuguð meðferð eða endurhæfing geti hafist. Skilyrði er að fyrir liggi staðfesting frá þeim þjónustuaðila sem veitir einstaklingi þjónustu um að viðkomandi verði talinn fær um að hefja eða komist að í viðurkennda meðferð eða endurhæfingu innan nánar tiltekins tíma. Skal Tryggingastofnun reglubundið og ekki sjaldnar en á sex mánaða fresti fara yfir stöðu máls viðkomandi og eftir atvikum óska frekari upplýsinga.
+
+Umsækjandi um sjúkra- og endurhæfingargreiðslur skal vera 18 ára eða eldri en ekki hafa náð ellilífeyrisaldri eins og hann er ákveðinn skv. 1. mgr. 16. gr., vera tryggður hér á landi, sbr. I. kafla, og hafa verið tryggður hér á landi a.m.k. 12 síðustu mánuðina áður en til greiðslna getur komið, nema annað leiði af milliríkjasamningum. Heimilt er að taka tillit til trygginga-, starfs- eða búsetutímabila sem lokið er samkvæmt löggjöf annars samningsríkis, að því marki sem nauðsynlegt er til að fullnægja 12 mánaða skilyrði 1. málsl. og í samræmi við nánari ákvæði gagnkvæms milliríkjasamnings, sbr. 59. gr. Enn fremur er það skilyrði að viðkomandi eigi ekki rétt eða hafi fullnýtt rétt sinn til launa í forföllum vegna veikinda samkvæmt kjarasamningum eða ráðningarsamningi og greiðslna úr sjúkrasjóðum stéttarfélaga.
+
+Heimilt er að greiða sjúkra- og endurhæfingargreiðslur í allt að 60 mánuði en þó að hámarki í 12 mánuði í senn. Heimilt er að framlengja greiðslutímabilið um allt að 24 mánuði ef um er að ræða einstakling í mjög viðkvæmri stöðu sem vegna fjölþætts vanda er talinn þarfnast frekari viðurkenndrar meðferðar eða endurhæfingar. Þá er auk þess heimilt að greiða sjúkra- og endurhæfingargreiðslur í allt að þrjá mánuði eftir að endurhæfingu lýkur, að því tilskildu að greiðsluþegi sé skráður í atvinnuleit hjá Vinnumálastofnun eða öðrum þjónustuaðila og samþætt sérfræðimat liggi ekki fyrir sem sýni getu til virkni á vinnumarkaði 50% eða minni.
+
+Greiðslur vegna endurtekins heilsubrests vegna sama sjúkdóms, slyss eða áfalls sem talinn er geta haft áhrif á getu einstaklings til virkni á vinnumarkaði, sbr. 1. mgr., teljast til sama greiðslutímabils. Þegar svo stendur á getur nýtt greiðslutímabil fyrst hafist ef a.m.k. þrjú ár eru liðin frá síðustu greiðslu, enda séu önnur skilyrði laga þessara uppfyllt. Ef um er að ræða langvarandi eða alvarlegan heilsubrest sem er afleiðing af öðrum sjúkdómi, slysi eða áfalli og er talinn geta haft áhrif á getu einstaklings til virkni á vinnumarkaði, sbr. 1. mgr., getur nýtt greiðslutímabil þegar hafist, enda séu önnur skilyrði laga þessara uppfyllt.
+
+Fullar sjúkra- og endurhæfingargreiðslur skulu vera 4.560.000 kr. á ári. Fjárhæð sjúkra- og endurhæfingargreiðslna skal lækka um 45% af eigin tekjum greiðsluþega umfram frítekjumörk skv. 30. gr. uns greiðslur falla niður. Uppfylli greiðsluþegi jafnframt skilyrði fyrir greiðslu heimilisuppbótar samkvæmt lögum um félagslega aðstoð skal samanlögð fjárhæð greiðslna lækka um 45% af tekjum greiðsluþega umfram frítekjumörk skv. 30. gr.]
+
+[28. gr. Þjónustugátt.
+
+Tryggingastofnun skal starfrækja þjónustugátt þjónustuaðila í þeim tilgangi að tryggja nauðsynlega yfirsýn yfir viðurkenndar meðferðir og endurhæfingarþjónustu sem einstaklingar fá á hverjum tíma og til að stuðla að samfellu í þjónustu og greiðslum hjá þeim sem þurfa þjónustu fleiri en eins þjónustuaðila.
+
+Tryggingastofnun skal halda skrá um lýsigögn yfir upplýsingar sem fara um þjónustugáttina og tilgreindir þjónustuaðilar geta nýtt til þess að sækja frumgögn. Stofnuninni ber að tryggja að lýsigögnin sem fara um gáttina séu varðveitt á öruggan hátt þannig að þau glatist ekki og séu eingöngu aðgengileg þeim sem þurfa á þeim að halda til þess að geta uppfyllt skyldur sínar samkvæmt lögum þessum og ákvæðum annarra laga sem þjónustuaðilar starfa eftir auk samninga þeirra á milli um samstarf á sviði endurhæfingar, sbr. 55. gr. a.]
 
 [29. gr. Aldursviðbót.
 
-Aldursviðbót greiðist þeim sem fá greiddan örorkulífeyri samkvæmt þessum kafla. Aldursviðbót greiðist einnig þeim sem fá greiddan endurhæfingarlífeyri samkvæmt lögum um félagslega aðstoð. Mánaðarleg fjárhæð aldursviðbótar skal vera hlutfall af fullum örorkulífeyri skv. 26. gr. og miðast við þann aldur þegar einstaklingur var í fyrsta sinn metinn 75% öryrki skv. 1. og 2. mgr. 25. gr. eða uppfyllti skilyrði 7. gr. laga um félagslega aðstoð, sbr. eftirfarandi:
-18 til og með 24 ára100%
-25 ára95%
-26 ára90%
-27 ára85%
-28 og 29 ára75%
-30 og 31 árs65%
-32 og 33 ára55%
-34 og 35 ára45%
-36 og 37 ára35%
-38 og 39 ára25%
-40 til og með 45 ára15%
-46 til og með 50 ára10%
-51 til og með 55 ára7,5%
-56 til og með 60 ára5%
-61 til og með 66 ára2,5%
+Aldursviðbót greiðist þeim sem fá greiddan örorkulífeyri skv. 24. gr. eða hlutaörorkulífeyri skv. 25. gr.
 
-Um útreikning á fjárhæð aldursviðbótar vegna tekna fer skv. 26. og 30. gr. og um ákvörðun réttindahlutfalls fer skv. 24. gr.]
+Full fjárhæð aldursviðbótar skal vera 360.000 kr. á ári. Full fjárhæð greiðist þeim sem voru 18–24 ára þegar annaðhvort skilyrði fyrir sjúkra- og endurhæfingargreiðslum voru fyrst uppfyllt eða þegar niðurstaða samþætts sérfræðimats lá fyrst fyrir um að geta umsækjanda til virkni á vinnumarkaði væri metin 50% eða minni. Fjárhæð aldursviðbótar lækkar um 5% fyrir hvert ár eftir það og greiðist aldursviðbót ekki hafi umsækjandi fyrst uppfyllt framangreind skilyrði við 44 ára aldur eða síðar.
+
+Um útreikning á fjárhæð aldursviðbótar vegna tekna og réttindahlutfalls fer skv. 24., 25. og 30. gr.]
 
 [30. gr. Tekjugrunnur.
 
@@ -381,28 +395,26 @@ Til tekna samkvæmt þessum kafla teljast tekjur skv. II. kafla laga um tekjuska
 
 Þrátt fyrir ákvæði 1. mgr. skulu eftirfarandi tekjur ekki teljast til tekna:
 
-1. Greiðslur samkvæmt lögum þessum og lögum um félagslega aðstoð.
+1. Greiðslur samkvæmt lögum þessum, lögum um félagslega aðstoð og virknistyrkur samkvæmt lögum um vinnumarkaðsaðgerðir.
 2. Fjárhagsaðstoð sveitarfélaga.
-3. Greiðslur úr skyldubundnum atvinnutengdum lífeyrissjóðum þegar um er að ræða örorkulífeyri.
-4. Greiðslur úr viðbótarlífeyrissparnaði og viðbótartryggingavernd samkvæmt lögum um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða þegar um er að ræða örorkulífeyri.
-5. Greiðslur úr viðbótarlífeyrissparnaði þegar um er að ræða tekjutryggingu.
-6. Lífeyrir almannatrygginga frá ríkjum sem Ísland hefur gert samninga við, í samræmi við nánari ákvæði samninganna, sbr. 58., 59. og 64. gr.
+3. Greiðslur úr viðbótarlífeyrissparnaði.
+4. Lífeyrir almannatrygginga frá ríkjum sem Ísland hefur gert samninga við, í samræmi við nánari ákvæði samninganna, sbr. 58., 59. og 64. gr.
 
-Fjármagnstekjur, sbr. 11. tölul. 2. gr., upp að 98.640 kr. á ári skulu ekki teljast til tekna við útreikning á greiðslum samkvæmt þessum kafla.
+Við útreikning örorkulífeyris skv. 24. gr. skal greiðsluþegi hafa almennt frítekjumark sem nemur 1.200.000 kr. á ári.
 
-Við útreikning örorkulífeyris skal greiðsluþegi hafa almennt frítekjumark sem nemur 2.575.220 kr. á ári.
+Við útreikning hlutaörorkulífeyris skv. 25. gr. skal greiðsluþegi hafa almennt frítekjumark sem nemur 1.200.000 kr. á ári. Þá skal greiðsluþegi hafa sérstakt frítekjumark vegna atvinnutekna sem nemur 3.000.000 kr. á ári.
 
-Við útreikning tekjutryggingar skal greiðsluþegi hafa sérstakt frítekjumark vegna atvinnutekna sem nemur 300.000 kr. á ári. Þá skal greiðsluþegi hafa sérstakt frítekjumark vegna greiðslna úr skyldubundnum atvinnutengdum lífeyrissjóðum sem nemur 328.800 kr. á ári.
+Við útreikning sjúkra- og endurhæfingargreiðslna skv. 27. gr. skal greiðsluþegi hafa almennt frítekjumark sem nemur 480.000 kr. á ári. Þá skal sjúkra- og endurhæfingargreiðsluþegi hafa sérstakt frítekjumark vegna atvinnutekna sem nemur 1.920.000 kr. á ári.
 
 Tekjur maka greiðsluþega hafa ekki áhrif á útreikning greiðslna. Þó skulu fjármagnstekjur skiptast til helminga milli hjóna við útreikning greiðslna. Skiptir ekki máli hvort hjónanna er eigandi þeirra eigna sem mynda tekjurnar eða hvort um séreign eða hjúskapareign er að ræða.
 
-Við útreikning örorkulífeyris og tekjutryggingar er ráðherra heimilt að hækka tekjugrunn þeirra lífeyrisþega sem fengið hafa eingreiðslu skaðabóta vegna örorku að frádregnum áætluðum örorkulífeyri og tekjutryggingu til framtíðar frá Tryggingastofnun.
+Við útreikning örorkulífeyris er ráðherra heimilt að hækka tekjugrunn þeirra lífeyrisþega sem fengið hafa eingreiðslu skaðabóta vegna örorku að frádregnum áætluðum örorkulífeyri til framtíðar frá Tryggingastofnun.
 
-Tryggingastofnun er heimilt, að ósk lífeyrisþega, að dreifa eigin tekjum lífeyrisþegans sem stafa af fjármagnstekjum sem leystar hafa verið út í einu lagi á allt að 10 ár. Ekki er heimilt að dreifa slíkum tekjum oftar en einu sinni á hverju tíu ára tímabili.]
+Tryggingastofnun er heimilt, að ósk lífeyrisþega, að dreifa eigin tekjum lífeyrisþegans sem stafa af fjármagnstekjum sem leystar hafa verið út í einu lagi á allt að 10 ár. Ekki er heimilt að dreifa slíkum tekjum oftar en einu sinni á hverju 10 ára tímabili.]
 
 [31. gr. Reglugerðarheimild.
 
-Heimilt er að setja reglugerð um nánari framkvæmd þessa kafla, m.a. um örorkumat, tekjugrunn, útreikning og ákvörðun greiðslna.]
+Ráðherra er heimilt að setja reglugerð um nánari framkvæmd þessa kafla, m.a. um framkvæmd og helstu efnisþætti sem samþætt sérfræðimat skal byggjast á, þá efnisþætti sem skulu koma fram í niðurstöðum þess og hvernig þær skulu settar fram, hvaða þjónustuaðilar geta borið ábyrgð á gerð endurhæfingaráætlana og staðfest viðurkenndar meðferðir, helstu viðmið um mat á þátttöku á vinnumarkaði og ástundun náms samhliða sjúkra- og endurhæfingargreiðslum, um þjónustugátt, þ.m.t. um aðgang að henni og hvaða gögn og upplýsingar skuli heimilt að skrá, hvernig meðferð þeirra skuli háttað og hvenær þeim beri að eyða, hlutverk aðila og skiptingu ábyrgðar, réttindaávinnslu og búsetutíma, tekjugrunn, útreikning og framkvæmd greiðslna.]
 
 [IV. kafli A. Greiðslur, endurmat réttinda og uppgjör greiðslna.]
 
@@ -458,23 +470,23 @@ Sameiginlegt lögheimili eða sambúð eftir öðrum ótvíræðum gögnum lengu
 
 [38. gr. Dvöl á sjúkrahúsi eða stofnun.
 
-Dvelji lífeyrisþegi lengur en í mánuð samfellt á sjúkrahúsi sem er á föstum fjárlögum falla greiðslur til hans niður ef dvölin hefur varað lengur en sex mánuði undanfarna tólf mánuði. Ef ljóst er frá upphafi að um varanlega dvöl á hjúkrunarheimili eða í hjúkrunarrými öldrunarstofnunar er að ræða falla greiðslur niður frá fyrsta degi næsta mánaðar eftir upphaf dvalar. Heimilt er þó að víkja frá tímamörkum þessarar málsgreinar ef sérstaklega stendur á og skal við mat á framlengingu á greiðslum höfð hliðsjón af tekjum greiðsluþega.
+Dvelji [einstaklingur sem fær greiðslur skv. III. eða IV. kafla] lengur en í mánuð samfellt á sjúkrahúsi sem er á föstum fjárlögum falla greiðslur til hans niður ef dvölin hefur varað lengur en sex mánuði undanfarna tólf mánuði. Ef ljóst er frá upphafi að um varanlega dvöl á hjúkrunarheimili eða í hjúkrunarrými öldrunarstofnunar er að ræða falla greiðslur niður frá fyrsta degi næsta mánaðar eftir upphaf dvalar. Heimilt er þó að víkja frá tímamörkum þessarar málsgreinar ef sérstaklega stendur á og skal við mat á framlengingu á greiðslum höfð hliðsjón af tekjum greiðsluþega.
 
 Sjúkrahús og stofnanir skv. 1. mgr. skulu senda Tryggingastofnun mánaðarlega upplýsingar um dvöl.
 
-Þegar greiðslur falla niður skv. 1. mgr. er heimilt að greiða lífeyrisþega sem dvelst á sjúkrahúsi eða stofnun fyrir aldraða hér á landi ráðstöfunarfé allt að 1.108.872 kr. á ári. Við útreikning á fjárhæð ráðstöfunarfjár skulu tekjur lækka ráðstöfunarfé um 65% uns greiðslur falla niður. Um meðferð tekna samkvæmt þessu ákvæði fer skv. 22. gr.
+Þegar greiðslur falla niður skv. 1. mgr. er heimilt að greiða [einstaklingi] sem dvelst á sjúkrahúsi eða stofnun fyrir aldraða hér á landi ráðstöfunarfé allt að 1.108.872 kr. á ári. Við útreikning á fjárhæð ráðstöfunarfjár skulu tekjur lækka ráðstöfunarfé um 65% uns greiðslur falla niður. Um meðferð tekna samkvæmt þessu ákvæði fer skv. 22. gr.
 
-Dveljist lífeyrisþegi utan stofnunar nokkra daga í senn en útskrifast samt ekki er heimilt að greiða honum dagpeninga sem nema 4.488 kr. á dag þann tíma.]
+Dveljist [greiðsluþegi] utan stofnunar nokkra daga í senn en útskrifast samt ekki er heimilt að greiða honum dagpeninga sem nema 4.488 kr. á dag þann tíma.]
 
 [39. gr. Fangelsisvist.
 
-Afpláni lífeyrisþegi refsingu í fangelsi eða komi sér viljandi undan því að afplána refsingu skulu allar greiðslur til hans falla niður, sbr. 32. gr. Sæti lífeyrisþegi gæsluvarðhaldi eða sé hann á annan hátt úrskurðaður til dvalar á stofnun skulu allar greiðslur til hans falla niður eftir fjögurra mánaða samfellt gæsluvarðhald eða dvöl. Þegar greiðslur hafa verið felldar niður er heimilt að greiða ráðstöfunarfé í samræmi við 3. mgr. 38. gr. Verði lífeyrisþegi ekki dæmdur til fangelsisvistar í kjölfar gæsluvarðhalds skulu greiðslur til hans greiddar fyrir það tímabil þegar gæsluvarðhaldsvist stóð yfir.
+Afpláni [einstaklingur sem fær greiðslur skv. III. eða IV. kafla] refsingu í fangelsi eða komi sér viljandi undan því að afplána refsingu skulu allar greiðslur til hans falla niður, sbr. 32. gr. Sæti [greiðsluþegi] gæsluvarðhaldi eða sé hann á annan hátt úrskurðaður til dvalar á stofnun skulu allar greiðslur til hans falla niður eftir fjögurra mánaða samfellt gæsluvarðhald eða dvöl. Þegar greiðslur hafa verið felldar niður er heimilt að greiða ráðstöfunarfé í samræmi við 3. mgr. 38. gr. Verði [greiðsluþegi] ekki dæmdur til fangelsisvistar í kjölfar gæsluvarðhalds skulu greiðslur til hans greiddar fyrir það tímabil þegar gæsluvarðhaldsvist stóð yfir.
 
 Tryggingastofnun getur þó ákveðið að greiðslurnar, eða hluti af þeim, renni til maka hans og barna eða einhvers þriðja aðila sem sér um að greiðslurnar komi þeim að sem mestu gagni.]
 
 [40. gr. Barnalífeyrir.
 
-Barnalífeyrir er greiddur með börnum yngri en 18 ára, ef annað hvort foreldra er látið eða er örorkulífeyrisþegi, hafi annað hvort foreldra þess eða barnið sjálft búið hér á landi a.m.k. þrjú síðustu árin áður en umsókn er lögð fram. Séu báðir foreldrar látnir eða örorkulífeyrisþegar skal greiddur tvöfaldur barnalífeyrir. Ákvæði laga þessara um lækkun bóta vegna tekna hafa ekki áhrif á rétt til greiðslu barnalífeyris.
+Barnalífeyrir er greiddur með börnum yngri en 18 ára, ef annað hvort foreldra er látið eða [fær greiðslur skv. IV. kafla], hafi annað hvort foreldra þess eða barnið sjálft búið hér á landi a.m.k. þrjú síðustu árin áður en umsókn er lögð fram. Séu báðir foreldrar látnir eða [fá greiðslur skv. IV. kafla] skal greiddur tvöfaldur barnalífeyrir. Ákvæði laga þessara um lækkun bóta vegna tekna hafa ekki áhrif á rétt til greiðslu barnalífeyris.
 
 Sömu réttarstöðu hafa stjúpbörn og kjörbörn þegar eins stendur á. Þó skal ekki greiddur barnalífeyrir vegna fráfalls eða örorku stjúpforeldris ef barnið á framfærsluskylt foreldri á lífi.
 
@@ -570,9 +582,9 @@ Ef ekki reynist unnt að taka ákvörðun um bótarétt, fjárhæð og greiðslu
 
 [[51. gr.] Upplýsingaskylda annarra aðila.
 
-Skattyfirvöld, Vinnumálastofnun, Þjóðskrá Íslands, [sýslumaður], Fangelsismálastofnun, Útlendingastofnun, ríkislögreglustjóri, Samgöngustofa, lífeyrissjóðir, sjúkrastofnanir, dvalar- og hjúkrunarheimili, sveitarfélög, Lánasjóður íslenskra námsmanna, viðurkenndar menntastofnanir innan hins almenna menntakerfis og skólar á háskólastigi skulu láta Tryggingastofnun í té upplýsingar með rafrænum hætti eða á annan hátt að því marki sem slíkar upplýsingar eru nauðsynlegar til að unnt sé að framfylgja lögum þessum.
+Skattyfirvöld, Vinnumálastofnun, Þjóðskrá Íslands, [sýslumenn], Fangelsismálastofnun, Útlendingastofnun, ríkislögreglustjóri, Samgöngustofa, lífeyrissjóðir, sjúkrastofnanir, dvalar- og hjúkrunarheimili, sveitarfélög, [þjónustuaðili sem ber ábyrgð á viðurkenndri meðferð eða endurhæfingaráætlun, sjúkratryggingastofnunin, Húsnæðis- og mannvirkjastofnun, Menntasjóður námsmanna], viðurkenndar menntastofnanir innan hins almenna menntakerfis og skólar á háskólastigi skulu láta Tryggingastofnun í té upplýsingar með [stafrænum] hætti eða á annan hátt að því marki sem slíkar upplýsingar eru nauðsynlegar til að unnt sé að framfylgja lögum þessum.
 
-Þá skulu Tryggingastofnun og sjúkratryggingastofnunin á sama hátt skiptast á upplýsingum um mat á örorku og öðrum upplýsingum að því marki sem þær eru nauðsynlegar við framkvæmd laganna.]
+[Þá skulu Tryggingastofnun og þjónustuaðilar skiptast á upplýsingum að því marki sem þær eru nauðsynlegar við framkvæmd laga þessara.]]
 
 [[52. gr.] Upplýsingaskylda án endurgjalds.
 
@@ -594,7 +606,7 @@ Komi í ljós að rangar, villandi eða ófullnægjandi upplýsingar hafi vísvi
 
 [[54. gr.] Þagnarskylda og meðferð persónuupplýsinga.
 
-[Á starfsfólki Tryggingastofnunar og umboðsskrifstofa hennar, svo og starfsfólki sjúkratryggingastofnunarinnar, hvílir þagnarskylda skv. X. kafla stjórnsýslulaga.]
+[Á starfsfólki Tryggingastofnunar og umboðsskrifstofa hennar … hvílir þagnarskylda skv. X. kafla stjórnsýslulaga.]
 
 Þagnarskyldan gildir einnig um stjórn Tryggingastofnunar og þá sem sinna verkefnum fyrir stofnunina en eru ekki starfsmenn hennar.
 
@@ -606,13 +618,19 @@ Upplýsingar sem aflað er vegna eftirlits á grundvelli ákvæða þessa kafla 
 
 [55. gr. Umsóknir.
 
-Sækja skal um allar greiðslur samkvæmt lögum þessum. Þó þurfa þeir sem fá greiddan örorkulífeyri ekki að sækja sérstaklega um ellilífeyri skv. 16. gr. þegar þeir ná ellilífeyrisaldri.
+Sækja skal um allar greiðslur samkvæmt lögum þessum [nema það sé bersýnilega ónauðsynlegt að mati Tryggingastofnunar]. Þó þurfa þeir sem fá [greiðslur skv. IV. kafla] ekki að sækja sérstaklega um ellilífeyri skv. 16. gr. þegar þeir ná ellilífeyrisaldri.
 
 Umsóknir skulu vera á eyðublöðum Tryggingastofnunar eða sendar með rafrænum hætti sem stofnunin telur fullnægjandi. Við afgreiðslu umsóknar skal þess gætt að öll nauðsynleg gögn og upplýsingar liggi fyrir, sbr. 46. gr., svo unnt sé að taka ákvörðun um rétt til greiðslna og fjárhæð þeirra. Sérstaklega skal þess gætt að umsækjandi, sem áunnið hefur sér rétt hjá skyldubundnum atvinnutengdum lífeyrissjóðum, hafi lagt fram umsókn um áunnin réttindi hjá viðkomandi lífeyrissjóðum og er Tryggingastofnun heimilt að fresta ákvörðun og greiðslu þar til upplýsingar um það liggja fyrir, sbr. 49. gr.
 
 Við meðferð máls og afgreiðslu umsóknar er Tryggingastofnun heimilt að afla upplýsinga frá þeim aðilum sem tilgreindir eru í 51. gr. sem og skv. 4. mgr. 53. gr. sem nauðsynlegar eru til að unnt sé að taka ákvörðun um rétt til greiðslna og fjárhæð þeirra. Sama á við um nauðsynlegar upplýsingar hjá stofnunum erlendis þegar það á við.
 
 Tryggingastofnun getur aflað upplýsinga skv. 3. mgr. rafrænt eða á annan hátt. Tryggja skal að upplýsingaöflun og úrvinnsla gangi ekki lengra en þörf krefur til að unnt sé að framkvæma lögin.]
+
+[55. gr. a. Samstarf við þjónustuaðila.
+
+Tryggingastofnun skal eiga samstarf við þjónustuaðila sem veita þjónustu í tengslum við endurhæfingu í því skyni að stuðla að samfellu í greiðslum hjá þeim einstaklingum sem þurfa þjónustu fleiri en eins aðila. Stofnunin skal eiga aðild að samningi sem tilgreindir þjónustuaðilar skulu gera um samstarf sín á milli, þar á meðal um starfsemi samhæfingarteyma, svo sem hvenær málum skuli vísað til slíkra teyma, og hvernig ábyrgð á máli færist á milli einstakra þjónustuaðila.
+
+Til að Tryggingastofnun sé unnt að gegna skyldum sínum skv. 1. mgr. skal stofnunin, þegar það á við, gera nauðsynlegar upplýsingar aðgengilegar öðrum þjónustuaðilum í gegnum sameiginlega þjónustugátt aðilanna og stofnunarinnar, sbr. 28. gr., þ.m.t. þær sem viðkvæmar geta talist, svo sem heilsufarsupplýsingar, og upplýsingar um félagslegar aðstæður þess einstaklings sem í hlut á hverju sinni. Tryggingastofnun ber að upplýsa hlutaðeigandi einstaklinga um fyrirhugaða vinnslu persónuupplýsinga í samræmi við 2. mgr. 17. gr. laga um persónuvernd og vinnslu persónuupplýsinga, nr. 90/2018.]
 
 [56. gr. Samspil greiðslna.
 
@@ -652,7 +670,7 @@ Tryggingastofnun skal ár hvert haga áætlanagerð sinni vegna útgjalda lífey
 
 [62. gr. Árleg breyting fjárhæða.
 
-Greiðslur almannatrygginga, svo og greiðslur skv. 42. gr. og fjárhæð skv. 28. gr., skulu breytast árlega í samræmi við fjárlög hverju sinni. Ákvörðun þeirra skal taka mið af launaþróun, þó þannig að þær hækki aldrei minna en verðlag samkvæmt vísitölu neysluverðs.]
+Greiðslur almannatrygginga, svo og greiðslur skv. 42. gr. og [frítekjumörk skv. 22. og 30. gr.], skulu breytast árlega í samræmi við fjárlög hverju sinni. Ákvörðun þeirra skal taka mið af launaþróun, þó þannig að þær hækki aldrei minna en verðlag samkvæmt vísitölu neysluverðs.]
 
 [63. gr. Reglugerðarheimild.
 
@@ -684,12 +702,14 @@ Skerðing örorkugreiðslna skv. 26. eða 27. gr. vegna eingreiðslu vegna slysa
 10. Þrátt fyrir ákvæði 1. og 2. mgr. 22. gr. og 1. og 2. mgr. 30. gr. skal séreign, sem myndast hefur af iðgjaldsstofni til lífeyrissjóðs skv. 1. mgr. 2. gr. laga um skyldutryggingu lífeyrisréttinda og starfsemi lífeyrissjóða hjá einstaklingi sem hefur hafið töku lífeyris samkvæmt lögum þessum fyrir 1. janúar 2023, ekki koma til lækkunar við ákvörðun um ellilífeyri, tekjutryggingu og ráðstöfunarfé.
 [11. Þrátt fyrir ákvæði 62. gr. skulu bætur samkvæmt lögum þessum, sbr. einnig 1. mgr. 14. gr. laga um félagslega aðstoð, nr. 99/2007, hækka um 2,5% frá 1. júlí 2023.]
 [12. Þeir sem eiga rétt á greiðslu örorkulífeyris skv. 24. gr., sbr. 26. gr., eða endurhæfingarlífeyris skv. 7. gr. laga um félagslega aðstoð, nr. 99/2007, á árinu 2023 skulu fá eingreiðslu að fjárhæð 66.381 kr. Hafi lífeyrisþegi fengið greiddar bætur hluta úr ári skal eingreiðslan vera í hlutfalli við greiðsluréttindi hans á árinu. Eingreiðsla þessi, sem skal innt af hendi eigi síðar en 31. desember 2023, skal ekki teljast til tekna greiðsluþega og ekki leiða til skerðingar annarra greiðslna.]
-[13.
-14.
-15.
-16.
-17.
-18.
+[13. Þeir sem uppfylla skilyrði fyrir greiðslu örorkulífeyris 31. ágúst 2025 skulu fá greiðslur samkvæmt ákvæðum laga þessara sem gilda frá 1. september 2025 en í samræmi við örorkumat sem var í gildi 31. ágúst 2025 óháð gildistíma þess. Örorkulífeyrisþegum er heimilt en ekki skylt að óska eftir mati á getu til virkni á vinnumarkaði samkvæmt samþættu sérfræðimati frá og með 1. september 2025 og fellur eldra mat úr gildi þegar hið nýja mat liggur fyrir og ákvarðast greiðslur þá á grundvelli þess. Óski örorkulífeyrisþegi ekki eftir samþættu sérfræðimati skv. 2. málsl. skal örorkumat sem í gildi var 31. ágúst 2025 gilda ótímabundið.
+14. Þeir sem uppfylla skilyrði fyrir greiðslu örorkustyrks 31. ágúst 2025 skulu fá greiðslur samkvæmt ákvæðum laga þessara sem voru í gildi 31. ágúst 2025 en í samræmi við örorkumat það sem þá var í gildi óháð gildistíma þess. Greiðsluþegum er heimilt en ekki skylt að óska eftir mati á getu til virkni á vinnumarkaði samkvæmt samþættu sérfræðimati frá og með 1. september 2025 og fellur eldra mat úr gildi þegar hið nýja mat liggur fyrir og ákvarðast greiðslur þá á grundvelli þess frá þeim tíma. Óski greiðsluþegi ekki eftir samþættu sérfræðimati skv. 2. málsl. skal örorkumat sem í gildi var 31. ágúst 2025 gilda ótímabundið.
+15. Þeir sem uppfylla skilyrði fyrir greiðslu endurhæfingarlífeyris samkvæmt lögum um félagslega aðstoð 31. ágúst 2025 skulu fá sjúkra- og endurhæfingargreiðslur samkvæmt lögum þessum frá 1. september 2025 í samræmi við þá endurhæfingaráætlun sem var í gildi 31. ágúst 2025.
+16. Við útreikning örorkulífeyris frá og með 1. september 2025 skal Tryggingastofnun gera samanburð á greiðslum til þeirra örorkulífeyrisþega sem fá greiddan örorkulífeyri ásamt sérstakri uppbót á lífeyri samkvæmt þágildandi 2. mgr. 9. gr. laga um félagslega aðstoð vegna framfærslu 31. ágúst 2025 við greiðslur eins og þær verða frá 1. september 2025. Skal stofnunin bera saman annars vegar fjárhæð sem nemur hámarksfjárhæð sérstakrar uppbótar á lífeyri vegna framfærslu samkvæmt þágildandi 2. mgr. 9. gr. laga um félagslega aðstoð, auk 50% af greiðslurétti aldursviðbótar og 5% tekjutryggingar viðkomandi örorkulífeyrisþega samkvæmt þágildandi ákvæðum laga þessara, hvorutveggja margfaldað með réttindahlutfalli hans, í samræmi við reglur sem voru í gildi 31. ágúst 2025, að frádregnum 65% þeirra tekna sem örorkulífeyrisþegi aflar sér á tímabili útreiknings, og hins vegar samanlagða fjárhæð örorkulífeyris, heimilisuppbótar og aldursviðbótar samkvæmt þeim reglum sem gilda frá 1. september 2025. Ef örorkulífeyrisþegi fær ekki greidda heimilisuppbót í samræmi við 8. gr. laga um félagslega aðstoð samkvæmt þeim reglum sem gilda frá 1. september 2025 skal við samanburð nota lægri hámarksfjárhæð samkvæmt þágildandi 2. mgr. 9. gr. laga um félagslega aðstoð samkvæmt þeim reglum sem voru í gildi 31. ágúst 2025. Ef örorkulífeyrisþegi fær greidda heimilisuppbót skal nota hærri hámarksfjárhæð þess ákvæðis. Leiði samanburðurinn í ljós að fjárhæð samkvæmt eldri ákvæðum er hærri en fjárhæð greiðslna örorkulífeyrisþega frá 1. september 2025 og að uppfylltu skilyrði 2. mgr. 1. gr. laga um félagslega aðstoð skal stofnunin greiða örorkulífeyrisþega mismuninn.
+17. Ákvæði 16. tölul. gildir eftir því sem við á um þá sem fá greiddan endurhæfingarlífeyri ásamt sérstakri uppbót á lífeyri vegna framfærslu samkvæmt þágildandi 2. mgr. 9. gr. laga um félagslega aðstoð 31. ágúst 2025 en þó einungis út gildistíma endurhæfingartímabils sem samþykkt var fyrir 1. september 2025.
+18. Lög þessi skulu endurskoðuð fyrir 1. september 2030. Við þá endurskoðun verði horft til reynslunnar af breyttu fyrirkomulagi þjónustu og greiðslna, m.a. tölulegra upplýsinga, viðhorfa notenda og framvindu mála innan stjórnsýslunnar.
+
+Ráðherra skal fyrir 1. september 2025 skipa starfshóp þriggja til fimm sérfræðinga, og skal einn tilnefndur sameiginlega af hagsmunasamtökum fatlaðs fólks, sem greini áhrifin og meti hvort markmiðin með þeim kerfisbreytingum sem lög þessi fela í sér hafi náð fram að ganga. Starfshópurinn skal skila skýrslu til ráðherra eigi síðar en 31. desember 2029 þar sem fjallað verði m.a. um innleiðingu laganna, áhrif þeirra á einstaka hópa, þróun útgjalda einkum vegna nýrra greiðsluflokka og árangur af samþættu sérfræðimati og samstarfi þjónustuaðila. Starfshópurinn getur á starfstíma sínum lagt fram tillögur til úrbóta ef svo ber undir.
 19. Ráðherra skal eigi síðar en 1. maí 2025 flytja Alþingi skýrslu um undirbúning innleiðingar samþætts sérfræðimats. Skýrslu ráðherra skal vísa til velferðarnefndar til umfjöllunar.]]
 [20. Þeir sem eiga rétt á fullri greiðslu ellilífeyris skv. 16. eða
 17. gr., sbr. 21. gr., og að teknu tilliti til almenns frítekjumarks
