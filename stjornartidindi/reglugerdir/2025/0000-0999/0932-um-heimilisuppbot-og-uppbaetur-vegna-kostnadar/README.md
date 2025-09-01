@@ -1,6 +1,6 @@
-# Reglugerð um heimilisuppbót og uppbætur vegna kostnaðar, nr. 932/2025
+# REGLUGERÐ um heimilisuppbót og uppbætur vegna kostnaðar.
 
-- Source: Félags- og húsnæðismálaráðuneyti, <https://island.is/reglugerdir/nr/0932-2025/d/2026-01-01>
-- Date: 2026-01-01 (date of the change in the Reglugerðasafn timeline for nr. 932/2025 (amend by reglugerð nr. 1486/2025: Reglugerð um breytingu á reglugerð nr. 932/2025, um heimilisuppbót og uppbætur vegna kostnaðar.) (1 January))
-- Text layer: html
-- Units: 9
+Stjórnartíðindi, B deild, nr. 932/2025, útgefið 2025-08-29. Í gildi frá 2025-09-01.
+
+Heimild: https://island.is/stjornartidindi/nr/ff0a4c83-10fd-46ad-bc93-e74322fdad75
+PDF: https://adverts.stjornartidindi.is/B_nr_932_2025.pdf
