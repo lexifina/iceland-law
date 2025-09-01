@@ -225,7 +225,7 @@ L. 36/2024 (tóku gildi 7. maí 2024; komu til framkvæmda skv. fyrirmælum í 2
 L. 66/2024 (tóku gildi 1. júlí 2024).
 L. 74/2024 (tóku gildi 6. júlí 2024).
 L. 90/2024 (tóku gildi 1. jan. 2025).
-L. 104/2024 (taka gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
+L. 104/2024 (tóku gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
 L. 106/2024 (tóku gildi 1. sept. 2024; um lagaskil sjá 20. gr.).
 L. 127/2024 (tóku gildi 1. jan. 2025 nema 44. gr. sem tók gildi 27. nóv. 2024).
 L. 140/2024 (tóku gildi 1. jan. 2025 nema 51. gr. sem tók gildi 6. des. 2024).
