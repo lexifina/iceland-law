@@ -11,6 +11,7 @@ L. 111/2021 (tóku gildi 1. sept. 2021; komu til framkvæmda skv. fyrirmælum í
 L. 66/2023 (tóku gildi 1. jan. 2024; um lagaskil sjá 6. gr. og brbákv.).
 L. 54/2024 (tóku gildi 1. júlí 2024; um lagaskil sjá 11. gr. og brbákv.).
 L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
+L. 29/2025 (tóku gildi 7. júní 2025).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
