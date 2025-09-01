@@ -69,12 +69,9 @@ L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tók gildi 1. ma
 L. 18/2023 (tóku gildi 12. apríl 2023).
 L. 100/2023 (tóku gildi 1. jan. 2024 nema 31., 32. og 38. gr. sem tóku gildi 30. des. 2023; komu til framkvæmda skv. fyrirmælum í 39. gr.).
 L. 127/2024 (tóku gildi 1. jan. 2025 nema 44. gr. sem tók gildi 27. nóv. 2024).
+L. 40/2025 (tóku gildi 1. júlí 2025; birt í Stjtíð. 3. júlí 2025; um lagaskil sjá 4. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að
-málefnasvið sé tilgreint sérstaklega er átt við félags- og
-húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti
-sem fer með lög þessi. Ef getið er um ráðherra í ákvæðum sem varða
-hjúkrunarheimili, hjúkrunarrými og sérhæfða dagdvöl er þó átt við heilbrigðisráðherra. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Ef getið er um ráðherra í ákvæðum sem varða hjúkrunarheimili, hjúkrunarrými og sérhæfða dagdvöl er þó átt við heilbrigðisráðherra. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Markmið og skilgreiningar.
 
