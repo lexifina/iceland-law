@@ -14,7 +14,8 @@ L. 38/2018 (tóku gildi 1. okt. 2018).
 L. 48/2019 (tóku gildi 26. júní 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 13/2023 (tóku gildi 1. apríl 2023).
+L. 104/2024 (tóku gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Gildissvið og markmið.
