@@ -10,9 +10,10 @@ L. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki regluger
 L. 69/2019 (tóku gildi 5. júlí 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 131/2020 (tóku gildi 17. des. 2020; EES-samningurinn: XVII. viðauki tilskipun 2016/943).
-L. 88/2024 (taka gildi 1. jan. 2025 nema brbákv. I og III sem tóku gildi 11. júlí 2024).
+L. 88/2024 (tóku gildi 1. maí 2025 nema brbákv. I og III sem tóku gildi 11. júlí 2024; i–l-liður 1. tölul. 12. gr.
+og brbákv. II tóku gildi 1. jan. 2025, sbr. l. 138/2024).
 L. 108/2024 (tóku gildi 13. júlí 2024).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar- og viðskiptaráðherra eða menningar- og viðskiptaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar-, nýsköpunar- og háskólaráðherra eða menningar-, nýsköpunar- og háskólaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Almenn ákvæði.
