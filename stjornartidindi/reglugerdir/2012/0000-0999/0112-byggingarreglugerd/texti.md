@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2025-09-01 (breytt með reglugerð nr. 383/2024).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2025-09-02 (breytt með reglugerð nr. 936/2025).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -1022,8 +1022,6 @@ Við lokaúttekt ber byggingarstjóra að tryggja að samþykktir uppdrættir s�
 - Handbók hússins sem leyfisveitandi varðveitir, sbr. 16. hluta þessarar reglugerðar.
 
 - Uppfært yfirlit um innra eftirlit byggingarstjóra.
-
-- Staðfestingu Húsnæðis- og mannvirkjastofnunar á að lífsferilsgreining fyrir mannvirkið hafi verið uppfærð, ef framkvæmdin fellur undir umfangsflokka 2 eða 3 skv. b- og c-lið 1. mgr. 1.3.2. gr.
 
 3.9.3. gr. Niðurstaða lokaúttektar.
 
