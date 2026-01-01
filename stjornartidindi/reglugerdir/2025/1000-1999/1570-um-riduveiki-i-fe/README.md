@@ -1,6 +1,6 @@
-# Reglugerð um riðuveiki í fé, nr. 1570/2025
+# REGLUGERÐ um riðuveiki í fé.
 
-- Source: Atvinnuvegaráðuneyti, <https://island.is/reglugerdir/nr/1570-2025/d/2026-10-01>
-- Date: 2026-10-01 (date of the change in the Reglugerðasafn timeline for nr. 1570/2025 (amend by reglugerð nr. 1043/2026: Reglugerð um (1.) breytingu á reglugerð um riðuveiki í fé, nr. 1570/2025.))
-- Text layer: html
-- Units: 34
+Stjórnartíðindi, B deild, nr. 1570/2025, útgefið 2025-12-30. Í gildi frá 2026-01-01.
+
+Heimild: https://island.is/stjornartidindi/nr/2427994d-ee51-49ac-9a61-f612dde9399a
+PDF: https://adverts.stjornartidindi.is/B_nr_1570_2025.pdf
