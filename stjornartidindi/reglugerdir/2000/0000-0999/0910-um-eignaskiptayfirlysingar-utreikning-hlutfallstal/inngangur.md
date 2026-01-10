@@ -2,4 +2,4 @@
 
 # Reglugerð um eignaskiptayfirlýsingar, útreikning hlutfallstalna o.fl. í fjöleignarhúsum
 
-Stjórnartíðindi B, nr. 910/2000. Texti í gildi frá 2007-11-24 (breytt með reglugerð nr. 1110/2007).
+Stjórnartíðindi B, nr. 910/2000. Texti í gildi frá 2026-01-10 (breytt með reglugerð nr. 1652/2025).
