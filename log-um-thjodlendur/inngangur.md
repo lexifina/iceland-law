@@ -14,7 +14,7 @@ L. 162/2010 (tóku gildi 1. jan. 2011).
 L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 86/2015 (tóku gildi 24. júlí 2015).
 L. 34/2020 (tóku gildi 19. maí 2020).
-L. 87/2024 (tóku gildi 11. júlí 2024 nema 6.–11. og 13. gr. sem taka gildi 1. jan. 2026).
+L. 87/2024 (tóku gildi 11. júlí 2024 nema 6.–11. og 13. gr. sem tóku gildi 1. jan. 2026).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við forsætisráðherra eða forsætisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
