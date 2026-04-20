@@ -22,8 +22,10 @@ L. 153/2020 (tóku gildi 6. jan. 2021).
 L. 136/2021 (tóku gildi 31. des. 2021).
 L. 69/2023 (tóku gildi 1. jan. 2024; um lagaskil sjá 4. gr.).
 L. 98/2023 (tóku gildi 29. des. 2023).
-L. 11/2024 (tóku gildi 24. febr. 2024 nema 1.–4. og 6. mgr. 20. gr. sem taka gildi 24. júní 2024; um lagaskil sjá 31. gr.).
+L. 11/2024 (tóku gildi 24. febr. 2024 nema 1.–4. og 6. mgr. 20. gr. sem tóku gildi 24. júní 2024; um lagaskil sjá 31. gr.).
+L. 104/2025 (tóku gildi 30. des. 2025).
+L. 22/2026 (tóku gildi 26. mars 2026).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Um lögarf.
