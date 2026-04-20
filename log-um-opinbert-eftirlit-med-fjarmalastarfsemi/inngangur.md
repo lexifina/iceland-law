@@ -38,6 +38,7 @@ L. 38/2022 (tóku gildi 1. júlí 2022 nema 76. gr., a-liður 82. gr., d-liður 
 L. 6/2023 (tóku gildi 1. mars 2023; EES-samningurinn: IX. viðauki reglugerð 2017/1131).
 L. 56/2024 (tóku gildi 5. júlí 2024; EES-samningurinn: IX. viðauki reglugerð 2022/858).
 L. 62/2024 (tóku gildi 29. júní 2024).
+L. 101/2025 (tóku gildi 1. jan. 2026; um gildistöku sjá nánar 16. gr.; EES-samningurinn: IX. viðauki reglugerð 2023/1114).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
