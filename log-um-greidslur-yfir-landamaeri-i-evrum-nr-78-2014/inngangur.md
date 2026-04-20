@@ -2,6 +2,8 @@
 
 # Lög um greiðslur yfir landamæri í evrum, nr. 78/2014
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 157b, Íslensk lög 20. apríl 2026)
+
 2014 nr. 78 28. maí
 
 Tóku gildi 12. júní 2014. EES-samningurinn: XII. viðauki reglugerð 924/2009, 260/2012. Breytt með:
