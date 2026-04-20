@@ -75,6 +75,11 @@ L. 10/2023 (tóku gildi 29. mars 2023).
 L. 63/2023 (tóku gildi 8. júlí 2023; EES-samningurinn: IX. viðauki tilskipun 2019/879).
 L. 62/2024 (tóku gildi 29. júní 2024).
 L. 129/2024 (tóku gildi 4. des. 2024).
+L. 71/2025 (tóku gildi 12. nóv. 2025; EES-samningurinn: IX. viðauki reglugerð 2017/2402).
+L. 78/2025 (tóku gildi 1. jan. 2026; EES-samningurinn: IX. viðauki reglugerð 2022/2554).
+L. 101/2025 (tóku gildi 1. jan. 2026; um gildistöku sjá nánar 16. gr.; EES-samningurinn: IX. viðauki reglugerð 2023/1114).
+L. 102/2025 (tóku gildi 30. des. 2025).
+L. 11/2026 (tóku gildi 5. mars 2026; um lagaskil sjá 68. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
