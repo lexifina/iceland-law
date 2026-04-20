@@ -23,6 +23,7 @@ L. 104/2024 (tóku gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 1
 L. 12/2025 (tóku gildi 2. apríl 2025).
 L. 40/2025 (tóku gildi 1. júlí 2025; birt í Stjtíð. 3. júlí 2025; um
 lagaskil sjá 4. gr.).
+L. 95/2025 (tóku gildi 1. jan. 2026 en 4. gr. kemur til framkvæmda skv. fyrirmælum í 12. gr. s.l.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
