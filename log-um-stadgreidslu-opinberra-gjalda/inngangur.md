@@ -71,9 +71,11 @@ L. 2/2022 (tóku gildi 19. jan. 2022).
 L. 9/2022 (tóku gildi 24. febr. 2022).
 L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tók gildi 1. mars 2023 og 37. og 60. gr. sem tóku gildi 31. des. 2022; koma til framkvæmda skv. fyrirmælum í 68. gr., sbr. einnig brbákv. í s.l.).
 L. 100/2023 (tóku gildi 1. jan. 2024 nema 31., 32. og 38. gr. sem tóku gildi 30. des. 2023; koma til framkvæmda skv. fyrirmælum í 39. gr.).
-L. 102/2023 (tóku gildi 1. jan. 2024 nema 8. gr. sem tekur gildi 1. jan. 2034, a-liður 11. gr. og 22. gr. sem taka gildi 1. jan. 2025 og 1. mgr. 27. gr. og 28. gr. sem tóku gildi 30. des. 2023; um lagaskil sjá 36. gr).
+L. 102/2023 (tóku gildi 1. jan. 2024 nema 8. gr. sem tekur gildi 1. jan. 2034, a-liður 11. gr. og 22. gr. sem tóku ekki gildi, sbr. l. 140/2024 og l. 99/2025, og 1. mgr. 27. gr. og 28. gr. sem tóku gildi 30. des. 2023; um lagaskil sjá 36. gr.).
 L. 12/2024 (tóku gildi 24. febr. 2024).
+L. 99/2025 (tóku gildi 1. jan. 2026 nema 32. gr. sem tekur gildi 1. jan. 2027; koma til framkvæmda skv. fyrirmælum í 61. gr.; um lagaskil sjá einnig 61. gr.).
+L. 103/2025 (tóku gildi 1. jan. 2026; koma til framkvæmda skv. fyrirmælum í 38. gr.; um lagaskil sjá einnig 38. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 Upphafsákvæði.
