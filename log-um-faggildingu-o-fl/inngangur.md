@@ -9,7 +9,8 @@ L. 98/2009 (tóku gildi 1. okt. 2009 nema 69. og 70. gr. sem tóku gildi 1. jan.
 L. 126/2011 (tóku gildi 30. sept. 2011).
 L. 32/2019 (tóku gildi 1. júlí 2019).
 L. 71/2019 (tóku gildi 5. júlí 2019).
+L. 14/2026 (tóku gildi 11. mars 2026).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar- og viðskiptaráðherra eða menningar- og viðskiptaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við atvinnuvegaráðherra eða atvinnuvegaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Gildissvið o.fl.
