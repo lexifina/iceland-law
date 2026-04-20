@@ -12,6 +12,7 @@ L. 62/2023 (tóku gildi 8. júlí 2023 nema III. kafli sem tók gildi 1. sept. 2
 L. 40/2024 (tóku gildi 1. júní 2024, falla úr gildi skv. fyrirmælum í
 10. gr.; um gildistöku sjá nánar 10. gr.).
 L. 124/2024 (tóku gildi 15. nóv. 2024 og féllu úr gildi 1. des. 2024).
+L. 13/2026 (tóku gildi 7. mars 2026).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
