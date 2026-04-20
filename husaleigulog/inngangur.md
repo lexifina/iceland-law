@@ -17,7 +17,9 @@ L. 137/2019 (tóku gildi 31. des. 2019).
 L. 121/2022 (tóku gildi 1. jan. 2023 nema 2. málsl. 1. mgr. og 2. málsl. 4. mgr. 3. gr., 4. gr. og 3. málsl. 3. mgr. b-liðar 6. gr. sem tóku gildi 1. jan. 2024; um lagaskil og framkvæmd sjá nánar 10. gr.).
 L. 94/2023 (tóku gildi 20. des. 2023).
 L. 106/2024 (tóku gildi 1. sept. 2024; um lagaskil sjá 20. gr.).
+L. 72/2025 (tóku gildi 1. jan. 2026; um lagaskil sjá 3. gr.).
+L. 11/2026 (tóku gildi 5. mars 2026; um lagaskil sjá 68. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Gildissvið laganna o.fl.
