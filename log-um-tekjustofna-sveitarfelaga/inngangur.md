@@ -61,7 +61,7 @@ L. 86/2021 (tóku gildi 1. jan. 2022 nema brbákv. sem tók gildi 8. júlí 2021
 L. 87/2021 (tóku gildi 1. jan. 2022).
 L. 96/2021 (tóku gildi 10. júlí 2021).
 L. 107/2021 (tóku gildi 1. jan. 2022; komu til framkvæmda skv. fyrirmælum í 43. gr.).
-L. 36/2022 (tóku gildi 1. júlí 2022).
+L. 36/2022 (tóku gildi 1. júlí 2022, sbr. l. 11/2026).
 L. 84/2022 (tóku gildi 14. júlí 2022).
 L. 129/2022 (tóku gildi 1. jan. 2023 nema a-liður 31. gr. sem tók gildi 1. mars 2023 og 37. og 60. gr. sem tóku gildi 31. des. 2022; komu til framkvæmda skv. fyrirmælum í 68. gr., sbr. einnig brbákv. í s.l.).
 L. 18/2023 (tóku gildi 12. apríl 2023).
@@ -73,8 +73,9 @@ L. 75/2024 (tóku gildi 6. júlí 2024).
 L. 127/2024 (tóku gildi 1. jan. 2025 nema 44. gr. sem tók gildi
 27. nóv. 2024).
 L. 17/2025 (tóku gildi 30. apríl 2025).
-L. 56/2025 (taka gildi 1. jan. 2026 nema e-liður 1. tölul. 24. gr. og
+L. 56/2025 (tóku gildi 1. jan. 2026 nema e-liður 1. tölul. 24. gr. og
 brbákv. I sem tóku gildi 29. júlí 2025).
+L. 11/2026 (tóku gildi 5. mars 2026; um lagaskil sjá 68. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
