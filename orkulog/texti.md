@@ -23,7 +23,8 @@ L. 65/2005 (tóku gildi 31. des. 2005).
 L. 25/2006 (tóku gildi 3. maí 2006).
 L. 58/2008 (tóku gildi 11. júní 2008; komu til framkvæmda skv. fyrirmælum í 12. gr.).
 L. 88/2008 (tóku gildi 1. jan. 2009 nema brbákv. VII sem tók gildi 21. júní 2008).
-L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
+L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tók gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
+L. 30/2026 (tóku gildi 18. apríl 2026).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
@@ -39,11 +40,11 @@ Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að mál
 
 [30. gr.]
 
-Ráðherra er heimilt að veita sveitarfélögum eða samtökum þeirra einkaleyfi, með þeim skilyrðum, sem lög þessi ákveða, til þess að starfrækja hitaveitur, sem annist dreifingu eða sölu heits vatns eða gufu til almenningsþarfa á tilteknu veitusvæði, frá jarðhitastöðvum eða hitunarstöðvum með öðrum orkugjafa. Þeir aðilar, sem nú hafa einkaleyfi til að starfrækja hitaveitu, skulu halda þeim rétti. [Hitaveitu sem dreifir heitu vatni eða gufu á grundvelli einkaleyfis er óheimilt að stunda aðra starfsemi en þá sem henni er nauðsynleg til að geta rækt skyldur sínar samkvæmt einkaleyfi eða öðrum sérleyfum og lögum þar að lútandi, sbr. þó 1. mgr. 14. gr. raforkulaga. Hitaveitu er þó heimilt að stunda aðra starfsemi sem hefur sambærilega stöðu. Stjórn hitaveitu skal vera sjálfstæð gagnvart öðrum fyrirtækjum sem stunda vinnslu, flutning eða sölu raforku eftir því sem nánar er ákveðið í samþykktum hennar.]
+[Umhverfis- og orkustofnun] er heimilt að veita sveitarfélögum eða samtökum þeirra einkaleyfi, með þeim skilyrðum, sem lög þessi ákveða, til þess að starfrækja hitaveitur, sem annist dreifingu eða sölu heits vatns eða gufu til almenningsþarfa á tilteknu veitusvæði, frá jarðhitastöðvum eða hitunarstöðvum með öðrum orkugjafa. Þeir aðilar, sem nú hafa einkaleyfi til að starfrækja hitaveitu, skulu halda þeim rétti. [Hitaveitu sem dreifir heitu vatni eða gufu á grundvelli einkaleyfis er óheimilt að stunda aðra starfsemi en þá sem henni er nauðsynleg til að geta rækt skyldur sínar samkvæmt einkaleyfi eða öðrum sérleyfum og lögum þar að lútandi, sbr. þó 1. mgr. 14. gr. raforkulaga. Hitaveitu er þó heimilt að stunda aðra starfsemi sem hefur sambærilega stöðu. Stjórn hitaveitu skal vera sjálfstæð gagnvart öðrum fyrirtækjum sem stunda vinnslu, flutning eða sölu raforku eftir því sem nánar er ákveðið í samþykktum hennar.]
 
 [31. gr.]
 
-Einkaleyfi það, sem um ræðir í 27. gr., getur sveitarfélag, með samþykki ráðherra, framselt einstaklingum eða félögum að einhverju eða öllu leyti um ákveðið tímabil í senn með þeim skilyrðum og kvöðum, sem ástæður þykja til.
+Einkaleyfi það, sem um ræðir í 27. gr., getur sveitarfélag, með samþykki [Umhverfis- og orkustofnunar], framselt einstaklingum eða félögum að einhverju eða öllu leyti um ákveðið tímabil í senn með þeim skilyrðum og kvöðum, sem ástæður þykja til.
 
 [Hitaveita sem starfar á grundvelli einkaleyfis skal ávallt vera í meirihlutaeigu ríkis, sveitarfélaga og/eða fyrirtækja sem eru alfarið í eigu þessara aðila.]
 
@@ -51,7 +52,7 @@ Einkaleyfi það, sem um ræðir í 27. gr., getur sveitarfélag, með samþykki
 
 Einkaleyfisumsókn samkvæmt 27. og 28. gr. skulu fylgja fullnægjandi uppdrættir að fyrirhugaðri hitaveitu, kostnaðaráætlun og rekstraráætlun.
 
-Einkaleyfi skal því aðeins veita, að ráðherra telji, að fengnu áliti [Umhverfis- og orkustofnunar], að uppdrættir og áætlanir séu tæknilega réttar, hitaveitan verði þjóðhagslega hagkvæmt fyrirtæki, fullnægi hitaþörf svæðisins og að tryggður sé eðlilegur og truflanalaus rekstur, eftir því sem aðstæður leyfa.
+Einkaleyfi skal því aðeins veita, að [Umhverfis- og orkustofnun] telji … að uppdrættir og áætlanir séu tæknilega réttar, hitaveitan verði þjóðhagslega hagkvæmt fyrirtæki, fullnægi hitaþörf svæðisins og að tryggður sé eðlilegur og truflanalaus rekstur, eftir því sem aðstæður leyfa.
 
 Nú hefur einkaleyfi verið veitt til þess að starfrækja hitaveitu samkvæmt lögum þessum, og skal þá, áður en veitan tekur til starfa, setja henni gjaldskrá, er ráðherra staðfestir.
 
