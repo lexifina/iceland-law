@@ -22,8 +22,9 @@ L. 36/2019 (tóku gildi 24. maí 2019).
 L. 88/2020 (tóku gildi 22. júlí 2020 nema 14. gr. sem tók gildi 1. jan. 2021).
 L. 52/2021 (tóku gildi 11. júní 2021; um lagaskil sjá 7. gr.).
 L. 46/2023 (tóku gildi 22. júní 2023).
-L. 87/2024 (tóku gildi 11. júlí 2024 nema 6.–11. og 13. gr. sem taka gildi 1. jan. 2026).
-L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
+L. 87/2024 (tóku gildi 11. júlí 2024 nema 6.–11. og 13. gr. sem tóku gildi 1. jan. 2026).
+L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tók gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
+L. 30/2026 (tóku gildi 18. apríl 2026).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við atvinnuvegaráðherra eða atvinnuvegaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
