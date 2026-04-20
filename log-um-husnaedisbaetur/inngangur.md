@@ -17,7 +17,8 @@ L. 54/2023 (tóku gildi 29. júní 2023).
 L. 94/2023 (tóku gildi 20. des. 2023).
 L. 52/2024 (tóku gildi 1. júní 2024; birt í Stjtíð. 4. júní 2024; um lagaskil sjá 4. gr.).
 L. 106/2024 (tóku gildi 1. sept. 2024; um lagaskil sjá 20. gr.).
+L. 11/2026 (tóku gildi 5. mars 2026; um lagaskil sjá 68. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Gildissvið, markmið og orðskýringar.
