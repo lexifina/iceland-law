@@ -219,7 +219,7 @@ L. 42/2023 (tóku gildi 20. júní 2023; 2. gr. kemur til framkvæmda skv. fyrir
 L. 45/2023 (tóku gildi 1. jan. 2024 nema 8. gr. og b-liður 9. gr. sem tóku gildi 21. júní 2023; um lagaskil sjá nánar 11. gr.).
 L. 51/2023 (tóku gildi 28. júní 2023 nema 5. gr. sem tók gildi 1. júlí 2023).
 L. 100/2023 (tóku gildi 1. jan. 2024 nema 31., 32. og 38. gr. sem tóku gildi 30. des. 2023; komu til framkvæmda skv. fyrirmælum í 39. gr.).
-L. 102/2023 (tóku gildi 1. jan. 2024 nema 8. gr. sem tekur gildi 1. jan. 2034, a-liður 11. gr. sem tók ekki gildi og 22. gr. sem tekur gildi 1. jan. 2026, sbr. l. 140/2024, og 1. mgr. 27. gr. og 28. gr. sem tóku gildi 30. des. 2023; um lagaskil sjá 36. gr.).
+L. 102/2023 (tóku gildi 1. jan. 2024 nema 8. gr. sem tekur gildi 1. jan. 2034, a-liður 11. gr. og 22. gr. sem tóku ekki gildi, sbr. l. 140/2024 og l. 99/2025, og 1. mgr. 27. gr. og 28. gr. sem tóku gildi 30. des. 2023; um lagaskil sjá 36. gr.).
 L. 12/2024 (tóku gildi 24. febr. 2024).
 L. 36/2024 (tóku gildi 7. maí 2024; komu til framkvæmda skv. fyrirmælum í 2. gr.).
 L. 66/2024 (tóku gildi 1. júlí 2024).
@@ -229,6 +229,13 @@ L. 104/2024 (tóku gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 1
 L. 106/2024 (tóku gildi 1. sept. 2024; um lagaskil sjá 20. gr.).
 L. 127/2024 (tóku gildi 1. jan. 2025 nema 44. gr. sem tók gildi 27. nóv. 2024).
 L. 140/2024 (tóku gildi 1. jan. 2025 nema 51. gr. sem tók gildi 6. des. 2024).
+L. 71/2025 (tóku gildi 12. nóv. 2025; EES-samningurinn: IX. viðauki reglugerð 2017/2402).
+L. 72/2025 (tóku gildi 1. jan. 2026; um lagaskil sjá 3. gr.).
+L. 74/2025 (tóku gildi 25. nóv. 2025; EES-samningurinn: IX. viðauki tilskipun (ESB) 2016/2341).
+L. 98/2025 (tóku gildi 30. des. 2025; um gildistöku og lagaskil sjá nánar 27. gr.).
+L. 99/2025 (tóku gildi 1. jan. 2026 nema 32. gr. sem tekur gildi 1. jan. 2027; koma til framkvæmda skv. fyrirmælum í 61. gr.; um lagaskil sjá einnig 61. gr.).
+L. 103/2025 (tóku gildi 1. jan. 2026; koma til framkvæmda skv. fyrirmælum í 38. gr.; um lagaskil sjá einnig 38. gr.).
+L. 11/2026 (tóku gildi 5. mars 2026; um lagaskil sjá 68. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
