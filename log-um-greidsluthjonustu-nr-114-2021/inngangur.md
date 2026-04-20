@@ -9,6 +9,7 @@ L. 38/2022 (tóku gildi 1. júlí 2022 nema 76. gr., a-liður 82. gr., d-liður 
 L. 5/2023 (tóku gildi 1. mars 2023; EES-samningurinn: II. viðauki tilskipun 2014/92/ESB.).
 L. 62/2024 (tóku gildi 29. júní 2024).
 L. 27/2025 (tóku gildi 7. júní 2025; EES-samningurinn: XII. viðauki reglugerð 2021/1230, 260/2012).
+L. 78/2025 (tóku gildi 1. jan. 2026; EES-samningurinn: IX. viðauki reglugerð 2022/2554).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
