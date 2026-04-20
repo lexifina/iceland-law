@@ -26,6 +26,9 @@ L. 83/2022 (tóku gildi 14. júlí 2022).
 L. 30/2023 (tóku gildi 7. júní 2023).
 L. 62/2023 (tóku gildi 8. júlí 2023 nema III. kafli sem tók gildi 1. sept. 2023).
 L. 40/2024 (tóku gildi 1. júní 2024, falla úr gildi skv. fyrirmælum í 10. gr.; um gildistöku sjá nánar 10. gr.).
+L. 56/2025 (tóku gildi 1. jan. 2026 nema e-liður 1. tölul. 24. gr. og
+brbákv. I sem tóku gildi 29. júlí 2025).
+L. 13/2026 (tóku gildi 7. mars 2026).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við innviðaráðherra eða innviðaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
