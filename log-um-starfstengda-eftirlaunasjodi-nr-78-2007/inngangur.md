@@ -2,6 +2,8 @@
 
 # Lög um starfstengda eftirlaunasjóði, nr. 78/2007
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 157b, Íslensk lög 20. apríl 2026)
+
 2007 nr. 78 30. mars
 
 Tóku gildi 1. júlí 2007. EES-samningurinn: IX. viðauki tilskipun 2003/41/EB. Breytt með:
