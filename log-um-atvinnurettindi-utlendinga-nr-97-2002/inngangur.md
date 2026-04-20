@@ -26,7 +26,8 @@ L. 58/2022 (tóku gildi 13. júlí 2022).
 L. 14/2023 (tóku gildi 6. apríl 2023; komu til framkvæmda skv. fyrirmælum í 23. gr.; um lagaskil sjá 23. gr.).
 L. 17/2023 (tóku gildi 12. apríl 2023).
 L. 56/2023 (tóku gildi 7. júlí 2023).
+L. 12/2026 (tóku gildi 7. mars 2026; um lagaskil sjá 10. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Almenn ákvæði.
