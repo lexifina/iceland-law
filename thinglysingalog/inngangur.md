@@ -27,8 +27,9 @@ L. 82/2020 (tóku gildi 21. júlí 2020).
 L. 85/2020 (tóku gildi 21. júlí 2020).
 L. 125/2020 (tóku gildi 4. des. 2020).
 L. 37/2021 (tóku gildi 19. maí 2021 nema 1. og 7. gr. sem giltu afturvirkt frá 1. febr. 2021 og b- og c-liður 4. gr. og 5. gr. sem giltu afturvirkt frá 6. jan. 2021).
-L. 36/2022 (tóku gildi 1. júlí 2022).
+L. 36/2022 (tóku gildi 1. júlí 2022, sbr. l. 11/2026).
+L. 11/2026 (tóku gildi 5. mars 2026; um lagaskil sjá 68. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. [Þinglýsingarstjórar.]
