@@ -2,6 +2,8 @@
 
 # [Lög um olíugjald og kílómetragjald], nr. 87/2004
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 157b, Íslensk lög 20. apríl 2026)
+
 2004 nr. 87 9. júní
 
 Tóku gildi 1. júlí 2005. Breytt með:
