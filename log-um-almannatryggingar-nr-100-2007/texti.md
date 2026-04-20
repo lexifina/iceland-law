@@ -110,6 +110,11 @@ L. 109/2023 (tóku gildi 11. jan. 2024).
 L. 104/2024 (tóku gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
 L. 127/2024 (tóku gildi 1. jan. 2025 nema 44. gr. sem tók gildi 27. nóv. 2024). L. 136/2024 (tóku gildi 6. des. 2024).
 L. 137/2024 (tóku gildi 6. des. 2024).
+L. 85/2025 (tóku gildi 18. des. 2025).
+L. 95/2025 (tóku gildi 1. jan. 2026 en 4. gr. kemur til framkvæmda skv. fyrirmælum í 12. gr. s.l.).
+L. 98/2025 (tóku gildi 30. des. 2025; um gildistöku og lagaskil sjá nánar 27. gr.).
+L. 11/2026 (tóku gildi 5. mars 2026; um lagaskil sjá 68. gr. og brbákv.).
+L. 26/2026 (tóku gildi 9. apríl 2026).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
@@ -138,7 +143,7 @@ Með bótum og greiðslum skv. 1. mgr., ásamt þjónustu og aðstoð sem kveði
 11. Fjármagnstekjur: Tekjur skv. C-lið 7. gr. laga um tekjuskatt.
 [12. Móðir: Kona sem elur barn.]
 [13. Viðbótarlífeyrissparnaður: Sparnaður sem takmarkast við 4% framlag rétthafa af iðgjaldsstofni og 2% mótframlag launagreiðanda af iðgjaldsstofni.
-14. [Þjónustuaðili: Tilgreindir fagaðilar sem starfa á grundvelli laga við að veita þjónustu í tengslum við endurhæfingu og mynda kerfisbundna heild á landsvísu eða einn fagaðili sem veitir þjónustu á landsvísu.]]
+14. [Þjónustuaðili: Tilgreindir fagaðilar sem starfa á grundvelli laga við að veita þjónustu í tengslum við endurhæfingu og mynda kerfisbundna heild á landsvísu eða einn fagaðili sem veitir þjónustu á landsvísu. [Þjónustuaðilar samkvæmt lögum þessum eru Tryggingastofnun, VIRK – Starfsendurhæfingarsjóður, félagsþjónusta sveitarfélaga, Vinnumálastofnun og heilbrigðisstofnanir.]]]
 [15. Samþætt sérfræðimat: Staðlað mat á getu einstaklinga til virkni á vinnumarkaði þar sem færni, fötlun og heilsa viðkomandi er metin heildrænt.]]
 
 [3. gr. Gildissvið.
@@ -196,17 +201,7 @@ Kostnaður af rekstri Tryggingastofnunar greiðist úr ríkissjóði samkvæmt f
 
 Reikningar Tryggingastofnunar fyrir síðastliðið ár skulu jafnan fullgerðir eigi síðar en 1. júlí ár hvert. Skulu þeir endurskoðaðir á sama hátt og reikningar annarra ríkisstofnana.]
 
-[11. gr. Stjórn.
-
-Ráðherra skipar fimm menn í stjórn Tryggingastofnunar og skal einn skipaður formaður stjórnar og annar varaformaður. Skipaðir skulu jafnmargir menn til vara.
-
-Stjórn Tryggingastofnunar staðfestir skipulag stofnunarinnar, árlega starfsáætlun og fjárhagsáætlun og markar stofnuninni langtímastefnu. Skal stjórnin hafa eftirlit með starfsemi Tryggingastofnunar og að rekstur hennar sé í samræmi við stefnuna og innan ramma fjárlaga á hverjum tíma.
-
-Formaður stjórnar skal reglulega gera ráðherra grein fyrir starfsemi stofnunarinnar, sbr. 2. mgr. Þá skal formaður stjórnar einnig gera ráðherra viðvart ef starfsemi, þjónusta eða rekstur stofnunarinnar er ekki í samræmi við lög eða stjórnvaldsfyrirmæli.
-
-Formaður stjórnar boðar til stjórnarfunda og stýrir þeim. Forstjóri situr fundi stjórnarinnar með málfrelsi og tillögurétt.
-
-Ráðherra setur stjórninni starfsreglur og ákveður þóknun til stjórnarmanna sem skal greidd af rekstrarfé stofnunarinnar.]
+[11. gr. …]
 
 [12. gr. Forstjóri.
 
@@ -214,7 +209,7 @@ Ráðherra skipar forstjóra Tryggingastofnunar til fimm ára í senn …. Forst
 
 [Við skipun í embætti forstjóra skal ráðherra skipa nefnd þriggja aðila til að meta hæfni umsækjenda um embættið. Ráðherra setur nefndinni reglur um mat á umsóknum. Nefndin skal láta ráðherra í té skriflega rökstudda umsögn um hæfni umsækjenda.]
 
-Ráðherra setur forstjóra erindisbréf þar sem tilgreind skulu helstu markmið í rekstri stofnunarinnar og verkefni hennar bæði til lengri og skemmri tíma litið. Í erindisbréfi skal enn fremur kveðið á um samskipti forstjóra og stjórnar stofnunarinnar.
+Ráðherra setur forstjóra erindisbréf þar sem tilgreind skulu helstu markmið í rekstri stofnunarinnar og verkefni hennar bæði til lengri og skemmri tíma litið. …
 
 … Forstjóri ber ábyrgð á starfsemi stofnunarinnar og að hún starfi í samræmi við lög, stjórnvaldsfyrirmæli og erindisbréf skv. [3. mgr.] Forstjóri skal sjá til þess að rekstrarútgjöld og rekstrarafkoma séu í samræmi við fjárlög og að fjármunir séu nýttir á árangursríkan hátt.]
 
@@ -280,6 +275,12 @@ Hafi töku ellilífeyris verið flýtt, sbr. 2. og 3. mgr. 19. gr., skal fjárh�
 
 Fullur ellilífeyrir skal vera 3.693.948 kr. á ári. Hálfur ellilífeyrir skal vera 1.846.980 kr. á ári. Fjárhæð lífeyris samkvæmt þessum kafla skal lækka um 45% af eigin tekjum lífeyrisþega, sbr. 22. gr., uns lífeyririnn fellur niður.]
 
+[21. gr. a. Aldursviðbót ellilífeyrisþega.
+
+Hafi ellilífeyrisþegi uppfyllt skilyrði aldursviðbótar skv. 29. gr. fram til ellilífeyrisaldurs skal viðkomandi áfram eiga rétt á aldursviðbót skv. 2. mgr. 29. gr. og bætist aldursviðbótin þá við fjárhæð ellilífeyris.
+
+Samanlögð fjárhæð ellilífeyris og aldursviðbótar skal lækka um 45% af tekjum lífeyrisþega umfram frítekjumörk í samræmi við þá reglu sem fram kemur í 21. gr., sbr. einnig 22. gr. Um útreikning á fjárhæð aldursviðbótar vegna réttindahlutfalls fer skv. 16. og 18. gr.]
+
 [22. gr. Tekjugrunnur.
 
 Til tekna samkvæmt þessum kafla teljast tekjur skv. II. kafla laga um tekjuskatt, nr. 90/2003, að teknu tilliti til ákvæða sömu laga um hvað ekki telst til tekna og frádráttarliða skv. 1., 3., 4. og 5. tölul. A-liðar 1. mgr. 30. gr. og 31. gr. sömu laga eða undantekninga og takmarkana samkvæmt öðrum sérlögum. Til tekna teljast einnig tekjur sem aflað er erlendis og ekki eru taldar fram hér á landi.
@@ -291,7 +292,7 @@ Til tekna samkvæmt þessum kafla teljast tekjur skv. II. kafla laga um tekjuska
 3. Greiðslur úr viðbótarlífeyrissparnaði.
 4. Lífeyrir almannatrygginga frá ríkjum sem Ísland hefur gert samninga við, í samræmi við nánari ákvæði samninganna, sbr. 58., 59. og 64. gr.
 
-Við útreikning fulls ellilífeyris skal lífeyrisþegi hafa almennt frítekjumark sem nemur [438.000 kr.] á ári. Þá skal lífeyrisþegi hafa sérstakt frítekjumark vegna atvinnutekna sem nemur 2.400.000 kr. á ári.
+Við útreikning fulls ellilífeyris skal lífeyrisþegi hafa almennt frítekjumark sem nemur [720.000 kr.] á ári. Þá skal lífeyrisþegi hafa sérstakt frítekjumark vegna atvinnutekna sem nemur 2.400.000 kr. á ári.
 
 Við útreikning hálfs ellilífeyris skal lífeyrisþegi hafa almennt frítekjumark sem nemur 3.900.000 kr. á ári. Þá skal lífeyrisþegi hafa sérstakt frítekjumark vegna atvinnutekna sem nemur 2.400.000 kr. á ári.
 
@@ -375,11 +376,17 @@ Greiðslur vegna endurtekins heilsubrests vegna sama sjúkdóms, slyss eða áfa
 
 Fullar sjúkra- og endurhæfingargreiðslur skulu vera 4.560.000 kr. á ári. Fjárhæð sjúkra- og endurhæfingargreiðslna skal lækka um 45% af eigin tekjum greiðsluþega umfram frítekjumörk skv. 30. gr. uns greiðslur falla niður. Uppfylli greiðsluþegi jafnframt skilyrði fyrir greiðslu heimilisuppbótar samkvæmt lögum um félagslega aðstoð skal samanlögð fjárhæð greiðslna lækka um 45% af tekjum greiðsluþega umfram frítekjumörk skv. 30. gr.]
 
-[28. gr. Þjónustugátt.
+[28. gr. Þjónustugátt [og vinnsla persónuupplýsinga].
 
-Tryggingastofnun skal starfrækja þjónustugátt þjónustuaðila í þeim tilgangi að tryggja nauðsynlega yfirsýn yfir viðurkenndar meðferðir og endurhæfingarþjónustu sem einstaklingar fá á hverjum tíma og til að stuðla að samfellu í þjónustu og greiðslum hjá þeim sem þurfa þjónustu fleiri en eins þjónustuaðila.
+Tryggingastofnun skal starfrækja þjónustugátt þjónustuaðila í þeim tilgangi að tryggja nauðsynlega yfirsýn yfir viðurkenndar meðferðir og endurhæfingarþjónustu sem einstaklingar fá á hverjum tíma og til að stuðla að samfellu í þjónustu og greiðslum hjá þeim sem þurfa þjónustu fleiri en eins þjónustuaðila. [Þjónustuaðilar og aðilar sem veita þjónustu í umboði þeirra skulu miðla upplýsingum um veitta þjónustu inn í gáttina.]
 
 Tryggingastofnun skal halda skrá um lýsigögn yfir upplýsingar sem fara um þjónustugáttina og tilgreindir þjónustuaðilar geta nýtt til þess að sækja frumgögn. Stofnuninni ber að tryggja að lýsigögnin sem fara um gáttina séu varðveitt á öruggan hátt þannig að þau glatist ekki og séu eingöngu aðgengileg þeim sem þurfa á þeim að halda til þess að geta uppfyllt skyldur sínar samkvæmt lögum þessum og ákvæðum annarra laga sem þjónustuaðilar starfa eftir auk samninga þeirra á milli um samstarf á sviði endurhæfingar, sbr. 55. gr. a.]
+
+[Tryggingastofnun skal starfrækja upplýsingakerfi samhæfingarteyma í þeim tilgangi að skipuleggja fyrirtöku og afgreiðslu mála. Í kerfið skulu skráðar upplýsingar um starfsemi samhæfingarteyma, svo sem um vísun mála til teyma og ástæðu þess, dagskrá funda, fyrirtöku og niðurstöðu mála auk þess sem skrá skal samantekt upplýsinga um einstaklinga sem nauðsynlegar eru til þess að samhæfingarteymin geti komist að niðurstöðu. Meðal þeirra upplýsinga sem skulu vera aðgengilegar í upplýsingakerfi samhæfingarteyma eru upplýsingar um heilsufar, félagslegar aðstæður, vinnusögu og þá meðferð og endurhæfingu sem einstaklingar hafa fengið. Þessar upplýsingar skulu vistaðar í gagnagrunnum Tryggingastofnunar og gerðar aðgengilegar viðeigandi samhæfingarteymi í upplýsingakerfinu. Upplýsingar sem eru gerðar aðgengilegar í upplýsingakerfi samhæfingarteyma í gegnum þjónustugátt skulu ekki vistaðar í kerfinu.
+
+Tryggingastofnun skal halda skrá á landsvísu með upplýsingum frá þjónustuaðilum og aðilum sem veita þjónustu í umboði þjónustuaðila í tengslum við framvindu viðurkenndrar meðferðar og endurhæfingar einstaklinga óháð því hvort þeir hafi sótt um eða fái greiðslur frá Tryggingastofnun. Tryggingastofnun skal einnig, í samráði við ráðherra og ráðherra heilbrigðismála, nota upplýsingar úr skránni við áætlanagerð, stefnumótun og önnur verkefni ráðuneytanna. Stofnunin skal vera í samstarfi við þjónustuaðila um vinnslu og túlkun gagnanna. Tryggingastofnun er heimilt að vinna með persónugreinanleg gögn í fyrrnefndri skrá, þ.m.t. um áætlanir og staðfestingar á meðferð og endurhæfingu sem veitt er af þjónustuaðilum eða af aðilum sem veita þjónustu í umboði þjónustuaðila. Persónuauðkenni í skránni skulu dulkóðuð.
+
+Ráðherra skal setja reglugerð þar sem fram koma nánari reglur um vinnslu persónuupplýsinga, þ.m.t. um tilgang og aðferðir við vinnsluna.]
 
 [29. gr. Aldursviðbót.
 
@@ -582,9 +589,9 @@ Ef ekki reynist unnt að taka ákvörðun um bótarétt, fjárhæð og greiðslu
 
 [[51. gr.] Upplýsingaskylda annarra aðila.
 
-Skattyfirvöld, Vinnumálastofnun, Þjóðskrá Íslands, [sýslumenn], Fangelsismálastofnun, Útlendingastofnun, ríkislögreglustjóri, Samgöngustofa, lífeyrissjóðir, sjúkrastofnanir, dvalar- og hjúkrunarheimili, sveitarfélög, [þjónustuaðili sem ber ábyrgð á viðurkenndri meðferð eða endurhæfingaráætlun, sjúkratryggingastofnunin, Húsnæðis- og mannvirkjastofnun, Menntasjóður námsmanna], viðurkenndar menntastofnanir innan hins almenna menntakerfis og skólar á háskólastigi skulu láta Tryggingastofnun í té upplýsingar með [stafrænum] hætti eða á annan hátt að því marki sem slíkar upplýsingar eru nauðsynlegar til að unnt sé að framfylgja lögum þessum.
+Skattyfirvöld, Vinnumálastofnun, Þjóðskrá Íslands, [sýslumenn], Fangelsismálastofnun, Útlendingastofnun, ríkislögreglustjóri, Samgöngustofa, lífeyrissjóðir, sjúkrastofnanir, dvalar- og hjúkrunarheimili, sveitarfélög, [þjónustuaðili sem ber ábyrgð á viðurkenndri meðferð eða endurhæfingaráætlun, sjúkratryggingastofnunin, [Húsnæðis-, mannvirkja- og skipulagsstofnun], Menntasjóður námsmanna], viðurkenndar menntastofnanir innan hins almenna menntakerfis og skólar á háskólastigi skulu láta Tryggingastofnun í té upplýsingar með [stafrænum] hætti eða á annan hátt að því marki sem slíkar upplýsingar eru nauðsynlegar til að unnt sé að framfylgja lögum þessum.
 
-[Þá skulu Tryggingastofnun og þjónustuaðilar skiptast á upplýsingum að því marki sem þær eru nauðsynlegar við framkvæmd laga þessara.]]
+[[Þjónustuaðilar og þeir aðilar sem veita þjónustu í umboði þjónustuaðila skulu] skiptast á upplýsingum að því marki sem þær eru nauðsynlegar við framkvæmd laga þessara.]]
 
 [[52. gr.] Upplýsingaskylda án endurgjalds.
 
@@ -608,7 +615,7 @@ Komi í ljós að rangar, villandi eða ófullnægjandi upplýsingar hafi vísvi
 
 [Á starfsfólki Tryggingastofnunar og umboðsskrifstofa hennar … hvílir þagnarskylda skv. X. kafla stjórnsýslulaga.]
 
-Þagnarskyldan gildir einnig um stjórn Tryggingastofnunar og þá sem sinna verkefnum fyrir stofnunina en eru ekki starfsmenn hennar.
+Þagnarskyldan gildir einnig um … þá sem sinna verkefnum fyrir stofnunina en eru ekki starfsmenn hennar.
 
 Við meðferð persónuupplýsinga sem aflað er skal Tryggingastofnun gæta þess að uppfyllt séu skilyrði laga um [persónuvernd og vinnslu] persónuupplýsinga. Stofnunin skal tryggja að fyllsta öryggis sé gætt við sendingu og meðferð upplýsinga og setja skal öryggisstefnu, framkvæma áhættumat og gera aðrar öryggisráðstafanir til samræmis við lög um [persónuvernd og vinnslu] persónuupplýsinga og reglur sem settar hafa verið á grundvelli þeirra. Þá skal stofnunin jafnframt gæta ákvæða laga um sjúkraskrár eftir því sem við á.
 
@@ -626,11 +633,11 @@ Við meðferð máls og afgreiðslu umsóknar er Tryggingastofnun heimilt að af
 
 Tryggingastofnun getur aflað upplýsinga skv. 3. mgr. rafrænt eða á annan hátt. Tryggja skal að upplýsingaöflun og úrvinnsla gangi ekki lengra en þörf krefur til að unnt sé að framkvæma lögin.]
 
-[55. gr. a. Samstarf við þjónustuaðila.
+[55. gr. a. Samstarf … þjónustuaðila.
 
-Tryggingastofnun skal eiga samstarf við þjónustuaðila sem veita þjónustu í tengslum við endurhæfingu í því skyni að stuðla að samfellu í greiðslum hjá þeim einstaklingum sem þurfa þjónustu fleiri en eins aðila. Stofnunin skal eiga aðild að samningi sem tilgreindir þjónustuaðilar skulu gera um samstarf sín á milli, þar á meðal um starfsemi samhæfingarteyma, svo sem hvenær málum skuli vísað til slíkra teyma, og hvernig ábyrgð á máli færist á milli einstakra þjónustuaðila.
+Tryggingastofnun skal eiga samstarf við [aðra þjónustuaðila um samhæfingu þjónustu í tengslum við endurhæfingu einstaklinga sem þurfa þjónustu fleiri en eins kerfis, m.a.] í því skyni að stuðla að samfellu í greiðslum hjá þeim einstaklingum …. Stofnunin skal eiga aðild að [samstarfssamningi sem] þjónustuaðilar skulu gera um [samvinnu] sín á milli, þar á meðal um starfsemi samhæfingarteyma, svo sem hvenær málum skuli vísað til slíkra teyma, og hvernig ábyrgð á máli færist á milli einstakra [kerfa]. [Tryggingastofnun skal stýra starfsemi samhæfingarteyma.]
 
-Til að Tryggingastofnun sé unnt að gegna skyldum sínum skv. 1. mgr. skal stofnunin, þegar það á við, gera nauðsynlegar upplýsingar aðgengilegar öðrum þjónustuaðilum í gegnum sameiginlega þjónustugátt aðilanna og stofnunarinnar, sbr. 28. gr., þ.m.t. þær sem viðkvæmar geta talist, svo sem heilsufarsupplýsingar, og upplýsingar um félagslegar aðstæður þess einstaklings sem í hlut á hverju sinni. Tryggingastofnun ber að upplýsa hlutaðeigandi einstaklinga um fyrirhugaða vinnslu persónuupplýsinga í samræmi við 2. mgr. 17. gr. laga um persónuvernd og vinnslu persónuupplýsinga, nr. 90/2018.]
+Til að Tryggingastofnun sé unnt að gegna skyldum sínum skv. 1. mgr. skal stofnunin, þegar það á við, gera nauðsynlegar upplýsingar aðgengilegar öðrum þjónustuaðilum í gegnum sameiginlega þjónustugátt [kerfanna og Tryggingastofnunar], sbr. 28. gr., þ.m.t. þær sem viðkvæmar geta talist, svo sem heilsufarsupplýsingar, og upplýsingar um félagslegar aðstæður þess einstaklings sem í hlut á hverju sinni. Tryggingastofnun ber að upplýsa hlutaðeigandi einstaklinga um fyrirhugaða vinnslu persónuupplýsinga í samræmi við 2. mgr. 17. gr. laga um persónuvernd og vinnslu persónuupplýsinga, nr. 90/2018.]
 
 [56. gr. Samspil greiðslna.
 
@@ -670,7 +677,7 @@ Tryggingastofnun skal ár hvert haga áætlanagerð sinni vegna útgjalda lífey
 
 [62. gr. Árleg breyting fjárhæða.
 
-Greiðslur almannatrygginga, svo og greiðslur skv. 42. gr. og [frítekjumörk skv. 22. og 30. gr.], skulu breytast árlega í samræmi við fjárlög hverju sinni. Ákvörðun þeirra skal taka mið af launaþróun, þó þannig að þær hækki aldrei minna en verðlag samkvæmt vísitölu neysluverðs.]
+Greiðslur almannatrygginga, svo og greiðslur skv. 42. gr. og [frítekjumörk skv. 22. og 30. gr.], skulu breytast árlega í samræmi við fjárlög hverju sinni. Ákvörðun þeirra skal taka mið af [þróun frá 1. júní 2025 á launavísitölu, sbr. lög um launavísitölu], þó þannig að þær hækki aldrei minna en verðlag samkvæmt vísitölu neysluverðs.]
 
 [63. gr. Reglugerðarheimild.
 
@@ -723,3 +730,8 @@ til lækkunar hans vegna tekna umfram hið almenna frítekjumark.
 
 Eingreiðsla þessi, sem skal innt af hendi eigi síðar en 31. desember 2024, skal ekki teljast til tekna greiðsluþega og ekki leiða til skerðingar annarra greiðslna. Um endurreikning eingreiðslu þessarar og meðferð of- og vangreiðslna fer skv. 3. og 4. mgr. 33. gr., sbr. 34. gr. laganna.]
 [21. Þeir sem eiga rétt á greiðslu örorkulífeyris skv. 24. gr., sbr. 26. gr., eða endurhæfingarlífeyris skv. 7. gr. laga um félagslega aðstoð, nr. 99/2007, á árinu 2024 skulu fá eingreiðslu að fjárhæð 70.364 kr. Hafi lífeyrisþegi fengið greiddar bætur hluta úr ári skal eingreiðslan vera í hlutfalli við greiðsluréttindi hans á árinu. Eingreiðsla þessi, sem skal innt af hendi eigi síðar en 31. desember 2024, skal ekki teljast til tekna greiðsluþega og ekki leiða til skerðingar annarra greiðslna.]
+[22. Þeir greiðsluþegar sem hafa fengið greiddan örorkulífeyri, hlutaörorkulífeyri eða ellilífeyri eða fengið sjúkra- og endurhæfingargreiðslur á árinu 2025 skulu fá eingreiðslu í desember, enda hafi þeir verið með skráð lögheimili hér á landi 1. nóvember 2025. Hið sama á við um þá einstaklinga sem fengu greiddan endurhæfingarlífeyri samkvæmt lögum um félagslega aðstoð á árinu 2025.
+
+Full eingreiðsla skv. 1. mgr. skal vera 73.390 kr. Við útreikning eingreiðslu skv. 1. mgr. skal greiðsluþegi hafa almennt frítekjumark sem nemur 1.200.000 kr. Fjárhæð eingreiðslu skv. 1. mgr. skal lækka um 3,3% af tekjugrunni greiðsluþega umfram frítekjumark. Um meðferð tekna samkvæmt þessu ákvæði fer skv. 1., 2., 6. og 8. mgr. 30. gr. laganna. Hafi greiðsluþegi fengið eina eða fleiri af þeim greiðslum sem taldar eru upp í 1. mgr. hluta af árinu 2025 skal eingreiðsla skv. 1. mgr. vera í hlutfalli við fjölda þeirra mánaða sem viðkomandi fékk greiðslur á árinu. Eingreiðsla skv. 1. mgr. skal hvorki teljast til tekna greiðsluþega né leiða til skerðingar annarra greiðslna samkvæmt lögum þessum. Eingreiðsla skv. 1. mgr. skal ekki greidd til dánarbúa. Eingreiðsla skv. 1. mgr. skal innt af hendi eigi síðar en 23. desember 2025. Um endurreikning eingreiðslu skv. 1. mgr. sem og um meðferð of- eða vangreiðslna fer skv. 3. og 4. mgr. 33. gr., sbr. 34. gr.]
+[23. Viðbótarhúsnæðisstuðningur til tekju- og eignaminni Grindvíkinga sem veittur er vegna leigu húsnæðis á tímabilinu 1. apríl 2025 til og með 30. nóvember 2025 á grundvelli 2. mgr. 3. gr. laga um framkvæmdanefnd vegna jarðhræringa í Grindavíkurbæ, nr. 40/2024, telst ekki til tekna við ákvörðun greiðslna samkvæmt lögum þessum.]
+[24. Þrátt fyrir 1. málsl. 3. mgr. 22. gr. skal lífeyrisþegi hafa almennt frítekjumark sem nemur 498.000 kr. árið 2026 og 558.000 kr. árið 2027. Fjárhæð framangreindra frítekjumarka fyrir árin 2026 og 2027 skulu taka breytingum skv. 62. gr.]
