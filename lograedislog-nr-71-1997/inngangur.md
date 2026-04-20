@@ -14,8 +14,9 @@ L. 115/2015 (tóku gildi 16. des. 2015).
 L. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. sem tóku gildi 28. okt. 2016).
 L. 107/2021 (tóku gildi 1. jan. 2022; komu til framkvæmda skv. fyrirmælum í 43. gr.).
 L. 40/2022 (tóku gildi 7. júlí 2022 nema 4. og 5. gr. sem tóku gildi 1. sept. 2022).
+L. 99/2025 (tóku gildi 1. jan. 2026 nema 32. gr. sem tekur gildi 1. jan. 2027; koma til framkvæmda skv. fyrirmælum í 61. gr.; um lagaskil sjá einnig 61. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Lögræði.
 
