@@ -1,6 +1,6 @@
 # Byggingarreglugerð
 
-Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2025-09-02 (breytt með reglugerð nr. 936/2025).
+Stjórnartíðindi B, nr. 112/2012. Texti í gildi frá 2026-05-01 (breytt með reglugerð nr. 11/2026).
 
 1. HLUTI ALMENN ÁKVÆÐI
 
@@ -144,6 +144,8 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 
 - Ljósmengun: Þau áhrif á umhverfið sem verða af mikilli og óhóflegri lýsingu í næturmyrkri.
 
+- Ljósvist: Samansafn ýmissa þátta sem snúa að lýsingu, s.s. dagsljósi og raflýsingu, sem saman lýsa sjónskilyrðum og þeirri upplifun sem rýmið veitir. Þættirnir eru meðal annars litarhitastig, litarendurgjöf, flökt, styrkur, jafnleiki, geislun, ljómi, glýja, ljósmengun og orka.
+
 - Mannvirki: Hvers konar jarðföst, manngerð smíð, svo sem hús og aðrar byggingar eða skýli, virkjanir, dreifi- og flutningskerfi rafveitna, hitaveitna, vatnsveitna og fjarskipta, fráveitumannvirki, umferðar- og göngubrýr í þéttbýli, stór skilti og togbrautir til fólksflutninga. Til mannvirkja teljast einnig tímabundnar og lausar byggingar sem ætlaðar eru til svefns eða daglegrar dvalar manna í fjóra mánuði eða lengur á sama stað, svo sem starfsmannabúðir og húsvagnar. Mannvirki á eða í hafi, vötnum og ám sem hafa fasta staðsetningu teljast einnig til mannvirkja samkvæmt reglugerð þessari.
 
 - Markaðssetning byggingarvöru: Hvers konar dreifing eða sala byggingarvöru.
@@ -229,6 +231,8 @@ Reglugerðin gildir ekki um hafnir, varnargarða eða fyrirhleðslur, vegi eða 
 - Útstætt skilti: Skilti, sem stendur meira en 0,2 m út frá því mannvirki sem því er komið fyrir á.
 
 - Veðurkápa: Ysta yfirborðsefni byggingar, með loftræstu bili að einangrun.
+
+- Vistarverur: Með vistarverum er átt við íbúðarhúsnæði og annað rými þar sem fólk dvelur í lengri tíma (> 30 mín), s.s. vinnurými, kennslustofur, matsalir, stofur og eldhús.
 
 - Votrými: Öll lagnarými, s.s. baðherbergi, ræstiherbergi, þvottaherbergi og önnur rými með þvottavél, tengirými fyrir vatn, loftræsiklefar, tengiklefar vatnsúðakerfa og önnur þess háttar rými þar sem hætta er á vatnsleka.
 
@@ -576,6 +580,8 @@ Um úrræði leyfisveitanda vegna brota á ákvæðum laga um mannvirki og reglu
 2.5.1. gr. Almennar kröfur.
 
 Stærð og staðsetning skilta skal vera í samræmi við ákvæði gildandi skipulags.
+
+Við gerð og uppsetningu skilta sem eru upplýst eða sem ljós stafar frá skal jafnframt gæta að kröfum varðandi ljósmengun, sbr. 10.4.5. gr.
 
 Sækja skal um byggingarleyfi fyrir öllum frístandandi skiltum og skiltum á byggingum sem eru yfir 1,5 m² að flatarmáli. Undanþegin eru þó skilti allt að 2,0 m² að stærð sem ætlað er að standa skemur en tvær vikur sem og skilti sem sett eru upp samkvæmt ákvæðum umferðarlaga.
 
@@ -1001,7 +1007,7 @@ Við lokaúttekt skal gerð úttekt á því hvort mannvirki uppfylli ákvæði 
 
 3.9.2. gr. Gögn vegna lokaúttektar.
 
-Við lokaúttekt ber byggingarstjóra að tryggja að samþykktir uppdrættir séu á byggingarstað. Að auki skal byggingarstjóri þegar sótt er um lokaúttekt afhenda leyfisveitanda eftirtalin gögn:
+Við lokaúttekt ber byggingarstjóra að tryggja að samþykktir uppdrættir séu aðgengilegir. Að auki skal byggingarstjóri þegar sótt er um lokaúttekt afhenda leyfisveitanda eftirtalin gögn:
 
 - Staðfestingu rafvirkjameistara um að raforkuvirki mannvirkisins sé tilbúið til úttektar.
 
@@ -1012,6 +1018,8 @@ Við lokaúttekt ber byggingarstjóra að tryggja að samþykktir uppdrættir s�
 - Yfirlýsingu Vinnueftirlits ríkisins um að lyfta og búnaður hennar hafi verið prófaður með fullnægjandi hætti og þjónustusamningur vegna reksturs hennar liggi fyrir.
 
 - Yfirlýsingu pípulagningameistara um að hitakerfi hafi verið stillt samkvæmt hönnunarlýsingu og stýritæki séu virk.
+
+- Staðfestingu rafvirkjameistara um að lýsingarkerfi hafi verið virkniprófað.
 
 - Yfirlýsingu blikksmíða-, pípulagninga- og rafvirkjameistara um að loftræsikerfi hafi verið stillt, samvirkni tækja prófuð og að afköst þeirra séu í samræmi við hönnunargögn. Einnig skulu afhentar niðurstöður loftmagnsmælinga ásamt samanburði við kröfur um loftmagn í hönnunargögnum.
 
@@ -1343,7 +1351,7 @@ Hönnuðir skulu vinna greinargerðir vegna eftirfarandi hönnunarþátta hvers 
 
 - lagna almennt,
 
-- lýsingar og
+- ljósvistar og
 
 - öryggismála.
 
@@ -2228,17 +2236,11 @@ Sérgeymslur skulu ekki vera sameiginlegar þvottaherbergjum/-aðstöðu íbúð
 
 Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
-6.7.2. gr. Lofthæð og birtuskilyrði.
-
-Þess skal gætt að íbúðarhús hafi eðlileg tengsl við útivistarsvæði á lóð og staðsetning vistarvera taki mið af dagsbirtu og útsýni.
+6.7.2. gr. Lofthæð íbúða
 
 Lofthæð í íbúðarherbergjum og eldhúsi skal vera a.m.k. 2,50 m að innanmáli mælt frá fullfrágengnu gólfi að fullfrágengnu lofti. Heimilt er að víkja frá þessu ef meðalhæð herbergis er minnst 2,20 m og lofthæð minnst 2,50 m í að minnsta kosti 2/3 hluta þess. Í þakherbergjum og kvistherbergjum íbúða má meðalhæð minnst vera 2,20 m, enda sé lofthæðin minnst 2,50 m í að minnsta kosti þriðjungi herbergis.
 
-Samanlagt ljósop glugga hvers íbúðarherbergis skal ekki vera minna en sem svarar til 1/10 af gólffleti þess, þó aldrei minna en 1 m².
-
 Íbúðir skulu njóta fullnægjandi birtuskilyrða og loftskipta.
-
-Í breiðum (djúpum) byggingum ber að huga sérstaklega að aukinni lofthæð og því að dagsbirtu gæti innan íbúðar.
 
 Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
@@ -4638,17 +4640,63 @@ Mannvirki skulu þannig hönnuð og byggð að þægindi hvað varðar hita, rak
 
 Um innivist í byggingum skal hafa hliðsjón af ÍST EN ISO 7730.
 
-10.4. KAFLI Birta og lýsing.
+10.4 KAFLI Ljósvist og útsýni.
 
-10.4.1. gr. Markmið.
+10.4.1. gr. Framsetning krafna.
 
-Mannvirki skulu þannig hönnuð og byggð að öll birtuskilyrði og ljósmagn sé í fullu samræmi við þá starfsemi sem fer fram við eða innan mannvirkisins, án þess að óeðlilegur truflandi hiti eða óeðlileg glýjumyndun verði vegna lýsingar. Við mat á eðlilegum birtuskilyrðum ber að taka tillit til þarfa allra aldurshópa.
+Um þau ákvæði þessa hluta reglugerðarinnar sem skiptast í meginreglur og viðmiðunarreglur gildir að meginreglur eru ávallt ófrávíkjanlegar en viðmiðunarreglur eru frávíkjanlegar ef sýnt er fram á að gæði, heilsa og öryggi séu tryggð með jafngildum hætti og meginregla viðkomandi ákvæðis þar með uppfyllt. Í slíkum tilvikum skal hönnuður skila með hönnunargögnum greinargerð þar sem gerð er grein fyrir því og rökstutt með hvaða hætti meginregla ákvæðisins er uppfyllt og gæði, heilsa og öryggi tryggð. Önnur ákvæði þessa hluta reglugerðarinnar eru ófrávíkjanleg nema annað sé sérstaklega tekið fram í viðkomandi ákvæði.
 
-10.4.2. gr. Kröfur.
+10.4.2. gr. Markmið.
 
-Við hönnun á útilýsingu skal þess gætt að ekki verði um óþarfa ljósmengun að ræða frá flóðlýsingu mannvirkja. Tryggja skal að útilýsingu sé beint að viðeigandi svæði og nota skal vel skermaða lampa sem varpa ljósinu niður og valda síður glýju og næturbjarma.
+Þess skal gætt að byggingar og önnur mannvirki hafi eðlileg tengsl við útivistarsvæði á lóð og staðsetning vistarvera taki mið af dagsbirtu og útsýni þannig að góðrar ljósvistar gæti í vistarverum. Mannvirki skulu þannig hönnuð og byggð að tekið sé tillit til þarfa allra aldurshópa vegna ljósvistar og að hún sé í fullu samræmi við þá starfsemi sem fer fram við eða innan mannvirkisins, án þess að óeðlilegur truflandi hiti eða óeðlileg glýjumyndun verði vegna raflýsingar.
 
-Lýsing vinnustaða skal uppfylla að lágmarki kröfur staðalsins ÍST EN 12464-1 fyrir vinnustaði innandyra og staðalsins ÍST EN 12464-2 fyrir vinnustaði utandyra.
+10.4.3. gr. Kröfur til raflýsingar.
+
+Meginregla: Raflýsing skal vera fullnægjandi í atvinnuhúsnæði og í sameiginlegum rýmum fjölbýlishúsa.
+
+Viðmiðunarregla: Raflýsing atvinnuhúsnæðis og sameiginlegra rýma fjölbýlishúsa skal uppfylla að lágmarki kröfur staðalsins ÍST EN 12464-1 innandyra og staðalsins ÍST EN 12464-2 utandyra.
+
+Allur búnaður sem notaður er til raflýsingar skal uppfylla kröfur gildandi staðla um raf- og segulmengun, geislun og flökt sem geta haft skaðleg áhrif á heilsu.
+
+Heimilt er í undantekningartilvikum að víkja frá kröfu 2. og 3. mgr. ef aðstæður eru þannig að krafan eigi ekki rétt á sér, t.d. vegna þess að það gæti haft skaðleg áhrif á starfsemi í mannvirki. Rökstyðja skal slík frávik í greinargerð hönnuða.
+
+Virkniprófa skal lýsingarkerfi áður en lokaúttekt er gerð og staðfesta þannig að kröfur til ljósvistar samkvæmt þessum kafla séu uppfylltar og að nemar og stýringar séu í samræmi við hönnunargögn.
+
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+10.4.4. gr. Kröfur til dagslýsingar í vistarverum.
+
+Meginregla: Í vistarverum skal vera fullnægjandi dagsljós.
+
+Viðmiðunarreglur: Eftirfarandi viðmiðunarreglur gilda um dagsljós í vistarverum:
+
+- Samanlagt ljósop glugga skal ekki vera minna en sem svarar til 1/10 af gólffleti vistarvera, þó aldrei minna en 1 m². Þessa aðferð má einungis nota ef leiðrétt er fyrir umhverfisáhrifum sem takmarka aðgengi að dagsbirtu. Takmarkandi þættir eru t.d. ljóshleypni glugga, þykkt veggja og ytri afskermun, s.s. svalir, og nærliggjandi mannvirki.
+
+- Dagslýsing nemur að lágmarki 300 lux fyrir helming dagsbirtutíma á að minnsta kosti 40% af viðeigandi gólffleti. Í íbúðarhúsnæði er viðeigandi gólfflötur sá sami og gólfflötur viðkomandi rýmis. Í vinnurýmum er viðeigendi gólfflötur það svæði þar sem vinnustöðvar eru staðsettar.
+
+Hönnuðir skulu ávallt leggja fram greinargerð vegna dagslýsingar með öðrum hönnunargögnum, sbr. 4.5.3. gr.
+
+Ef sýnt er fram á að dagsljós sé fullnægjandi með öðrum hætti en hér er sett fram til viðmiðunar, eða ef aðstæður eru þannig að krafan á ekki rétt á sér, t.d. vegna þess að það gæti haft skaðleg áhrif á starfsemi í mannvirki, er heimilt að víkja frá framangreindum viðmiðum. Rökstyðja skal slík frávik í greinargerð hönnuða.
+
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+10.4.5. gr. Kröfur varðandi ljósmengun.
+
+Meginregla: Við hönnun og uppsetningu á lýsingu skal koma í veg fyrir ljósmengun og tryggja að lýsing valdi nágrönnum ekki óþægindum eða trufli umferð utan lóðar. Þetta á jafnframt við um upplýst skilti, skjái og merkingar sem notuð eru fyrir auglýsingar.
+
+Viðmiðunarregla: Tryggja skal að útilýsingu sé beint að viðeigandi svæði og að notaðir séu vel skermaðir lampar sem varpa ljósinu niður og valda síður glýju. Eins skal nýta þar til gerðar gardínur í gróðurhúsum til að fyrirbyggja ljósmengun og spara orku.
+
+Gera skal grein fyrir fyrirbyggjandi aðgerðum gegn ljósmengun í greinargerð hönnuðar.
+
+Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
+
+10.4.6. gr. Kröfur um útsýni í vistarverum.
+
+Meginregla: Staðsetning glugga í vistarverum mannvirkja, útfærsla þeirra og afskermun skal tryggja útsýni í fullnægjandi hluta rýmis.
+
+Viðmiðunarregla: Við mat á útsýni skal notast við aðferð samkvæmt ÍST EN 17037.
+
+Gera skal grein fyrir útsýni í greinargerð hönnuðar með því að skilgreina hve stór hluti rýmis nýtur þess útsýnis sem upp er gefið. Fjölda útsýnislaga skal gefa upp skv. ÍST EN 17037 fyrir dæmigerðar vistarverur í mannvirkinu.
 
 Húsnæðis- og mannvirkjastofnun skal gefa út leiðbeiningar um framkvæmd þessarar greinar.
 
