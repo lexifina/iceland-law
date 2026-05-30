@@ -1,6 +1,6 @@
 # Reglugerð um tæknikröfur og stjórnsýslureglur í tengslum við starfrækslu loftfara, nr. 237/2014
 
-- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0237-2014/d/2026-01-27>
-- Date: 2026-01-27 (date of the change in the Reglugerðasafn timeline for nr. 237/2014 (amend by reglugerð nr. 42/2026: Reglugerð um breytingu á reglugerð nr. 237/2014 um tæknikröfur og stjórnsýslureglur í tengslum við starfrækslu loftfara.))
+- Source: Innviðaráðuneyti, <https://island.is/reglugerdir/nr/0237-2014/d/2026-05-30>
+- Date: 2026-05-30 (date of the change in the Reglugerðasafn timeline for nr. 237/2014 (amend by reglugerð nr. 595/2026: Reglugerð um breytingu á reglugerð nr. 237/2014 um tæknikröfur og stjórnsýslureglur í tengslum við starfrækslu loftfara.))
 - Text layer: html
 - Units: 8
