@@ -2,4 +2,4 @@
 
 # Reglugerð um heilbrigðistæknimat fyrir lyf og lækningatæki
 
-Stjórnartíðindi B, nr. 1090/2025. Texti í gildi frá 2025-11-27 (breytt með reglugerð nr. 1222/2025).
+Stjórnartíðindi B, nr. 1090/2025. Texti í gildi frá 2026-05-30 (breytt með reglugerð nr. 580/2026).
