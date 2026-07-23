@@ -1,6 +1,6 @@
-# Reglugerð um veiðar íslenskra skipa á makríl, nr. 842/2026
+# REGLUGERÐ um veiðar íslenskra skipa á makríl.
 
-- Source: Atvinnuvegaráðuneyti, <https://island.is/reglugerdir/nr/0842-2026/d/2026-09-04>
-- Date: 2026-09-04 (date of the change in the Reglugerðasafn timeline for nr. 842/2026 (amend by reglugerð nr. 955/2026: Reglugerð um (1.) breytingu á reglugerð nr. 842/2026 um veiðar íslenskra skipa á makríl.))
-- Text layer: html
-- Units: 14
+Stjórnartíðindi, B deild, nr. 842/2026, útgefið 2026-07-23. Í gildi frá 2026-07-23.
+
+Heimild: https://island.is/stjornartidindi/nr/f8dc55fb-c204-418b-8604-94c858f688ab
+PDF: https://adverts.stjornartidindi.is/B_nr_842_2026.pdf
