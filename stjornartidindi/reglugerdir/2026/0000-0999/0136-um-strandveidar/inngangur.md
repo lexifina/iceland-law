@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um strandveiðar.
+# Reglugerð um strandveiðar
 
-Stjórnartíðindi B, nr. 136/2026, útgefið 2026-02-12.
+Stjórnartíðindi B, nr. 136/2026. Texti í gildi frá 2026-08-13 (breytt með reglugerð nr. 886/2026).
