@@ -1,5 +1,5 @@
 # Inngangur
 
-# Reglugerð um fyrirkomulag innkaupa ríkisins.
+# Reglugerð um fyrirkomulag innkaupa ríkisins
 
-Stjórnartíðindi B, nr. 895/2024, útgefið 2024-07-24.
+Stjórnartíðindi B, nr. 895/2024. Texti í gildi frá 2026-08-22 (breytt með reglugerð nr. 906/2026).
