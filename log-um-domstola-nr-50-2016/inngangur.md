@@ -19,6 +19,7 @@ L. 134/2022 (tóku gildi 7. jan. 2023; um lagaskil sjá 24. gr.).
 L. 23/2023 (tóku gildi 27. maí 2023).
 L. 52/2023 (tóku gildi 28. júní 2023).
 L. 60/2024 (tóku gildi 28. júní 2024).
+L. 60/2026 (tóku gildi 27. júní 2026; koma til framkvæmda skv. fyrirmælum í 19. gr.; sjá einnig brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
