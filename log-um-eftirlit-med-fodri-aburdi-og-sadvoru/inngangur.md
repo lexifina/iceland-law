@@ -20,8 +20,10 @@ L. 144/2019 (tóku gildi 21. des. 2019, birt í Stjtíð. 27. des. 2019).
 L. 101/2020 (tóku gildi 23. júlí 2020).
 L. 71/2021 (tóku gildi 29. júní 2021 nema 29. gr. sem tók gildi 1. júlí 2021).
 L. 51/2022 (tóku gildi 8. júlí 2022; EES-samningurinn: II. viðauki reglugerð 2018/848).
-L. 29/2024 (tóku gildi 6. apríl 2024 nema g-liður 3. gr. sem tekur gildi 6. apríl 2026; EES-samningurinn: I. viðauki reglugerð (EB) 999/2001, (ESB) 2019/4).
+L. 29/2024 (tóku gildi 6. apríl 2024 nema g-liður 3. gr. sem tók gildi 6. apríl 2026; EES-samningurinn: I. viðauki reglugerð (EB) 999/2001, (ESB) 2019/4).
+L. 40/2026 (tóku gildi 1. sept. 2026 nema 5., 8. og 9. gr. og brbákv. sem tóku gildi 12. maí 2026; um lagaskil sjá 42. gr. og brbákv.).
+L. 85/2026 (taka gildi 1. jan. 2027; um lagaskil sjá 9. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við matvælaráðherra eða matvælaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við atvinnuvegaráðherra eða atvinnuvegaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. [Tilgangur, gildissvið, yfirstjórn o.fl.]
