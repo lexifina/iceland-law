@@ -21,5 +21,7 @@ L. 66/2022 (tóku gildi 13. júlí 2022).
 L. 47/2023 (tóku gildi 22. júní 2023).
 L. 108/2023 (tóku gildi 11. jan. 2024).
 L. 102/2024 (tóku gildi 1. sept. 2024).
+L. 18/2026 (tóku gildi 1. sept. 2026 nema 8. gr. sem tók gildi 21. mars 2026).
+L. 85/2026 (taka gildi 1. jan. 2027; um lagaskil sjá 9. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við matvælaráðherra eða matvælaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við atvinnuvegaráðherra eða atvinnuvegaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
