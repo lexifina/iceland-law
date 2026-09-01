@@ -23,6 +23,9 @@ L. 87/2024 (tóku gildi 11. júlí 2024 nema 6.–11. og 13. gr. sem tóku gildi
 L. 111/2024 (tóku gildi 1. jan. 2025; um lagaskil sjá 5. gr. og brbákv.).
 L. 11/2026 (tóku gildi 5. mars 2026; um lagaskil sjá 68. gr. og brbákv.).
 L. 30/2026 (tóku gildi 18. apríl 2026).
+L. 40/2026 (tóku gildi 1. sept. 2026 nema 5., 8. og 9. gr. og brbákv. sem tóku gildi 12. maí 2026; um lagaskil sjá 42. gr. og brbákv.).
+L. 52/2026 (tóku gildi 19. júní 2026; um lagaskil sjá 14. gr.).
+L. 85/2026 (taka gildi 1. jan. 2027; um lagaskil sjá 9. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
