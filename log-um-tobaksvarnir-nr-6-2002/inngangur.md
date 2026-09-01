@@ -23,8 +23,10 @@ L. 131/2011 (tóku gildi 1. jan. 2012).
 L. 59/2013 (tóku gildi 1. júlí 2013).
 L. 47/2018 (tóku gildi 26. maí 2018).
 L. 80/2022 (tóku gildi 14. júlí 2022 nema b-liður 2. mgr. 170. gr., b-liður 1. mgr. 171. gr. hvað varðar samevrópska u-rýmisþjónustu og c-liður 1. mgr. 171. gr. sem tóku gildi 26. jan. 2023 og d-liður 258. gr. sem tók gildi 1. jan. 2023; EES-samningurinn: XIII. viðauki reglugerð 2027/97, 889/2002, tilskipun 2000/79/EB, 2009/12/EB).
-L. 110/2023 (tóku gildi 11. jan. 2024 nema c-liður 6. gr. sem tekur gildi 11. jan. 2028, d-liður 6. gr. sem tók gildi 11. jan. 2025 og e-, f- og g-liður 6. gr. sem taka gildi 11. maí 2025; um lagaskil sjá 18. gr.; EES-samningurinn: II. viðauki tilskipun 2014/40/ESB, framseld tilskipun 2014/109/ESB).
-L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tekur gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
+L. 110/2023 (tóku gildi 11. jan. 2024 nema c-liður 6. gr. sem tekur gildi 11. jan. 2028, d-liður 6. gr. sem tók gildi 11. jan. 2025 og e-, f- og g-liður 6. gr. sem tóku gildi 11. maí 2025; um lagaskil sjá 18. gr.; EES-samningurinn: II. viðauki tilskipun 2014/40/ESB, framseld tilskipun 2014/109/ESB).
+L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tók gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
+L. 48/2026 (tóku gildi 12. júní 2026 nema a-, b-, c-, e-, g-, h-, i-, k-, l-, m- og n-liður 1. tölul. 22. gr. sem taka gildi 1. des. 2026; um gildistöku sjá nánar 21. gr.).
+L. 82/2026 (taka gildi 1. jan. 2027; um lagaskil sjá brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
