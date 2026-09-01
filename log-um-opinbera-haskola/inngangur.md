@@ -13,6 +13,8 @@ L. 140/2013 (tóku gildi 31. des. 2013 nema 1.–2., 4.–12., 16.–18., 23.–
 L. 115/2015 (tóku gildi 16. des. 2015).
 L. 46/2021 (tóku gildi 8. júní 2021).
 L. 99/2025 (tóku gildi 1. jan. 2026 nema 32. gr. sem tekur gildi 1. jan. 2027; koma til framkvæmda skv. fyrirmælum í 61. gr.; um lagaskil sjá einnig 61. gr.).
+L. 56/2026 (tóku gildi 1. júlí 2026; um lagaskil sjá brbákv.).
+L. 63/2026 (tóku gildi 1. júlí 2026).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar-, nýsköpunar- og háskólaráðherra eða menningar-, nýsköpunar- og háskólaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
