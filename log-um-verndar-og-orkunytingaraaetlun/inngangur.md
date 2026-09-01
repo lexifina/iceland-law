@@ -14,5 +14,6 @@ L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tók gildi 1. jan.
 L. 111/2024 (tóku gildi 1. jan. 2025; um lagaskil sjá 5. gr. og brbákv.).
 L. 11/2026 (tóku gildi 5. mars 2026; um lagaskil sjá 68. gr. og brbákv.).
 L. 17/2026 (tóku gildi 12. mars 2026).
+L. 66/2026 (tóku gildi 7. júlí 2026).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
