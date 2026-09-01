@@ -12,6 +12,7 @@ L. 32/2025 (tóku gildi 27. júní 2025 nema 1. gr., a-, b- og d-liður
 1. tölul. c-liðar 13. gr. sem tóku gildi 1. jan. 2026).
 L. 37/2025 (tóku gildi 1. júlí 2025; um lagaskil sjá 6. gr.).
 L. 94/2025 (tóku gildi 1. jan. 2026).
+L. 62/2026 (tóku gildi 1. júlí 2026 nema 7. og 9. gr. sem tóku gildi 1. sept. 2026 og 14. og 16. gr. sem taka gildi 1. jan. 2027).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
