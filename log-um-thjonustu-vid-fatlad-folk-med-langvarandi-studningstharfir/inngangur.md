@@ -12,7 +12,8 @@ L. 88/2021 (tóku gildi 1. jan. 2022).
 L. 78/2022 (tóku gildi 14. júlí 2022).
 L. 125/2022 (tóku gildi 1. jan. 2023).
 L. 49/2024 (tóku gildi 30. maí 2024).
+L. 77/2026 (tóku gildi 1. sept. 2026; um lagaskil sjá 30. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega er átt við félags- og vinnumarkaðsráðherra eða félags- og vinnumarkaðsráðuneyti sem fer með lög þessi að undanskildum ákvæðum sem varða ráðgjöf vegna barna með fjölþættan vanda og/eða miklar þroska- og geðraskanir og búsetu þeirra utan heimilis skv. 20. og 21. gr. og setningu reglugerðar skv. 3. mgr. 21. gr., sbr. og 6. tölul. 1. mgr. 40. gr., sem heyra undir mennta- og barnamálaráðherra. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi að undanskildum ákvæðum sem varða ráðgjöf vegna barna með fjölþættan vanda og/eða miklar þroska- og geðraskanir og búsetu þeirra utan heimilis skv. 20. og 21. gr. og setningu reglugerðar skv. 3. mgr. 21. gr., sbr. og 6. tölul. 1. mgr. 40. gr., sem heyra undir mennta- og barnamálaráðherra. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Markmið og skilgreiningar.
