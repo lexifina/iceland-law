@@ -23,6 +23,7 @@ L. 140/2024 (tóku gildi 1. jan. 2025 nema 51. gr. sem tók gildi 6. des. 2024).
 L. 71/2025 (tóku gildi 12. nóv. 2025; EES-samningurinn: IX. viðauki reglugerð 2017/2402).
 L. 74/2025 (tóku gildi 25. nóv. 2025; EES-samningurinn: IX. viðauki tilskipun (ESB) 2016/2341).
 L. 78/2025 (tóku gildi 1. jan. 2026; EES-samningurinn: IX. viðauki reglugerð 2022/2554).
+L. 62/2026 (tóku gildi 1. júlí 2026 nema 7. og 9. gr. sem tóku gildi 1. sept. 2026 og 14. og 16. gr. sem taka gildi 1. jan. 2027).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
