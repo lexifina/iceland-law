@@ -16,6 +16,9 @@ L. 66/2023 (tóku gildi 1. jan. 2024; um lagaskil sjá 6. gr. og brbákv.).
 L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tók gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
 L. 11/2026 (tóku gildi 5. mars 2026; um lagaskil sjá 68. gr. og brbákv.).
 L. 30/2026 (tóku gildi 18. apríl 2026).
+L. 44/2026 (tóku gildi 16. maí 2026; EES-samningurinn: XIX. viðauki reglugerð 2017/2394, tilskipun 93/13/EBE, 98/6/EB, 2005/29/EB, 2006/114/EB, 2019/771, 2019/2161; um lagaskil sjá 42. gr.).
+L. 82/2026 (taka gildi 1. jan. 2027; um lagaskil sjá brbákv.).
+L. 85/2026 (taka gildi 1. jan. 2027; um lagaskil sjá 9. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
