@@ -2,6 +2,8 @@
 
 # [Lög um eftirlit með viðskiptaháttum og markaðssetningu], nr. 57/2005
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 157c, Íslensk lög 1. september 2026)
+
 2005 nr. 57 20. maí
 
 Tóku gildi 1. júlí 2005. Breytt með:
@@ -18,6 +20,6 @@ L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 21/2020 (tóku gildi 21. mars 2020).
 L. 131/2020 (tóku gildi 17. des. 2020; EES-samningurinn: XVII. viðauki tilskipun 2016/943).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar- og viðskiptaráðherra eða menningar- og viðskiptaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
 
 ## I. kafli. Almenn ákvæði.
