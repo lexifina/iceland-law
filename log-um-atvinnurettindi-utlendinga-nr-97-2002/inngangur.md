@@ -27,6 +27,7 @@ L. 14/2023 (tóku gildi 6. apríl 2023; komu til framkvæmda skv. fyrirmælum í
 L. 17/2023 (tóku gildi 12. apríl 2023).
 L. 56/2023 (tóku gildi 7. júlí 2023).
 L. 12/2026 (tóku gildi 7. mars 2026; um lagaskil sjá 10. gr.).
+L. 79/2026 (tóku gildi 8. júlí 2026; um lagaskil sjá 23. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
