@@ -2,6 +2,8 @@
 
 # Sóttvarnalög, nr. 19/1997
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 157c, Íslensk lög 1. september 2026)
+
 1997 nr. 19 17. apríl
 
 Tóku gildi 1. janúar 1998. Breytt með:
