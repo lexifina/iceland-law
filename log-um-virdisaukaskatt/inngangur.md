@@ -128,6 +128,7 @@ L. 92/2024 (tóku gildi 11. júlí 2024).
 L. 110/2024 (tóku gildi 1. jan. 2025 nema 3. mgr. 2. gr. sem tók gildi 1. jan. 2026; um lagaskil sjá 7. gr. og brbákv.).
 L. 140/2024 (tóku gildi 1. jan. 2025 nema 51. gr. sem tók gildi 6. des. 2024).
 L. 98/2025 (tóku gildi 30. des. 2025; um gildistöku og lagaskil sjá nánar 27. gr.).
+L. 34/2026 (tóku gildi 1. maí 2026).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
