@@ -10,5 +10,6 @@ L. 117/2016 (tóku gildi 1. jan. 2018, nema 52., 53., 75., 76. og 79.–81. gr. 
 L. 12/2019 (tóku gildi 1. mars 2019; um lagaskil sjá 4. gr.).
 L. 76/2019 (tóku gildi 5. júlí 2019).
 L. 107/2021 (tóku gildi 1. jan. 2022; komu til framkvæmda skv. fyrirmælum í 43. gr.).
+L. 43/2026 (tóku gildi 16. maí 2026).
 
 ## I. kafli. Skilgreiningar og aðild.
