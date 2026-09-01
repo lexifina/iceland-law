@@ -16,6 +16,7 @@ L. 107/2021 (tóku gildi 1. jan. 2022; komu til framkvæmda skv. fyrirmælum í 
 L. 61/2022 (tóku gildi 13. júlí 2022; sbr. þó 2. og 3. mgr. 29. gr.).
 L. 69/2024 (tóku gildi 4. júlí 2024).
 L. 77/2025 (tóku gildi 28. nóv. 2025).
+L. 55/2026 (tóku gildi 19. júní 2026).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
