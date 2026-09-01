@@ -2,6 +2,8 @@
 
 # Lög um réttindagæslu fyrir fatlað fólk, nr. 88/2011
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 157c, Íslensk lög 1. september 2026)
+
 2011 nr. 88 23. júní
 
 Tóku gildi 1. júlí 2011. Breytt með:
