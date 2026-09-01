@@ -17,6 +17,7 @@ L. 62/2022 (tóku gildi 13. júlí 2022).
 L. 81/2024 (tóku gildi 1. sept. 2024; komu til framkvæmda skv. fyrirmælum í 12. gr.).
 L. 77/2025 (tóku gildi 28. nóv. 2025).
 L. 101/2025 (tóku gildi 1. jan. 2026; um gildistöku sjá nánar 16. gr.; EES-samningurinn: IX. viðauki reglugerð 2023/1114).
+L. 51/2026 (tóku gildi 1. júlí 2026; um lagaskil sjá 12. gr.; EES-samningurinn: IX. viðauki reglugerð 2020/1503).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
