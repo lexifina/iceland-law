@@ -28,6 +28,7 @@ L. 107/2021 (tóku gildi 1. jan. 2022; komu til framkvæmda skv. fyrirmælum í 
 L. 78/2022 (tóku gildi 14. júlí 2022).
 L. 10/2024 (tóku gildi 24. febr. 2024).
 L. 104/2024 (tóku gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
+L. 77/2026 (tóku gildi 1. sept. 2026; um lagaskil sjá 30. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi að undanskildum ákvæðum um málefni barna og ungmenna skv. VIII. kafla sem heyra undir mennta- og barnamálaráðherra. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
