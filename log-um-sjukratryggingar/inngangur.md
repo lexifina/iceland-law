@@ -33,6 +33,7 @@ L. 93/2020 (tóku gildi 1. jan. 2021).
 L. 99/2020 (tóku gildi 23. júlí 2020).
 L. 100/2020 (tóku gildi 1. jan. 2021 nema 5. mgr. 53. gr. og 79. gr. sem tóku gildi 23. júlí 2020; EES-samningurinn: sjá 110. gr.).
 L. 104/2024 (tóku gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
+L. 50/2026 (tóku gildi 1. ágúst 2026 nema 4. og 5. gr. sem tóku gildi 15. júní 2026, b-liður 23. gr. sem tekur gildi 1. jan. 2027 og 29. gr. sem tekur gildi skv. fyrirmælum í 35. gr.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við heilbrigðisráðherra eða heilbrigðisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
