@@ -20,5 +20,6 @@ L. 144/2020 (tóku gildi 1. jan. 2021).
 L. 94/2021 (tóku gildi 9. júlí 2021).
 L. 52/2023 (tóku gildi 28. júní 2023).
 L. 60/2024 (tóku gildi 28. júní 2024).
+L. 60/2026 (tóku gildi 27. júní 2026; koma til framkvæmda skv. fyrirmælum í 19. gr.; sjá einnig brbákv.).
 
 ## I. kafli. Þingfararkaup.
