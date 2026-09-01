@@ -36,11 +36,13 @@ L. 150/2020 (tóku gildi 6. jan. 2021).
 L. 29/2021 (tóku gildi 1. maí 2021; um lagaskil sjá 42. gr. og brbákv.).
 L. 69/2021 (tóku gildi 26. júní 2021; komu til framkvæmda skv. fyrirmælum í 19. gr.).
 L. 80/2021 (tóku gildi 2. júlí 2021).
-L. 22/2024 (tóku gildi 22. mars 2024 nema 3. og 19. gr. sem taka gildi 1. jan. 2026).
+L. 22/2024 (tóku gildi 22. mars 2024 nema 3. og 19. gr. sem tóku ekki gildi).
 L. 88/2024 (tóku gildi 1. maí 2025 nema brbákv. I og III sem tóku gildi 11. júlí 2024; i–l-liður 1. tölul. 12. gr.
 og brbákv. II tóku gildi 1. jan. 2025, sbr. l. 138/2024).
 L. 95/2024 (tóku gildi 11. júlí 2024 nema 7. gr. sem tók gildi 1. jan. 2025; um endurskoðun ákvæða og skipun nefndar sjá 9. gr.).
 L. 50/2025 (tóku gildi 22. júlí 2025).
+L. 40/2026 (tóku gildi 1. sept. 2026 nema 5., 8. og 9. gr. og brbákv. sem tóku gildi 12. maí 2026; um lagaskil sjá 42. gr. og brbákv.).
+L. 85/2026 (taka gildi 1. jan. 2027; um lagaskil sjá 9. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við fjármála- og efnahagsráðherra eða fjármála- og efnahagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
