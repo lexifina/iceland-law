@@ -17,6 +17,7 @@ L. 144/2020 (tóku gildi 1. jan. 2021).
 L. 77/2022 (tóku gildi 1. jan. 2023; um lagaskil sjá nánar 37. gr. og brbákv.).
 L. 45/2023 (tóku gildi 1. jan. 2024 nema 8. gr. og b-liður 9. gr. sem tóku gildi 21. júní 2023; um lagaskil sjá nánar 11. gr.).
 L. 104/2024 (tóku gildi 1. sept. 2025 nema 19. tölul. 12. gr. sem tók gildi 12. júlí 2024).
+L. 62/2026 (tóku gildi 1. júlí 2026 nema 7. og 9. gr. sem tóku gildi 1. sept. 2026 og 14. og 16. gr. sem taka gildi 1. jan. 2027).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við félags- og húsnæðismálaráðherra eða félags- og húsnæðismálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
