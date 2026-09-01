@@ -14,5 +14,6 @@ L. 94/2023 (tóku gildi 20. des. 2023).
 L. 113/2023 (tóku gildi 11. jan. 2024 nema b-liður 3. gr. sem tók gildi 1. febr. 2025; 2. gr., a-liður 3. gr. og 4. gr. falla úr gildi 1. maí 2030).
 L. 11/2026 (tóku gildi 5. mars 2026; um lagaskil sjá 68. gr. og brbákv.).
 L. 13/2026 (tóku gildi 7. mars 2026).
+L. 37/2026 (tóku gildi 12. maí 2026; Schengen-samningurinn: reglugerð 810/2009, 767/2008; um lagaskil sjá 22. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
