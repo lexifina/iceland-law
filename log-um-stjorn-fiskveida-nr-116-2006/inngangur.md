@@ -84,7 +84,9 @@ L. 27/2023 (tóku gildi 7. júní 2023).
 L. 40/2023 (tóku gildi 1. sept. 2023).
 L. 54/2024 (tóku gildi 1. júlí 2024; um lagaskil sjá 11. gr. og brbákv.).
 L. 102/2024 (tóku gildi 1. sept. 2024).
-L. 18/2026 (taka gildi 1. sept. 2026 nema 8. gr. sem tók gildi 21. mars 2026).
+L. 18/2026 (tóku gildi 1. sept. 2026 nema 8. gr. sem tók gildi 21. mars 2026).
+L. 46/2026 (tóku gildi 21. maí 2026).
+L. 85/2026 (taka gildi 1. jan. 2027; um lagaskil sjá 9. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað er átt við atvinnuvegaráðherra eða atvinnuvegaráðuneyti sem fer með lög þessi, að undanskilinni meðferð og ráðstöfun aflamagns sem dregið er frá heildarafla skv. 5. mgr. 8. gr. laganna sem er á málefnasviði innviðaráðherra eða innviðaráðuneytis. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
