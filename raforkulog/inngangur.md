@@ -39,6 +39,7 @@ L. 42/2025 (tóku gildi 4. júlí 2025).
 L. 47/2025 (tóku gildi 22. júlí 2025).
 L. 17/2026 (tóku gildi 12. mars 2026).
 L. 30/2026 (tóku gildi 18. apríl 2026).
+L. 45/2026 (tóku gildi 16. maí 2026 nema 6. og 7. gr. sem taka gildi 1. jan. 2027).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
