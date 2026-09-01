@@ -2,6 +2,8 @@
 
 # [Lög um Neytendastofu], nr. 62/2005
 
+**Felld úr gildi skv.** (Lagasafn útgáfa 157c, Íslensk lög 1. september 2026)
+
 2005 nr. 62 20. maí
 
 Tóku gildi 1. júlí 2005, nema ákvæði til bráðabirgða sem tók gildi 25. maí 2005. Breytt með:
@@ -15,4 +17,4 @@ L. 125/2013 (tóku gildi 31. des. 2013).
 L. 39/2014 (tóku gildi 1. sept. 2014).
 L. 18/2021 (tóku gildi 1. okt. 2021).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar- og viðskiptaráðherra eða menningar- og viðskiptaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við ferðamála-, iðnaðar- og nýsköpunarráðherra eða atvinnuvega- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
