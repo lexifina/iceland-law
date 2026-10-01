@@ -17,6 +17,6 @@ L. 145/2013 (tóku gildi 1. febr. 2014 nema 2.–4. mgr. 24. gr. sem tóku gildi
 L. 80/2019 (tóku gildi 6. júlí 2019).
 L. 152/2020 (tóku gildi 6. jan. 2021).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Fullt nafn og nafngjöf.
