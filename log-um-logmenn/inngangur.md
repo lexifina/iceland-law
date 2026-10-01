@@ -19,6 +19,6 @@ L. 90/2017 (tóku gildi 29. des. 2017).
 L. 141/2018 (tóku gildi 1. jan. 2019).
 L. 121/2019 (tóku gildi 24. okt. 2019 nema 3. gr. og 1.–3. tölul. 5. gr. sem tóku gildi 1. febr. 2020, sbr. augl. A 6/2020, og 4., 5. og 7. tölul. 5. gr. sem tóku ekki gildi; komu til framkvæmda skv. fyrirmælum í 4. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við dómsmálaráðherra eða dómsmálaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Almenn ákvæði.
