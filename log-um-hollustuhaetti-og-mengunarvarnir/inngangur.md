@@ -48,6 +48,7 @@ II. viðauki tilskipun 2019/904).
 L. 106/2025 (tóku gildi 30. des. 2025).
 L. 11/2026 (tóku gildi 5. mars 2026; um lagaskil sjá 68. gr. og brbákv.).
 L. 30/2026 (tóku gildi 18. apríl 2026).
+L. 82/2026 (taka gildi 1. jan. 2027; um lagaskil sjá brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við umhverfis-, orku- og loftslagsráðherra eða umhverfis-, orku- og loftslagsráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
