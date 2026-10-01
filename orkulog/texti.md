@@ -104,7 +104,7 @@ Rétt á bæjarstjórn eða hreppsnefnd að kaupa slíka hitaveitu eftir mati, e
 
 [78. gr.]
 
-Matsgerðir samkvæmt lögum þessum skulu dómkvaddir menn framkvæma. Um matsgerðir fer að öðru leyti eftir ákvæðum vatnalaga nr. 15 frá 1923, nema annað sé fram tekið í lögum þessum.
+Matsgerðir samkvæmt lögum þessum skulu dómkvaddir menn framkvæma. Um matsgerðir fer að öðru leyti eftir ákvæðum vatnalaga 15 frá 1923, nema annað sé fram tekið í lögum þessum.
 
 [79. gr.]
 
