@@ -1,4 +1,4 @@
-# Lög um viðauka við lög nr. 80 15. ágúst 1966, um kísilgúrverksmiðju við Mývatn, nr. 48/1969
+# Lög um viðauka við lög 80 15. ágúst 1966, um kísilgúrverksmiðju við Mývatn, nr. 48/1969
 
 1969 nr. 48 17. maí
 
@@ -6,6 +6,6 @@ Tóku gildi 10. júní 1969.
 
 # 1. gr.
 
-Ríkisstjórninni er heimilt að leggja fram allt að 150 milljónir króna af fé ríkissjóðs sem hlutafé í Kísiliðjunni hf. við Mývatn til viðbótar því framlagi, sem heimilað var með ákvæðum 1. tölul. 1. mgr. 1. gr. laga nr. 80 15. ágúst 1966, um kísilgúrverksmiðju við Mývatn. Er ríkisstjórninni jafnframt heimilt að taka lán í þessu skyni.
+Ríkisstjórninni er heimilt að leggja fram allt að 150 milljónir króna af fé ríkissjóðs sem hlutafé í Kísiliðjunni hf. við Mývatn til viðbótar því framlagi, sem heimilað var með ákvæðum 1. tölul. 1. mgr. 1. gr. laga 80 15. ágúst 1966, um kísilgúrverksmiðju við Mývatn. Er ríkisstjórninni jafnframt heimilt að taka lán í þessu skyni.
 
 Ákvæði 5. mgr. 4. gr. nefndra laga gilda ekki um þau hlutabréf í Kísiliðjunni hf., sem ríkissjóður kann að verða skráður fyrir við aukningu hlutafjár umfram upphaflegt stofnfé félagsins.
