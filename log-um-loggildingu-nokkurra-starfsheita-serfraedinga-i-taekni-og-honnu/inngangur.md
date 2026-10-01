@@ -13,4 +13,4 @@ L. 84/2006 (tóku gildi 30. júní 2006).
 L. 108/2006 (tóku gildi 1. nóv. 2006 skv. augl. C 1/2006).
 L. 7/2012 (tóku gildi 11. febr. 2012; EES-samningurinn: VII. viðauki tilskipun 2005/36/EB).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við háskóla-, iðnaðar- og nýsköpunarráðherra eða háskóla-, iðnaðar- og nýsköpunarráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við atvinnuvegaráðherra eða atvinnuvegaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
