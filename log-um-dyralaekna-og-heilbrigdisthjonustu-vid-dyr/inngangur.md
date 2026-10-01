@@ -18,8 +18,9 @@ L. 33/2018 (tóku gildi 1. jan. 2019 nema a-liður 2. gr. sem tók gildi 1. jan.
 L. 129/2018 (tóku gildi 28. des. 2018).
 L. 100/2020 (tóku gildi 1. jan. 2021 nema 5. mgr. 53. gr. og 79. gr. sem tóku gildi 23. júlí 2020; EES-samningurinn: sjá 110. gr.).
 L. 101/2020 (tóku gildi 23. júlí 2020).
-L. 29/2024 (tóku gildi 6. apríl 2024 nema g-liður 3. gr. sem tekur gildi 6. apríl 2026; EES-samningurinn: I. viðauki reglugerð (EB) 999/2001, (ESB) 2019/4).
+L. 29/2024 (tóku gildi 6. apríl 2024 nema g-liður 3. gr. sem tók gildi 6. apríl 2026; EES-samningurinn: I. viðauki reglugerð (EB) 999/2001, (ESB) 2019/4).
+L. 85/2026 (taka gildi 1. jan. 2027; um lagaskil sjá 9. gr. og brbákv.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við matvælaráðherra eða matvælaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við atvinnuvegaráðherra eða atvinnuvegaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Almenn ákvæði.
