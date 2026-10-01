@@ -1,6 +1,6 @@
 # Lög um dýralækna og heilbrigðisþjónustu við dýr, nr. 66/1998
 
-- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 154b: data/original/154b/1998066.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/154b/1998066.html>
-- Date: 2024-04-12 (Lagasafn útgáfa 154b, consolidated to 'Íslensk lög 12. apríl 2024' (12 April 2024): the edition's own currency date; the act itself took effect 1. janúar 1999)
+- Source: Alþingi (Lagasafn), copy (copy: althingi-net/lagasafn-xml (GitHub mirror of the Lagasafn edition 158a: data/original/158a/1998066.html); althingi.is serves a bot challenge), <https://www.althingi.is/lagas/158a/1998066.html>
+- Date: 2026-10-01 (Lagasafn útgáfa 158a, consolidated to 'Íslensk lög 1. október 2026' (1 October 2026): the edition's own currency date; the act itself took effect 1. janúar 1999)
 - Text layer: html
 - Units: 20
