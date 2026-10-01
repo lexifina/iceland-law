@@ -39,6 +39,6 @@ L. 115/2021 (tóku gildi 1. sept. 2021 nema 39. gr. sem tók gildi 1. nóv. 2021
 L. 119/2022 (tóku gildi 31. des. 2022; ákvæði 7. gr. kom til framkvæmda skv. fyrirmælum í 9. gr.).
 L. 44/2024 (tóku gildi 23. maí 2024; komu til framkvæmda 1. júní 2024; EES-samningurinn: XX. viðauki tilskipun 2017/1132, IX. viðauki tilskipun 2018/843).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar- og viðskiptaráðherra eða menningar- og viðskiptaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við atvinnuvegaráðherra eða atvinnuvegaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Almenn ákvæði.
