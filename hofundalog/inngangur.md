@@ -26,12 +26,12 @@ L. 11/2016 (tóku gildi 5. mars 2016; EES-samningurinn: XVII. viðauki tilskipun
 L. 109/2016 (tóku gildi 22. okt. 2016).
 L. 90/2018 (tóku gildi 15. júlí 2018; EES-samningurinn: XI. viðauki reglugerð 2016/679).
 L. 53/2019 (tóku gildi 1. júlí 2019).
-L. 88/2019 (tóku gildi 1. jan. 2020 nema 32. gr. sem tók gildi 1. júlí 2022, einu ári eftir gildistökudag ákvörðunar sameiginlegu EES-nefndarinnar nr. 186/2017; EES-samningurinn: XVII. viðauki tilskipun 2014/26/ESB).
+L. 88/2019 (tóku gildi 1. jan. 2020 nema 32. gr. sem tók gildi 1. júlí 2022, einu ári eftir gildistökudag ákvörðunar sameiginlegu EES-nefndarinnar 186/2017; EES-samningurinn: XVII. viðauki tilskipun 2014/26/ESB).
 L. 153/2020 (tóku gildi 6. jan. 2021).
 L. 13/2021 (tóku gildi 26. mars 2021 nema 2. og 3. mgr. c-liðar 2. gr. (19. gr. c) sem tóku gildi 20. júlí 2023, þegar Marakess-sáttmálinn hafði öðlast gildi að því er Ísland varðar og ráðherra birt auglýsingu í Stjórnartíðindum um gildistökuna skv. brbákv. II, sbr. augl. A 71/2023, sbr. einnig augl. C 24/2022; EES-samningurinn: XVII. viðauki tilskipun 2017/1564).
 L. 27/2021 (tóku gildi 30. apríl 2021).
-L. 102/2023 (tóku gildi 1. jan. 2024 nema 8. gr. sem tekur gildi 1. jan. 2034, a-liður 11. gr. og 22. gr. sem taka gildi 1. jan. 2025 og 1. mgr. 27. gr. og 28. gr. sem tóku gildi 30. des. 2023; um lagaskil sjá 36. gr).
+L. 102/2023 (tóku gildi 1. jan. 2024 nema 8. gr. sem tekur gildi 1. jan. 2034, a-liður 11. gr. og 22. gr. sem tóku ekki gildi, sbr. l. 140/2024 og l. 99/2025, og 1. mgr. 27. gr. og 28. gr. sem tóku gildi 30. des. 2023; um lagaskil sjá 36. gr.).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar- og viðskiptaráðherra eða menningar- og viðskiptaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við menningar-, nýsköpunar- og háskólaráðherra eða menningar-, nýsköpunar- og háskólaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Réttindi höfunda o.fl.
