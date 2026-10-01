@@ -25,6 +25,7 @@ L. 128/2022 (tóku gildi 1. jan. 2023 nema 1., 2., 6. og 9. gr. sem tóku gildi 
 L. 60/2023 (tóku gildi 7. júlí 2023).
 L. 29/2024 (tóku gildi 6. apríl 2024 nema g-liður 3. gr. sem tók gildi 6. apríl 2026; EES-samningurinn: I. viðauki reglugerð (EB) 999/2001, (ESB) 2019/4).
 L. 67/2025 (tóku gildi 31. okt. 2025).
+L. 85/2026 (taka gildi 1. jan. 2027; um lagaskil sjá 9. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við atvinnuvegaráðherra eða atvinnuvegaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
