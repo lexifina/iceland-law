@@ -67,6 +67,7 @@ L. 102/2023 (tóku gildi 1. jan. 2024 nema 8. gr. sem tekur gildi 1. jan. 2034, 
 L. 30/2024 (tóku gildi 6. apríl 2024).
 L. 140/2024 (tóku gildi 1. jan. 2025 nema 51. gr. sem tók gildi 6. des. 2024).
 L. 103/2025 (tóku gildi 1. jan. 2026; koma til framkvæmda skv. fyrirmælum í 38. gr.; um lagaskil sjá einnig 38. gr.).
+L. 85/2026 (taka gildi 1. jan. 2027; um lagaskil sjá 9. gr. og brbákv.).
 
 Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við atvinnuvegaráðherra eða atvinnuvegaráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
