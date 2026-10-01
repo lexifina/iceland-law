@@ -10,4 +10,4 @@ L. 36/1998 (tóku gildi 1. jan. 1999).
 L. 103/1999 (tóku gildi 1. jan. 2000).
 L. 81/2000 (tóku gildi 2. júní 2000).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við forsætisráðherra eða forsætisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við forsætisráðherra eða forsætisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
