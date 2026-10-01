@@ -165,7 +165,7 @@ Að lokinni rannsókn sem mælt er fyrir um í 2. mgr. 14. gr. sendir ríkissaks
 
 [18. gr. Endurskoðun framsalsákvörðunar fyrir dómi.
 
-Sá sem framselja skal getur krafist úrskurðar héraðsdóms um hvort skilyrði laga fyrir framsali séu fyrir hendi innan eins sólarhrings frá birtingu til ríkissaksóknara eða ráðherra. Skal ríkissaksóknari þá bera undir héraðsdóm til úrskurðar hvort ákvörðunin sé lögum samkvæmt og skilyrði fyrir framsali uppfyllt. Ráðherra getur, mæli sérstakar ástæður með því, samþykkt að ákvörðunin verði lögð fyrir dóm þótt beiðni berist eftir að frestur er liðinn. Fyrir héraðsdómi verður málið rekið samkvæmt ákvæðum XXVII. kafla laga um meðferð sakamála, nr. 88/2008, og fer ríkissaksóknari með málið af hálfu ríkisvaldsins.
+Sá sem framselja skal getur krafist úrskurðar héraðsdóms um hvort skilyrði laga fyrir framsali séu fyrir hendi innan eins sólarhrings frá birtingu til ríkissaksóknara eða ráðherra. Skal ríkissaksóknari þá bera undir héraðsdóm til úrskurðar hvort ákvörðunin sé lögum samkvæmt og skilyrði fyrir framsali uppfyllt. Ráðherra getur, mæli sérstakar ástæður með því, samþykkt að ákvörðunin verði lögð fyrir dóm þótt beiðni berist eftir að frestur er liðinn. Fyrir héraðsdómi verður málið rekið samkvæmt ákvæðum XXVII. kafla laga um meðferð sakamála, 88/2008, og fer ríkissaksóknari með málið af hálfu ríkisvaldsins.
 
 Úrskurð héraðsdóms er unnt að kæra til Landsréttar samkvæmt lögum um meðferð sakamála að öðru leyti en því að kærufrestur er einn sólarhringur.]
 
@@ -181,7 +181,7 @@ Til að tryggja framkvæmd framsals skal handtaka viðkomandi, ef hann er ekki �
 
 [20. gr. Haldlagning og afhending muna.
 
-Ríkissaksóknari skal láta leggja hald á mun og afhenda hann þegar munurinn telst hafa þýðingu sem sönnunargagn í málinu sem tilgreint er í framsalsbeiðni eða er ágóði af refsiverða verknaðinum. Sama gildir um aðra hluti eða ágóða sem heimilt er að gera upptæka samkvæmt ákvæðum VII. kafla A almennra hegningarlaga, nr. 19/1940, þegar ríkið sem gefið hefur framsalsbeiðni út krefst þess og þeir mundu sæta upptöku samkvæmt lögum þess ríkis sem gaf beiðnina út.
+Ríkissaksóknari skal láta leggja hald á mun og afhenda hann þegar munurinn telst hafa þýðingu sem sönnunargagn í málinu sem tilgreint er í framsalsbeiðni eða er ágóði af refsiverða verknaðinum. Sama gildir um aðra hluti eða ágóða sem heimilt er að gera upptæka samkvæmt ákvæðum VII. kafla A almennra hegningarlaga, 19/1940, þegar ríkið sem gefið hefur framsalsbeiðni út krefst þess og þeir mundu sæta upptöku samkvæmt lögum þess ríkis sem gaf beiðnina út.
 
 Ákvæði 1. mgr. gilda þótt eftirlýstur maður sé látinn eða horfinn.
 
