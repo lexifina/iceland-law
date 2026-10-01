@@ -18,6 +18,6 @@ L. 71/2019 (tóku gildi 5. júlí 2019).
 L. 131/2020 (tóku gildi 17. des. 2020; EES-samningurinn: XVII. viðauki tilskipun 2016/943).
 L. 101/2021 (tóku gildi 13. júlí 2021).
 
-Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við forsætisráðherra eða forsætisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði er að finna hér.
+Ef í lögum þessum er getið um ráðherra eða ráðuneyti án þess að málefnasvið sé tilgreint sérstaklega eða til þess vísað, er átt við forsætisráðherra eða forsætisráðuneyti sem fer með lög þessi. Upplýsingar um málefnasvið ráðuneyta skv. forsetaúrskurði.
 
 ## I. kafli. Gildissvið laganna.
