@@ -13,7 +13,7 @@ Hluti af [lexifina/global-law](https://github.com/lexifina/global-law), einni gi
 
 **Innihald nú:** sex lög úr Lagasafni, safni Alþingis yfir gildandi lög, með 163 útgáfum frá 1995 (stjórnarskráin, almenn hegningarlög, lög um meðferð sakamála, lög um meðferð einkamála, samningalög og lög um stéttarfélög og vinnudeilur); og enskar þýðingar Stjórnarráðs Íslands á fernum lögum (stjórnarskránni, almennum hegningarlögum, samningalögum og lögum um hlutafélög), ein útgáfa af hverri. Í möppu hverra laga er `README.md` sem telur upp hverja grein, hve oft henni var breytt og hvenær ([`log-um-stettarfelog-og-vinnudeilur/README.md`](log-um-stettarfelog-og-vinnudeilur/README.md)); [`REPRODUCE.md`](REPRODUCE.md) telur upp öll lögin með útgáfum þeirra.
 
-Hver lög eru í möppu sem heitir eftir titli þeirra (`log-um-stettarfelog-og-vinnudeilur/` eru lög um stéttarfélög og vinnudeilur, nr. 80/1938, það sem næst kemst vinnulögbók á Íslandi); hver grein er ein skrá (`gr-020.md` er 20. gr.). Ensku þýðingarnar eru í möppum og skrám með enskum heitum (`constitution/`, `art-001.md`).
+Hver lög eru í möppu sem heitir eftir titli þeirra, í `log/<ár>/` eftir ári númers þeirra, og önnur fyrirmæli í möppu eftir tegund (`forsetaurskurdir/`, `tilskipanir/` o.s.frv.) (`log/1938/log-um-stettarfelog-og-vinnudeilur/` eru lög um stéttarfélög og vinnudeilur, nr. 80/1938, það sem næst kemst vinnulögbók á Íslandi); hver grein er ein skrá (`gr-020.md` er 20. gr.). Ensku þýðingarnar eru í möppum og skrám með enskum heitum (`constitution/`, `translations/contracts-act/`, `art-001.md`).
 
 Íslensku textarnir eru eins og Lagasafn birtir þá. Ensku textarnir eru þýðingar sem Stjórnarráð Íslands birtir; íslenski textinn gildir.
 
@@ -21,9 +21,9 @@ Hver lög eru í möppu sem heitir eftir titli þeirra (`log-um-stettarfelog-og-
 
 | Spurning | Skipun |
 | --- | --- |
-| Allar breytingar á 20. gr. laga um stéttarfélög og vinnudeilur | `git log -p --word-diff -- log-um-stettarfelog-og-vinnudeilur/gr-020.md` |
-| Hvaða lög skrifuðu hverja línu 20. gr.? | `git blame log-um-stettarfelog-og-vinnudeilur/gr-020.md` |
-| Allar útgáfur laga um stéttarfélög og vinnudeilur, með þeim degi sem hver tók gildi | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- log-um-stettarfelog-og-vinnudeilur` |
+| Allar breytingar á 20. gr. laga um stéttarfélög og vinnudeilur | `git log -p --word-diff -- log/1938/log-um-stettarfelog-og-vinnudeilur/gr-020.md` |
+| Hvaða lög skrifuðu hverja línu 20. gr.? | `git blame log/1938/log-um-stettarfelog-og-vinnudeilur/gr-020.md` |
+| Allar útgáfur laga um stéttarfélög og vinnudeilur, með þeim degi sem hver tók gildi | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- log/1938/log-um-stettarfelog-og-vinnudeilur log-um-stettarfelog-og-vinnudeilur` |
 | 20. gr. eins og hún var í gildi 1. janúar 2015 | `python tools/on.py 2015-01-01 log-um-stettarfelog-og-vinnudeilur 20` |
 
 **Utan git** hýsum við þessi gögn einnig opinberlega og án endurgjalds:
@@ -40,7 +40,7 @@ Báðir aðstoðarmennirnir lesa gögnin í gegnum ókeypis tengið Global law (
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add iceland/national/acts
-python3 tools/law.py show 2026-01-01 iceland/national/acts/log-um-stettarfelog-og-vinnudeilur/gr-020.md
+python3 tools/law.py show 2026-01-01 iceland/national/acts/log/1938/log-um-stettarfelog-og-vinnudeilur/gr-020.md
 ```
 
 Sé afritið opnað í Claude Code, Cursor, VS Code eða Codex ræsir það einnig staðbundinn MCP-þjón með sömu verkfærum ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

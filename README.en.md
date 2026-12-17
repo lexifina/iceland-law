@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** six acts from Lagasafn, the Althingi's consolidated law collection, with 163 versions since 1995 (the Constitution, the General Penal Code, the Criminal Procedure Act, the Civil Procedure Act, the Contracts Act and the Trade Unions and Industrial Disputes Act); and the Government of Iceland's English translations of four acts (the Constitution, the General Penal Code, the Contracts Act and the Public Limited Companies Act), one version each. Each act's folder has a `README.md` listing every article, how often it changed and when ([`log-um-stettarfelog-og-vinnudeilur/README.md`](log-um-stettarfelog-og-vinnudeilur/README.md)); [`REPRODUCE.md`](REPRODUCE.md) lists every act with its versions.
 
-Each act is a folder named after its title (`log-um-stettarfelog-og-vinnudeilur/` is the Lög um stéttarfélög og vinnudeilur, nr. 80/1938, the Trade Unions and Industrial Disputes Act, the nearest Iceland has to a labour code); each article is a file (`gr-020.md` is 20. gr.). The English translations have English folder names (`constitution/`) and files (`art-001.md`).
+Each act is a folder named after its title, in `log/<year>/` by the year of its number, and other instruments in one folder per kind (`forsetaurskurdir/`, `tilskipanir/` and so on) (`log/1938/log-um-stettarfelog-og-vinnudeilur/` is the Lög um stéttarfélög og vinnudeilur, nr. 80/1938, the Trade Unions and Industrial Disputes Act, the nearest Iceland has to a labour code); each article is a file (`gr-020.md` is 20. gr.). The English translations have English folder names (`constitution/`, `translations/contracts-act/`) and files (`art-001.md`).
 
 The Icelandic texts are as Lagasafn prints them. The English texts are translations published by the Government of Iceland; the Icelandic text governs.
 
@@ -21,9 +21,9 @@ The Icelandic texts are as Lagasafn prints them. The English texts are translati
 
 | Question | Command |
 | --- | --- |
-| Every change to Article 20 of the Trade Unions and Industrial Disputes Act | `git log -p --word-diff -- log-um-stettarfelog-og-vinnudeilur/gr-020.md` |
-| Which law wrote each line of Article 20? | `git blame log-um-stettarfelog-og-vinnudeilur/gr-020.md` |
-| Every version of the Trade Unions and Industrial Disputes Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- log-um-stettarfelog-og-vinnudeilur` |
+| Every change to Article 20 of the Trade Unions and Industrial Disputes Act | `git log -p --word-diff -- log/1938/log-um-stettarfelog-og-vinnudeilur/gr-020.md` |
+| Which law wrote each line of Article 20? | `git blame log/1938/log-um-stettarfelog-og-vinnudeilur/gr-020.md` |
+| Every version of the Trade Unions and Industrial Disputes Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- log/1938/log-um-stettarfelog-og-vinnudeilur log-um-stettarfelog-og-vinnudeilur` |
 | Article 20 as in force on 1 January 2015 | `python tools/on.py 2015-01-01 log-um-stettarfelog-og-vinnudeilur 20` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add iceland/national/acts
-python3 tools/law.py show 2026-01-01 iceland/national/acts/log-um-stettarfelog-og-vinnudeilur/gr-020.md
+python3 tools/law.py show 2026-01-01 iceland/national/acts/log/1938/log-um-stettarfelog-og-vinnudeilur/gr-020.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
