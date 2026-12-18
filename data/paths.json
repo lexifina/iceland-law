@@ -1,5 +1,13 @@
 {
 "place": [
+{
+"id": "[a-z][a-z0-9-]*",
+"trailers": {
+"Subject": "(?:\\S+- og )?\\S*[Ll]ög(?:[ ,].*)?",
+"Act": "nr\\. \\d+/(?P<year>1[6-9]\\d\\d|20[0-2]\\d)"
+},
+"to": "log/\\g<year>/\\g<0>"
+},
 [
 "log-.*-nr-\\d+-(1[6-9]\\d\\d|20[0-2]\\d)",
 "log/\\1/\\g<0>"
@@ -69,10 +77,19 @@
 "urskurdir/\\g<0>"
 ],
 [
+"opid-bref-.+",
+"other/\\g<0>"
+],
+[
+"[a-z][a-z0-9-]*-(?:act|code)",
+"translations/\\g<0>"
+],
+[
 "[a-z][a-z0-9-]*-nr-\\d+-(1[6-9]\\d\\d|20[0-2]\\d)",
 "log/\\1/\\g<0>"
 ]
 ],
+"unplaced": "hold",
 "paths": {
 "abudarlog": "log/1976/abudarlog",
 "abudarlog-nr-80-2004": "log/2004/abudarlog-nr-80-2004",
